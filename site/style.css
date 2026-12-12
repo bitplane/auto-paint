@@ -68,7 +68,35 @@ main { max-width: 1120px; margin: 0 auto; }
 .intro .links { margin: 14px 0 0; }
 
 /* Summary table, styled as a list view with raised column headers. */
-.pane.table-pane { padding: 0; overflow-x: auto; }
+.pane.table-pane { padding: 0; overflow: auto; max-height: 440px; }
+thead th { position: sticky; top: 0; z-index: 1; }
+
+/* Windows 98 scrollbars where the browser lets a page draw them (Chrome, Edge, Safari). */
+.table-pane::-webkit-scrollbar { width: 16px; height: 16px; }
+.table-pane::-webkit-scrollbar-track {
+  background-color: var(--face);
+  background-image: conic-gradient(var(--light) 25%, transparent 0 50%, var(--light) 0 75%, transparent 0);
+  background-size: 2px 2px;
+}
+.table-pane::-webkit-scrollbar-thumb,
+.table-pane::-webkit-scrollbar-button:single-button {
+  background-color: var(--face);
+  border: 2px solid;
+  border-color: var(--light) var(--dark) var(--dark) var(--light);
+  box-shadow: inset -1px -1px #888, inset 1px 1px #e8e8ea;
+}
+.table-pane::-webkit-scrollbar-thumb { min-height: 16px; min-width: 16px; }
+.table-pane::-webkit-scrollbar-button:single-button { display: block; width: 16px; height: 16px; background-repeat: no-repeat; background-position: center; }
+.table-pane::-webkit-scrollbar-button:single-button:active { border-color: var(--dark); box-shadow: none; }
+.table-pane::-webkit-scrollbar-button:single-button:vertical:decrement { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M4 9h7L7.5 5.5z' fill='%23000'/%3E%3C/svg%3E"); }
+.table-pane::-webkit-scrollbar-button:single-button:vertical:increment { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M4 6h7L7.5 9.5z' fill='%23000'/%3E%3C/svg%3E"); }
+.table-pane::-webkit-scrollbar-button:single-button:horizontal:decrement { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M9 4v7L5.5 7.5z' fill='%23000'/%3E%3C/svg%3E"); }
+.table-pane::-webkit-scrollbar-button:single-button:horizontal:increment { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M6 4v7l3.5-3.5z' fill='%23000'/%3E%3C/svg%3E"); }
+.table-pane::-webkit-scrollbar-corner { background: var(--face); }
+/* Firefox can only colour its scrollbar; setting this in Chrome would switch off the rules above. */
+@supports not selector(::-webkit-scrollbar) {
+  .table-pane { scrollbar-color: var(--face) #e8e8ea; }
+}
 table { border-collapse: collapse; width: 100%; background: #fff; }
 th { padding: 0; background: var(--face); text-align: left; }
 th button {

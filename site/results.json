@@ -1471,6 +1471,314 @@
       ]
     },
     {
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "maker": "Google",
+      "harness": "agy",
+      "date": "2026-11-24",
+      "tier": 1,
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Bonsai Tree Courtyard",
+          "category": "Exotic Botanical Gardens",
+          "image": "images/gemini-4-argon/low.png",
+          "elapsed_seconds": 1400.4,
+          "tokens": {
+            "input": 1700744,
+            "cached": 1545829,
+            "output": 19951,
+            "reasoning": 0
+          },
+          "command": "auto-paint --harness agy --model argon --effort low",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "a giant kraken wrapping tentacles around a sailboat",
+          "category": "Mythical Creatures",
+          "image": "images/gemini-4-argon/medium.png",
+          "elapsed_seconds": 578.0,
+          "tokens": {
+            "input": 356871,
+            "cached": 285778,
+            "output": 11142,
+            "reasoning": 0
+          },
+          "command": "auto-paint --harness agy --model argon --effort medium",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 357
+        },
+        {
+          "effort": "high",
+          "subject": "A binary sunset over an alien desert",
+          "category": "Outer Space & Sci-Fi",
+          "image": "images/gemini-4-argon/high.png",
+          "elapsed_seconds": 566.4,
+          "tokens": {
+            "input": 385861,
+            "cached": 326530,
+            "output": 29854,
+            "reasoning": 16655
+          },
+          "command": "auto-paint --harness agy --model argon --effort high",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 510
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "maker": "Google",
+      "harness": "agy",
+      "date": "2026-11-24",
+      "tier": 1,
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Dragon perched on a volcano",
+          "category": "Fantasy Worlds",
+          "image": "images/gemini-4-carbon/low.png",
+          "elapsed_seconds": 1243.4,
+          "tokens": {
+            "input": 893302,
+            "cached": 748369,
+            "output": 13729,
+            "reasoning": 0
+          },
+          "command": "auto-paint --harness agy --model carbon --effort low",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "floating sky lanterns over water",
+          "category": "Festivals and Carnivals",
+          "image": "images/gemini-4-carbon/medium.png",
+          "elapsed_seconds": 1249.2,
+          "tokens": {
+            "input": 1979760,
+            "cached": 1859826,
+            "output": 54417,
+            "reasoning": 41156
+          },
+          "command": "auto-paint --harness agy --model carbon --effort medium",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 232
+        },
+        {
+          "effort": "high",
+          "subject": "Ancient pyramids in the desert",
+          "category": "Architecture and Cities",
+          "image": "images/gemini-4-carbon/high.png",
+          "elapsed_seconds": 1696.2,
+          "tokens": {
+            "input": 816011,
+            "cached": 700912,
+            "output": 74457,
+            "reasoning": 60870
+          },
+          "command": "auto-paint --harness agy --model carbon --effort high",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 371
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "maker": "Google",
+      "harness": "agy",
+      "date": "2026-11-24",
+      "tier": 3,
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "a winding river through dense mangroves",
+          "category": "Tropical Landscapes",
+          "image": "images/gemini-4-hydrogen/low.png",
+          "score": 3,
+          "judge": {
+            "description": "A winding teal river cuts through a large dark green angular shape on a light blue background, with a tiny, separate landscape scribble in the upper-left corner.",
+            "strength": "The winding teal river shape contrasts clearly against the dark green landmass.",
+            "flaw": "A tiny, disconnected scribble cluster floats in the upper-left corner separate from the main angular shape, which itself floats unfinished in empty space.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, it's a winding river, though I kind of left the whole thing floating in space with a random scribble in the corner.",
+          "elapsed_seconds": 498.1,
+          "tokens": {
+            "input": 1476577,
+            "cached": 1321959,
+            "output": 18120,
+            "reasoning": 7356
+          },
+          "command": "auto-paint --harness agy --model hydrogen --effort low",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "retro mustard and rust arches",
+          "category": "Abstract Patterns",
+          "image": "images/gemini-4-hydrogen/medium.png",
+          "score": 9,
+          "judge": {
+            "description": "An abstract geometric illustration of overlapping warm-toned arches and a burnt orange circle resting on a dark brown baseline against a cream background.",
+            "strength": "The cohesive warm color palette and clean, balanced composition of concentric arches give the piece a polished, intentional look.",
+            "flaw": "There is a tiny stray dark speck at the very top-left edge of the canvas.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I knew that warm color palette and clean, balanced arch composition would make the whole thing look super polished!",
+          "elapsed_seconds": 166.6,
+          "tokens": {
+            "input": 265268,
+            "cached": 210053,
+            "output": 11797,
+            "reasoning": 8565
+          },
+          "command": "auto-paint --harness agy --model hydrogen --effort medium",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 181
+        },
+        {
+          "effort": "high",
+          "subject": "a classic blue motor scooter",
+          "category": "Vintage Vehicles",
+          "image": "images/gemini-4-hydrogen/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A blue vintage motor scooter parked facing right on a gray street in front of a pale yellow wall.",
+            "strength": "Well-proportioned shapes and crisp details like the shaded brown seat, whitewall tires, and light-blue highlights create a clean, balanced illustration.",
+            "flaw": "The small gray exhaust pipe sticks out directly from the edge of the rear tire instead of connecting beneath the frame.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I'm not totally sure about it, especially with the exhaust pipe sticking right out of the rear tire like that.",
+          "elapsed_seconds": 317.8,
+          "tokens": {
+            "input": 449609,
+            "cached": 380440,
+            "output": 28726,
+            "reasoning": 21683
+          },
+          "command": "auto-paint --harness agy --model hydrogen --effort high",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 233
+        },
+        {
+          "effort": "xhigh",
+          "subject": "A black steam train on a stone bridge",
+          "category": "Vehicles and Transportation",
+          "image": "images/gemini-4-hydrogen/xhigh.png",
+          "elapsed_seconds": 825.5,
+          "tokens": {
+            "input": 3074861,
+            "cached": 2906085,
+            "output": 78648,
+            "reasoning": 60261
+          },
+          "command": "auto-paint --harness agy --model hydrogen --effort xhigh",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 315
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "maker": "Google",
+      "harness": "agy",
+      "date": "2026-11-24",
+      "tier": 2,
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Yellow submarine under the sea",
+          "category": "Vehicles and Transport",
+          "image": "images/gemini-4-neon/low.png",
+          "score": 9,
+          "judge": {
+            "description": "A yellow submarine with three portholes and a periscope travels underwater past bubbles, two small fish, and seaweed above a brown seabed.",
+            "strength": "Crisp geometric shapes and a vibrant yellow-and-red palette make the submarine stand out cleanly against the layered blue water.",
+            "flaw": "The thin, angular zigzag lines used for the seaweed look slightly spindly next to the smooth, rounded forms of the submarine and fish.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I knew those crisp geometric shapes and that bold yellow-and-red palette would make my submarine pop right off the layered blue water.",
+          "elapsed_seconds": 261.5,
+          "tokens": {
+            "input": 155065,
+            "cached": 116371,
+            "output": 8307,
+            "reasoning": 4047
+          },
+          "command": "auto-paint --harness agy --model neon --effort low",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "A total solar eclipse",
+          "category": "Outer space and cosmos",
+          "image": "images/gemini-4-neon/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "A total solar eclipse with a spiky glowing corona and diamond-ring flare shines in a starry night sky above silhouetted mountains and a twilight horizon.",
+            "strength": "The layered corona, diamond-ring flare, and dark mountain valley create a bold, well-balanced composition with crisp shapes and strong color contrast.",
+            "flaw": "The three pink solar prominences look like flat circles with uneven placement, and the bottom one is awkwardly clipped against the white ring.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I wasn't sure those pink flares were working, and yeah, clipping the bottom one against the ring didn't really help.",
+          "elapsed_seconds": 386.0,
+          "tokens": {
+            "input": 221070,
+            "cached": 176884,
+            "output": 14795,
+            "reasoning": 8408
+          },
+          "command": "auto-paint --harness agy --model neon --effort medium",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 60
+        },
+        {
+          "effort": "high",
+          "subject": "A row of red and yellow tulips",
+          "category": "Flowers and plants",
+          "image": "images/gemini-4-neon/high.png",
+          "elapsed_seconds": 529.5,
+          "tokens": {
+            "input": 474318,
+            "cached": 402625,
+            "output": 31778,
+            "reasoning": 18622
+          },
+          "command": "auto-paint --harness agy --model neon --effort high",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 136
+        },
+        {
+          "effort": "xhigh",
+          "subject": "a row of colourful canal houses",
+          "category": "Cityscapes and architecture",
+          "image": "images/gemini-4-neon/xhigh.png",
+          "elapsed_seconds": 1137.6,
+          "tokens": {
+            "input": 1389690,
+            "cached": 1271041,
+            "output": 72833,
+            "reasoning": 49751
+          },
+          "command": "auto-paint --harness agy --model neon --effort xhigh",
+          "cost_label": "Harness-reported cost",
+          "video_seconds": 217
+        }
+      ]
+    },
+    {
       "id": "gpt-6.3-astra",
       "name": "GPT-6.3 Astra",
       "maker": "OpenAI",

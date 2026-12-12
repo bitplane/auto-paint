@@ -89,9 +89,11 @@ def add(options):
     images.mkdir(parents=True, exist_ok=True)
 
     entries = []
-    for run, effort, offset in zip(runs, efforts, video_offsets(options.timing, runs), strict=True):
+    rows = settings["runs"]
+    for row, run, effort, offset in zip(rows, runs, efforts, video_offsets(options.timing, runs), strict=True):
         directory = run.video.parent
-        evaluation = read_json(directory / "evaluation.json")
+        # review = false drops a self-review that failed for a reason outside the model's control.
+        evaluation = read_json(directory / "evaluation.json") if row.get("review", True) else {}
         selection = read_json(directory / "selection.json")
         image = images / f"{effort}.png"
         shutil.copyfile(directory / "drawing.png", image)
