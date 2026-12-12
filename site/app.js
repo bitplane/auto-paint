@@ -145,7 +145,7 @@ function render() {
     el("td", {}, el("a", { href: `#${model.id}` }, model.name),
       model.runs.length === EFFORTS.length ? null : el("span", { class: "note" }, ` (${model.runs.length} runs)`)),
     el("td", {}, model.maker),
-    ranking ? el("td", { class: "num" }, model.summary.place === undefined ? "—" : model.summary.place.toFixed(1)) : null,
+    ranking ? el("td", { class: "num" }, model.summary.place === undefined ? "—" : ordinal(model.summary.place)) : null,
     el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
     el("td", { class: "num" }, duration(model.summary.time)),
     el("td", { class: "num" }, money(model.summary.cost)),
@@ -450,7 +450,7 @@ function setup() {
       models = data.models.map((model) => {
         const places = model.runs.map((run) => ranked.get(run.image)?.place).filter((place) => place !== undefined);
         const summary = summarise(model);
-        if (places.length) summary.place = places.reduce((total, place) => total + place, 0) / places.length;
+        if (places.length) summary.place = Math.min(...places);
         return { ...model, summary };
       });
       render();
