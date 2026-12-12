@@ -199,6 +199,15 @@ function step(offset) {
   openRun(...next);
 }
 
+// Starts loading the drawings either side of this one, so browsing with the arrows doesn't wait.
+function preloadNeighbours() {
+  const index = pageRuns.findIndex(([model, run]) => model === current[0] && run === current[1]);
+  for (const offset of [-1, 1]) {
+    const [, run] = pageRuns[(index + offset + pageRuns.length) % pageRuns.length];
+    new Image().src = run.image;
+  }
+}
+
 function openRun(model, run) {
   current = [model, run];
   const dialog = document.getElementById("run");
@@ -231,6 +240,7 @@ function openRun(model, run) {
     video ? el("p", { class: "watch" }, el("a", { href: video }, "Watch this run")) : null,
   ].filter(Boolean));
   if (!dialog.open) dialog.showModal();
+  preloadNeighbours();
   dialog.scrollTop = 0;
 }
 

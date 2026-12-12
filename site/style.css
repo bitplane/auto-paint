@@ -232,8 +232,9 @@ dialog .window { margin: 0 12px 12px 0; }
 }
 .close:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
 
-.run-body .frame { width: fit-content; max-width: 100%; margin: 0 auto; }
-.run-body .frame img { width: auto; max-width: 100%; max-height: 55vh; aspect-ratio: auto; }
+.run-body .frame { width: min(100%, 720px, 55vh * 1.5); margin: 0 auto; }
+/* Every drawing is 720x480, so the box keeps its size while the next one loads. */
+.run-body .frame img { width: 100%; height: auto; aspect-ratio: 3 / 2; background: #fff; }
 .run-body h3 { margin: 16px 0 2px; font-size: 22px; line-height: 1.25; }
 .run-body .category { margin: 0 0 12px; color: var(--muted); }
 .run-body blockquote { margin: 12px 0; padding-left: 12px; border-left: 3px solid var(--rule); font-style: italic; }
