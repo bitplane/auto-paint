@@ -89,7 +89,7 @@ let current = null;
 let ranking = null;  // ranking.json, when people have ranked the pictures.
 const ranked = new Map();  // Picture path to its {place, low, high}.
 let showAllBest = false;
-const BEST_SHOWN = 24;
+const BEST_SHOWN = 20;  // Four rows of five at full width.
 
 const SORTS = {
   name: (model) => model.name.toLowerCase(),
