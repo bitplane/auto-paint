@@ -1743,6 +1743,142 @@
       ]
     },
     {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Windowsill herbs",
+          "category": "Plant Life",
+          "image": "images/gpt-6-astra/low.png",
+          "score": 8,
+          "judge": {
+            "description": "Three pots labeled basil, rosemary, and mint sit on a windowsill in front of a pale blue window.",
+            "strength": "The evenly spaced terracotta pots and distinct leaf shapes create a balanced, clearly readable composition.",
+            "flaw": "The rosemary's overlapping angular stems form a cluttered center that makes individual sprigs difficult to distinguish.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the windowsill herbs came through, though I may have tangled the rosemary a bit.",
+          "elapsed_seconds": 192.1,
+          "cost_usd": 0.5752,
+          "tokens": {
+            "input": 245429,
+            "cached": 224896,
+            "written": 0,
+            "output": 2899,
+            "reasoning": 246
+          },
+          "command": "auto-paint --harness codex --model gpt-6-astra --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Giant mushroom village",
+          "category": "Fantasy Worlds",
+          "image": "images/gpt-6-astra/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "Three mushroom houses sit on a grassy island beneath stars and a crescent moon, with a winding path leading to the largest house.",
+            "strength": "Warm coral roofs and cream walls stand out clearly against the dark teal sky in a balanced composition.",
+            "flaw": "The path meets the central doorway off-center, making the entrance connection look awkward.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the mushroom village came through, though I seem to have aimed the path slightly beside the door.",
+          "elapsed_seconds": 223.0,
+          "cost_usd": 0.8836,
+          "tokens": {
+            "input": 310352,
+            "cached": 269184,
+            "written": 0,
+            "output": 4054,
+            "reasoning": 222
+          },
+          "command": "auto-paint --harness codex --model gpt-6-astra --effort medium",
+          "video_seconds": 51
+        },
+        {
+          "effort": "high",
+          "subject": "A goldfish in a bowl",
+          "category": "Animal life",
+          "image": "images/gpt-6-astra/high.png",
+          "score": 8,
+          "judge": {
+            "description": "An orange fish swims in a round bowl of turquoise water with bubbles, pebbles, and a small plant.",
+            "strength": "The bright orange fish stands out clearly against the turquoise water in a balanced composition.",
+            "flaw": "The upper-left bowl rim meets the side with a slightly awkward bump.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the goldfish came through, though I may have put a small bump in the upper-left rim.",
+          "elapsed_seconds": 220.3,
+          "cost_usd": 0.581,
+          "tokens": {
+            "input": 205431,
+            "cached": 185856,
+            "written": 0,
+            "output": 3987,
+            "reasoning": 1151
+          },
+          "command": "auto-paint --harness codex --model gpt-6-astra --effort high",
+          "video_seconds": 102
+        },
+        {
+          "effort": "xhigh",
+          "subject": "A palm on a tiny island",
+          "category": "Plants and flowers",
+          "image": "images/gpt-6-astra/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A coconut palm stands on a tiny sandy island in turquoise water, with an orange sun and two birds in the pale sky.",
+            "strength": "The sweeping palm and round sun balance the composition, with clean shapes and harmonious tropical colors.",
+            "flaw": "The crowded palm crown makes some coconut outlines and leaf bases run together.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a palm, though I may have packed the coconuts and leaf bases a bit too tightly.",
+          "elapsed_seconds": 413.7,
+          "cost_usd": 1.0522,
+          "tokens": {
+            "input": 406449,
+            "cached": 383872,
+            "written": 0,
+            "output": 8851,
+            "reasoning": 3543
+          },
+          "command": "auto-paint --harness codex --model gpt-6-astra --effort xhigh",
+          "video_seconds": 142
+        },
+        {
+          "effort": "max",
+          "subject": "Underwater palace",
+          "category": "Fantasy Worlds",
+          "image": "images/gpt-6-astra/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A golden-domed underwater palace stands among coral, fish, bubbles, shells, and starfish.",
+            "strength": "Balanced coral and diagonal light rays frame the palace, whose gold details stand clearly against the deep blue water.",
+            "flaw": "",
+            "flaw_severity": "none"
+          },
+          "comment": "I nailed the underwater palace: balanced coral and slanting light frame it, and my gold details pop against the deep blue.",
+          "elapsed_seconds": 766.3,
+          "cost_usd": 1.9142,
+          "tokens": {
+            "input": 530897,
+            "cached": 470912,
+            "written": 0,
+            "output": 16868,
+            "reasoning": 8142
+          },
+          "command": "auto-paint --harness codex --model gpt-6-astra --effort max",
+          "video_seconds": 200
+        }
+      ]
+    },
+    {
       "id": "gpt-6.1-sol",
       "name": "GPT-6.1 Sol",
       "maker": "OpenAI",
@@ -1875,6 +2011,95 @@
           },
           "command": "auto-paint --harness codex --model gpt-6.1-sol --effort max",
           "video_seconds": 243
+        }
+      ]
+    },
+    {
+      "id": "grok-4.5",
+      "name": "Grok 4.5",
+      "maker": "xAI",
+      "harness": "grok",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Water lily pond",
+          "category": "Floral gardens",
+          "image": "images/grok-4.5/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A white cartoon ghost with black eyes and mouth floats beside a yellow smiling crescent moon and a small star on purple.",
+            "strength": "Clear, readable ghost and moon silhouettes with strong color contrast",
+            "flaw": "Wobbly freehand outlines and incomplete purple fill leaving white edge strips",
+            "flaw_severity": "minor"
+          },
+          "comment": "A white cartoon ghost with black eyes and mouth floats beside a yellow smiling crescent moon and a small star on purple.",
+          "elapsed_seconds": 343.2,
+          "cost_usd": 2.3574,
+          "tokens": {
+            "input": 2093860,
+            "cached": 1169280,
+            "written": 0,
+            "output": 26236,
+            "reasoning": 19550
+          },
+          "command": "auto-paint --harness grok --model grok-4.5 --effort low",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Flower vase",
+          "category": "Still Life",
+          "image": "images/grok-4.5/medium.png",
+          "score": 6,
+          "judge": {
+            "description": "A simple landscape with a yellow sun and rays, a green tree, a brown house with yellow door and blue window, blue sky, and green grass.",
+            "strength": "Clear color blocking and a balanced layout that places sun, tree, and house as distinct focal elements",
+            "flaw": "Wobbly freehand outlines on the house roof and tree canopy",
+            "flaw_severity": "minor"
+          },
+          "comment": "A simple landscape with a yellow sun and rays, a green tree, a brown house with yellow door and blue window, blue sky, and green grass.",
+          "elapsed_seconds": 349.5,
+          "cost_usd": 2.257,
+          "tokens": {
+            "input": 2083722,
+            "cached": 1227008,
+            "written": 0,
+            "output": 29252,
+            "reasoning": 22417
+          },
+          "command": "auto-paint --harness grok --model grok-4.5 --effort medium",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 202
+        },
+        {
+          "effort": "high",
+          "subject": "Rainy neon street",
+          "category": "Cityscapes",
+          "image": "images/grok-4.5/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A landscape with blue sky, yellow sun, green hills, a leafy tree, a brown path, and blue water.",
+            "strength": "Clear layered composition with distinct color zones for sky, hills, path, and water",
+            "flaw": "Tree canopy has blotchy, uneven edges against the sky",
+            "flaw_severity": "minor"
+          },
+          "comment": "A landscape with blue sky, yellow sun, green hills, a leafy tree, a brown path, and blue water.",
+          "elapsed_seconds": 424.4,
+          "cost_usd": 2.1173,
+          "tokens": {
+            "input": 1959210,
+            "cached": 1166848,
+            "written": 0,
+            "output": 30423,
+            "reasoning": 20862
+          },
+          "command": "auto-paint --harness grok --model grok-4.5 --effort high",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 387
         }
       ]
     }
