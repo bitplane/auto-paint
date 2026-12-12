@@ -1,0 +1,220 @@
+"use strict";
+
+const EFFORTS = ["low", "medium", "high", "xhigh", "max"];
+
+function el(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (value === undefined || value === null) continue;
+    if (key === "class") node.className = value;
+    else if (key in node && !key.includes("-")) node[key] = value;
+    else node.setAttribute(key, value);
+  }
+  for (const child of children.flat()) {
+    if (child !== null && child !== undefined && child !== false) node.append(child);
+  }
+  return node;
+}
+
+function effortName(effort) {
+  if (!effort) return "Run";
+  return effort === "xhigh" ? "XHigh" : effort[0].toUpperCase() + effort.slice(1);
+}
+
+function duration(seconds) {
+  if (seconds === undefined) return "—";
+  const total = Math.round(seconds);
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const secs = String(total % 60).padStart(2, "0");
+  return hours ? `${hours}h ${String(minutes).padStart(2, "0")}m` : `${minutes}m ${secs}s`;
+}
+
+function money(usd) {
+  if (usd === undefined) return "—";
+  return "$" + usd.toFixed(usd >= 1 ? 2 : 3);
+}
+
+function count(value) {
+  return value === undefined ? "—" : value.toLocaleString("en-US");
+}
+
+function month(iso) {
+  return new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
+}
+
+function videoAt(model, run) {
+  if (!model.video) return null;
+  const url = new URL(model.video);
+  if (run && run.video_seconds !== undefined) url.searchParams.set("t", run.video_seconds);
+  return url.href;
+}
+
+function sum(runs, key) {
+  return runs.some((run) => run[key] === undefined) ? undefined : runs.reduce((total, run) => total + run[key], 0);
+}
+
+function summarise(model) {
+  const scored = model.runs.filter((run) => run.score !== undefined);
+  return {
+    score: scored.length ? scored.reduce((total, run) => total + run.score, 0) / scored.length : undefined,
+    time: sum(model.runs, "elapsed_seconds"),
+    cost: sum(model.runs, "cost_usd"),
+  };
+}
+
+function sortedRuns(model) {
+  const rank = (run) => (EFFORTS.includes(run.effort) ? EFFORTS.indexOf(run.effort) : EFFORTS.length);
+  return [...model.runs].sort((a, b) => rank(a) - rank(b));
+}
+
+let models = [];
+let sortKey = "date";
+let ascending = false;
+
+const SORTS = {
+  name: (model) => model.name.toLowerCase(),
+  maker: (model) => `${model.maker} ${model.name}`.toLowerCase(),
+  score: (model) => model.summary.score ?? -1,
+  time: (model) => model.summary.time ?? Infinity,
+  cost: (model) => model.summary.cost ?? Infinity,
+  date: (model) => model.date,
+};
+
+function compare(x, y) {
+  return x < y ? -1 : x > y ? 1 : 0;
+}
+
+function render() {
+  const key = SORTS[sortKey];
+  const order = [...models].sort((a, b) =>
+    compare(key(a), key(b)) * (ascending ? 1 : -1) || compare(a.name.toLowerCase(), b.name.toLowerCase()));
+
+  for (const button of document.querySelectorAll("th button")) {
+    if (button.dataset.sort === sortKey) button.setAttribute("aria-sort", ascending ? "ascending" : "descending");
+    else button.removeAttribute("aria-sort");
+  }
+
+  document.querySelector("#summary tbody").replaceChildren(...order.map((model) => el("tr", {},
+    el("td", {}, el("a", { href: `#${model.id}` }, model.name),
+      model.runs.length === EFFORTS.length ? null : el("span", { class: "note" }, ` (${model.runs.length} runs)`)),
+    el("td", {}, model.maker),
+    el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
+    el("td", { class: "num" }, duration(model.summary.time)),
+    el("td", { class: "num" }, money(model.summary.cost)),
+    el("td", { class: "num" }, month(model.date)),
+  )));
+
+  document.getElementById("models").replaceChildren(...order.map(modelWindow));
+}
+
+function modelWindow(model) {
+  const video = videoAt(model);
+  const { score, time, cost } = model.summary;
+  return el("section", { class: "window model", id: model.id, "aria-labelledby": `${model.id}-title` },
+    el("h2", { class: "titlebar" },
+      el("span", { id: `${model.id}-title` }, model.name),
+      el("span", { class: "meta" }, `${model.maker} · ${month(model.date)}`)),
+    el("div", { class: "pane" },
+      el("p", { class: "summary-line" },
+        "Average score ", el("strong", {}, score === undefined ? "—" : score.toFixed(1)),
+        " · total time ", el("strong", {}, duration(time)),
+        " · total cost ", el("strong", {}, money(cost)),
+        video ? [" · ", el("a", { href: video }, "Watch the video")] : null),
+      el("div", { class: "runs" }, sortedRuns(model).map((run) => tile(model, run)))));
+}
+
+function tile(model, run) {
+  const button = el("button", { class: "tile", type: "button" },
+    el("span", { class: "frame" },
+      el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480, loading: "lazy" })),
+    el("span", { class: "caption" },
+      el("span", { class: "effort" }, effortName(run.effort)),
+      el("span", { class: "score" }, run.score === undefined ? "—" : `${run.score}/10`)),
+    el("span", { class: "subject" }, run.subject || ""),
+    el("span", { class: "stats" }, `${duration(run.elapsed_seconds)} · ${money(run.cost_usd)}`));
+  button.addEventListener("click", () => {
+    history.replaceState(null, "", `#${model.id}/${run.effort}`);
+    openRun(model, run);
+  });
+  return button;
+}
+
+function openRun(model, run) {
+  const dialog = document.getElementById("run");
+  const tokens = run.tokens || {};
+  const judge = run.judge || {};
+  const notes = [
+    tokens.cached !== undefined ? `${count(tokens.cached)} cached` : null,
+    tokens.written ? `${count(tokens.written)} written` : null,
+  ].filter(Boolean).join(", ");
+  const video = videoAt(model, run);
+
+  document.getElementById("run-title").textContent = `${model.name}, ${effortName(run.effort).toLowerCase()} effort`;
+  dialog.querySelector(".run-body").replaceChildren(...[
+    el("span", { class: "frame" }, el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480 })),
+    el("h3", {}, run.subject || "Untitled"),
+    run.category ? el("p", { class: "category" }, run.category) : null,
+    run.comment ? el("blockquote", {}, run.comment) : null,
+    el("dl", {},
+      el("dt", {}, "Own score"), el("dd", {}, run.score === undefined ? "—" : `${run.score}/10`),
+      judge.description ? [el("dt", {}, "It sees"), el("dd", {}, judge.description)] : null,
+      judge.strength ? [el("dt", {}, "Strength"), el("dd", {}, judge.strength)] : null,
+      judge.flaw ? [el("dt", {}, "Flaw"), el("dd", {}, `${judge.flaw} (${judge.flaw_severity || "unrated"})`)] : null,
+      el("dt", {}, "Wall-clock time"), el("dd", {}, duration(run.elapsed_seconds)),
+      el("dt", {}, run.cost_label || "Estimated API cost"), el("dd", {}, money(run.cost_usd)),
+      el("dt", {}, "Input tokens"), el("dd", {}, count(tokens.input) + (notes ? ` (${notes})` : "")),
+      el("dt", {}, "Output tokens"), el("dd", {},
+        count(tokens.output) + (tokens.reasoning !== undefined ? ` (${count(tokens.reasoning)} reasoning)` : "")),
+      el("dt", {}, "Paintrs"), el("dd", {}, model.paintrs_version),
+      el("dt", {}, "Command"), el("dd", {}, el("code", {}, run.command))),
+    video ? el("p", { class: "watch" }, el("a", { href: video }, "Watch this run")) : null,
+  ].filter(Boolean));
+  dialog.showModal();
+}
+
+function showHash() {
+  const [id, effort] = decodeURIComponent(location.hash.slice(1)).split("/");
+  const model = models.find((candidate) => candidate.id === id);
+  if (!model) return;
+  const run = model.runs.find((candidate) => candidate.effort === effort);
+  if (run) openRun(model, run);
+  else document.getElementById(model.id).scrollIntoView();
+}
+
+function setup() {
+  const dialog = document.getElementById("run");
+  dialog.querySelector(".close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("close", () => {
+    if (!location.hash.includes("/")) return;
+    const id = location.hash.split("/")[0];
+    history.replaceState(null, "", id);
+    document.getElementById(id.slice(1))?.scrollIntoView({ block: "nearest" });
+  });
+  dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+
+  for (const button of document.querySelectorAll("th button")) {
+    button.addEventListener("click", () => {
+      const key = button.dataset.sort;
+      ascending = key === sortKey ? !ascending : ["name", "maker", "time", "cost"].includes(key);
+      sortKey = key;
+      render();
+    });
+  }
+
+  fetch("results.json")
+    .then((response) => {
+      if (!response.ok) throw new Error(`results.json: HTTP ${response.status}`);
+      return response.json();
+    })
+    .then((data) => {
+      models = data.models.map((model) => ({ ...model, summary: summarise(model) }));
+      render();
+      showHash();
+    })
+    .catch((error) => {
+      document.getElementById("models").replaceChildren(el("p", { class: "loading" }, `Could not load results: ${error.message}`));
+    });
+}
+
+setup();

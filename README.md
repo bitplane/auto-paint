@@ -9,4 +9,4 @@ and `--model` to match on a model name.
 
 See `auto-paint --help` for more info
 
-[Build benchmark videos](scripts/demo/README.md)
+[Build benchmark videos](scripts/demo/README.md) · [Benchmark a model and update the results site](BENCHMARKING.md)

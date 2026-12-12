@@ -1,0 +1,74 @@
+# Benchmarking a model
+
+The results site lives in `site/`. It is a static page that reads `site/results.json` and the PNGs in `site/images/`. Pushing a change under `site/` to master deploys it through `.github/workflows/pages.yml`. Run folders and videos stay out of git. `/auto-paint*` is ignored, so keep them under `auto-paint/` in the checkout.
+
+Each model gets five runs, one per effort: low, medium, high, xhigh, max. Leave out `--prompt`, `--reference` and `--output` so the model picks its own subject.
+
+## 1. Record
+
+Check the harness CLI is installed and knows the model first. A Codex client that is too old rejects new GPT models, for example. Then record each effort from a folder of its own. The five runs can go at the same time.
+
+```sh
+mkdir -p auto-paint/gpt/astra-6.3 && cd auto-paint/gpt/astra-6.3
+for effort in low medium high xhigh max; do
+  python ../../../scripts/demo_video.py record --from-source -- \
+    --harness codex --model gpt-6.3-astra --effort $effort --no-watch > $effort.log 2>&1 &
+done
+wait
+```
+
+Each run makes an `auto-paint-<timestamp>` folder holding `drawing.png`, `drawing.mp4`, `evaluation.json`, `usage.json` and `benchmark.json`. If a run fails or has no `evaluation.json`, delete it and record that effort again.
+
+## 2. Write the manifest
+
+Put `demo.toml` next to the run folders, with runs in effort order. Every run needs the same `title`, because the site makes one entry per title. Copy the per-million-token prices from the provider's pricing page.
+
+```toml
+title = "GPT-6.3 Astra Paintrs demo"
+date = "December 2026"
+speed = 8
+
+[[runs]]
+directory = "auto-paint-1797022437797"
+title = "GPT-6.3 Astra"
+effort = "low"
+
+[runs.pricing]
+input_per_million = 8
+cached_input_per_million = 0.40
+output_per_million = 40
+
+# ...then one [[runs]] block for each other effort.
+```
+
+`scripts/demo/README.md` lists the other manifest fields.
+
+## 3. Build the video
+
+```sh
+python ../../../scripts/demo_video.py build demo.toml auto-paint-gpt-6.3-astra.mp4
+```
+
+This also writes `auto-paint-gpt-6.3-astra.timing.json`, which says where each run starts. Watch a few seconds of each run, then upload it to YouTube by hand. No script does that step.
+
+## 4. Update the site
+
+From the checkout root:
+
+```sh
+python scripts/site.py add auto-paint/gpt/astra-6.3/demo.toml \
+  --timing auto-paint/gpt/astra-6.3/auto-paint-gpt-6.3-astra.timing.json
+python -m http.server -d site    # look at http://localhost:8000
+```
+
+`add` copies the drawings into `site/images/<id>/` and replaces any older entry with the same id. The id is the title as a slug, such as `gpt-6.3-astra`. The maker comes from the harness. Pass `--maker` for `opencode` runs.
+
+Once the video is on YouTube:
+
+```sh
+python scripts/site.py link gpt-6.3-astra https://youtu.be/VIDEO_ID
+```
+
+The video link is optional. Without one, the page shows no video links. With one, each run links to its own start time.
+
+Commit `site/results.json` and `site/images/<id>/` and nothing else from the run. `python scripts/site.py check` fails if the JSON and the images disagree.

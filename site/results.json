@@ -1,0 +1,1598 @@
+{
+  "models": [
+    {
+      "id": "gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-11-22",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Seaside beach huts",
+          "category": "Buildings and Places",
+          "image": "images/gpt-6.1-terra/low.png",
+          "score": 8,
+          "judge": {
+            "description": "Three colorful houses stand on a sandy shore beneath a sun and two birds.",
+            "strength": "The bold colors and clean geometric shapes create a balanced composition.",
+            "flaw": "The thin bird outlines look faint against the sky.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the huts came out all right, though the birds are a bit faint.",
+          "elapsed_seconds": 109.2,
+          "cost_usd": 0.0204,
+          "tokens": {
+            "input": 122318,
+            "cached": 114688,
+            "written": 0,
+            "output": 1404,
+            "reasoning": 87
+          },
+          "command": "auto-paint --harness codex --model terra --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Lily pond",
+          "category": "Plants and Flowers",
+          "image": "images/gpt-6.1-terra/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "Four pink water lilies float on green lily pads in teal water.",
+            "strength": "The contrasting colors and spaced flowers create a clear, balanced composition.",
+            "flaw": "The overlapping petals on the lower right flower look crowded and uneven.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the pond came through, though the lower right petals may be a bit crowded.",
+          "elapsed_seconds": 124.5,
+          "cost_usd": 0.029,
+          "tokens": {
+            "input": 142369,
+            "cached": 129280,
+            "written": 0,
+            "output": 1894,
+            "reasoning": 159
+          },
+          "command": "auto-paint --harness codex --model terra --effort medium",
+          "video_seconds": 30
+        },
+        {
+          "effort": "high",
+          "subject": "Mountain lake",
+          "category": "Abstract Designs",
+          "image": "images/gpt-6.1-terra/high.png",
+          "score": 8,
+          "judge": {
+            "description": "Snowcapped mountains and pine trees rise above a lake under a yellow sun.",
+            "strength": "The layered mountain shapes and restrained colors create a clear, balanced composition.",
+            "flaw": "The reflected mountain shapes have abrupt edges that make the water look slightly rigid.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think I made the reflections a bit too sharp, so the water looks rather stiff.",
+          "elapsed_seconds": 141.3,
+          "cost_usd": 0.024,
+          "tokens": {
+            "input": 144058,
+            "cached": 138496,
+            "written": 0,
+            "output": 2293,
+            "reasoning": 330
+          },
+          "command": "auto-paint --harness codex --model terra --effort high",
+          "video_seconds": 63
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Canal-side windmill",
+          "category": "Buildings",
+          "image": "images/gpt-6.1-terra/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A windmill and a house stand beside a river with a small sailboat, trees, and a sun.",
+            "strength": "The balanced composition and consistent palette make the landscape clear and cohesive.",
+            "flaw": "The windmill blades meet in a crowded, uneven dark shape.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the windmill reads, though the blades got a bit crowded in the middle.",
+          "elapsed_seconds": 206.9,
+          "cost_usd": 0.0584,
+          "tokens": {
+            "input": 279416,
+            "cached": 257152,
+            "written": 0,
+            "output": 4659,
+            "reasoning": 1546
+          },
+          "command": "auto-paint --harness codex --model terra --effort xhigh",
+          "video_seconds": 97
+        },
+        {
+          "effort": "max",
+          "subject": "Passing comet",
+          "category": "Outer Space",
+          "image": "images/gpt-6.1-terra/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A glowing meteor streaks across a dark, star-filled sky.",
+            "strength": "Layered bands of warm and cool colors give the meteor a vivid sense of motion.",
+            "flaw": "The dark blue outer trail extends beyond the bright head, slightly softening its leading edge.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed the motion with those layered bands of warm and cool colors.",
+          "elapsed_seconds": 344.6,
+          "cost_usd": 0.0868,
+          "tokens": {
+            "input": 337259,
+            "cached": 314112,
+            "written": 0,
+            "output": 9585,
+            "reasoning": 6515
+          },
+          "command": "auto-paint --harness codex --model terra --effort max",
+          "video_seconds": 143
+        }
+      ]
+    },
+    {
+      "id": "claude-fable-5.2",
+      "name": "Claude Fable 5.2",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "A cherry blossom branch",
+          "category": "Plants and flowers",
+          "image": "images/claude-fable-5.2/low.png",
+          "score": 8,
+          "judge": {
+            "description": "A brown cherry blossom branch with pink five-petaled flowers and a few small pink buds against a light blue sky.",
+            "strength": "The diagonal branch sweeps naturally from lower left to upper right, with evenly spaced, consistently shaped blossoms and a harmonious pink, brown and blue palette.",
+            "flaw": "The thick lower trunk is built from visibly overlapping strokes with jagged, stepped edges, and a few small pink buds float detached from any twig.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a cherry branch, though the trunk came out a bit jagged and a couple of buds seem to be floating on their own.",
+          "elapsed_seconds": 132.7,
+          "cost_usd": 0.4223,
+          "tokens": {
+            "input": 32171,
+            "cached": 19039,
+            "written": 13122,
+            "output": 5212,
+            "reasoning": 687
+          },
+          "command": "auto-paint --harness claude --model fable --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "A clownfish in a sea anemone",
+          "category": "Underwater scenes",
+          "image": "images/claude-fable-5.2/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "An orange clownfish with three white stripes swims above pink sea anemone tentacles against a blue ocean background.",
+            "strength": "Bold, clean black outlines and a bright orange-on-blue palette make the clownfish instantly readable, with layered pink and purple tentacles giving depth.",
+            "flaw": "The fish lacks a mouth and distinct fins, and its tail is a plain circle, so the body reads as simplified blobs; the lower fin is partly hidden by the anemone.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a clownfish, though I gave it no mouth and a circle for a tail, so it's maybe more of a striped blob.",
+          "elapsed_seconds": 125.5,
+          "cost_usd": 0.2789,
+          "tokens": {
+            "input": 25066,
+            "cached": 16971,
+            "written": 8085,
+            "output": 3651,
+            "reasoning": 1092
+          },
+          "command": "auto-paint --harness claude --model fable --effort medium",
+          "video_seconds": 43
+        },
+        {
+          "effort": "high",
+          "subject": "A cherry blossom branch",
+          "category": "Flowers and plants",
+          "image": "images/claude-fable-5.2/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A brown cherry blossom branch with pink five-petaled flowers and small magenta buds stretches diagonally across a light blue sky.",
+            "strength": "The diagonal branch gives a strong, balanced composition, and the flowers are consistently shaped with clean pink petals, magenta rings and yellow centers.",
+            "flaw": "The top-right flower is cropped tightly against the edge and the plain flat background with thick, angular twigs leaves the picture feeling a little sparse and stiff.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a cherry blossom branch, though the twigs came out a bit stiff and I did crowd that top-right flower against the edge.",
+          "elapsed_seconds": 158.5,
+          "cost_usd": 0.6797,
+          "tokens": {
+            "input": 124855,
+            "cached": 105629,
+            "written": 19202,
+            "output": 8778,
+            "reasoning": 3598
+          },
+          "command": "auto-paint --harness claude --model fable --effort high",
+          "video_seconds": 79
+        },
+        {
+          "effort": "xhigh",
+          "subject": "A wine bottle and glass beside cheese",
+          "category": "Food and drink",
+          "image": "images/claude-fable-5.2/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A still life of a green wine bottle, a glass of red wine, and a wedge of holey yellow cheese on a brown table against a lavender wall.",
+            "strength": "Clean, confident flat shapes with a cohesive palette; the bottle's label, highlights, and the wine's lighter surface ellipse give each object a clear, readable form.",
+            "flaw": "The wine glass is solid white rather than transparent, so it reads as an opaque cutout against the wall and table, and none of the objects cast shadows to ground them on the table.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as wine and cheese, though the glass came out more like a white paper cutout, and nothing's really sitting on the table.",
+          "elapsed_seconds": 191.3,
+          "cost_usd": 0.7872,
+          "tokens": {
+            "input": 115529,
+            "cached": 95379,
+            "written": 20130,
+            "output": 11147,
+            "reasoning": 7260
+          },
+          "command": "auto-paint --harness claude --model fable --effort xhigh",
+          "video_seconds": 132
+        },
+        {
+          "effort": "max",
+          "subject": "Total solar eclipse",
+          "category": "Space and astronomy",
+          "image": "images/claude-fable-5.2/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A total solar eclipse with a spiky white corona and red flares in a starry night sky above a striped sunset and black hills with pine trees.",
+            "strength": "The eclipse is a bold, centered focal point: a clean black disc against a crisp white corona and soft blue halo, framed evenly by silhouetted pines on both sides.",
+            "flaw": "The sunset is flat, hard-edged horizontal stripes that meet the navy sky abruptly, so the lower sky looks banded and less finished than the eclipse; the corona spikes are also slightly uneven.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the eclipse reads okay, though the sunset came out more like a stack of stripes than a sky.",
+          "elapsed_seconds": 391.4,
+          "cost_usd": 1.713,
+          "tokens": {
+            "input": 233381,
+            "cached": 195822,
+            "written": 37535,
+            "output": 26828,
+            "reasoning": 19658
+          },
+          "command": "auto-paint --harness claude --model fable --effort max",
+          "video_seconds": 192
+        }
+      ]
+    },
+    {
+      "id": "claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Mardi Gras float",
+          "category": "Festival crowds",
+          "image": "images/claude-haiku-5.5/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A simple drawing of a striped train or bus car with a yellow roof and two black wheels, with five colored circles floating above it.",
+            "strength": "The palette is well chosen and the vehicle is centered and evenly proportioned, with clean, flat fills and crisp, aligned shapes.",
+            "flaw": "The five circles float well above the vehicle with no connection to it, and the yellow roof sits detached from the body, so the picture reads as loosely assembled.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A simple drawing of a striped train or bus car with a yellow roof and two black wheels, with five colored circles floating above it.",
+          "elapsed_seconds": 72.2,
+          "cost_usd": 0.0044,
+          "tokens": {
+            "input": 31932,
+            "cached": 19861,
+            "written": 12061,
+            "output": 3558,
+            "reasoning": 1703
+          },
+          "command": "auto-paint --harness claude --model haiku --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Rose trellis",
+          "category": "Florals",
+          "image": "images/claude-haiku-5.5/medium.png",
+          "score": 5,
+          "judge": {
+            "description": "A green arrow flies diagonally toward a red bullseye target in the upper right, over a gray diamond lattice background.",
+            "strength": "The red concentric rings of the bullseye are clean and evenly spaced, so the target reads instantly as the focal point.",
+            "flaw": "The arrow is built from loose, disconnected green strokes, and its fletching is scribbly. The whole drawing sits in the top half, leaving the bottom half empty.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A green arrow flies diagonally toward a red bullseye target in the upper right, over a gray diamond lattice background.",
+          "elapsed_seconds": 74.0,
+          "cost_usd": 0.0043,
+          "tokens": {
+            "input": 43986,
+            "cached": 31605,
+            "written": 12369,
+            "output": 3055,
+            "reasoning": 959
+          },
+          "command": "auto-paint --harness claude --model haiku --effort medium",
+          "video_seconds": 35
+        },
+        {
+          "effort": "high",
+          "subject": "Clownfish in a sea anemone",
+          "category": "Underwater reefs",
+          "image": "images/claude-haiku-5.5/high.png",
+          "score": 6,
+          "judge": {
+            "description": "A cartoon orange clownfish with white stripes and a black eye swims above a pink sea anemone on a lavender-blue background.",
+            "strength": "The orange fish with white stripes stands out sharply against the lavender background, and its simple, clean shapes read instantly as a clownfish.",
+            "flaw": "The fish and anemone sit far apart with a large empty gap between them, so they read as two separate shapes rather than one underwater scene.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The clownfish reads fine, but you're right, there's a big gap between it and the anemone. Not sure I fixed that well enough.",
+          "elapsed_seconds": 97.0,
+          "cost_usd": 0.0067,
+          "tokens": {
+            "input": 67262,
+            "cached": 50455,
+            "written": 16793,
+            "output": 5668,
+            "reasoning": 3640
+          },
+          "command": "auto-paint --harness claude --model haiku --effort high",
+          "video_seconds": 68
+        },
+        {
+          "effort": "xhigh",
+          "subject": "sea turtle over reef",
+          "category": "Animals and wildlife",
+          "image": "images/claude-haiku-5.5/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A cartoon turtle with a dark green shell, brown head and flippers, floating over a cyan background above a row of colorful pebbles on a yellow strip.",
+            "strength": "The layered shell, with a dark green rim, a light green center, and four brown spots, gives clear depth and makes the turtle read instantly.",
+            "flaw": "The turtle hovers in the middle of the canvas with no connection to the yellow ground strip, so the main subject feels unanchored, and the row of pebbles at the bottom is crowded.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Not totally sure, but the turtle reads okay, even if it's just hovering and not touching the yellow strip, and the pebbles at the bottom are a bit crowded.",
+          "elapsed_seconds": 123.3,
+          "cost_usd": 0.0092,
+          "tokens": {
+            "input": 88291,
+            "cached": 66910,
+            "written": 21365,
+            "output": 8486,
+            "reasoning": 5945
+          },
+          "command": "auto-paint --harness claude --model haiku --effort xhigh",
+          "video_seconds": 111
+        },
+        {
+          "effort": "max",
+          "subject": "waterfall in a jungle gorge",
+          "category": "Landscapes",
+          "image": "images/claude-haiku-5.5/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A white waterfall drops between two gray cliffs topped with green trees into a blue pool, with dark green mountains and a light blue sky behind.",
+            "strength": "The bright white waterfall stands out sharply against the dark green mountains and gray cliffs, and the mirrored cliffs and trees on either side frame it as a clear, centered focal point.",
+            "flaw": "The waterfall is a rigid, straight-sided white column with a flat oval cap and no visible lip or ledge, so it looks like a pillar floating in front of the mountains rather than water falling from a source.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it's mostly there, though the waterfall looks a bit like a pillar, with no lip for the water to pour over.",
+          "elapsed_seconds": 371.0,
+          "cost_usd": 0.0341,
+          "tokens": {
+            "input": 299710,
+            "cached": 247884,
+            "written": 51804,
+            "output": 42612,
+            "reasoning": 37197
+          },
+          "command": "auto-paint --harness claude --model haiku --effort max",
+          "video_seconds": 151
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5.5",
+      "name": "Claude Opus 5.5",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Autumn forest by a lake",
+          "category": "Landscapes",
+          "image": "images/claude-opus-5.5/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A row of six round autumn trees in orange, red, yellow and maroon stands on a brown bank above a blue lake, with a small yellow sun in the sky.",
+            "strength": "The warm autumn palette of the tree crowns stands out clearly against the cool lavender sky and blue water. The clean horizontal bands give a calm, orderly layout.",
+            "flaw": "The trees are evenly spaced and almost the same size, so the scene looks static. The sun is squeezed into the top-right corner, nearly touching the yellow tree.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I guess the trees ended up lined up like they're waiting for a bus, and the sun barely fit in.",
+          "elapsed_seconds": 83.7,
+          "cost_usd": 0.107,
+          "tokens": {
+            "input": 17535,
+            "cached": 10381,
+            "written": 7146,
+            "output": 2387,
+            "reasoning": 458
+          },
+          "command": "auto-paint --harness claude --model opus --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Snowy mountain range",
+          "category": "Landscapes",
+          "image": "images/claude-opus-5.5/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "Snow-capped blue mountain ranges under a lavender sky with a yellow sun, white snowy ground, and pine trees on both sides.",
+            "strength": "The overlapping mountain layers, lighter slate-blue peaks behind and dark navy in front, create clear depth. The jagged white snowcaps are crisp and consistent.",
+            "flaw": "The large white snowfield in the foreground is mostly empty, and the small trees are pushed to the far edges, so the bottom third feels unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the mountains came out okay, but I may have left the bottom third as a lot of empty snow with the trees kind of hiding at the edges.",
+          "elapsed_seconds": 125.2,
+          "cost_usd": 0.2332,
+          "tokens": {
+            "input": 75891,
+            "cached": 61703,
+            "written": 14170,
+            "output": 5371,
+            "reasoning": 1422
+          },
+          "command": "auto-paint --harness claude --model opus --effort medium",
+          "video_seconds": 28
+        },
+        {
+          "effort": "high",
+          "subject": "Desert adobe village at sunset",
+          "category": "Buildings and cityscapes",
+          "image": "images/claude-opus-5.5/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A desert adobe village at sunset, with a big pale sun between red mesas under a striped purple and red sky, with birds and a cactus.",
+            "strength": "The banded sunset sky shades from purple through red to orange. It goes well with the warm adobe buildings and the dark red mesas, so the palette looks unified and deliberate.",
+            "flaw": "The cactus is squeezed against the left edge and looks crudely built from a few thin rectangles. It also clashes with the cleaner shapes of the buildings.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the village came out okay, but that cactus looks like a few sticks someone propped up on the left edge.",
+          "elapsed_seconds": 199.5,
+          "cost_usd": 0.3699,
+          "tokens": {
+            "input": 125999,
+            "cached": 101628,
+            "written": 24351,
+            "output": 7735,
+            "reasoning": 2478
+          },
+          "command": "auto-paint --harness claude --model opus --effort high",
+          "video_seconds": 79
+        },
+        {
+          "effort": "xhigh",
+          "subject": "A giraffe beside an acacia tree",
+          "category": "Animals and wildlife",
+          "image": "images/claude-opus-5.5/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A spotted giraffe reaches up to eat from a flat-topped acacia tree on a sunny savanna with clouds and dry grass.",
+            "strength": "The giraffe's head reaches right to the edge of the acacia canopy, so the two main subjects interact. Their matching ground shadows tie them into one well-balanced scene.",
+            "flaw": "The giraffe's head is very small for its body. Some brown spots spill past the outline where the neck meets the body, which makes that join look a bit messy.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the head came out a bit small, and a few spots wandered past the neck line, but it's still a giraffe, I hope.",
+          "elapsed_seconds": 248.9,
+          "cost_usd": 0.6139,
+          "tokens": {
+            "input": 287493,
+            "cached": 248746,
+            "written": 38717,
+            "output": 12714,
+            "reasoning": 5197
+          },
+          "command": "auto-paint --harness claude --model opus --effort xhigh",
+          "video_seconds": 140
+        },
+        {
+          "effort": "max",
+          "subject": "Owl under a full moon",
+          "category": "Animals and wildlife",
+          "image": "images/claude-opus-5.5/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A brown owl with big orange eyes perches on a branch in front of a glowing full moon, with stars and pine tree silhouettes in the night sky.",
+            "strength": "The owl sits squarely in front of the cratered full moon and its blue halo rings. This gives a clear focal point, with the warm browns and oranges standing out against the cool navy sky. The scene is layered from sky to trees to branch, and it has neat details like the chevron chest feathers and the highlights in the eyes.",
+            "flaw": "The vertical framing is tight. The owl's tail almost touches the bottom edge and the moon's outer halo reaches the top, so the scene feels a little cramped.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I parked that owl smack in front of my cratered moon so those warm browns pop off the navy sky, and yeah, I nailed it.",
+          "elapsed_seconds": 792.8,
+          "cost_usd": 1.9202,
+          "tokens": {
+            "input": 1147481,
+            "cached": 1068334,
+            "written": 79089,
+            "output": 53679,
+            "reasoning": 36697
+          },
+          "command": "auto-paint --harness claude --model opus --effort max",
+          "video_seconds": 222
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "A candle and an orange",
+          "category": "Still lifes",
+          "image": "images/gpt-6-luna/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A yellow candle and an orange round object sit on separate lines.",
+            "strength": "The bright colors make both shapes easy to distinguish.",
+            "flaw": "The candle’s wick appears detached from its flame or holder, leaving the main object ambiguous.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I did manage a candle and an orange, though I’ve apparently drawn the wick as if it had other plans.",
+          "elapsed_seconds": 92.8,
+          "cost_usd": 0.0031,
+          "tokens": {
+            "input": 133695,
+            "cached": 121600,
+            "written": 0,
+            "output": 1442,
+            "reasoning": 79
+          },
+          "command": "auto-paint --harness codex --model luna --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Diwali street celebration",
+          "category": "Festivals and parades",
+          "image": "images/gpt-6-luna/medium.png",
+          "score": 5,
+          "judge": {
+            "description": "A simple night scene with lit windows, hanging lamps, and a glowing oval on a dark foreground.",
+            "strength": "The bold colors make the hanging lamps and lit windows easy to recognize.",
+            "flaw": "The foreground shapes overlap awkwardly, making the glowing oval and circular marks hard to read.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I got the hanging lamps glowing, at least; the rangoli and diya turned into a bit of a muddle in the foreground.",
+          "elapsed_seconds": 142.5,
+          "cost_usd": 0.0047,
+          "tokens": {
+            "input": 202820,
+            "cached": 189824,
+            "written": 0,
+            "output": 2959,
+            "reasoning": 1116
+          },
+          "command": "auto-paint --harness codex --model luna --effort medium",
+          "video_seconds": 36
+        },
+        {
+          "effort": "high",
+          "subject": "Lantern festival",
+          "category": "Celebrations",
+          "image": "images/gpt-6-luna/high.png",
+          "score": 5,
+          "judge": {
+            "description": "A moon and stars shine above a dark city skyline, with red and orange ornaments hanging in the sky.",
+            "strength": "The warm ornaments and yellow moon stand out clearly against the deep blue sky.",
+            "flaw": "A large cyan rectangle with short lines is cut off by the bottom edge, making the picture look unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "I was going for a lantern festival, though those lanterns came out more like ornaments—and that cyan rectangle really does make the bottom look unfinished.",
+          "elapsed_seconds": 226.4,
+          "cost_usd": 0.0072,
+          "tokens": {
+            "input": 257847,
+            "cached": 240512,
+            "written": 0,
+            "output": 6169,
+            "reasoning": 3789
+          },
+          "command": "auto-paint --harness codex --model luna --effort high",
+          "video_seconds": 88
+        },
+        {
+          "effort": "xhigh",
+          "subject": "A lotus flower",
+          "category": "Plants and Flowers",
+          "image": "images/gpt-6-luna/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A bright pink flower with a yellow center and green stem sits above two broad green leaves on a dark blue background.",
+            "strength": "The bright colors and centered flower make the simple composition easy to read.",
+            "flaw": "The two leaves float apart from the stem, which weakens the botanical coherence.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the lotus reads, though the leaves do seem a bit detached from the stem.",
+          "elapsed_seconds": 328.1,
+          "cost_usd": 0.0136,
+          "tokens": {
+            "input": 430242,
+            "cached": 393728,
+            "written": 0,
+            "output": 11960,
+            "reasoning": 8782
+          },
+          "command": "auto-paint --harness codex --model luna --effort xhigh",
+          "video_seconds": 156
+        },
+        {
+          "effort": "max",
+          "subject": "Sailboat in a quiet harbor",
+          "category": "Seascapes",
+          "image": "images/gpt-6-luna/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A red sailboat sits on blue water beside a dock, with green hills, a yellow sun, and a small cloud in the sky.",
+            "strength": "The clean, bright color shapes make the sailboat easy to recognize.",
+            "flaw": "The water has only a few scattered ripple lines, leaving a large empty area.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the boat reads clearly, though I may have left too much empty water with only a few ripples.",
+          "elapsed_seconds": 307.9,
+          "cost_usd": 0.0118,
+          "tokens": {
+            "input": 353003,
+            "cached": 319488,
+            "written": 0,
+            "output": 10558,
+            "reasoning": 7682
+          },
+          "command": "auto-paint --harness codex --model luna --effort max",
+          "video_seconds": 223
+        }
+      ]
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Night train",
+          "category": "Vehicles and Machines",
+          "image": "images/gpt-6.2-astra/low.png",
+          "score": 8,
+          "judge": {
+            "description": "A red passenger train crosses an arched bridge beneath a yellow moon in a starry mountain sky.",
+            "strength": "The bright red train stands out against the layered blue and teal mountains, and its yellow windows echo the moon.",
+            "flaw": "The dark rail cuts across the bottoms of the wheels, making them look flattened.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think I set the rail a little too high and gave the wheels flat bottoms.",
+          "elapsed_seconds": 166.1,
+          "cost_usd": 0.2996,
+          "tokens": {
+            "input": 169661,
+            "cached": 146176,
+            "written": 0,
+            "output": 1332,
+            "reasoning": 60
+          },
+          "command": "auto-paint --harness codex --model astra --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Fairground Ferris wheel",
+          "category": "Vehicles and Machines",
+          "image": "images/gpt-6.2-astra/medium.png",
+          "score": 9,
+          "judge": {
+            "description": "A Ferris wheel stands between two striped carnival booths beneath stars and a crescent moon.",
+            "strength": "The two booths frame the wheel, and their red and turquoise stripes echo its alternating gondolas.",
+            "flaw": "The turquoise gondola near the bottom of the wheel blends into the right support, making its outline harder to see.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I framed my Ferris wheel with two booths and matched their red and turquoise stripes to the alternating gondolas—pretty slick, huh?",
+          "elapsed_seconds": 231.2,
+          "cost_usd": 0.3831,
+          "tokens": {
+            "input": 226014,
+            "cached": 199552,
+            "written": 0,
+            "output": 2289,
+            "reasoning": 192
+          },
+          "command": "auto-paint --harness codex --model astra --effort medium",
+          "video_seconds": 51
+        },
+        {
+          "effort": "high",
+          "subject": "Park chess game",
+          "category": "City scenes",
+          "image": "images/gpt-6.2-astra/high.png",
+          "score": 9,
+          "judge": {
+            "description": "Two hands reach toward a chessboard on a round wooden table, with a chess clock above the board and a cup of coffee to its left.",
+            "strength": "The hands reach in from opposite corners, drawing the eye across the board and giving the game a sense of motion.",
+            "flaw": "The pale knight near the center-left blends into its cream square, making its silhouette harder to read.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I had those hands reach in from opposite corners, and now your eye follows the action right across the board.",
+          "elapsed_seconds": 544.2,
+          "cost_usd": 0.7711,
+          "tokens": {
+            "input": 654134,
+            "cached": 617088,
+            "written": 0,
+            "output": 5697,
+            "reasoning": 1358
+          },
+          "command": "auto-paint --harness codex --model astra --effort high",
+          "video_seconds": 108
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Striped lighthouse",
+          "category": "Architecture",
+          "image": "images/gpt-6.2-astra/xhigh.png",
+          "score": 9,
+          "judge": {
+            "description": "A red-and-white lighthouse stands on a rocky cliff above the sea, with three birds flying near a low yellow sun.",
+            "strength": "The broad yellow sun on the right balances the tall striped lighthouse on the left.",
+            "flaw": "The largest bird’s left wingtip just touches the sun’s rim, creating a slightly awkward meeting of outlines.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I put that big yellow sun on the right to balance my tall striped lighthouse on the left, and I nailed it.",
+          "elapsed_seconds": 551.4,
+          "cost_usd": 0.814,
+          "tokens": {
+            "input": 469694,
+            "cached": 432256,
+            "written": 0,
+            "output": 8541,
+            "reasoning": 3661
+          },
+          "command": "auto-paint --harness codex --model astra --effort xhigh",
+          "video_seconds": 232
+        },
+        {
+          "effort": "max",
+          "subject": "Twin sunset",
+          "category": "Outer space",
+          "image": "images/gpt-6.2-astra/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A river winds between desert mesas beneath two suns, with a lone cactus on a rocky ledge.",
+            "strength": "The river’s narrowing bends draw the eye from the dark foreground ledge toward the larger sun.",
+            "flaw": "Several evenly spaced reflections near the bottom make that stretch of water look striped.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I knew I could lead your eye from that dark ledge right to the bigger sun just by narrowing those river bends.",
+          "elapsed_seconds": 2021.7,
+          "cost_usd": 3.3012,
+          "tokens": {
+            "input": 2548725,
+            "cached": 2461184,
+            "written": 0,
+            "output": 40410,
+            "reasoning": 27884
+          },
+          "command": "auto-paint --harness codex --model astra --effort max",
+          "video_seconds": 328
+        }
+      ]
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "The Lady of the Lake",
+          "category": "Myths and Legends",
+          "image": "images/gpt-6.2-sol/low.png",
+          "score": 8,
+          "judge": {
+            "description": "A woman rises from dark water holding a sword upright, with a large blue moon and mountains behind her.",
+            "strength": "The bright moon frames the woman’s profile, and the pale blade stands out against the dark sky.",
+            "flaw": "The hand gripping the sword reads as a yellow block, making the grip hard to see.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think she reads as the Lady of the Lake, though I made the hand a bit too blocky to see how she’s holding the sword.",
+          "elapsed_seconds": 204.1,
+          "cost_usd": 0.0729,
+          "tokens": {
+            "input": 174682,
+            "cached": 156416,
+            "written": 0,
+            "output": 2070,
+            "reasoning": 151
+          },
+          "command": "auto-paint --harness codex --model sol --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "A snowy pine forest",
+          "category": "Abstract Patterns",
+          "image": "images/gpt-6.2-sol/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "Snow-covered pine trees frame a clearing beneath jagged mountains and a pale sun.",
+            "strength": "The large foreground pines frame the clearing, and the muted blue mountain layers give the scene depth.",
+            "flaw": "Thin dark slivers around the base of the right foreground pine make its edge look ragged against the snow.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the forest reads clearly, though the base of that right pine looks a bit ragged against the snow.",
+          "elapsed_seconds": 365.0,
+          "cost_usd": 0.1689,
+          "tokens": {
+            "input": 322234,
+            "cached": 279040,
+            "written": 0,
+            "output": 5456,
+            "reasoning": 1756
+          },
+          "command": "auto-paint --harness codex --model sol --effort medium",
+          "video_seconds": 53
+        },
+        {
+          "effort": "high",
+          "subject": "Rainy Bus Stop",
+          "category": "Abstract Art",
+          "image": "images/gpt-6.2-sol/high.png",
+          "score": 9,
+          "judge": {
+            "description": "A person waits in a lit bus shelter beside a red bus on a rainy night.",
+            "strength": "Warm amber reflections in the puddles draw the eye toward the shelter and stand out against the blue street.",
+            "flaw": "The figure’s shoes blend into the dark shelter base, making the stance a little hard to read.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed those warm amber reflections against the blue street—they pull your eye right to the shelter.",
+          "elapsed_seconds": 529.3,
+          "cost_usd": 0.3275,
+          "tokens": {
+            "input": 801611,
+            "cached": 730240,
+            "written": 0,
+            "output": 11170,
+            "reasoning": 4975
+          },
+          "command": "auto-paint --harness codex --model sol --effort high",
+          "video_seconds": 128
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Flying Saucer",
+          "category": "Outer Space",
+          "image": "images/gpt-6.2-sol/xhigh.png",
+          "score": 9,
+          "judge": {
+            "description": "A flying saucer shines a blue beam onto rocky ground beneath a starry sky with a ringed planet.",
+            "strength": "Curved highlights and layered teal shading give the saucer a clear sense of volume.",
+            "flaw": "A small break in the outline at the base of the beam interrupts its curve.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed the saucer’s 3D look with those curved highlights and layers of teal shading.",
+          "elapsed_seconds": 454.2,
+          "cost_usd": 0.1838,
+          "tokens": {
+            "input": 379362,
+            "cached": 346112,
+            "written": 0,
+            "output": 8270,
+            "reasoning": 4708
+          },
+          "command": "auto-paint --harness codex --model sol --effort xhigh",
+          "video_seconds": 222
+        },
+        {
+          "effort": "max",
+          "subject": "Red double-decker bus",
+          "category": "Vehicles",
+          "image": "images/gpt-6.2-sol/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A red London double-decker bus sits on a road with a clock tower and a golden sun behind it.",
+            "strength": "The bus’s crisp outline and rich reds make it stand out against the pale skyline.",
+            "flaw": "The cramped lettering on the front destination sign is hard to read at a glance.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed that crisp outline and those rich reds, and my bus really pops against the pale skyline.",
+          "elapsed_seconds": 805.9,
+          "cost_usd": 0.5713,
+          "tokens": {
+            "input": 956174,
+            "cached": 864000,
+            "written": 0,
+            "output": 30057,
+            "reasoning": 24601
+          },
+          "command": "auto-paint --harness codex --model sol --effort max",
+          "video_seconds": 289
+        }
+      ]
+    },
+    {
+      "id": "grok-4.7",
+      "name": "Grok 4.7",
+      "maker": "xAI",
+      "harness": "grok",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Bridge spanning a river city",
+          "category": "City skylines",
+          "image": "images/grok-4.7/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A flat colorful drawing of a teal suspension bridge over dark water, with city buildings, yellow windows, and a sun.",
+            "strength": "The centered bridge, skyline, sun, and water form a clear, balanced scene in bold flat colors.",
+            "flaw": "The black cables tangle across the buildings and fail to read as clean bridge lines.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I'm not sure the cables came out right — they tangle across the buildings instead of reading as clean bridge lines.",
+          "elapsed_seconds": 767.5,
+          "cost_usd": 0.9184,
+          "tokens": {
+            "input": 1036836,
+            "cached": 883712,
+            "written": 0,
+            "output": 28389,
+            "reasoning": 24589
+          },
+          "command": "auto-paint --harness grok --model grok-4.7 --effort low",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "late-night diner booth",
+          "category": "Interiors",
+          "image": "images/grok-4.7/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A pixel-style bar counter sits under a window looking out on a night city of black buildings, yellow windows, and a bright moon.",
+            "strength": "Bold flat colors and a clear two-level layout make the night city and counter read at a glance.",
+            "flaw": "The large yellow circle overlaps the buildings without a clean edge, and the items on the counter stay blocky and hard to identify.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A pixel-style bar counter sits under a window looking out on a night city of black buildings, yellow windows, and a bright moon.",
+          "elapsed_seconds": 1709.9,
+          "cost_usd": 1.129,
+          "tokens": {
+            "input": 835021,
+            "cached": 721152,
+            "written": 0,
+            "output": 90117,
+            "reasoning": 84139
+          },
+          "command": "auto-paint --harness grok --model grok-4.7 --effort medium",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 138
+        },
+        {
+          "effort": "high",
+          "subject": "ringed planet in space",
+          "category": "Celestial scenes",
+          "image": "images/grok-4.7/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A yellow cartoon Saturn with lavender rings and a small gray moon sits in a black sky dotted with white and yellow stars.",
+            "strength": "The tilted ring is cleanly layered in front of and behind the planet, with a consistent yellow rim and lavender band.",
+            "flaw": "The brown shadow along the planet's right edge is a hard, uneven crescent that reads more like an outline than rounded shading.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I'm not totally sure about that brown shadow on the right — it still looks pretty hard and uneven.",
+          "elapsed_seconds": 1440.9,
+          "cost_usd": 1.3159,
+          "tokens": {
+            "input": 946550,
+            "cached": 659328,
+            "written": 0,
+            "output": 68625,
+            "reasoning": 65065
+          },
+          "command": "auto-paint --harness grok --model grok-4.7 --effort high",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 221
+        },
+        {
+          "effort": "xhigh",
+          "subject": "spinning color spiral",
+          "category": "Abstracts",
+          "image": "images/grok-4.7/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A colorful spiral of rainbow polygonal bands winds outward on a black background.",
+            "strength": "Bold, clearly separated rainbow colors form a readable spiral with strong contrast against the black background.",
+            "flaw": "The spiral is built from uneven straight-edged facets, and the outer orange tail ends in a flat, abrupt drop.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the spiral reads, though the facets came out uneven and the orange tail drops off flat.",
+          "elapsed_seconds": 1130.0,
+          "cost_usd": 1.4789,
+          "tokens": {
+            "input": 1645004,
+            "cached": 1446144,
+            "written": 0,
+            "output": 59681,
+            "reasoning": 55116
+          },
+          "command": "auto-paint --harness grok --model grok-4.7 --effort xhigh",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 296
+        }
+      ]
+    },
+    {
+      "id": "muse-ember-1.0",
+      "name": "Muse Ember 1.0",
+      "maker": "Meta",
+      "harness": "muse",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Fish swimming underwater",
+          "category": "Abstract Shapes",
+          "image": "images/muse-ember-1.0/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A large red fish with a yellow fin swims in blue water over yellow sand, beside a small yellow fish, white bubbles, and green seaweed.",
+            "strength": "Bold flat colors and simple clean shapes make the scene instantly readable.",
+            "flaw": "The small yellow fish's tail merges awkwardly with its oval body.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the bold colors read okay, though that little fish's tail still looks a bit off to me.",
+          "elapsed_seconds": 95.6,
+          "cost_usd": 0.0098,
+          "tokens": {
+            "input": 514269,
+            "cached": 471244,
+            "output": 7273,
+            "reasoning": 4666
+          },
+          "command": "auto-paint --harness muse --model ember --effort low",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Owl on a branch",
+          "category": "Animals",
+          "image": "images/muse-ember-1.0/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A cute cartoon owl with a brown head, big white eyes, yellow belly and black wings perched on a brown branch with green leaves.",
+            "strength": "Symmetrical large white eyes and clean flat-color shapes make the owl instantly recognizable and well centered.",
+            "flaw": "The small peach beak sits low on the yellow chest rather than between the eyes.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as an owl, though that beak ended up lower on the chest than I meant.",
+          "elapsed_seconds": 147.9,
+          "cost_usd": 0.017,
+          "tokens": {
+            "input": 1145275,
+            "cached": 1083836,
+            "output": 13065,
+            "reasoning": 8626
+          },
+          "command": "auto-paint --harness muse --model ember --effort medium",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 67
+        },
+        {
+          "effort": "high",
+          "subject": "Mermaid resting in a sea cave",
+          "category": "Fantasy Paintings",
+          "image": "images/muse-ember-1.0/high.png",
+          "score": 4,
+          "judge": {
+            "description": "A blocky pixel-style drawing of an orange figure with a yellow face on a teal, green, blue and red background.",
+            "strength": "Bold flat colours and centred rectangular blocks make the orange focal figure stand out clearly.",
+            "flaw": "Scattered disconnected blocks and awkwardly cropped elements at the top make the scene hard to read as a finished picture.",
+            "flaw_severity": "major"
+          },
+          "comment": "A blocky pixel-style drawing of an orange figure with a yellow face on a teal, green, blue and red background.",
+          "elapsed_seconds": 407.5,
+          "cost_usd": 0.039,
+          "tokens": {
+            "input": 2835088,
+            "cached": 2733144,
+            "output": 35794,
+            "reasoning": 23814
+          },
+          "command": "auto-paint --harness muse --model ember --effort high",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 163
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Windmill in a tulip field",
+          "category": "Landscapes",
+          "image": "images/muse-ember-1.0/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A white windmill with black blades stands in a green field dotted with red, yellow and pink ovals under a blue sky with clouds and sun.",
+            "strength": "The three evenly spaced rows of colored dots make the green field look ordered and intentional.",
+            "flaw": "The windmill blades are thick and blocky where they meet the tower top, making the center look crude and pixelated.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it's close enough, though I'm not sure those thick blades at the top look right.",
+          "elapsed_seconds": 278.3,
+          "cost_usd": 0.0459,
+          "tokens": {
+            "input": 1105597,
+            "cached": 1045308,
+            "output": 71366,
+            "reasoning": 7558
+          },
+          "command": "auto-paint --harness muse --model ember --effort xhigh",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 383
+        },
+        {
+          "effort": "max",
+          "subject": "phoenix in the sky",
+          "category": "Fantasy Scenes",
+          "image": "images/muse-ember-1.0/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A colorful geometric bird with spread wings flies under a yellow sun and white clouds on a blue sky.",
+            "strength": "Symmetrical, centered bird with bold flat-color wings gives a clear focal point and lively contrast against the sky-blue background.",
+            "flaw": "Tangled overlapping tail feathers at the bird's base look messy and distract from the otherwise clean geometric shapes.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A colorful geometric bird with spread wings flies under a yellow sun and white clouds on a blue sky.",
+          "elapsed_seconds": 161.0,
+          "cost_usd": 0.013,
+          "tokens": {
+            "input": 881711,
+            "cached": 828780,
+            "output": 8826,
+            "reasoning": 4451
+          },
+          "command": "auto-paint --harness muse --model ember --effort max",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 471
+        }
+      ]
+    },
+    {
+      "id": "muse-spark-1.3",
+      "name": "Muse Spark 1.3",
+      "maker": "Meta",
+      "harness": "muse",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Sky castle",
+          "category": "Fantasy castles",
+          "image": "images/muse-spark-1.3/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A white castle with red roofs sits on a floating brown platform under a yellow sun and white clouds.",
+            "strength": "Bold flat red, white, and turquoise colors with a clear symmetrical castle shape.",
+            "flaw": "The castle is disconnected and floats above its platform and gray base.",
+            "flaw_severity": "major"
+          },
+          "comment": "My sky castle turned out a bit wobbly — I left the whole thing hovering above its base.",
+          "elapsed_seconds": 194.6,
+          "cost_usd": 0.0102,
+          "tokens": {
+            "input": 1215967,
+            "cached": 1156286,
+            "output": 9420,
+            "reasoning": 4357
+          },
+          "command": "auto-paint --harness muse --model spark-1.3-contributor --effort low",
+          "cost_label": "Estimated API cost (contributor)",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "bamboo forest walk",
+          "category": "Forest trails",
+          "image": "images/muse-spark-1.3/medium.png",
+          "score": 3,
+          "judge": {
+            "description": "A small symmetrical structure with green posts and brown beams around a central brown triangle on pale yellow.",
+            "strength": "Evenly spaced posts and beams give the structure clear symmetry.",
+            "flaw": "The main subject is tiny and centered, leaving most of the canvas as empty background.",
+            "flaw_severity": "major"
+          },
+          "comment": "A small symmetrical structure with green posts and brown beams around a central brown triangle on pale yellow.",
+          "elapsed_seconds": 405.9,
+          "cost_usd": 0.0202,
+          "tokens": {
+            "input": 2245556,
+            "cached": 2129064,
+            "output": 21673,
+            "reasoning": 15423
+          },
+          "command": "auto-paint --harness muse --model spark-1.3-contributor --effort medium",
+          "cost_label": "Estimated API cost (contributor)",
+          "video_seconds": 105
+        },
+        {
+          "effort": "high",
+          "subject": "Volcanic island",
+          "category": "Ocean sunsets",
+          "image": "images/muse-spark-1.3/high.png",
+          "score": 5,
+          "judge": {
+            "description": "A brown volcano on a small green island erupts gray smoke with yellow lava running down beneath a yellow sun.",
+            "strength": "Bold flat colors clearly separate the sky, sea, island, and volcano.",
+            "flaw": "The red crater top is blocky and stepped, breaking the cone's clean triangular shape.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, that's my volcano island — I know the red crater came out all blocky and ruined the cone's triangle shape.",
+          "elapsed_seconds": 301.4,
+          "cost_usd": 0.0187,
+          "tokens": {
+            "input": 2274146,
+            "cached": 2159867,
+            "output": 14648,
+            "reasoning": 9350
+          },
+          "command": "auto-paint --harness muse --model spark-1.3-contributor --effort high",
+          "cost_label": "Estimated API cost (contributor)",
+          "video_seconds": 274
+        },
+        {
+          "effort": "xhigh",
+          "subject": "fishing harbor",
+          "category": "Ocean scenes",
+          "image": "images/muse-spark-1.3/xhigh.png",
+          "score": 6,
+          "judge": {
+            "description": "Two small boats with flags float on turquoise water near a red lighthouse and dock under a sun and clouds.",
+            "strength": "Clean flat colors and simple shapes clearly separate sky, water, boats and lighthouse",
+            "flaw": "Brown dock is cut off at the left edge of the image",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a harbor, though I did crop the dock a bit on the left.",
+          "elapsed_seconds": 376.7,
+          "cost_usd": 0.0178,
+          "tokens": {
+            "input": 1711357,
+            "cached": 1607712,
+            "output": 21305,
+            "reasoning": 15635
+          },
+          "command": "auto-paint --harness muse --model spark-1.3-contributor --effort xhigh",
+          "cost_label": "Estimated API cost (contributor)",
+          "video_seconds": 415
+        },
+        {
+          "effort": "max",
+          "subject": "blue bird on a branch",
+          "category": "Animals",
+          "image": "images/muse-spark-1.3/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A blue cartoon bird with a yellow beak perched on a brown branch.",
+            "strength": "Clean, solid-filled shapes make the bird instantly readable.",
+            "flaw": "The brown branch is split with a gap under the bird, leaving it looking detached.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, I'm a bit embarrassed I left that gap in the branch so it looks like it's floating.",
+          "elapsed_seconds": 800.8,
+          "cost_usd": 0.035,
+          "tokens": {
+            "input": 1749442,
+            "cached": 1525099,
+            "output": 47486,
+            "reasoning": 31079
+          },
+          "command": "auto-paint --harness muse --model spark-1.3-contributor --effort max",
+          "cost_label": "Estimated API cost (contributor)",
+          "video_seconds": 546
+        }
+      ]
+    },
+    {
+      "id": "muse-wonder-1.0",
+      "name": "Muse Wonder 1.0",
+      "maker": "Meta",
+      "harness": "muse",
+      "date": "2026-11-23",
+      "paintrs_version": "0.1.3",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Bowl of noodle soup",
+          "category": "Food Paintings",
+          "image": "images/muse-wonder-1.0/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A steaming bowl of noodle soup topped with a fried egg and colorful pieces, with chopsticks lifting noodles from the right.",
+            "strength": "The centered bowl, bold blue-and-orange contrast, and clear toppings make the subject instantly readable.",
+            "flaw": "The lifted noodles do not clearly connect to the chopstick tips, making that interaction slightly hard to read.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it's mostly alright, though I guess the noodles don't quite meet the chopsticks properly.",
+          "elapsed_seconds": 108.6,
+          "cost_usd": 0.6847,
+          "tokens": {
+            "input": 373457,
+            "cached": 236308,
+            "output": 4440,
+            "reasoning": 1708
+          },
+          "command": "auto-paint --harness muse --model wonder --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "City skyline",
+          "category": "Abstract Painting",
+          "image": "images/muse-wonder-1.0/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A city skyline of black and gray buildings with lit windows stands under a blue sky with white clouds, a yellow sun, and a road in front.",
+            "strength": "Balanced skyline composition with strong black, gray, and yellow contrast.",
+            "flaw": "Jagged pixel edges on the sun and clouds contrast with the cleaner building shapes.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it mostly worked, though the sun and clouds came out a bit jagged next to the buildings.",
+          "elapsed_seconds": 139.6,
+          "cost_usd": 0.6442,
+          "tokens": {
+            "input": 418540,
+            "cached": 306684,
+            "output": 6773,
+            "reasoning": 2601
+          },
+          "command": "auto-paint --harness muse --model wonder --effort medium",
+          "video_seconds": 55
+        },
+        {
+          "effort": "high",
+          "subject": "Water Lily Pond",
+          "category": "Flower Gardens",
+          "image": "images/muse-wonder-1.0/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A top-down view of a teal pond with eight green lily pads, pink flowers, a small frog face, reeds, and light-blue ripples.",
+            "strength": "The lily pads are evenly distributed across the frame, and the bright green, pink, and teal palette is clean and consistent.",
+            "flaw": "The light-blue ripples are stiff, repetitive zigzags that sit on the water rather than blending into it.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it mostly came out okay, though those zigzag ripples do look a bit stuck on top of the water.",
+          "elapsed_seconds": 158.2,
+          "cost_usd": 0.6642,
+          "tokens": {
+            "input": 666685,
+            "cached": 565800,
+            "output": 7375,
+            "reasoning": 2482
+          },
+          "command": "auto-paint --harness muse --model wonder --effort high",
+          "video_seconds": 117
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Unicorn meadow",
+          "category": "Fantasy Worlds",
+          "image": "images/muse-wonder-1.0/xhigh.png",
+          "score": 5,
+          "judge": {
+            "description": "A white unicorn with a yellow horn and rainbow mane and tail stands on green grass under a blue sky with sun, clouds, and a tree.",
+            "strength": "Bold flat colors and a clear sky-grass horizon make the unicorn and scene instantly readable.",
+            "flaw": "major",
+            "flaw_severity": "major"
+          },
+          "comment": "Sorry, I know it's got a major flaw — it all came out a bit wonky, honestly.",
+          "elapsed_seconds": 238.2,
+          "cost_usd": 1.2608,
+          "tokens": {
+            "input": 1054292,
+            "cached": 865132,
+            "output": 16556,
+            "reasoning": 9647
+          },
+          "command": "auto-paint --harness muse --model wonder --effort xhigh",
+          "video_seconds": 199
+        },
+        {
+          "effort": "max",
+          "subject": "Sailboat and jungle island",
+          "category": "Tropical Islands",
+          "image": "images/muse-wonder-1.0/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A sailboat with red and white sails floats on blue water beside a small green island with trees under a sunny sky.",
+            "strength": "Balanced composition and clean, flat shapes make the boat, island, sun, and sky instantly readable.",
+            "flaw": "The boat and island sit flatly on the water with no wake, shadow, or reflection connecting them to it.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think I got the boat and island in there, but yeah, they do just sort of sit on the water.",
+          "elapsed_seconds": 127.1,
+          "cost_usd": 0.4184,
+          "tokens": {
+            "input": 245971,
+            "cached": 181292,
+            "output": 6170,
+            "reasoning": 3295
+          },
+          "command": "auto-paint --harness muse --model wonder --effort max",
+          "video_seconds": 305
+        }
+      ]
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-12-11",
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "A cyclist in the rain",
+          "category": "People and Portraits",
+          "image": "images/gpt-6.3-astra/low.png",
+          "score": 9,
+          "judge": {
+            "description": "A cyclist in a yellow raincoat and red scarf rides an orange bicycle through heavy rain against a nighttime city skyline.",
+            "strength": "The windblown scarf, slanting rain and splashing wheels create a convincing sense of motion.",
+            "flaw": "Some wheel spokes extend beyond the rims, making the otherwise precise wheels look slightly untidy.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed that sense of speed with the flying scarf, slanting rain and water kicking up off the wheels.",
+          "elapsed_seconds": 243.7,
+          "cost_usd": 0.2999,
+          "tokens": {
+            "input": 175545,
+            "cached": 156544,
+            "written": 0,
+            "output": 2131,
+            "reasoning": 30
+          },
+          "command": "auto-paint --harness codex --model gpt-6.3-astra --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "A space station",
+          "category": "Outer Space",
+          "image": "images/gpt-6.3-astra/medium.png",
+          "score": 9,
+          "judge": {
+            "description": "A ring-shaped space station with blue solar panels orbits above a blue planet, with stars and an orange sun behind it.",
+            "strength": "The precise elliptical rings, symmetrical solar panels and carefully layered shading give the station convincing depth.",
+            "flaw": "A few dark blue support edges protrude unevenly across the white lower ring.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed those rings and perfectly balanced solar panels, and my shading makes the whole station look three-dimensional.",
+          "elapsed_seconds": 281.6,
+          "cost_usd": 0.3506,
+          "tokens": {
+            "input": 217486,
+            "cached": 197248,
+            "written": 0,
+            "output": 2745,
+            "reasoning": 206
+          },
+          "command": "auto-paint --harness codex --model gpt-6.3-astra --effort medium",
+          "video_seconds": 65
+        },
+        {
+          "effort": "high",
+          "subject": "A floating island",
+          "category": "Fantasy Realms",
+          "image": "images/gpt-6.3-astra/high.png",
+          "score": 10,
+          "judge": {
+            "description": "A cottage and pine trees sit on a floating island, with a waterfall spilling into the clouds beneath a glowing sunset.",
+            "strength": "The turquoise waterfall draws the eye through the composition, contrasting beautifully with the warm pastel sky.",
+            "flaw": "",
+            "flaw_severity": "none"
+          },
+          "comment": "I nailed it with that turquoise waterfall against the warm pastel sky—it pulls your eye right through the scene.",
+          "elapsed_seconds": 716.9,
+          "cost_usd": 0.8958,
+          "tokens": {
+            "input": 722681,
+            "cached": 692480,
+            "written": 0,
+            "output": 9430,
+            "reasoning": 1146
+          },
+          "command": "auto-paint --harness codex --model gpt-6.3-astra --effort high",
+          "video_seconds": 141
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Chalk cliffs",
+          "category": "Natural Landscapes",
+          "image": "images/gpt-6.3-astra/xhigh.png",
+          "score": 9,
+          "judge": {
+            "description": "A red and white sailboat crosses turquoise water beside grassy white cliffs, with wildflowers in the foreground and birds overhead.",
+            "strength": "The curving shoreline and receding cliffs create striking depth, while the red flowers echo the sailboat's colors.",
+            "flaw": "A few thin blue lines on the nearest cliff look like unfinished sketch marks.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed the depth with that curving shore and those cliffs fading into the distance, and I even matched the red flowers to the sailboat.",
+          "elapsed_seconds": 1301.7,
+          "cost_usd": 1.871,
+          "tokens": {
+            "input": 1657283,
+            "cached": 1605760,
+            "written": 0,
+            "output": 20414,
+            "reasoning": 3496
+          },
+          "command": "auto-paint --harness codex --model gpt-6.3-astra --effort xhigh",
+          "video_seconds": 304
+        },
+        {
+          "effort": "max",
+          "subject": "A sleeping dragon",
+          "category": "Fantasy Worlds",
+          "image": "images/gpt-6.3-astra/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A red and orange dragon sleeps curled up beneath a crescent moon and stars.",
+            "strength": "The sweeping curve of the tail frames the dragon and draws attention back to its sleeping face.",
+            "flaw": "The smallest Z above the snout is difficult to read against the pale pink sky.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed that sweeping tail curve—it frames the dragon and draws your eye right back to its sleepy face.",
+          "elapsed_seconds": 1317.0,
+          "cost_usd": 2.9504,
+          "tokens": {
+            "input": 3757237,
+            "cached": 3690624,
+            "written": 0,
+            "output": 23531,
+            "reasoning": 9844
+          },
+          "command": "auto-paint --harness codex --model gpt-6.3-astra --effort max",
+          "video_seconds": 510
+        }
+      ]
+    }
+  ]
+}
