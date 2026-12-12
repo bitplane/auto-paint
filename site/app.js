@@ -58,7 +58,6 @@ function summarise(model) {
   const scored = model.runs.filter((run) => run.score !== undefined);
   return {
     score: scored.length ? scored.reduce((total, run) => total + run.score, 0) / scored.length : undefined,
-    best: scored.length ? Math.max(...scored.map((run) => run.score)) : undefined,
     time: sum(model.runs, "elapsed_seconds"),
     cost: sum(model.runs, "cost_usd"),
   };
@@ -70,15 +69,14 @@ function sortedRuns(model) {
 }
 
 let models = [];
-let sortKey = "score";
+let sortKey = "default";
 let ascending = false;
 const closed = new Set();
 
 const SORTS = {
   name: (model) => model.name.toLowerCase(),
   maker: (model) => `${model.maker} ${model.name}`.toLowerCase(),
-  // Average score, then the best single picture, so the more impressive of two equal averages wins.
-  score: (model) => (model.summary.score ?? -1) * 100 + (model.summary.best ?? -1),
+  score: (model) => model.summary.score ?? -1,
   time: (model) => model.summary.time ?? Infinity,
   cost: (model) => model.summary.cost ?? Infinity,
   date: (model) => model.date,
@@ -88,10 +86,35 @@ function compare(x, y) {
   return x < y ? -1 : x > y ? 1 : 0;
 }
 
+// The version number in a model's name, such as [6, 3] for "GPT-6.3 Astra".
+function version(model) {
+  return (model.name.match(/\d+(?:\.\d+)*/) || ["0"])[0].split(".").map(Number);
+}
+
+function newerFirst(a, b) {
+  const x = version(a), y = version(b);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    if ((x[i] ?? 0) !== (y[i] ?? 0)) return (y[i] ?? 0) - (x[i] ?? 0);
+  }
+  return 0;
+}
+
+// Default order: makers by their most recent test, then each maker's flagship line first, newest version first.
+function defaultOrder(list) {
+  const latest = new Map();
+  for (const model of list) {
+    if (!latest.has(model.maker) || model.date > latest.get(model.maker)) latest.set(model.maker, model.date);
+  }
+  return [...list].sort((a, b) =>
+    compare(latest.get(b.maker), latest.get(a.maker)) || compare(a.maker, b.maker) ||
+    (a.tier ?? 99) - (b.tier ?? 99) || newerFirst(a, b) || compare(a.name, b.name));
+}
+
 function render() {
   const key = SORTS[sortKey];
-  const order = [...models].sort((a, b) =>
+  const order = sortKey === "default" ? defaultOrder(models) : [...models].sort((a, b) =>
     compare(key(a), key(b)) * (ascending ? 1 : -1) || compare(b.date, a.date) || compare(a.name.toLowerCase(), b.name.toLowerCase()));
+  document.getElementById("default-order").hidden = sortKey === "default";
 
   for (const button of document.querySelectorAll("th button")) {
     if (button.dataset.sort === sortKey) button.setAttribute("aria-sort", ascending ? "ascending" : "descending");
@@ -115,13 +138,11 @@ function render() {
     makers.get(model.maker).push(model);
   }
   document.getElementById("models").replaceChildren(...[...makers].map(([maker, group]) => {
-    const best = Math.max(...group.map((model) => model.summary.score ?? -1));
     const section = el("details", { class: "provider", open: !closed.has(maker) },
       el("summary", {},
         el("span", { class: "provider-name" }, maker),
         el("span", { class: "provider-meta" },
-          `${group.length} ${group.length === 1 ? "model" : "models"}` +
-          (best >= 0 ? ` · best average ${best.toFixed(1)}` : ""))),
+          `${group.length} ${group.length === 1 ? "model" : "models"}`)),
       group.map(modelWindow));
     section.addEventListener("toggle", () => {
       if (section.open) closed.delete(maker);
@@ -137,15 +158,14 @@ function setAllOpen(open) {
 
 function modelWindow(model) {
   const video = videoAt(model);
-  const { score, time, cost } = model.summary;
+  const { time, cost } = model.summary;
   return el("section", { class: "window model", id: model.id, "aria-labelledby": `${model.id}-title` },
     el("h2", { class: "titlebar" },
       el("span", { id: `${model.id}-title` }, model.name),
       el("span", { class: "meta" }, `${model.maker} · ${month(model.date)}`)),
     el("div", { class: "pane" },
       el("p", { class: "summary-line" },
-        "Average score ", el("strong", {}, score === undefined ? "—" : score.toFixed(1)),
-        " · total time ", el("strong", {}, duration(time)),
+        "Total time ", el("strong", {}, duration(time)),
         " · total cost ", el("strong", {}, money(cost)),
         video ? [" · ", el("a", { href: video }, "Watch the video")] : null),
       el("div", { class: "runs" }, sortedRuns(model).map((run) => tile(model, run)))));
@@ -157,8 +177,10 @@ function tile(model, run) {
       el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480, loading: "lazy" })),
     el("span", { class: "caption" },
       el("span", { class: "effort" }, effortName(run.effort)),
-      el("span", { class: "score" }, run.score === undefined ? "—" : `${run.score}/10`)),
+      el("span", { class: "score", title: "The model's rating of its own picture" },
+        run.score === undefined ? "" : `rates it ${run.score}/10`)),
     el("span", { class: "subject" }, run.subject || ""),
+    run.comment ? el("span", { class: "comment" }, `“${run.comment}”`) : null,
     el("span", { class: "stats" }, `${duration(run.elapsed_seconds)} · ${money(run.cost_usd)}`));
   button.addEventListener("click", () => {
     history.replaceState(null, "", `#${model.id}/${run.effort}`);
@@ -184,7 +206,7 @@ function openRun(model, run) {
     run.category ? el("p", { class: "category" }, run.category) : null,
     run.comment ? el("blockquote", {}, run.comment) : null,
     el("dl", {},
-      el("dt", {}, "Own score"), el("dd", {}, run.score === undefined ? "—" : `${run.score}/10`),
+      el("dt", {}, "Self-rating"), el("dd", {}, run.score === undefined ? "—" : `${run.score}/10`),
       judge.description ? [el("dt", {}, "It sees"), el("dd", {}, judge.description)] : null,
       judge.strength ? [el("dt", {}, "Strength"), el("dd", {}, judge.strength)] : null,
       judge.flaw ? [el("dt", {}, "Flaw"), el("dd", {}, `${judge.flaw} (${judge.flaw_severity || "unrated"})`)] : null,
@@ -233,6 +255,10 @@ function setup() {
 
   document.getElementById("expand-all").addEventListener("click", () => setAllOpen(true));
   document.getElementById("collapse-all").addEventListener("click", () => setAllOpen(false));
+  document.getElementById("default-order").addEventListener("click", () => {
+    sortKey = "default";
+    render();
+  });
   window.addEventListener("hashchange", showHash);
 
   fetch("results.json")

@@ -161,8 +161,18 @@ td .note { color: var(--muted); }
 
 .tile .caption { display: flex; justify-content: space-between; align-items: baseline; margin-top: 6px; }
 .tile .effort { font-weight: bold; }
-.tile .score { font-weight: bold; font-variant-numeric: tabular-nums; }
 .tile .subject { color: var(--muted); font-size: 14px; line-height: 1.35; }
+.tile .comment {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 3px;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.35;
+}
+.tile .score { font-weight: normal; color: var(--muted); font-size: 13px; }
 .tile .stats { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; margin-top: 2px; }
 
 .loading { color: #fff; }

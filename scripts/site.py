@@ -123,6 +123,7 @@ def add(options):
         "maker": maker,
         "harness": harness,
         "date": min(started(run.video.parent) for run in runs),
+        "tier": options.tier if options.tier is not None else settings.get("tier", previous.get("tier")),
         "paintrs_version": runs[0].paintrs_version,
         "video": options.video or previous.get("video"),
         "runs": entries,
@@ -155,6 +156,8 @@ def main():
     adding.add_argument("--id", help="site id; defaults to the run title as a slug")
     adding.add_argument("--maker", help="who makes the model; defaults from the harness")
     adding.add_argument("--video", help="YouTube URL of the model's video")
+    adding.add_argument("--tier", type=int,
+                        help="1 for the maker's flagship line, then 2, 3... for cheaper lines; the page lists low tiers first")
     linking = commands.add_parser("link", help="set or clear a model's video URL")
     linking.add_argument("id")
     linking.add_argument("url", nargs="?")

@@ -14,7 +14,7 @@
     <h1 class="titlebar" id="intro-title"><span>Auto Paint</span></h1>
     <div class="pane intro">
       <p class="lede">AI models drawing in a Windows 98 paint program.</p>
-      <p>Each model picks its own subject and draws it in <a href="https://github.com/bitplane/paintrs">Paintrs</a>, using only mouse and keyboard tools and screenshots. Each model draws five pictures, one at each reasoning effort from low to max. Afterwards, the same model scores its finished picture out of 10 in a fresh session, without being told what it was meant to be. The scores are the model's own opinion, not an independent judge's.</p>
+      <p>Each model picks its own subject and draws it in <a href="https://github.com/bitplane/paintrs">Paintrs</a>, using only mouse and keyboard tools and screenshots. Each model draws five pictures, one at each reasoning effort from low to max. At the end, the model looks at its finished picture in a fresh session, without being told what it was meant to be, rates it out of 10 and says one last line about it. The rating only sets the tone of that line. It isn't a benchmark score, and some models are a lot more pleased with themselves than others.</p>
       <p>Times are wall-clock time for the whole run. Costs are estimates at the provider's API prices for the drawing, not the scoring. Each model got one random subject per effort, so read small differences as luck.</p>
       <p class="links"><a href="https://github.com/bitplane/auto-paint">Run it yourself</a> · <a href="results.json">Raw results (JSON)</a></p>
     </div>
@@ -28,7 +28,7 @@
           <tr>
             <th scope="col"><button data-sort="name">Model</button></th>
             <th scope="col"><button data-sort="maker">Maker</button></th>
-            <th scope="col" class="num"><button data-sort="score">Avg score</button></th>
+            <th scope="col" class="num"><button data-sort="score" title="Average of the model's ratings of its own pictures">Self-rating</button></th>
             <th scope="col" class="num"><button data-sort="time">Total time</button></th>
             <th scope="col" class="num"><button data-sort="cost">Total cost</button></th>
             <th scope="col" class="num"><button data-sort="date">Tested</button></th>
@@ -40,7 +40,8 @@
   </section>
 
   <div class="toolbar">
-    <span>Grouped by maker, strongest first</span>
+    <span>Grouped by maker, flagship models first</span>
+    <button type="button" id="default-order" hidden>Default order</button>
     <button type="button" id="expand-all">Expand all</button>
     <button type="button" id="collapse-all">Collapse all</button>
   </div>

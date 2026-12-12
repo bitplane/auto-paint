@@ -56,12 +56,16 @@ This also writes `auto-paint-gpt-6.3-astra.timing.json`, which says where each r
 From the checkout root:
 
 ```sh
-python scripts/site.py add auto-paint/gpt/astra-6.3/demo.toml \
+python scripts/site.py add auto-paint/gpt/astra-6.3/demo.toml --tier 1 \
   --timing auto-paint/gpt/astra-6.3/auto-paint-gpt-6.3-astra.timing.json
 python -m http.server -d site    # look at http://localhost:8000
 ```
 
 `add` copies the drawings into `site/images/<id>/` and replaces any older entry with the same id. The id is the title as a slug, such as `gpt-6.3-astra`. The maker comes from the harness. Pass `--maker` for `opencode` runs.
+
+`--tier` places the model within its maker. Use 1 for the flagship line and higher numbers for cheaper lines. The page lists tiers in order, newest version first within a tier. The current tiers are: Astra 1, Sol 2, Terra 3, Luna 4; Fable 1, Opus 2, Sonnet 3, Haiku 4; Grok 1; Wonder 1, Spark 2, Ember 3. Re-adding a model keeps its tier.
+
+Don't rank or describe models by their score. Each model rates its own picture, and the rating only sets the tone of its closing line.
 
 Once the video is on YouTube:
 
