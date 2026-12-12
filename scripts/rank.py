@@ -1,0 +1,298 @@
+#!/usr/bin/env python3
+"""Rank the site's pictures by picking the best from a grid.
+
+`serve` opens a page that shows a grid of pictures. You click the best, it
+goes, and you click the best of the rest, until one is left or you say the
+rest are about the same; then a fresh grid comes. Each grid is one line in
+ranking/answers/<judge>.jsonl, naming the pictures shown and the ones clicked,
+best first. Those files are the only state: the ranking is fitted from all of
+them every time, so another person's answers merge by adding their file, and
+new pictures and removed models need nothing.
+
+The fit is Plackett-Luce, which is Bradley-Terry for orderings: each picture
+has a score, and the chance of picking a picture as the best of a set is its
+share of exp(score) over the set. Each click is one such pick from what was
+left. A normal prior on the scores keeps them finite for a picture that has
+never lost, and the fit's covariance says how sure each score is. The next
+grid is built from the pairs whose order we're least sure of, so a new
+picture, whose score is unknown, comes up first and finds its place quickly.
+
+Every picture gets a range of places it could be in, from scores drawn from
+the fit's uncertainty: "12th, between 8th and 17th". The ranking is as good as
+those ranges are narrow.
+
+`show` prints the ranking.
+"""
+
+import argparse
+from datetime import UTC, datetime
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import json
+import math
+from pathlib import Path
+import random
+import re
+import threading
+from urllib.parse import parse_qs, urlparse
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = ROOT / "site"
+ANSWERS = ROOT / "ranking" / "answers"
+PAGE = ROOT / "ranking" / "compare.html"
+
+PRIOR_SD = 2.0
+# The percentiles that bound a picture's range of places.
+RANGE = (5, 95)
+JUDGE = re.compile(r"^[a-z0-9][a-z0-9-]{0,31}$")
+
+
+def pictures():
+    """Every picture on the site, keyed by its image path."""
+    found = {}
+    for model in json.loads((SITE / "results.json").read_text(encoding="utf-8"))["models"]:
+        for run in model["runs"]:
+            found[run["image"]] = {"image": run["image"], "subject": run["subject"],
+                                   "model": model["name"], "effort": run.get("effort")}
+    return found
+
+
+def answer_file(judge):
+    if not JUDGE.match(judge):
+        raise ValueError("a judge's name is lower-case letters, digits and dashes")
+    return ANSWERS / f"{judge}.jsonl"
+
+
+def read_answers():
+    """Everyone's answers, as {judge: [answer, ...]}."""
+    found = {}
+    for file in sorted(ANSWERS.glob("*.jsonl")) if ANSWERS.exists() else []:
+        found[file.stem] = [json.loads(line) for line in file.read_text(encoding="utf-8").splitlines() if line.strip()]
+    return found
+
+
+def choices(keys, answers):
+    """Each click, grouped by how many pictures were left to pick from.
+
+    Returns {size: (picked, left)}, where picked[c] is the index of the
+    picture clicked and left[c] the indexes of the pictures it was picked
+    from, for pictures still in keys.
+    """
+    index = {key: i for i, key in enumerate(keys)}
+    groups = {}
+    for answer in answers:
+        left = [index[key] for key in answer["shown"] if key in index]
+        for key in answer["picked"]:
+            if key not in index:
+                continue
+            if len(left) > 1:
+                groups.setdefault(len(left), ([], []))
+                groups[len(left)][0].append(index[key])
+                groups[len(left)][1].append(list(left))
+            left.remove(index[key])
+    return {size: (np.array(picked), np.array(left)) for size, (picked, left) in groups.items()}
+
+
+def fit(keys, answers, start=None):
+    """Scores and their covariance, from the answers about pictures in keys."""
+    groups = choices(keys, answers)
+    n = len(keys)
+    scores = np.zeros(n) if start is None else start.copy()
+    for _ in range(100):
+        hessian = np.eye(n) / PRIOR_SD**2
+        gradient = -scores / PRIOR_SD**2
+        for picked, left in groups.values():
+            weights = np.exp(scores[left] - scores[left].max(axis=1, keepdims=True))
+            share = weights / weights.sum(axis=1, keepdims=True)
+            np.add.at(gradient, picked, 1)
+            np.add.at(gradient, left, -share)
+            np.add.at(hessian, (left, left), share)
+            np.add.at(hessian, (left[:, :, None], left[:, None, :]), -share[:, :, None] * share[:, None, :])
+        step = np.linalg.solve(hessian, gradient)
+        scores += step
+        if np.abs(step).max() < 1e-6:
+            break
+    return scores, np.linalg.inv(hessian)
+
+
+def chance_first_is_better(difference, variance):
+    """The chance the first of a pair is better, allowing for uncertainty in the scores."""
+    return 1 / (1 + np.exp(-difference / np.sqrt(1 + math.pi * variance / 8)))
+
+
+def state(keys, answers, size=9, start=None, draws=400):
+    """The ranking so far, each picture's range of places, and the most useful grid to show next."""
+    n = len(keys)
+    scores, covariance = fit(keys, answers, start)
+    order = list(np.argsort(-scores))
+
+    variance = np.diag(covariance)
+    pair_variance = variance[:, None] + variance[None, :] - 2 * covariance
+    p = chance_first_is_better(scores[:, None] - scores[None, :], pair_variance)
+    gain = 0.5 * np.log1p(p * (1 - p) * pair_variance)
+    np.fill_diagonal(gain, 0)
+
+    # Start from the pair we'd learn most from, then add whichever picture has
+    # most to tell us against those already chosen.
+    i, j = np.unravel_index(np.argmax(gain), gain.shape)
+    grid = [int(i), int(j)]
+    while len(grid) < min(size, n):
+        worth = gain[:, grid].sum(axis=1)
+        worth[grid] = -1
+        grid.append(int(np.argmax(worth)))
+
+    # Places from scores drawn from the fit's uncertainty, counted from 1.
+    drawn = np.random.default_rng(0).multivariate_normal(scores, covariance, draws, method="cholesky")
+    places = np.argsort(np.argsort(-drawn, axis=1), axis=1) + 1
+    low, high = np.percentile(places, RANGE, axis=0)
+    return {
+        "scores": scores,
+        "order": order,
+        "next": [keys[k] for k in grid],
+        "low": low.round().astype(int),
+        "high": high.round().astype(int),
+        "typical_range": float(np.median(high - low)),
+    }
+
+
+def show(options):
+    found = pictures()
+    keys = sorted(found)
+    answers = read_answers()
+    every = [answer for judge_answers in answers.values() for answer in judge_answers]
+    result = state(keys, every)
+    seen = {key for answer in every for key in answer["shown"]}
+    for place, i in enumerate(result["order"], 1):
+        picture = found[keys[i]]
+        span = f"{result['low'][i]}-{result['high'][i]}"
+        flag = "" if keys[i] in seen else "  (not shown yet)"
+        print(f"{place:3}  {span:>7}  {picture['model']}, {picture['effort'] or 'run'}: {picture['subject']}{flag}")
+    counts = ", ".join(f"{judge} {len(judge_answers)}" for judge, judge_answers in answers.items()) or "none"
+    print(f"\nGrids answered: {counts}. Typical range: {result['typical_range']:.0f} places.")
+
+
+class Ranker:
+    """The judging sessions behind the page."""
+
+    def __init__(self):
+        self.lock = threading.Lock()
+
+    def payload(self, judge, size):
+        found = pictures()
+        keys = sorted(found)
+        answers = {judge: found for judge, found in read_answers().items() if found}
+        every = [answer for judge_answers in answers.values() for answer in judge_answers]
+        result = state(keys, every, size)
+        grid = list(result["next"])
+        random.shuffle(grid)
+        return {
+            "grid": [{"image": key, "subject": found[key]["subject"]} for key in grid],
+            "mine": len(answers.get(judge, [])),
+            "everyone": len(every),
+            "judges": len(answers),
+            "pictures": len(keys),
+            "typical_range": result["typical_range"],
+        }
+
+    def answer(self, judge, shown, picked):
+        found = pictures()
+        if len(set(shown)) != len(shown) or len(shown) < 2 or any(key not in found for key in shown):
+            raise ValueError("unknown pictures shown")
+        if len(set(picked)) != len(picked) or not picked or any(key not in shown for key in picked):
+            raise ValueError("picked pictures must be among those shown")
+        file = answer_file(judge)
+        file.parent.mkdir(parents=True, exist_ok=True)
+        line = {"shown": shown, "picked": picked, "time": datetime.now(UTC).isoformat(timespec="seconds")}
+        with file.open("a", encoding="utf-8") as stream:
+            stream.write(json.dumps(line) + "\n")
+
+    def undo(self, judge):
+        """Take back the judge's last grid, and return it."""
+        file = answer_file(judge)
+        lines = file.read_text(encoding="utf-8").splitlines(keepends=True) if file.exists() else []
+        if not lines:
+            return None
+        file.write_text("".join(lines[:-1]), encoding="utf-8")
+        last = json.loads(lines[-1])
+        found = pictures()
+        return {"grid": [{"image": key, "subject": found[key]["subject"]} for key in last["shown"] if key in found],
+                "picked": [key for key in last["picked"] if key in found]}
+
+
+def handler(ranker):
+    class Handler(BaseHTTPRequestHandler):
+        def log_message(self, *args):
+            pass
+
+        def send(self, status, body, kind):
+            self.send_response(status)
+            self.send_header("Content-Type", kind)
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(body)
+
+        def send_json(self, value, status=200):
+            self.send(status, json.dumps(value).encode(), "application/json")
+
+        def do_GET(self):
+            url = urlparse(self.path)
+            if url.path == "/":
+                return self.send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
+            if url.path == "/api/state":
+                query = parse_qs(url.query)
+                try:
+                    judge = query["judge"][0]
+                    answer_file(judge)
+                    size = min(max(int(query.get("n", ["9"])[0]), 2), 16)
+                except (KeyError, ValueError) as error:
+                    return self.send_json({"error": str(error)}, 400)
+                with ranker.lock:
+                    return self.send_json(ranker.payload(judge, size))
+            file = (SITE / url.path.lstrip("/")).resolve()
+            kinds = {".png": "image/png", ".css": "text/css"}
+            if file.is_relative_to(SITE) and file.suffix in kinds and file.is_file():
+                return self.send(200, file.read_bytes(), kinds[file.suffix])
+            self.send(404, b"not found", "text/plain")
+
+        def do_POST(self):
+            length = int(self.headers.get("Content-Length") or 0)
+            try:
+                body = json.loads(self.rfile.read(length) or b"{}")
+                judge, size = body["judge"], min(max(int(body.get("n", 9)), 2), 16)
+                with ranker.lock:
+                    if self.path == "/api/answer":
+                        ranker.answer(judge, body["shown"], body["picked"])
+                        return self.send_json(ranker.payload(judge, size))
+                    if self.path == "/api/undo":
+                        return self.send_json({"restore": ranker.undo(judge), **ranker.payload(judge, size)})
+                return self.send(404, b"not found", "text/plain")
+            except (KeyError, ValueError, TypeError) as error:
+                self.send_json({"error": str(error)}, 400)
+
+    return Handler
+
+
+def serve(options):
+    server = ThreadingHTTPServer(("127.0.0.1", options.port), handler(Ranker()))
+    print(f"Pick the best pictures at http://127.0.0.1:{options.port}/  (Ctrl+C to stop)", flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    commands = parser.add_subparsers(dest="command", required=True)
+    serving = commands.add_parser("serve", help="open the page that asks for the best pictures")
+    serving.add_argument("--port", type=int, default=8766)
+    serving.set_defaults(run=serve)
+    commands.add_parser("show", help="print the ranking").set_defaults(run=show)
+    options = parser.parse_args()
+    options.run(options)
+
+
+if __name__ == "__main__":
+    main()

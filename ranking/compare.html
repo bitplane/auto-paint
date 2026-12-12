@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick the best drawing</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { padding: 12px; height: 100vh; overflow: hidden; }
+  main { max-width: none; height: 100%; }
+  .window { height: 100%; margin: 0; display: flex; flex-direction: column; box-shadow: none; }
+  .pane { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 12px 16px; }
+  #board { flex: 1; min-height: 0; display: grid; justify-content: center; align-content: center; gap: 12px;
+           grid-template-columns: repeat(var(--cols), var(--tile)); }
+  .pick { display: flex; flex-direction: column; gap: 4px; padding: 0; border: 0; background: none; font: inherit;
+          color: inherit; text-align: left; cursor: pointer; }
+  .pick .frame img { display: block; }
+  .pick:hover .frame, .pick:focus-visible .frame { outline: 3px dotted var(--ink); outline-offset: 2px; }
+  .pick:focus { outline: none; }
+  .pick .caption { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pick .key { font-weight: bold; color: var(--ink); margin-right: 6px; }
+  .gap { cursor: default; }
+  .gap .frame { visibility: hidden; }
+  .gap .caption { visibility: hidden; }
+  .slot { position: relative; }
+  .slot .place { position: absolute; inset: 0 0 22px 0; display: none; align-items: center; justify-content: center;
+                 border: 2px dashed var(--rule); font-size: 28px; font-weight: bold; color: var(--rule); }
+  .gap .place { display: flex; }
+  .bar { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+  .bar .status { margin-right: auto; color: var(--muted); }
+  .bar button { padding: 3px 10px; font: inherit; cursor: pointer; border: 2px solid;
+                border-color: var(--light) var(--dark) var(--dark) var(--light); background: var(--face); color: var(--ink); }
+  .bar button:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+  .bar button:disabled { color: var(--muted); cursor: default; }
+  form.judge { margin: auto; display: flex; gap: 8px; align-items: center; }
+  form.judge input { font: inherit; padding: 3px 6px; }
+  .busy #board { opacity: 0.6; pointer-events: none; }
+</style>
+</head>
+<body>
+<main>
+  <section class="window">
+    <h1 class="titlebar"><span>Which is the best drawing?</span><span class="hint">Click the best, then the best of the rest</span></h1>
+    <div class="pane" id="pane">
+      <div id="board" aria-live="polite"></div>
+      <div class="bar">
+        <span class="status" id="status"></span>
+        <button type="button" id="same" disabled>The rest are about the same (Enter)</button>
+        <button type="button" id="undo">Undo (Backspace)</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+const params = new URLSearchParams(location.search);
+const size = Math.min(Math.max(parseInt(params.get("n") || "9", 10) || 9, 2), 16);
+let judge = params.get("judge") || localStorage.getItem("judge") || "";
+let grid = [];    // [{image, subject}] in screen order
+let picked = [];  // image paths, best first
+let busy = false;
+
+const board = document.getElementById("board");
+const status = document.getElementById("status");
+const same = document.getElementById("same");
+const ordinal = (n) => n + (["th", "st", "nd", "rd"][(n % 100 - 20) % 10] || ["th", "st", "nd", "rd"][n % 100] || "th");
+
+function layout() {
+  const cols = Math.ceil(Math.sqrt(grid.length || size));
+  const rows = Math.ceil((grid.length || size) / cols);
+  const caption = 22, gap = 12;
+  const width = (board.clientWidth - gap * (cols - 1)) / cols;
+  const height = ((board.clientHeight - gap * (rows - 1)) / rows - caption - 4) * 1.5;
+  board.style.setProperty("--cols", cols);
+  board.style.setProperty("--tile", `${Math.max(Math.floor(Math.min(width, height)), 80)}px`);
+}
+
+function render() {
+  board.replaceChildren();
+  grid.forEach((picture, position) => {
+    const place = picked.indexOf(picture.image);
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "pick slot" + (place >= 0 ? " gap" : "");
+    const frame = document.createElement("span");
+    frame.className = "frame";
+    const img = document.createElement("img");
+    img.src = picture.image;
+    img.alt = picture.subject;
+    frame.append(img);
+    const caption = document.createElement("span");
+    caption.className = "caption";
+    const marker = document.createElement("span");
+    marker.className = "place";
+    if (place >= 0) {
+      marker.textContent = ordinal(place + 1);
+      button.disabled = true;
+    } else {
+      const number = document.createElement("span");
+      number.className = "key";
+      number.textContent = position + 1;
+      caption.append(number);
+      button.dataset.key = position + 1;
+      button.addEventListener("click", () => pick(picture.image));
+    }
+    caption.append(picture.subject);
+    button.append(frame, caption, marker);
+    board.append(button);
+  });
+  same.disabled = picked.length === 0;
+  layout();
+}
+
+function showStatus(state) {
+  const range = Math.round(state.typical_range / 2);
+  status.textContent = `${judge}: ${state.mine} grids · everyone: ${state.everyone} grids from ${state.judges} ` +
+    `${state.judges === 1 ? "person" : "people"} · each picture placed within about ±${range} of ${state.pictures}`;
+}
+
+async function call(path, body) {
+  busy = true;
+  document.body.classList.add("busy");
+  try {
+    const response = body
+      ? await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+      : await fetch(path);
+    const state = await response.json();
+    if (!response.ok) throw new Error(state.error || response.statusText);
+    return state;
+  } catch (error) {
+    status.textContent = `Couldn't reach the ranking server: ${error.message}`;
+    throw error;
+  } finally {
+    busy = false;
+    document.body.classList.remove("busy");
+  }
+}
+
+function fresh(state) {
+  grid = state.grid;
+  picked = [];
+  showStatus(state);
+  render();
+}
+
+async function submit() {
+  const shown = grid.map((picture) => picture.image);
+  fresh(await call("/api/answer", { judge, n: size, shown, picked }));
+}
+
+function pick(image) {
+  if (busy || picked.includes(image)) return;
+  picked.push(image);
+  if (grid.length - picked.length <= 1) submit();
+  else render();
+}
+
+async function undo() {
+  if (busy) return;
+  if (picked.length) {
+    picked.pop();
+    render();
+    return;
+  }
+  const state = await call("/api/undo", { judge, n: size });
+  showStatus(state);
+  if (state.restore) {
+    grid = state.restore.grid;
+    picked = state.restore.picked.slice(0, -1);
+    render();
+  }
+}
+
+same.addEventListener("click", () => { if (!busy && picked.length) submit(); });
+document.getElementById("undo").addEventListener("click", undo);
+document.addEventListener("keydown", (event) => {
+  if (!grid.length || event.target.tagName === "INPUT") return;
+  if (event.key === "Enter") { event.preventDefault(); same.click(); }
+  else if (event.key === "Backspace") { event.preventDefault(); undo(); }
+  else if (/^[1-9]$/.test(event.key)) board.querySelector(`[data-key="${event.key}"]`)?.click();
+});
+window.addEventListener("resize", layout);
+
+function askName() {
+  const form = document.createElement("form");
+  form.className = "judge";
+  form.innerHTML = `<label for="name">Your name, so your answers go in your own file:</label>
+    <input id="name" pattern="[a-z0-9][a-z0-9\\-]{0,31}" required placeholder="lower-case, like gaz">
+    <button type="submit">Start</button>`;
+  form.querySelector("button").className = "";
+  board.replaceChildren(form);
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    judge = form.querySelector("input").value;
+    start();
+  });
+  form.querySelector("input").focus();
+}
+
+async function start() {
+  if (!/^[a-z0-9][a-z0-9-]{0,31}$/.test(judge)) return askName();
+  localStorage.setItem("judge", judge);
+  params.set("judge", judge);
+  history.replaceState(null, "", `?${params}`);
+  fresh(await call(`/api/state?judge=${encodeURIComponent(judge)}&n=${size}`));
+}
+
+start();
+</script>
+</body>
+</html>
