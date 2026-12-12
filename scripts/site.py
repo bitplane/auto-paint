@@ -134,6 +134,21 @@ def add(options):
     print(f"{'Updated' if previous else 'Added'} {model_id}: {len(entries)} runs")
 
 
+def remove(options):
+    results = load()
+    model = next((model for model in results["models"] if model["id"] == options.id), None)
+    if model is None:
+        raise ValueError(f"No model {options.id}; known: {', '.join(m['id'] for m in results['models'])}")
+    for run in model["runs"]:
+        (SITE / run["image"]).unlink(missing_ok=True)
+    folder = SITE / "images" / options.id
+    if folder.is_dir() and not any(folder.iterdir()):
+        folder.rmdir()
+    results["models"].remove(model)
+    save(results)
+    print(f"Removed {options.id}")
+
+
 def link(options):
     results = load()
     model = next((model for model in results["models"] if model["id"] == options.id), None)
@@ -161,6 +176,8 @@ def main():
     linking = commands.add_parser("link", help="set or clear a model's video URL")
     linking.add_argument("id")
     linking.add_argument("url", nargs="?")
+    removing = commands.add_parser("remove", help="delete a model and its drawings from the site")
+    removing.add_argument("id")
     commands.add_parser("check", help="check results.json against site/images")
     options = parser.parse_args()
     try:
@@ -168,6 +185,8 @@ def main():
             add(options)
         elif options.command == "link":
             link(options)
+        elif options.command == "remove":
+            remove(options)
         else:
             check(load())
             print("ok")

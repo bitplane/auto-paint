@@ -65,6 +65,8 @@ python -m http.server -d site    # look at http://localhost:8000
 
 `--tier` places the model within its maker. Use 1 for the flagship line and higher numbers for cheaper lines. The page lists tiers in order, newest version first within a tier. The current tiers are: Astra 1, Sol 2, Terra 3, Luna 4; Fable 1, Opus 2, Sonnet 3, Haiku 4; Grok 1; Wonder 1, Spark 2, Ember 3. Re-adding a model keeps its tier.
 
+A run that fails, or finishes without drawing anything, gets no result. Leave it out of the manifest, and don't change a harness to rescue a model that can't follow the instructions. `python scripts/site.py remove <id>` takes a model off the site.
+
 Don't rank or describe models by their score. Each model rates its own picture, and the rating only sets the tone of its closing line.
 
 Once the video is on YouTube:
