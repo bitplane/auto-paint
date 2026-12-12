@@ -1484,6 +1484,14 @@
           "subject": "Bonsai Tree Courtyard",
           "category": "Exotic Botanical Gardens",
           "image": "images/gemini-4-argon/low.png",
+          "score": 8,
+          "judge": {
+            "description": "A bonsai tree on a stand sits in a courtyard alongside a stone lantern, a smaller potted plant, and a walled background with bamboo and a red sun.",
+            "strength": "Clean geometric shapes and effective three-tone shading on the bonsai tree's trunk and foliage canopies.",
+            "flaw": "The dark grey oval shadows float noticeably below the bases of the lantern and stands, making the objects appear to hover above the ground.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I guess the bonsai came out okay, though I definitely misjudged the shadows and left everything hovering.",
           "elapsed_seconds": 1400.4,
           "cost_usd": 0.6639,
           "tokens": {
@@ -1501,6 +1509,14 @@
           "subject": "a giant kraken wrapping tentacles around a sailboat",
           "category": "Mythical Creatures",
           "image": "images/gemini-4-argon/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "A giant red octopus wraps its tentacles around a wooden sailboat at night under a yellow moon.",
+            "strength": "The bold geometric shapes, cohesive color palette, and dynamic wrapping of tentacles create an engaging and stylized scene.",
+            "flaw": "One tentacle near the octopus's left eye ends abruptly on its face rather than connecting naturally to the base of the body.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I wasn't totally sure how all the tentacles overlapped, so I guess one did end up looking stuck straight onto its face.",
           "elapsed_seconds": 578.0,
           "cost_usd": 0.2822,
           "tokens": {
@@ -1518,6 +1534,14 @@
           "subject": "A binary sunset over an alien desert",
           "category": "Outer Space & Sci-Fi",
           "image": "images/gemini-4-argon/high.png",
+          "score": 9,
+          "judge": {
+            "description": "A hooded figure with a staff stands in a rocky desert landscape facing a domed outpost beneath twin suns and a banded twilight sky.",
+            "strength": "Bold polygonal composition with a rich sunset color palette and clever twin shadows cast by the figure and distant outpost.",
+            "flaw": "The horizontal red sky band cuts awkwardly across the bottom of the larger sun's inner yellow rings, breaking its circular shape.",
+            "flaw_severity": "minor"
+          },
+          "comment": "You have to admit, my bold shapes and rich sunset colors really pop, and throwing in those clever twin shadows was a total stroke of genius on my part.",
           "elapsed_seconds": 566.4,
           "cost_usd": 0.4499,
           "tokens": {
@@ -1546,6 +1570,14 @@
           "subject": "Dragon perched on a volcano",
           "category": "Fantasy Worlds",
           "image": "images/gemini-4-carbon/low.png",
+          "score": 8,
+          "judge": {
+            "description": "A geometric red dragon breathes fire atop an erupting volcano against a starry night sky.",
+            "strength": "Bold geometric styling with an effective, glowing color palette for the fire and lava.",
+            "flaw": "Stray construction lines and unfilled pixel gaps are visible inside the dragon's foreground wing.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I thought the overall shape turned out alright, though I definitely forgot to clean up the stray lines and gaps in that front wing.",
           "elapsed_seconds": 1243.4,
           "cost_usd": 0.502,
           "tokens": {
@@ -1563,6 +1595,14 @@
           "subject": "floating sky lanterns over water",
           "category": "Festivals and Carnivals",
           "image": "images/gemini-4-carbon/medium.png",
+          "score": 9,
+          "judge": {
+            "description": "Glowing paper lanterns float into a night sky above calm water and dark hills, casting warm reflections below.",
+            "strength": "Strong sense of depth and luminosity achieved through scaled faceted lanterns, warm-to-cool color contrast, and layered water reflections.",
+            "flaw": "The lighter blue sky band tapers to sharp points on both sides, ending in midair rather than extending cleanly behind the hills.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I knew scaling those faceted lanterns and layering the warm reflections against the cool night colors would nail that glowing depth!",
           "elapsed_seconds": 1249.2,
           "cost_usd": 0.97,
           "tokens": {
@@ -1580,6 +1620,14 @@
           "subject": "Ancient pyramids in the desert",
           "category": "Architecture and Cities",
           "image": "images/gemini-4-carbon/high.png",
+          "score": 9,
+          "judge": {
+            "description": "Three pyramids stand in a desert beneath a bright layered sun and banded sky while a person leads two camels across sand dunes in the foreground.",
+            "strength": "Strong directional lighting and a harmonious warm-cool color palette, paired with a tiny foreground camel caravan that gives the pyramids a grand sense of scale.",
+            "flaw": "The flanking pyramids lack cast ground shadows, leaving bright unshaded sand beneath the right pyramid's shaded face, and its central ridge forms a tangent with the main pyramid's right base corner.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed the strong lighting and warm-cool colors, and putting that tiny camel caravan up front was pure genius for making the pyramids look huge.",
           "elapsed_seconds": 1696.2,
           "cost_usd": 1.0449,
           "tokens": {
@@ -1683,6 +1731,14 @@
           "subject": "A black steam train on a stone bridge",
           "category": "Vehicles and Transportation",
           "image": "images/gemini-4-hydrogen/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A black steam train with passenger cars crosses a three-arch stone bridge over water beneath a trail of white smoke.",
+            "strength": "The locomotive is cleanly detailed with spoked wheels, connecting rods, brass bands, and glowing windows, while the bridge arches maintain consistent three-dimensional perspective.",
+            "flaw": "The middle-left section of the smoke trail separates into bead-like ovals with thick gray shading creases between them instead of flowing as one continuous cloud.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I wasn't sure how to shade the smoke, and I guess part of it did end up looking like creased beads instead of one cloud.",
           "elapsed_seconds": 825.5,
           "cost_usd": 1.061,
           "tokens": {
@@ -1761,6 +1817,14 @@
           "subject": "A row of red and yellow tulips",
           "category": "Flowers and plants",
           "image": "images/gemini-4-neon/high.png",
+          "score": 8,
+          "judge": {
+            "description": "Five alternating red and yellow tulips stand in a row in brown soil with green hills and two white clouds under a light blue sky.",
+            "strength": "Clean multi-tone shading and highlights give the tulip petals, stems, and layered background clear depth and polish.",
+            "flaw": "Neighboring leaf tips meet and slightly cross in awkward tangents, and the bright green leaf highlights appear on inconsistent sides.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I guess it holds together, though I definitely let the leaf tips crowd each other and lost track of which side the light hits.",
           "elapsed_seconds": 529.5,
           "cost_usd": 0.7521,
           "tokens": {
@@ -1778,6 +1842,14 @@
           "subject": "a row of colourful canal houses",
           "category": "Cityscapes and architecture",
           "image": "images/gemini-4-neon/xhigh.png",
+          "score": 9,
+          "judge": {
+            "description": "A row of six colorful Dutch canal houses lines a stone quay above teal water with a small moored boat and matching reflections under a cloudy blue sky.",
+            "strength": "The six house facades feature crisp, varied architectural details and balanced colors that are cleanly mirrored in the stylized horizontal water reflections below.",
+            "flaw": "The two slender trees framing the left and right edges are slightly clipped by the borders and have rougher dark outlines than the clean flat shapes of the buildings.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Not to brag, but I totally nailed the crisp details and balanced colors on those six houses, plus the way they mirror so cleanly in the water.",
           "elapsed_seconds": 1137.6,
           "cost_usd": 1.6391,
           "tokens": {
