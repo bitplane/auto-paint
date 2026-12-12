@@ -82,7 +82,7 @@ def add(options):
 
     results = load()
     previous = next((model for model in results["models"] if model["id"] == model_id), {})
-    old_offsets = {run["effort"]: run["video_seconds"] for run in previous.get("runs", []) if "video_seconds" in run}
+    old_offsets = {run.get("effort"): run["video_seconds"] for run in previous.get("runs", []) if "video_seconds" in run}
     for run in previous.get("runs", []):
         (SITE / run["image"]).unlink(missing_ok=True)
     images = SITE / "images" / model_id
@@ -105,13 +105,14 @@ def add(options):
             "score": evaluation.get("score"),
             "judge": {key: evaluation[key] for key in ("description", "strength", "flaw", "flaw_severity")
                       if key in evaluation},
-            # Some models sign off by repeating their description; that isn't a closing line.
-            "comment": None if evaluation.get("line") == evaluation.get("description") else evaluation.get("line"),
+            "comment": evaluation.get("line"),
             "elapsed_seconds": None if run.elapsed is None else round(run.elapsed, 1),
             "cost_usd": None if run.cost is None else round(run.cost, 4),
             "tokens": run.tokens,
             "command": run.command,
         }
+        if evaluation.get("reaction") == "mismatch":
+            entry["mismatch"] = True  # the closing line is what the reviewer saw instead
         if run.cost_label != DEFAULT_COST_LABEL:
             entry["cost_label"] = run.cost_label
         if offset is None:

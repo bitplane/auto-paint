@@ -89,6 +89,8 @@ let current = null;
 let ranking = null;  // ranking.json, when people have ranked the pictures.
 const ranked = new Map();  // Picture path to its {place, low, high}.
 let showAllBest = false;
+// A mismatch's closing line is the reviewer's description, read out in place of the joke.
+const MISMATCH = "Not what it meant to draw: that's what the reviewer saw instead.";
 const BEST_SHOWN = 20;  // Four rows of five at full width.
 
 const SORTS = {
@@ -249,7 +251,7 @@ function tile(model, run) {
       el("span", { class: "score", title: "The model's rating of its own picture" },
         run.score === undefined ? "" : `rates it ${run.score}/10`)),
     el("span", { class: "subject" }, run.subject || ""),
-    run.comment ? el("span", { class: "comment" }, `“${run.comment}”`) : null,
+    run.comment ? el("span", { class: "comment", title: run.mismatch ? MISMATCH : null }, `“${run.comment}”`) : null,
     el("span", { class: "stats" }, `${duration(run.elapsed_seconds)} · ${money(run.cost_usd)}`));
   button.addEventListener("click", () => {
     browse = pageRuns;
@@ -301,6 +303,7 @@ function openRun(model, run) {
     el("h3", {}, run.subject || "Untitled"),
     run.category ? el("p", { class: "category" }, run.category) : null,
     run.comment ? el("blockquote", {}, run.comment) : null,
+    run.comment && run.mismatch ? el("p", { class: "mismatch" }, MISMATCH) : null,
     el("dl", {},
       place ? [el("dt", {}, "People's ranking"), el("dd", {},
         `${ordinal(place.place)} of ${ranking.pictures.length}` + (place.low === place.high ? "" : ` (somewhere ${placeRange(place)})`))] : null,
