@@ -245,7 +245,71 @@ function showHash() {
   else document.getElementById(model.id).scrollIntoView();
 }
 
+// Draws a Windows 98 scrollbar beside a scrolling view and keeps the two in step.
+function win98Scrollbar(view, bar) {
+  const track = bar.querySelector(".track");
+  const thumb = bar.querySelector(".thumb");
+  const line = 34;
+  const range = () => view.scrollHeight - view.clientHeight;
+
+  function update() {
+    bar.hidden = range() <= 1;
+    if (bar.hidden) return;
+    const size = Math.max(16, track.clientHeight * view.clientHeight / view.scrollHeight);
+    thumb.style.height = `${size}px`;
+    thumb.style.top = `${(track.clientHeight - size) * view.scrollTop / range()}px`;
+  }
+
+  // Act once on press, then repeat while held, the way Windows scroll buttons do.
+  function repeating(target, action) {
+    target.addEventListener("pointerdown", (event) => {
+      if (event.button !== 0) return;
+      event.preventDefault();
+      action(event);
+      let timer = setTimeout(function again() { action(event); timer = setTimeout(again, 50); }, 400);
+      const stop = () => {
+        clearTimeout(timer);
+        removeEventListener("pointerup", stop);
+        removeEventListener("pointercancel", stop);
+      };
+      addEventListener("pointerup", stop);
+      addEventListener("pointercancel", stop);
+    });
+  }
+  repeating(bar.querySelector(".up"), () => view.scrollBy(0, -line));
+  repeating(bar.querySelector(".down"), () => view.scrollBy(0, line));
+  // Clicking the track pages towards the pointer and stops once the thumb reaches it.
+  repeating(track, (event) => {
+    const box = thumb.getBoundingClientRect();
+    const page = view.clientHeight - line;
+    if (event.clientY < box.top) view.scrollBy(0, -page);
+    else if (event.clientY > box.bottom) view.scrollBy(0, page);
+  });
+
+  thumb.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0) return;
+    event.preventDefault();
+    event.stopPropagation();
+    thumb.setPointerCapture(event.pointerId);
+    const startY = event.clientY;
+    const startTop = view.scrollTop;
+    const move = (moved) => {
+      const free = track.clientHeight - thumb.offsetHeight;
+      if (free > 0) view.scrollTop = startTop + (moved.clientY - startY) * range() / free;
+    };
+    thumb.addEventListener("pointermove", move);
+    thumb.addEventListener("lostpointercapture", () => thumb.removeEventListener("pointermove", move), { once: true });
+  });
+
+  view.addEventListener("scroll", update);
+  const resized = new ResizeObserver(update);
+  resized.observe(view);
+  resized.observe(view.firstElementChild);
+  update();
+}
+
 function setup() {
+  win98Scrollbar(document.getElementById("summary-view"), document.querySelector(".table-pane .vscroll"));
   const dialog = document.getElementById("run");
   dialog.querySelector(".close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("close", () => {

@@ -24,6 +24,7 @@
   <section class="window" aria-labelledby="table-title">
     <h2 class="titlebar" id="table-title"><span>Models</span><span class="hint">Click a heading to sort</span></h2>
     <div class="pane table-pane">
+      <div class="scroll-view" id="summary-view" tabindex="0" aria-label="Models">
       <table id="summary">
         <thead>
           <tr>
@@ -37,6 +38,12 @@
         </thead>
         <tbody></tbody>
       </table>
+      </div>
+      <div class="vscroll" aria-hidden="true">
+        <button type="button" class="up" tabindex="-1"></button>
+        <div class="track"><div class="thumb"></div></div>
+        <button type="button" class="down" tabindex="-1"></button>
+      </div>
     </div>
   </section>
 
