@@ -219,7 +219,7 @@ function openRun(model, run) {
   ].filter(Boolean).join(", ");
   const video = videoAt(model, run);
 
-  document.getElementById("run-title").textContent = `${model.name}, ${effortName(run.effort).toLowerCase()} effort`;
+  document.getElementById("run-title").textContent = run.effort ? `${model.name}, ${effortName(run.effort).toLowerCase()} effort` : model.name;
   dialog.querySelector(".run-body").replaceChildren(...[
     el("span", { class: "frame" }, el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480 })),
     el("h3", {}, run.subject || "Untitled"),

@@ -2065,6 +2065,220 @@
       ]
     },
     {
+      "id": "glm-5.3-flash",
+      "name": "GLM-5.3-Flash",
+      "maker": "Z.ai",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 3,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Solar eclipse with corona",
+          "category": "Space and Sky",
+          "image": "images/glm-5.3-flash/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A black hole with a glowing orange and red accretion disk and a bright yellow jet of light bursting outward.",
+            "strength": "Strong color layering of the red, orange, and yellow disk rings reads clearly as a glowing accretion disk around the black center.",
+            "flaw": "The large yellow jet spike runs off the bottom edge and is abruptly cropped, cutting the main subject awkwardly.",
+            "flaw_severity": "major"
+          },
+          "comment": "A black hole with a glowing orange and red accretion disk and a bright yellow jet of light bursting outward.",
+          "elapsed_seconds": 705.1,
+          "cost_usd": 0.0471,
+          "tokens": {
+            "input": 65911,
+            "cached": 1728256,
+            "written": 0,
+            "output": 9351,
+            "reasoning": 22423
+          },
+          "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "Whale shark and diver",
+          "category": "Underwater worlds",
+          "image": "images/glm-5.3-flash/high.png",
+          "score": 5,
+          "judge": {
+            "description": "A gray spotted fish swimming on a dark blue background, with small bubbles and an unidentified red-and-green shape floating in the upper right corner.",
+            "strength": "The fish has a clear, recognizable silhouette with contrasting spots and a visible eye and mouth line that give it character.",
+            "flaw": "The small red-and-green shape in the upper right is disconnected from the fish and hard to identify, leaving that area visually confusing.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A gray spotted fish swimming on a dark blue background, with small bubbles and an unidentified red-and-green shape floating in the upper right corner.",
+          "elapsed_seconds": 431.7,
+          "cost_usd": 0.0361,
+          "tokens": {
+            "input": 169506,
+            "cached": 718528,
+            "written": 0,
+            "output": 5181,
+            "reasoning": 33023
+          },
+          "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 189
+        },
+        {
+          "effort": "max",
+          "subject": "Wine bottle with a glass and grapes",
+          "category": "Still Lifes",
+          "image": "images/glm-5.3-flash/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A teal wine bottle with a red-dot label, a stemmed glass of red wine, and a bunch of purple grapes with a green leaf rest on a table against a lavender wall.",
+            "strength": "Clean, confident flat shapes with a cohesive palette and a well-balanced three-object composition.",
+            "flaw": "Grounding is inconsistent: only the wine glass has a shadow ellipse, while the bottle and grapes sit without any shadow, slightly detaching them from the table.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Fair catch on the shadows — only the glass got one, so the bottle and grapes probably do float a bit.",
+          "elapsed_seconds": 284.4,
+          "cost_usd": 0.0202,
+          "tokens": {
+            "input": 41942,
+            "cached": 444416,
+            "written": 0,
+            "output": 4898,
+            "reasoning": 29154
+          },
+          "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort max",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 340
+        }
+      ]
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "maker": "Z.ai",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Futuristic desert dome city",
+          "category": "Buildings and cityscapes",
+          "image": "images/glm-5.4/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A stylized city skyline with dome buildings and towers under a striped sunset sky with a large yellow sun and stars, above a sandy foreground.",
+            "strength": "Clean, evenly spaced color bands in the sky with a bold, well-placed sun that anchors the composition.",
+            "flaw": "The buildings sit low in the frame with a large empty sandy foreground and the striped bands crossing the horizon line, making the scene feel slightly disjointed.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I drew a desert dome city at sunset, I think. The domes are there, though I guess they sit a bit low and the sand takes up a lot of the picture.",
+          "elapsed_seconds": 444.9,
+          "cost_usd": 0.2955,
+          "tokens": {
+            "input": 116905,
+            "cached": 270848,
+            "written": 0,
+            "output": 8271,
+            "reasoning": 5687
+          },
+          "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.4 --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "Elephant at a waterhole",
+          "category": "Animals and Wildlife",
+          "image": "images/glm-5.4/high.png",
+          "score": 6,
+          "judge": {
+            "description": "A flat cartoon scene of a gray elephant drinking from a blue pond on green grass, with an orange sky, yellow sun, white clouds, birds, and a tree.",
+            "strength": "The elephant's body, ear, eye, trunk, and white toenails are clearly placed and readable against simple layered sky and ground bands.",
+            "flaw": "The trunk ends awkwardly at the pond with a detached-looking gray tip, and the tree canopy floats above a thin trunk that seems disconnected.",
+            "flaw_severity": "minor"
+          },
+          "comment": "An elephant at a waterhole, more or less. I hear the trunk tip looks a bit loose and the tree isn't quite joined up, so maybe that needs another pass.",
+          "elapsed_seconds": 312.5,
+          "cost_usd": 0.3216,
+          "tokens": {
+            "input": 59647,
+            "cached": 482816,
+            "written": 0,
+            "output": 10386,
+            "reasoning": 15194
+          },
+          "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.4 --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 120
+        },
+        {
+          "effort": "max",
+          "subject": "Bowl of lemons on a wooden table",
+          "category": "Still Life and Everyday Objects",
+          "image": "images/glm-5.4/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A blue bowl heaped with yellow lemons sits on a brown wooden table, with one leaf-topped lemon on the pile and another resting on the table to the right.",
+            "strength": "Clean, smooth flat shapes and a harmonious blue, yellow and green palette in a balanced, centered composition.",
+            "flaw": "Hard-edged flat shadows and a stray yellow sliver at the bowl's right edge leave the finish slightly uneven.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think that's the bowl of lemons I meant to draw. Not sure about those hard-edged shadows, and that stray yellow sliver by the bowl wasn't planned.",
+          "elapsed_seconds": 558.6,
+          "cost_usd": 0.5589,
+          "tokens": {
+            "input": 81267,
+            "cached": 797952,
+            "written": 0,
+            "output": 9896,
+            "reasoning": 44107
+          },
+          "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.4 --effort max",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 229
+        }
+      ]
+    },
+    {
+      "id": "glm-5v-turbo",
+      "name": "GLM-5V-Turbo",
+      "maker": "Z.ai",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "subject": "Snow-Capped Mountains",
+          "category": "Landscapes",
+          "image": "images/glm-5v-turbo/1.png",
+          "score": 4,
+          "judge": {
+            "description": "Three stepped pyramids made of stacked rectangles in decreasing size with a geometric sun in the upper right corner.",
+            "strength": "The varying sizes of the three pyramids create a basic sense of depth and landscape arrangement.",
+            "flaw": "Heavy random stippling on the largest pyramid clashes with the clean line style used elsewhere and obscures the structure.",
+            "flaw_severity": "major"
+          },
+          "comment": "Three stepped pyramids made of stacked rectangles in decreasing size with a geometric sun in the upper right corner.",
+          "elapsed_seconds": 758.1,
+          "cost_usd": 0.6787,
+          "tokens": {
+            "input": 515734,
+            "cached": 74624,
+            "written": 0,
+            "output": 6036,
+            "reasoning": 4435
+          },
+          "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5v-turbo",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        }
+      ]
+    },
+    {
       "id": "gpt-5.6-luna",
       "name": "GPT-5.6 Luna",
       "maker": "OpenAI",
