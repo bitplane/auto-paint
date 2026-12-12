@@ -105,7 +105,8 @@ def add(options):
             "score": evaluation.get("score"),
             "judge": {key: evaluation[key] for key in ("description", "strength", "flaw", "flaw_severity")
                       if key in evaluation},
-            "comment": evaluation.get("line"),
+            # Some models sign off by repeating their description; that isn't a closing line.
+            "comment": None if evaluation.get("line") == evaluation.get("description") else evaluation.get("line"),
             "elapsed_seconds": None if run.elapsed is None else round(run.elapsed, 1),
             "cost_usd": None if run.cost is None else round(run.cost, 4),
             "tokens": run.tokens,

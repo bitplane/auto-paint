@@ -2065,6 +2065,156 @@
       ]
     },
     {
+      "id": "deepseek-v4.1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "maker": "DeepSeek",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Rooftop water towers at sunset",
+          "category": "Cityscapes",
+          "image": "images/deepseek-v4.1-flash/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A silhouetted city skyline at sunset with two stilted water towers, a pale sun, and layered horizontal bands of purple, orange, and yellow sky.",
+            "strength": "Confident, clean control of flat shapes and a warm, cohesive sunset palette that gives the scene clear depth and mood.",
+            "flaw": "The building silhouettes are uniformly flat-topped with no roofline variation, and the sun's edge meets a vertical tower edge as a slightly awkward tangent.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the water towers read okay, but those flat-topped buildings all look the same, and I'm not sure that sun touching the tower edge quite works.",
+          "elapsed_seconds": 314.6,
+          "cost_usd": 0.0227,
+          "tokens": {
+            "input": 80812,
+            "cached": 320512,
+            "written": 0,
+            "output": 5507,
+            "reasoning": 21406
+          },
+          "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "max",
+          "subject": "Dandelion clock in the grass",
+          "category": "Flowers and Gardens",
+          "image": "images/deepseek-v4.1-flash/max.png",
+          "score": 6,
+          "judge": {
+            "description": "A ferris wheel with spoked gondolas sits behind green hills under a blue sky, with a yellow sun, a white cloud, white streaks, and grass tufts.",
+            "strength": "The ferris wheel is clearly readable, with evenly spaced spokes and gondola dots giving it a clean, consistent silhouette against the sky.",
+            "flaw": "The wheel's support is reduced to a tiny dark stub hidden by the hill, so the structure looks embedded in the landscape rather than standing on it.",
+            "flaw_severity": "minor"
+          },
+          "elapsed_seconds": 443.3,
+          "cost_usd": 0.044,
+          "tokens": {
+            "input": 9511,
+            "cached": 620544,
+            "written": 0,
+            "output": 8838,
+            "reasoning": 58468
+          },
+          "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort max",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 83
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash-oct-17",
+      "name": "DeepSeek V4.1 Flash (Oct 17)",
+      "maker": "DeepSeek",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "A sunflower garden",
+          "category": "flower gardens",
+          "image": "images/deepseek-v4.1-flash-oct-17/low.png",
+          "score": 7,
+          "judge": {
+            "description": "Three yellow sunflowers with dark centers stand on green stems above a grassy field with small white flowers, clouds, and a sun under a blue sky.",
+            "strength": "Clean, flat shapes and a cheerful, consistent palette make the scene immediately readable.",
+            "flaw": "The rows of oval leaf clumps at the horizon overlap untidily and sit awkwardly against the grass edge.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the sunflowers read okay, but those leaf clumps along the horizon look pretty messy against the grass—not sure that worked.",
+          "elapsed_seconds": 290.6,
+          "cost_usd": 0.027,
+          "tokens": {
+            "input": 56381,
+            "cached": 623360,
+            "written": 0,
+            "output": 6153,
+            "reasoning": 21655
+          },
+          "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash-1017 --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "Meteor shower over hills",
+          "category": "Outer space",
+          "image": "images/deepseek-v4.1-flash-oct-17/high.png",
+          "score": 6,
+          "judge": {
+            "description": "A minimalist nighttime landscape with dark blue horizontal sky bands above a low, angular mountain silhouette.",
+            "strength": "The clean, level color bands create a calm and recognizable twilight horizon.",
+            "flaw": "The mountain and foreground are nearly the same black, so the ridge loses depth and detail.",
+            "flaw_severity": "minor"
+          },
+          "elapsed_seconds": 2255.5,
+          "cost_usd": 0.0718,
+          "tokens": {
+            "input": 120883,
+            "cached": 2970880,
+            "written": 0,
+            "output": 5290,
+            "reasoning": 69305
+          },
+          "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash-1017 --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 90
+        },
+        {
+          "effort": "max",
+          "subject": "Giraffe nibbling an acacia branch",
+          "category": "Animals",
+          "image": "images/deepseek-v4.1-flash-oct-17/max.png",
+          "score": 6,
+          "judge": {
+            "description": "A simple flat-colored drawing of a giraffe stretching its neck to eat green leaves from a tree under a sunny sky, with birds and grass tufts.",
+            "strength": "The giraffe's spots, ossicones and long neck make it instantly readable, and the flat palette is coherent across the whole scene.",
+            "flaw": "The straight, identical rectangular legs and the dark neck edge merging into the front leg make the stance stiff and slightly confusing.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I was aiming for a giraffe nibbling acacia, but those straight, identical legs make it look stiff, and I'm not sure that dark neck edge reads right where it meets the front leg.",
+          "elapsed_seconds": 736.0,
+          "cost_usd": 0.0624,
+          "tokens": {
+            "input": 90431,
+            "cached": 1031424,
+            "written": 0,
+            "output": 12354,
+            "reasoning": 63905
+          },
+          "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash-1017 --effort max",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 259
+        }
+      ]
+    },
+    {
       "id": "glm-5.3-flash",
       "name": "GLM-5.3-Flash",
       "maker": "Z.ai",
@@ -2886,6 +3036,157 @@
       ]
     },
     {
+      "id": "hy4",
+      "name": "Hy4",
+      "maker": "Tencent",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "A jar of paintbrushes",
+          "category": "Still lifes",
+          "image": "images/hy4/low.png",
+          "score": 8,
+          "judge": {
+            "description": "Five colored pencils fan out from a labeled cup against a light blue background.",
+            "strength": "The cleanly balanced fan of pencils gives the flat geometric shapes an orderly, cohesive composition.",
+            "flaw": "The thick dark rim hides the pencil bases, so they look attached to a closed lid rather than inserted into an opening.",
+            "flaw_severity": "minor"
+          },
+          "elapsed_seconds": 1650.3,
+          "cost_usd": 0.2037,
+          "tokens": {
+            "input": 125010,
+            "cached": 1185536,
+            "written": 0,
+            "output": 7529,
+            "reasoning": 93784
+          },
+          "command": "auto-paint --harness opencode --model openrouter/tencent/hy4 --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "Silver rocket on a launch pad",
+          "category": "Vehicles & Transport",
+          "image": "images/hy4/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A cartoon rocket with red fins and a blue window stands beside a dark launch tower on a gray pad under a blue sky with a sun and clouds.",
+            "strength": "Crisp outlines, symmetrical fins, and a coordinated red-blue-gray palette make the rocket clean and easy to read.",
+            "flaw": "The yellow exhaust passes in front of the launch pad and into the ground, making the depth and rocket's placement ambiguous.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it probably still reads as the rocket on the pad, though the yellow exhaust in front of the pad and into the ground makes the depth and where it sits a bit hard to tell.",
+          "elapsed_seconds": 1595.7,
+          "cost_usd": 0.3074,
+          "tokens": {
+            "input": 175281,
+            "cached": 2122752,
+            "written": 0,
+            "output": 11940,
+            "reasoning": 139807
+          },
+          "command": "auto-paint --harness opencode --model openrouter/tencent/hy4 --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 135
+        }
+      ]
+    },
+    {
+      "id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "maker": "Thinking Machines",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Dandelions on a windy lawn",
+          "category": "Flowers",
+          "image": "images/inkling-2-small/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A bright Paint-style meadow scene with a big yellow sun, teal sky, green grass, oval clouds, three yellow-headed flowers and a white dandelion-like bloom.",
+            "strength": "Bold flat colors and a clear, balanced layout with well-controlled basic shapes.",
+            "flaw": "The right cloud's stray white dash marks look scattered and disconnected.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the dandelions read okay, but those stray dashes by the right cloud do look a bit scattered, so maybe it isn't quite hanging together.",
+          "elapsed_seconds": 1337.0,
+          "cost_usd": 0.0366,
+          "tokens": {
+            "input": 32551,
+            "cached": 476800,
+            "written": 0,
+            "output": 5624,
+            "reasoning": 6870
+          },
+          "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Aurora over a fjord",
+          "category": "Landscapes",
+          "image": "images/inkling-2-small/medium.png",
+          "score": 6,
+          "judge": {
+            "description": "A night landscape: white moon and stars over layered teal and cyan zigzag mountain or aurora bands, with a floating gray triangle and dark navy foreground.",
+            "strength": "Crisp polygon edges and layered chevron bands create clear depth against the starry black sky.",
+            "flaw": "The gray triangular object floats unexplained and overlaps the cyan band, leaving the focal subject ambiguous.",
+            "flaw_severity": "major"
+          },
+          "comment": "It's the aurora over the fjord, sure—though that gray triangle just floats there on top of the cyan band like it pays rent.",
+          "elapsed_seconds": 510.1,
+          "cost_usd": 0.0739,
+          "tokens": {
+            "input": 51075,
+            "cached": 1075968,
+            "written": 0,
+            "output": 7862,
+            "reasoning": 18418
+          },
+          "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort medium",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 140
+        },
+        {
+          "effort": "max",
+          "subject": "Koi in a garden pond",
+          "category": "Animals",
+          "image": "images/inkling-2-small/max.png",
+          "score": 7,
+          "judge": {
+            "description": "Top-down Paint-style pond with an orange fish among white ripple rings, a pink water lily, green lily pads, and an empty ripple on teal water.",
+            "strength": "Strong complementary teal-and-orange palette with a clear overhead pond layout and tidy ripple accents.",
+            "flaw": "Several lily pads are rendered as crude pac-man-like cutouts with hard, wobbly edges, cheapening the side clusters.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Well, it's a koi pond, I suppose, but those side lily pads do look like wobbly pac-man cutouts—cheapens the clusters, honestly.",
+          "elapsed_seconds": 661.6,
+          "cost_usd": 0.1177,
+          "tokens": {
+            "input": 73722,
+            "cached": 1570944,
+            "written": 0,
+            "output": 14004,
+            "reasoning": 34417
+          },
+          "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort max",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 328
+        }
+      ]
+    },
+    {
       "id": "kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "maker": "Moonshot",
@@ -2971,6 +3272,95 @@
           "command": "auto-paint --harness opencode --model openrouter/moonshotai/kimi-k3.1-pro --effort max",
           "cost_label": "OpenRouter cost",
           "video_seconds": 252
+        }
+      ]
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "name": "MiMo v2.6 Pro",
+      "maker": "Xiaomi",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Zigzag chevrons",
+          "category": "abstract patterns",
+          "image": "images/mimo-v2.6-pro/low.png",
+          "score": 6,
+          "judge": {
+            "description": "Four clean chevron or arrow shapes in red, orange, dark green and mint green, arranged in a loose diagonal on a white background.",
+            "strength": "The chevrons are crisp and consistent, with sharp edges and clean, evenly applied flat colors.",
+            "flaw": "The four shapes are scattered without a clear focal point, leaving the right and lower areas feeling unbalanced and unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the chevrons read okay, though I may have let them scatter a bit instead of holding that clear diagonal I was after.",
+          "elapsed_seconds": 1730.4,
+          "cost_usd": 0.0661,
+          "tokens": {
+            "input": 78881,
+            "cached": 379200,
+            "written": 0,
+            "output": 2823,
+            "reasoning": 32160
+          },
+          "command": "auto-paint --harness opencode --model openrouter/xiaomi/mimo-v2.6-pro --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "diagonal stripe field",
+          "category": "Abstract Patterns",
+          "image": "images/mimo-v2.6-pro/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "An abstract pattern of clean diagonal stripes in navy, teal, green, yellow and red, arranged symmetrically around a wide central red band.",
+            "strength": "The stripes are crisp, evenly spaced, and neatly mirrored in color order around the central red band.",
+            "flaw": "The design is only a flat banded pattern with no subject or focal interest beyond the stripes themselves.",
+            "flaw_severity": "minor"
+          },
+          "comment": "It's only stripes, I know, but that's the whole point I think, so I left it flat and called it done.",
+          "elapsed_seconds": 2560.5,
+          "cost_usd": 0.2031,
+          "tokens": {
+            "input": 276041,
+            "cached": 754896,
+            "written": 0,
+            "output": 5827,
+            "reasoning": 86435
+          },
+          "command": "auto-paint --harness opencode --model openrouter/xiaomi/mimo-v2.6-pro --effort medium",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 97
+        },
+        {
+          "effort": "high",
+          "subject": "Octopus in the Deep",
+          "category": "Animals",
+          "image": "images/mimo-v2.6-pro/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A cheerful cartoon octopus with an orange round head, big eyes and a smile, eight tentacles, plus white bubbles, a small green fish and seaweed on a dark blue sea background.",
+            "strength": "The friendly face is clean and instantly readable, and the dark blue background with bubbles, fish and seaweed gives the scene good sense of place.",
+            "flaw": "The small white suction-cup dots along the tentacles are unevenly spaced and sit slightly off the lines, making the tentacles look scribbly up close.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as an octopus down there, though the suction cup dots wobble about a bit and I'm not sure the tentacles hold up when you look close.",
+          "elapsed_seconds": 1437.2,
+          "cost_usd": 0.0723,
+          "tokens": {
+            "input": 95541,
+            "cached": 454000,
+            "written": 0,
+            "output": 5962,
+            "reasoning": 27508
+          },
+          "command": "auto-paint --harness opencode --model openrouter/xiaomi/mimo-v2.6-pro --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 214
         }
       ]
     },
