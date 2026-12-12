@@ -2670,6 +2670,388 @@
           "video_seconds": 166
         }
       ]
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "name": "Kimi K3.1 Pro",
+      "maker": "Moonshot",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Mermaid Coral Palace",
+          "category": "Fantasy Worlds",
+          "image": "images/kimi-k3.1-pro/low.png",
+          "score": 6,
+          "judge": {
+            "description": "Pixel art shows a yellow-tailed mermaid and a fish swimming beside a gray underwater building, with coral, seaweed, and bubbles.",
+            "strength": "The balanced layout and bright character silhouettes stand out clearly against the deep-blue water.",
+            "flaw": "Heavy random speckling across the building and seabed makes large areas look noisy and unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the mermaid and palace read clearly, though the speckling on the building and seabed may be a bit much.",
+          "elapsed_seconds": 557.8,
+          "cost_usd": 0.4611,
+          "tokens": {
+            "input": 52219,
+            "cached": 1028480,
+            "written": 0,
+            "output": 2130,
+            "reasoning": 30313
+          },
+          "command": "auto-paint --harness opencode --model openrouter/moonshotai/kimi-k3.1-pro --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "Alien Desert with Two Suns",
+          "category": "Outer Space",
+          "image": "images/kimi-k3.1-pro/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A colorful pixel-art desert shows two cacti, purple mountains, red and yellow dunes, and two yellow suns under a starry blue sky.",
+            "strength": "The bold, limited palette and clearly layered hills and mountains create strong depth and a balanced composition.",
+            "flaw": "The heavy dark navy foreground band reads somewhat like water rather than desert ground.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the alien desert comes through, though the dark foreground does read a bit more like water than I meant.",
+          "elapsed_seconds": 821.0,
+          "cost_usd": 0.668,
+          "tokens": {
+            "input": 78904,
+            "cached": 1390784,
+            "written": 0,
+            "output": 18939,
+            "reasoning": 30159
+          },
+          "command": "auto-paint --harness opencode --model openrouter/moonshotai/kimi-k3.1-pro --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 107
+        },
+        {
+          "effort": "max",
+          "subject": "Spiral Lighthouse Coast",
+          "category": "Abstract Art and Patterns",
+          "image": "images/kimi-k3.1-pro/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A red-and-white lighthouse on angular rocks casts a yellow beam over stylized waves beneath a starry sky and yellow moon.",
+            "strength": "The crisp red-and-white tower and yellow beam create strong, readable contrast against the deep blue sky.",
+            "flaw": "The foreground rocks use crowded, overlapping angular shapes that make the lighthouse base visually muddled.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The lighthouse reads well enough, though I may have crowded the rocks around its base.",
+          "elapsed_seconds": 1045.1,
+          "cost_usd": 0.5456,
+          "tokens": {
+            "input": 67296,
+            "cached": 1289600,
+            "written": 0,
+            "output": 17512,
+            "reasoning": 19088
+          },
+          "command": "auto-paint --harness opencode --model openrouter/moonshotai/kimi-k3.1-pro --effort max",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 252
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "maker": "MiniMax",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Knight facing a troll",
+          "category": "Fantasy Scenes",
+          "image": "images/minimax-m4/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A gray knight with a red cape, blue cross shield, sword, and raised club faces a green monster on grass beneath a yellow sun.",
+            "strength": "Clear silhouettes and bold, flat colors make both figures immediately readable.",
+            "flaw": "The knight’s overlapping shield, cape, arm, and legs are crudely joined, weakening the otherwise clean scene.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a knight facing a troll, though the joins around the shield, cape, arm, and legs are pretty rough.",
+          "elapsed_seconds": 375.0,
+          "cost_usd": 0.0939,
+          "tokens": {
+            "input": 22841,
+            "cached": 351144,
+            "written": 0,
+            "output": 12522,
+            "reasoning": 6195
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m4 --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "Snowy old town square",
+          "category": "Cityscapes",
+          "image": "images/minimax-m4/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A snowy town scene shows colorful row houses, a clock tower, a decorated Christmas tree, a snowman, lamp posts, and falling snow.",
+            "strength": "Crisp flat colors and repeated geometric shapes create a cohesive, well-balanced winter composition.",
+            "flaw": "Some windows, doors, and rooflines are unevenly spaced or aligned, giving the buildings a slightly rough finish.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the square reads clearly, though I may have let the windows and rooflines wander a bit.",
+          "elapsed_seconds": 962.5,
+          "cost_usd": 0.2712,
+          "tokens": {
+            "input": 35356,
+            "cached": 1367108,
+            "written": 0,
+            "output": 38255,
+            "reasoning": 18049
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m4 --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 124
+        },
+        {
+          "effort": "max",
+          "subject": "Ice palace under the aurora",
+          "category": "Fantasy worlds",
+          "image": "images/minimax-m4/max.png",
+          "score": 6,
+          "judge": {
+            "description": "A minimalist dark scene with three short pale dashes above an uneven light-gray strip along the bottom.",
+            "strength": "The restrained palette and crisp, evenly spaced dashes create a clean, deliberate simplicity.",
+            "flaw": "The floating dashes and pale strip do not connect into a clearly readable subject, making the scene feel unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "A minimalist dark scene with three short pale dashes above an uneven light-gray strip along the bottom.",
+          "elapsed_seconds": 635.6,
+          "cost_usd": 0.1815,
+          "tokens": {
+            "input": 42279,
+            "cached": 807452,
+            "written": 0,
+            "output": 6478,
+            "reasoning": 28152
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m4 --effort max",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 305
+        }
+      ]
+    },
+    {
+      "id": "qwen3.8-max",
+      "name": "Qwen3.8 Max",
+      "maker": "Alibaba",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Night bridge",
+          "category": "Cityscapes",
+          "image": "images/qwen3.8-max/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A cable-stayed bridge with two dark towers and fanning white cables crosses a night scene under a full moon and starry sky, with faint reflections in the dark water below.",
+            "strength": "Intentional, balanced night composition: twin towers, symmetric fanning cables, a placed moon, and matching water reflections give the scene clear structure and mood.",
+            "flaw": "The thin cable lines are slightly jagged and uneven, and the moon's water reflection is rendered as a few stray horizontal strokes that read as disconnected marks rather than a smooth reflection.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I suppose the moon's reflection is a bit rough—those strokes feel disconnected rather than like actual water. The bridge itself seems fine though.",
+          "elapsed_seconds": 1051.1,
+          "cost_usd": 0.8361,
+          "tokens": {
+            "input": 121879,
+            "cached": 840576,
+            "written": 0,
+            "output": 8208,
+            "reasoning": 55498
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Daisies in a basket",
+          "category": "Floral arrangement",
+          "image": "images/qwen3.8-max/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "Five white daisies with yellow centers on green stems rise from a striped brown flowerpot sitting on green grass under a plain blue sky.",
+            "strength": "Uniform oval petals arranged radially around clean yellow centers make each daisy crisp and instantly readable against the flat blue sky.",
+            "flaw": "Several small leaf ovals float beside the stems without touching them, leaving disconnected green blobs near the pot.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I suppose those floating green ovals were meant to be leaves on the stems. They sort of... didn't connect. Bit unsure about that.",
+          "elapsed_seconds": 838.1,
+          "cost_usd": 0.7219,
+          "tokens": {
+            "input": 116045,
+            "cached": 684288,
+            "written": 0,
+            "output": 8500,
+            "reasoning": 44616
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort medium",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 161
+        },
+        {
+          "effort": "high",
+          "subject": "a fruit basket of apples",
+          "category": "Still life",
+          "image": "images/qwen3.8-max/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A flat Paint-style drawing of a woven basket holding red, green, and yellow apples on a brown table, with one red and one green apple beside it, against a sky-blue background.",
+            "strength": "Clean, evenly filled circles and a consistent flat palette make every fruit instantly readable, and the centered basket flanked by two accent apples gives a deliberate, balanced composition.",
+            "flaw": "The thin steel-blue horizontal lines across the orange basket body clash with the warm palette and read as leftover guide lines rather than weave texture.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The apples read clearly enough, I suppose, though those blue lines across the basket do look like guides I meant to paint over.",
+          "elapsed_seconds": 570.3,
+          "cost_usd": 0.4975,
+          "tokens": {
+            "input": 86552,
+            "cached": 443520,
+            "written": 0,
+            "output": 3493,
+            "reasoning": 32097
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 312
+        },
+        {
+          "effort": "xhigh",
+          "subject": "river through a canyon",
+          "category": "Landscape",
+          "image": "images/qwen3.8-max/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A Paint-style landscape of a blue road with dashed center line running between canyon cliffs toward purple mountains under a blue sky with clouds and sun.",
+            "strength": "Clean, bold flat-color polygons and a centered one-point-perspective road give the canyon scene a deliberate, balanced composition.",
+            "flaw": "The stripe highlights on both cliff faces stop abruptly with rounded ends in mid-shape, reading as unfinished strokes rather than continuous rock strata.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A Paint-style landscape of a blue road with dashed center line running between canyon cliffs toward purple mountains under a blue sky with clouds and sun.",
+          "elapsed_seconds": 784.5,
+          "cost_usd": 0.7599,
+          "tokens": {
+            "input": 181252,
+            "cached": 477312,
+            "written": 0,
+            "output": 5373,
+            "reasoning": 40978
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort xhigh",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 398
+        }
+      ]
+    },
+    {
+      "id": "qwen4-max",
+      "name": "Qwen4 Max",
+      "maker": "Alibaba",
+      "harness": "opencode",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Lighthouse on a rocky point",
+          "category": "Seascapes",
+          "image": "images/qwen4-max/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A red-and-white striped lighthouse on a gray rocky islet sends yellow light beams over a blue sea, with a yellow sun, white clouds and two birds in the sky.",
+            "strength": "The symmetric yellow beam triangles and crisply banded, tapering tower make the lighthouse a clear, well-centered focal point against the flat blue sea and sky.",
+            "flaw": "White oval blobs peek out from behind the rock at the lower left and right, reading as stray unfinished ellipses rather than surf, and the rock is cut flat by the bottom edge.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The lighthouse seems to read fine, but those white blobs beside the rock were meant as surf and I'm not sure they land.",
+          "elapsed_seconds": 756.0,
+          "cost_usd": 0.268,
+          "tokens": {
+            "input": 86009,
+            "cached": 428544,
+            "written": 0,
+            "output": 6213,
+            "reasoning": 20662
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-max --effort low",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "Rainbow arcs",
+          "category": "Abstract colour patterns",
+          "image": "images/qwen4-max/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A six-band rainbow arches over a flat green field under a pale purple sky, with a yellow sun at upper left and white clouds at both rainbow ends and the top right.",
+            "strength": "The rainbow's arcs are smooth and evenly spaced, and the two horizon clouds neatly cap its ends so the bands appear to land in them.",
+            "flaw": "The two lower clouds sag below the straight horizon line onto the green field, slightly muddling the separation between ground and sky.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The rainbow reads okay, I think, but I let the end clouds droop past the horizon onto the grass, so the ground and sky sort of run together.",
+          "elapsed_seconds": 255.4,
+          "cost_usd": 0.0941,
+          "tokens": {
+            "input": 30438,
+            "cached": 36864,
+            "written": 0,
+            "output": 2258,
+            "reasoning": 8997
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-max --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 127
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Astronaut on the Moon",
+          "category": "Outer space",
+          "image": "images/qwen4-max/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A waving astronaut in a white suit stands beside a red flag on a cratered gray moon, with Earth and stars in a navy sky.",
+            "strength": "White-rimmed craters and matching gray shadow ovals under the boots and flagpole give the flat shapes a consistent sense of ground and depth.",
+            "flaw": "The sky-colored gap between the astronaut's legs continues below the horizon, leaving a navy sliver against the gray ground.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the astronaut reads okay, but I may have left a sliver of sky showing between the legs below the horizon.",
+          "elapsed_seconds": 547.0,
+          "cost_usd": 0.2207,
+          "tokens": {
+            "input": 59918,
+            "cached": 175104,
+            "written": 0,
+            "output": 4475,
+            "reasoning": 24252
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-max --effort xhigh",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 174
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 The results site lives in `site/`. It is a static page that reads `site/results.json` and the PNGs in `site/images/`. Pushing a change under `site/` to master deploys it through `.github/workflows/pages.yml`. Run folders and videos stay out of git. `/auto-paint*` is ignored, so keep them under `auto-paint/` in the checkout.
 
-Each model gets five runs, one per effort: low, medium, high, xhigh, max. Leave out `--prompt`, `--reference` and `--output` so the model picks its own subject.
+Each model gets one run per effort it offers, up to five: low, medium, high, xhigh, max. Leave out `--prompt`, `--reference` and `--output` so the model picks its own subject.
 
 ## 1. Record
 
@@ -17,7 +17,11 @@ done
 wait
 ```
 
-Each run makes an `auto-paint-<timestamp>` folder holding `drawing.png`, `drawing.mp4`, `evaluation.json`, `usage.json` and `benchmark.json`. If a run fails or has no `evaluation.json`, delete it and record that effort again.
+Each run makes an `auto-paint-<timestamp>` folder holding `drawing.png`, `drawing.mp4`, `evaluation.json`, `usage.json` and `benchmark.json`. If a run fails or has no `evaluation.json`, move it into a `failed/` folder beside the others so it can't reach the manifest. Retry an effort once when the provider caused the failure, such as a content filter misfiring or a rate limit. When the model caused it, it gets no result.
+
+### Models only on OpenRouter
+
+Run these through the `opencode` harness with `--model openrouter/<provider>/<model>`. OpenCode reads the key from `OPENROUTER_API_KEY`, and `opencode models --verbose` shows which efforts (its `variants`) a model has. Check a model takes images and calls tools before spending on it. Run one effort at a time: free models have tight rate limits, and a paid run costs well under a dollar. OpenCode records what OpenRouter charged for the drawing in `usage.json`, so the manifest needs no prices. Give each run `cost_label = "OpenRouter cost"`.
 
 ## 2. Write the manifest
 
@@ -61,9 +65,9 @@ python scripts/site.py add auto-paint/gpt/astra-6.3/demo.toml --tier 1 \
 python -m http.server -d site    # look at http://localhost:8000
 ```
 
-`add` copies the drawings into `site/images/<id>/` and replaces any older entry with the same id. The id is the title as a slug, such as `gpt-6.3-astra`. The maker comes from the harness. Pass `--maker` for `opencode` runs.
+`add` copies the drawings into `site/images/<id>/` and replaces any older entry with the same id. The id is the title as a slug, such as `gpt-6.3-astra`. The maker comes from the harness. For `opencode` runs, put `maker = "..."` in the manifest or pass `--maker`.
 
-`--tier` places the model within its maker. Use 1 for the flagship line and higher numbers for cheaper lines. The page lists tiers in order, newest version first within a tier. The current tiers are: Astra 1, Sol 2, Terra 3, Luna 4; Fable 1, Opus 2, Sonnet 3, Haiku 4; Grok 1; Wonder 1, Spark 2, Ember 3. Re-adding a model keeps its tier.
+`--tier` places the model within its maker. Use 1 for the flagship line and higher numbers for cheaper lines. The page lists tiers in order, newest version first within a tier. The current tiers are: Astra 1, Sol 2, Terra 3, Luna 4; Fable 1, Opus 2, Sonnet 3, Haiku 4; Grok 1; Wonder 1, Spark 2, Ember 3; Gemini Argon and Carbon 1, Neon 2, Hydrogen 3; Qwen Max 1; Kimi 1; MiniMax 1. Re-adding a model keeps its tier.
 
 A run that fails, or finishes without drawing anything, gets no result. Leave it out of the manifest, and don't change a harness to rescue a model that can't follow the instructions. `python scripts/site.py remove <id>` takes a model off the site.
 
