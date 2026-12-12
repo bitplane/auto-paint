@@ -304,6 +304,7 @@
             "reasoning": 1703
           },
           "command": "auto-paint --harness claude --model haiku --effort low",
+          "mismatch": true,
           "video_seconds": 5
         },
         {
@@ -329,6 +330,7 @@
             "reasoning": 959
           },
           "command": "auto-paint --harness claude --model haiku --effort medium",
+          "mismatch": true,
           "video_seconds": 35
         },
         {
@@ -1010,6 +1012,7 @@
             "reasoning": 84139
           },
           "command": "auto-paint --harness grok --model grok-4.7 --effort medium",
+          "mismatch": true,
           "cost_label": "Estimated API cost (short context)",
           "video_seconds": 138
         },
@@ -1148,6 +1151,7 @@
             "reasoning": 23814
           },
           "command": "auto-paint --harness muse --model ember --effort high",
+          "mismatch": true,
           "cost_label": "Estimated API cost (short context)",
           "video_seconds": 163
         },
@@ -1198,6 +1202,7 @@
             "reasoning": 4451
           },
           "command": "auto-paint --harness muse --model ember --effort max",
+          "mismatch": true,
           "cost_label": "Estimated API cost (short context)",
           "video_seconds": 471
         }
@@ -1259,6 +1264,7 @@
             "reasoning": 15423
           },
           "command": "auto-paint --harness muse --model spark-1.3-contributor --effort medium",
+          "mismatch": true,
           "cost_label": "Estimated API cost (contributor)",
           "video_seconds": 105
         },
@@ -2183,6 +2189,7 @@
             "flaw": "The jagged white burst on the right floats disconnected from the landscape, reading as an unexplained shape rather than part of the scene.",
             "flaw_severity": "major"
           },
+          "comment": "A white snowy mountain above a light blue lake under a dark navy sky, with a jagged white burst over a dark brown hillside at the right edge.",
           "elapsed_seconds": 580.6,
           "cost_usd": 0.0342,
           "tokens": {
@@ -2193,6 +2200,7 @@
             "reasoning": 23998
           },
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort high",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 83
         },
@@ -2208,6 +2216,7 @@
             "flaw": "The wheel's support is reduced to a tiny dark stub hidden by the hill, so the structure looks embedded in the landscape rather than standing on it.",
             "flaw_severity": "minor"
           },
+          "comment": "A ferris wheel with spoked gondolas sits behind green hills under a blue sky, with a yellow sun, a white cloud, white streaks, and grass tufts.",
           "elapsed_seconds": 443.3,
           "cost_usd": 0.044,
           "tokens": {
@@ -2218,6 +2227,7 @@
             "reasoning": 58468
           },
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort max",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 233
         }
@@ -2270,6 +2280,7 @@
             "flaw": "The mountain and foreground are nearly the same black, so the ridge loses depth and detail.",
             "flaw_severity": "minor"
           },
+          "comment": "A minimalist nighttime landscape with dark blue horizontal sky bands above a low, angular mountain silhouette.",
           "elapsed_seconds": 2255.5,
           "cost_usd": 0.0718,
           "tokens": {
@@ -2280,6 +2291,7 @@
             "reasoning": 69305
           },
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash-1017 --effort high",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 90
         },
@@ -2343,6 +2355,7 @@
             "reasoning": 22423
           },
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort low",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 5
         },
@@ -2369,6 +2382,7 @@
             "reasoning": 33023
           },
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort high",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 189
         },
@@ -2520,6 +2534,7 @@
             "reasoning": 4435
           },
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5v-turbo",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 5
         }
@@ -2582,6 +2597,7 @@
             "reasoning": 2659
           },
           "command": "auto-paint --harness codex --model gpt-5.6-luna --effort medium",
+          "mismatch": true,
           "video_seconds": 63
         },
         {
@@ -3070,6 +3086,92 @@
       ]
     },
     {
+      "id": "gemini-3.8-flash",
+      "name": "Gemini 3.8 Flash",
+      "maker": "Google",
+      "harness": "agy",
+      "date": "2026-12-12",
+      "tier": 4,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Owl wearing round spectacles",
+          "category": "Whimsical Animal Portraits",
+          "image": "images/gemini-3.8-flash/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A round brown owl or bear wearing glasses perches against a dark blue night sky beside a full moon.",
+            "strength": "Clean, flat geometric shapes create a recognizable nocturnal animal character.",
+            "flaw": "The flat brown horizontal oval serving as a branch or ground cuts awkwardly across the composition with no texture or definition.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, that brown oval branch looks completely lifeless cutting across the bottom.",
+          "elapsed_seconds": 728.7,
+          "cost_usd": 0.3778,
+          "tokens": {
+            "input": 2661285,
+            "cached": 2449081,
+            "output": 9317,
+            "reasoning": 0
+          },
+          "command": "auto-paint --harness agy --model gemini-3.8-flash --effort low",
+          "cost_label": "Estimated API cost (December 2026 list price)",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Sea turtle over coral",
+          "category": "Underwater Marine Life",
+          "image": "images/gemini-3.8-flash/medium.png",
+          "score": 6,
+          "judge": {
+            "description": "A sea turtle swims underwater amid diagonal light beams above a colorful ocean floor.",
+            "strength": "The sea turtle is clearly recognizable with defined shell plates, extended flippers, and a nice sense of underwater motion.",
+            "flaw": "The spray-textured light rays harshly overlap the turtle's body rather than appearing integrated into the underwater lighting.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I might have overdone the light rays across the turtle, they ended up looking pretty harsh.",
+          "elapsed_seconds": 611.5,
+          "cost_usd": 0.3534,
+          "tokens": {
+            "input": 1559017,
+            "cached": 1433260,
+            "output": 40420,
+            "reasoning": 30453
+          },
+          "command": "auto-paint --harness agy --model gemini-3.8-flash --effort medium",
+          "cost_label": "Estimated API cost (December 2026 list price)",
+          "video_seconds": 173
+        },
+        {
+          "effort": "high",
+          "subject": "Autumn river valley",
+          "category": "Scenic Landscapes",
+          "image": "images/gemini-3.8-flash/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A stylized autumn landscape features a winding river flowing from faceted mountains past colorful trees and rolling hills.",
+            "strength": "Strong sense of depth and atmospheric perspective created through layered hills, faceted mountains, and a cohesive autumn color scheme.",
+            "flaw": "The awkward brown horizontal stroke cutting across the tree trunks on the lower left looks unrefined.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I guess that brown stroke cutting across the tree trunks on the left does look a bit messy.",
+          "elapsed_seconds": 745.5,
+          "cost_usd": 0.4226,
+          "tokens": {
+            "input": 1822790,
+            "cached": 1694626,
+            "output": 53157,
+            "reasoning": 39174
+          },
+          "command": "auto-paint --harness agy --model gemini-3.8-flash --effort high",
+          "cost_label": "Estimated API cost (December 2026 list price)",
+          "video_seconds": 284
+        }
+      ]
+    },
+    {
       "id": "grok-4.6",
       "name": "Grok 4.6",
       "maker": "xAI",
@@ -3153,6 +3255,7 @@
             "flaw": "The thick dark rim hides the pencil bases, so they look attached to a closed lid rather than inserted into an opening.",
             "flaw_severity": "minor"
           },
+          "comment": "Five colored pencils fan out from a labeled cup against a light blue background.",
           "elapsed_seconds": 1650.3,
           "cost_usd": 0.2037,
           "tokens": {
@@ -3163,6 +3266,7 @@
             "reasoning": 93784
           },
           "command": "auto-paint --harness opencode --model openrouter/tencent/hy4 --effort low",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 5
         },
@@ -3571,6 +3675,7 @@
             "reasoning": 28152
           },
           "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m4 --effort max",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 305
         }
@@ -3686,6 +3791,7 @@
             "reasoning": 40978
           },
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort xhigh",
+          "mismatch": true,
           "cost_label": "OpenRouter cost",
           "video_seconds": 398
         }
