@@ -16,6 +16,11 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
+// The part of a run's link after the model id: its effort, or "run" for a model with no effort settings.
+function runKey(run) {
+  return run.effort || "run";
+}
+
 function effortName(effort) {
   if (!effort) return "Run";
   return effort === "xhigh" ? "XHigh" : effort[0].toUpperCase() + effort.slice(1);
@@ -186,7 +191,7 @@ function tile(model, run) {
     run.comment ? el("span", { class: "comment" }, `“${run.comment}”`) : null,
     el("span", { class: "stats" }, `${duration(run.elapsed_seconds)} · ${money(run.cost_usd)}`));
   button.addEventListener("click", () => {
-    history.replaceState(null, "", `#${model.id}/${run.effort}`);
+    history.replaceState(null, "", `#${model.id}/${runKey(run)}`);
     openRun(model, run);
   });
   return button;
@@ -195,7 +200,7 @@ function tile(model, run) {
 function step(offset) {
   const index = pageRuns.findIndex(([model, run]) => model === current[0] && run === current[1]);
   const next = pageRuns[(index + offset + pageRuns.length) % pageRuns.length];
-  history.replaceState(null, "", `#${next[0].id}/${next[1].effort}`);
+  history.replaceState(null, "", `#${next[0].id}/${runKey(next[1])}`);
   openRun(...next);
 }
 
@@ -250,7 +255,7 @@ function showHash() {
   if (!model) return;
   const section = document.getElementById(model.id).closest("details");
   if (section) section.open = true;
-  const run = model.runs.find((candidate) => candidate.effort === effort);
+  const run = model.runs.find((candidate) => runKey(candidate) === effort);
   if (run) openRun(model, run);
   else document.getElementById(model.id).scrollIntoView();
 }
