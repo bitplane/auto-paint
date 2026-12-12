@@ -40,6 +40,12 @@ function money(usd) {
   return "$" + usd.toFixed(usd >= 1 ? 2 : 3);
 }
 
+function ordinal(n) {
+  const endings = ["th", "st", "nd", "rd"];
+  const last = n % 100;
+  return n + (endings[(last - 20) % 10] || endings[last] || endings[0]);
+}
+
 function count(value) {
   return value === undefined ? "—" : value.toLocaleString("en-US");
 }
@@ -78,12 +84,18 @@ let sortKey = "default";
 let ascending = false;
 const closed = new Set();
 let pageRuns = [];  // Every [model, run] pair in the order the page shows them, for arrow-key browsing.
+let browse = null;  // The list the open picture was opened from: pageRuns, or the best pictures in order.
 let current = null;
+let ranking = null;  // ranking.json, when people have ranked the pictures.
+const ranked = new Map();  // Picture path to its {place, low, high}.
+let showAllBest = false;
+const BEST_SHOWN = 24;
 
 const SORTS = {
   name: (model) => model.name.toLowerCase(),
   maker: (model) => `${model.maker} ${model.name}`.toLowerCase(),
   score: (model) => model.summary.score ?? -1,
+  place: (model) => model.summary.place ?? Infinity,
   time: (model) => model.summary.time ?? Infinity,
   cost: (model) => model.summary.cost ?? Infinity,
   date: (model) => model.date,
@@ -128,10 +140,12 @@ function render() {
     else button.removeAttribute("aria-sort");
   }
 
+  document.getElementById("place-head").hidden = !ranking;
   document.querySelector("#summary tbody").replaceChildren(...order.map((model) => el("tr", {},
     el("td", {}, el("a", { href: `#${model.id}` }, model.name),
       model.runs.length === EFFORTS.length ? null : el("span", { class: "note" }, ` (${model.runs.length} runs)`)),
     el("td", {}, model.maker),
+    ranking ? el("td", { class: "num" }, model.summary.place === undefined ? "—" : model.summary.place.toFixed(1)) : null,
     el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
     el("td", { class: "num" }, duration(model.summary.time)),
     el("td", { class: "num" }, money(model.summary.cost)),
@@ -158,6 +172,53 @@ function render() {
     });
     return section;
   }));
+}
+
+// The pictures people have ranked, best first, as [model, run, place] for those still on the site.
+function bestRuns() {
+  const byImage = new Map(models.flatMap((model) => model.runs.map((run) => [run.image, [model, run]])));
+  return (ranking?.pictures || []).filter((entry) => byImage.has(entry.image))
+    .map((entry) => [...byImage.get(entry.image), entry]);
+}
+
+function renderBest() {
+  const best = bestRuns();
+  const section = document.getElementById("best");
+  section.hidden = best.length === 0;
+  if (!best.length) return;
+  const people = ranking.judges === 1 ? "1 person" : `${ranking.judges} people`;
+  const unranked = models.reduce((total, model) => total + model.runs.length, 0) - best.length;
+  document.getElementById("best-intro").replaceChildren(
+    `Ranked by ${people} picking favourites from grids of pictures, ${count(ranking.grids)} grids so far. `,
+    "The range under each place is how sure the ranking is: a picture marked 12th, 8th–17th could really be anywhere from 8th to 17th. ",
+    unranked ? `${unranked} newer ${unranked === 1 ? "picture hasn't" : "pictures haven't"} been ranked yet. ` : "",
+    el("a", { href: "https://github.com/bitplane/auto-paint/blob/master/RANKING.md" }, "Add your own picks"), ".");
+  const shown = showAllBest ? best : best.slice(0, BEST_SHOWN);
+  document.getElementById("best-runs").replaceChildren(...shown.map(([model, run, entry]) => bestTile(model, run, entry, best)));
+  const more = document.getElementById("best-all");
+  more.hidden = best.length <= BEST_SHOWN;
+  more.textContent = showAllBest ? `Show the top ${BEST_SHOWN}` : `Show all ${best.length}`;
+}
+
+function placeRange(entry) {
+  return entry.low === entry.high ? ordinal(entry.low) : `${ordinal(entry.low)}–${ordinal(entry.high)}`;
+}
+
+function bestTile(model, run, entry, best) {
+  const button = el("button", { class: "tile", type: "button" },
+    el("span", { class: "frame" },
+      el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480, loading: "lazy" })),
+    el("span", { class: "caption" },
+      el("span", { class: "place" }, ordinal(entry.place)),
+      el("span", { class: "range", title: "Where it could really be" }, placeRange(entry))),
+    el("span", { class: "model-name" }, run.effort ? `${model.name}, ${effortName(run.effort).toLowerCase()}` : model.name),
+    el("span", { class: "subject" }, run.subject || ""));
+  button.addEventListener("click", () => {
+    browse = best.map(([bestModel, bestRun]) => [bestModel, bestRun]);
+    history.replaceState(null, "", `#${model.id}/${runKey(run)}`);
+    openRun(model, run);
+  });
+  return button;
 }
 
 function setAllOpen(open) {
@@ -191,24 +252,33 @@ function tile(model, run) {
     run.comment ? el("span", { class: "comment" }, `“${run.comment}”`) : null,
     el("span", { class: "stats" }, `${duration(run.elapsed_seconds)} · ${money(run.cost_usd)}`));
   button.addEventListener("click", () => {
+    browse = pageRuns;
     history.replaceState(null, "", `#${model.id}/${runKey(run)}`);
     openRun(model, run);
   });
   return button;
 }
 
+// The list the arrow keys move through: the one the picture was opened from, if it's in it.
+function browsing() {
+  const list = browse || pageRuns;
+  return list.some(([model, run]) => model === current[0] && run === current[1]) ? list : pageRuns;
+}
+
 function step(offset) {
-  const index = pageRuns.findIndex(([model, run]) => model === current[0] && run === current[1]);
-  const next = pageRuns[(index + offset + pageRuns.length) % pageRuns.length];
+  const list = browsing();
+  const index = list.findIndex(([model, run]) => model === current[0] && run === current[1]);
+  const next = list[(index + offset + list.length) % list.length];
   history.replaceState(null, "", `#${next[0].id}/${runKey(next[1])}`);
   openRun(...next);
 }
 
 // Starts loading the drawings either side of this one, so browsing with the arrows doesn't wait.
 function preloadNeighbours() {
-  const index = pageRuns.findIndex(([model, run]) => model === current[0] && run === current[1]);
+  const list = browsing();
+  const index = list.findIndex(([model, run]) => model === current[0] && run === current[1]);
   for (const offset of [-1, 1]) {
-    const [, run] = pageRuns[(index + offset + pageRuns.length) % pageRuns.length];
+    const [, run] = list[(index + offset + list.length) % list.length];
     new Image().src = run.image;
   }
 }
@@ -223,6 +293,7 @@ function openRun(model, run) {
     tokens.written ? `${count(tokens.written)} written` : null,
   ].filter(Boolean).join(", ");
   const video = videoAt(model, run);
+  const place = ranked.get(run.image);
 
   document.getElementById("run-title").textContent = run.effort ? `${model.name}, ${effortName(run.effort).toLowerCase()} effort` : model.name;
   dialog.querySelector(".run-body").replaceChildren(...[
@@ -231,6 +302,8 @@ function openRun(model, run) {
     run.category ? el("p", { class: "category" }, run.category) : null,
     run.comment ? el("blockquote", {}, run.comment) : null,
     el("dl", {},
+      place ? [el("dt", {}, "People's ranking"), el("dd", {},
+        `${ordinal(place.place)} of ${ranking.pictures.length}` + (place.low === place.high ? "" : ` (somewhere ${placeRange(place)})`))] : null,
       el("dt", {}, "Self-rating"), el("dd", {}, run.score === undefined ? "—" : `${run.score}/10`),
       judge.description ? [el("dt", {}, "It sees"), el("dd", {}, judge.description)] : null,
       judge.strength ? [el("dt", {}, "Strength"), el("dd", {}, judge.strength)] : null,
@@ -345,7 +418,7 @@ function setup() {
   for (const button of document.querySelectorAll("th button")) {
     button.addEventListener("click", () => {
       const key = button.dataset.sort;
-      ascending = key === sortKey ? !ascending : ["name", "maker", "time", "cost"].includes(key);
+      ascending = key === sortKey ? !ascending : ["name", "maker", "place", "time", "cost"].includes(key);
       sortKey = key;
       render();
     });
@@ -353,20 +426,35 @@ function setup() {
 
   document.getElementById("expand-all").addEventListener("click", () => setAllOpen(true));
   document.getElementById("collapse-all").addEventListener("click", () => setAllOpen(false));
+  document.getElementById("best-all").addEventListener("click", () => {
+    showAllBest = !showAllBest;
+    renderBest();
+    if (!showAllBest) document.getElementById("best").scrollIntoView({ block: "nearest" });
+  });
   document.getElementById("default-order").addEventListener("click", () => {
     sortKey = "default";
     render();
   });
   window.addEventListener("hashchange", showHash);
 
+  // The ranking is optional: until people have ranked the pictures there's no ranking.json.
+  const people = fetch("ranking.json").then((response) => (response.ok ? response.json() : null)).catch(() => null);
   fetch("results.json")
     .then((response) => {
       if (!response.ok) throw new Error(`results.json: HTTP ${response.status}`);
-      return response.json();
+      return Promise.all([response.json(), people]);
     })
-    .then((data) => {
-      models = data.models.map((model) => ({ ...model, summary: summarise(model) }));
+    .then(([data, people]) => {
+      ranking = people?.pictures?.length ? people : null;
+      for (const entry of ranking?.pictures || []) ranked.set(entry.image, entry);
+      models = data.models.map((model) => {
+        const places = model.runs.map((run) => ranked.get(run.image)?.place).filter((place) => place !== undefined);
+        const summary = summarise(model);
+        if (places.length) summary.place = places.reduce((total, place) => total + place, 0) / places.length;
+        return { ...model, summary };
+      });
       render();
+      renderBest();
       showHash();
     })
     .catch((error) => {

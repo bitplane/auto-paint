@@ -43,3 +43,18 @@ jobs:
         run: |
           python scripts/smoke.py ${{ matrix.binary }} --watch --ffprobe
           python scripts/smoke.py ${{ matrix.binary }} --no-narrate --ffprobe
+
+  ranking:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: pip install numpy
+      - name: Check every picture ranking answer file
+        run: python scripts/rank.py check
+      - name: Fit the ranking
+        run: python scripts/rank.py publish

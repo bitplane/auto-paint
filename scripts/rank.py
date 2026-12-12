@@ -21,7 +21,9 @@ Every picture gets a range of places it could be in, from scores drawn from
 the fit's uncertainty: "12th, between 8th and 17th". The ranking is as good as
 those ranges are narrow.
 
-`show` prints the ranking.
+`show` prints the ranking, `publish` writes it to site/ranking.json for the
+results page (the Pages workflow does this on every deploy), and `check`
+makes sure every answer file is well formed (CI does this on pull requests).
 """
 
 import argparse
@@ -32,6 +34,7 @@ import math
 from pathlib import Path
 import random
 import re
+import sys
 import threading
 from urllib.parse import parse_qs, urlparse
 
@@ -41,11 +44,13 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 ANSWERS = ROOT / "ranking" / "answers"
 PAGE = ROOT / "ranking" / "compare.html"
+PUBLISHED = SITE / "ranking.json"
 
 PRIOR_SD = 2.0
 # The percentiles that bound a picture's range of places.
 RANGE = (5, 95)
 JUDGE = re.compile(r"^[a-z0-9][a-z0-9-]{0,31}$")
+IMAGE = re.compile(r"^images/[a-z0-9.-]+/[a-z0-9]+\.png$")
 
 
 def pictures():
@@ -172,6 +177,66 @@ def show(options):
     print(f"\nGrids answered: {counts}. Typical range: {result['typical_range']:.0f} places.")
 
 
+def publish(options):
+    """Write the ranking of every picture someone has been shown to site/ranking.json."""
+    found = pictures()
+    answers = {judge: found_answers for judge, found_answers in read_answers().items() if found_answers}
+    every = [answer for judge_answers in answers.values() for answer in judge_answers]
+    shown = sorted({key for answer in every for key in answer["shown"] if key in found})
+    ranked = []
+    if len(shown) >= 2:
+        result = state(shown, every, draws=2000)
+        ranked = [{"image": shown[i], "place": place, "low": int(result["low"][i]), "high": int(result["high"][i])}
+                  for place, i in enumerate(result["order"], 1)]
+    published = {
+        "judges": len(answers),
+        "grids": len(every),
+        "clicks": sum(len(answer["picked"]) for answer in every),
+        "pictures": ranked,
+    }
+    PUBLISHED.write_text(json.dumps(published, indent=1) + "\n", encoding="utf-8")
+    print(f"Ranked {len(ranked)} of {len(found)} pictures from {len(every)} grids by {len(answers)} "
+          f"{'person' if len(answers) == 1 else 'people'}; wrote {PUBLISHED.relative_to(ROOT)}")
+
+
+def check(options):
+    """Every answer file is well formed. Pictures that are no longer on the site are fine: their model was removed."""
+    found = pictures()
+    problems, gone = [], 0
+    files = sorted(ANSWERS.glob("*")) if ANSWERS.exists() else []
+    for file in files:
+        if file.suffix != ".jsonl" or not JUDGE.match(file.stem):
+            problems.append(f"{file.name}: answer files are named <judge>.jsonl, lower-case letters, digits and dashes")
+            continue
+        for number, line in enumerate(file.read_text(encoding="utf-8").splitlines(), 1):
+            where = f"{file.name}:{number}"
+            if not line.strip():
+                continue
+            try:
+                answer = json.loads(line)
+            except json.JSONDecodeError as error:
+                problems.append(f"{where}: not JSON ({error})")
+                continue
+            shown, picked = answer.get("shown") if isinstance(answer, dict) else None, answer.get("picked") if isinstance(answer, dict) else None
+            if not isinstance(shown, list) or not isinstance(picked, list):
+                problems.append(f"{where}: needs a shown list and a picked list")
+                continue
+            if any(not isinstance(key, str) or not IMAGE.match(key) for key in shown):
+                problems.append(f"{where}: shown has something that isn't a site picture path")
+            elif len(shown) < 2 or len(set(shown)) != len(shown):
+                problems.append(f"{where}: shown needs two or more different pictures")
+            elif not picked or len(set(picked)) != len(picked) or any(key not in shown for key in picked):
+                problems.append(f"{where}: picked must be different pictures from shown, best first")
+            gone += sum(key not in found for key in shown)
+    for problem in problems:
+        print(problem, file=sys.stderr)
+    note = f" ({gone} mentions of pictures no longer on the site, which the ranking ignores)" if gone else ""
+    print(f"Checked {len(files)} answer {'file' if len(files) == 1 else 'files'}: "
+          f"{len(problems)} {'problem' if len(problems) == 1 else 'problems'}{note}")
+    if problems:
+        sys.exit(1)
+
+
 class Ranker:
     """The judging sessions behind the page."""
 
@@ -290,6 +355,8 @@ def main():
     serving.add_argument("--port", type=int, default=8766)
     serving.set_defaults(run=serve)
     commands.add_parser("show", help="print the ranking").set_defaults(run=show)
+    commands.add_parser("publish", help="write the ranking to site/ranking.json").set_defaults(run=publish)
+    commands.add_parser("check", help="make sure every answer file is well formed").set_defaults(run=check)
     options = parser.parse_args()
     options.run(options)
 

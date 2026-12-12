@@ -207,6 +207,23 @@ td .note { color: var(--muted); }
 
 .loading { color: #fff; }
 
+/* The people's ranking. */
+.best-intro { max-width: 75ch; margin: 0 0 14px; }
+.tile .place { font-weight: bold; }
+.tile .range { color: var(--muted); font-size: 13px; }
+.tile .model-name { font-size: 14px; line-height: 1.35; }
+.best-more { margin: 16px 0 0; text-align: center; }
+.best-more button {
+  padding: 3px 14px;
+  font: inherit;
+  cursor: pointer;
+  border: 2px solid;
+  border-color: var(--light) var(--dark) var(--dark) var(--light);
+  background: var(--face);
+  color: var(--ink);
+}
+.best-more button:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+
 /* Run details. */
 dialog {
   width: min(820px, calc(100vw - 24px));

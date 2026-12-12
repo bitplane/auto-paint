@@ -30,6 +30,7 @@
           <tr>
             <th scope="col"><button data-sort="name">Model</button></th>
             <th scope="col"><button data-sort="maker">Maker</button></th>
+            <th scope="col" class="num" id="place-head" hidden><button data-sort="place" title="Average place of the model's pictures in the people's ranking, lower is better">Avg place</button></th>
             <th scope="col" class="num"><button data-sort="score" title="Average of the model's ratings of its own pictures">Self-rating</button></th>
             <th scope="col" class="num"><button data-sort="time">Total time</button></th>
             <th scope="col" class="num"><button data-sort="cost">Total cost</button></th>
@@ -44,6 +45,15 @@
         <div class="track"><div class="thumb"></div></div>
         <button type="button" class="down" tabindex="-1"></button>
       </div>
+    </div>
+  </section>
+
+  <section class="window" id="best" aria-labelledby="best-title" hidden>
+    <h2 class="titlebar" id="best-title"><span>Best pictures</span><span class="hint">Ranked by people, not by the models</span></h2>
+    <div class="pane">
+      <p class="best-intro" id="best-intro"></p>
+      <div class="runs" id="best-runs"></div>
+      <p class="best-more"><button type="button" id="best-all" hidden></button></p>
     </div>
   </section>
 

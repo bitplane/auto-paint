@@ -1,3 +1,4 @@
 /target
 /auto-paint*
 __pycache__/
+site/ranking.json
