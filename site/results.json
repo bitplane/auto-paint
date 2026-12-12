@@ -1743,6 +1743,142 @@
       ]
     },
     {
+      "id": "gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-12-12",
+      "tier": 4,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Sushi stall",
+          "category": "Food and Markets",
+          "image": "images/gpt-5.6-luna/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A simple sushi restaurant scene with colorful sushi rolls on a black conveyor and a sign reading “SUSHI.”",
+            "strength": "The bold, repeated colors and simple shapes make the sushi theme immediately recognizable.",
+            "flaw": "The disconnected, unevenly placed sign and blocky shapes make the composition look unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "I did get the sushi across, but my sign wandered off and the blocky shapes make the whole stall look a bit unfinished.",
+          "elapsed_seconds": 127.6,
+          "cost_usd": 0.0125,
+          "tokens": {
+            "input": 281868,
+            "cached": 259712,
+            "written": 0,
+            "output": 2385,
+            "reasoning": 685
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-luna --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Waterfall meeting the sea",
+          "category": "Seascapes",
+          "image": "images/gpt-5.6-luna/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A blocky stylized cityscape shows a turquoise skyscraper, dark blue foreground, green shapes, gray details, and a yellow sun or moon.",
+            "strength": "Clean geometric shapes and a pleasing centered composition.",
+            "flaw": "The large gray central form is visually ambiguous and awkwardly connected to the building.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A blocky stylized cityscape shows a turquoise skyscraper, dark blue foreground, green shapes, gray details, and a yellow sun or moon.",
+          "elapsed_seconds": 187.4,
+          "cost_usd": 0.0179,
+          "tokens": {
+            "input": 252322,
+            "cached": 213248,
+            "written": 0,
+            "output": 4889,
+            "reasoning": 2659
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-luna --effort medium",
+          "video_seconds": 63
+        },
+        {
+          "effort": "high",
+          "subject": "Earth from orbit",
+          "category": "Space scenes",
+          "image": "images/gpt-5.6-luna/high.png",
+          "score": 5,
+          "judge": {
+            "description": "A simple Paint-style drawing of Earth: a blue globe with green continents and white clouds on a black background.",
+            "strength": "The centered globe uses clear, contrasting colors that make the subject immediately recognizable.",
+            "flaw": "Jagged shapes and stray colored pixels around the globe make the drawing look unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I went for Earth from orbit, but the jagged shapes and stray pixels make it look like I finished it during a power cut.",
+          "elapsed_seconds": 477.1,
+          "cost_usd": 0.0153,
+          "tokens": {
+            "input": 220685,
+            "cached": 194944,
+            "written": 0,
+            "output": 5201,
+            "reasoning": 2897
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-luna --effort high",
+          "video_seconds": 139
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Manhattan at sunset",
+          "category": "City skylines",
+          "image": "images/gpt-5.6-luna/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A black city skyline stands against a striped sunset, with a pale sun and orange reflections across dark blue water.",
+            "strength": "The bold color bands and varied building silhouettes create a clear, balanced composition.",
+            "flaw": "The water reflections are unevenly spaced and loosely aligned.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the Manhattan skyline reads, though the reflections may be a bit uneven and loosely lined up.",
+          "elapsed_seconds": 277.9,
+          "cost_usd": 0.0198,
+          "tokens": {
+            "input": 209880,
+            "cached": 182528,
+            "written": 0,
+            "output": 8858,
+            "reasoning": 5602
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-luna --effort xhigh",
+          "video_seconds": 198
+        },
+        {
+          "effort": "max",
+          "subject": "Hanukkah candle lighting",
+          "category": "Festive Celebrations",
+          "image": "images/gpt-5.6-luna/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A stylized branching golden candelabrum with flame-shaped candles stands on a yellow base beneath scattered stars.",
+            "strength": "Strong symmetry, clean geometric shapes, and a cohesive night-sky color palette.",
+            "flaw": "The central candle cluster is slightly crowded and unevenly spaced.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the Hanukkah candle lighting comes through, though the center feels a bit crowded and unevenly spaced.",
+          "elapsed_seconds": 267.6,
+          "cost_usd": 0.0188,
+          "tokens": {
+            "input": 235175,
+            "cached": 214528,
+            "written": 0,
+            "output": 8657,
+            "reasoning": 5936
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-luna --effort max",
+          "video_seconds": 261
+        }
+      ]
+    },
+    {
       "id": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "maker": "OpenAI",
@@ -1875,6 +2011,142 @@
           },
           "command": "auto-paint --harness codex --model gpt-6-astra --effort max",
           "video_seconds": 200
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-12-12",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Japanese temple gate",
+          "category": "Architecture",
+          "image": "images/gpt-6-sol/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A red torii gate stands over a gray path beneath a yellow sun.",
+            "strength": "The bold gate and simple colors make the scene easy to read.",
+            "flaw": "The path starts with a flat edge slightly above the horizon.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the gate reads clearly, though the path does seem to start a little too high and flat.",
+          "elapsed_seconds": 122.2,
+          "cost_usd": 0.1104,
+          "tokens": {
+            "input": 158614,
+            "cached": 126208,
+            "written": 0,
+            "output": 2037,
+            "reasoning": 460
+          },
+          "command": "auto-paint --harness codex --model gpt-6-sol --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Deer in a pine forest",
+          "category": "Wildlife",
+          "image": "images/gpt-6-sol/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "A stag stands among pine trees beneath a yellow sun.",
+            "strength": "The stag and trees form a clear, balanced composition with well-controlled colors.",
+            "flaw": "The stag’s overlapping legs look stiff and slightly unclear.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the deer comes across, though I can see its overlapping legs look a bit stiff.",
+          "elapsed_seconds": 181.8,
+          "cost_usd": 0.1008,
+          "tokens": {
+            "input": 144007,
+            "cached": 127488,
+            "written": 0,
+            "output": 4231,
+            "reasoning": 1706
+          },
+          "command": "auto-paint --harness codex --model gpt-6-sol --effort medium",
+          "video_seconds": 44
+        },
+        {
+          "effort": "high",
+          "subject": "Moon landing",
+          "category": "Space scenes",
+          "image": "images/gpt-6-sol/high.png",
+          "score": 8,
+          "judge": {
+            "description": "An astronaut stands beside a lunar lander and a U.S. flag on a cratered moon beneath stars and a blue-green planet.",
+            "strength": "The astronaut, lander, and flag form a clear, balanced composition with strong color contrast.",
+            "flaw": "The lander’s gray feet blend into the gray ground.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the moon landing reads, though the lander’s gray feet may get lost against the ground.",
+          "elapsed_seconds": 581.8,
+          "cost_usd": 0.189,
+          "tokens": {
+            "input": 350206,
+            "cached": 328320,
+            "written": 0,
+            "output": 7958,
+            "reasoning": 3696
+          },
+          "command": "auto-paint --harness codex --model gpt-6-sol --effort high",
+          "video_seconds": 80
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Tractor in a field",
+          "category": "Vehicles",
+          "image": "images/gpt-6-sol/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A red tractor sits in a green field under a sunny sky with white clouds.",
+            "strength": "Clean shapes and bright colors make the tractor and landscape easy to read.",
+            "flaw": "The blue bumper sticks out awkwardly past the tractor’s front.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the tractor reads clearly enough, though the blue bumper sticks out too far.",
+          "elapsed_seconds": 306.9,
+          "cost_usd": 0.2092,
+          "tokens": {
+            "input": 381631,
+            "cached": 359936,
+            "written": 0,
+            "output": 9386,
+            "reasoning": 5846
+          },
+          "command": "auto-paint --harness codex --model gpt-6-sol --effort xhigh",
+          "video_seconds": 153
+        },
+        {
+          "effort": "max",
+          "subject": "Pancake stack",
+          "category": "Food and Drink",
+          "image": "images/gpt-6-sol/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A stack of steaming pancakes with butter sits on a plate with a strawberry and dark berries.",
+            "strength": "Clean, evenly layered shapes give the pancake stack depth.",
+            "flaw": "The dark berries blend into the plate’s purple rim.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the pancake stack comes through, though I may have lost the dark berries against the purple rim.",
+          "elapsed_seconds": 376.5,
+          "cost_usd": 0.2487,
+          "tokens": {
+            "input": 449615,
+            "cached": 427904,
+            "written": 0,
+            "output": 11965,
+            "reasoning": 8545
+          },
+          "command": "auto-paint --harness codex --model gpt-6-sol --effort max",
+          "video_seconds": 229
         }
       ]
     },
@@ -2100,6 +2372,69 @@
           "command": "auto-paint --harness grok --model grok-4.5 --effort high",
           "cost_label": "Estimated API cost (short context)",
           "video_seconds": 387
+        }
+      ]
+    },
+    {
+      "id": "grok-4.6",
+      "name": "Grok 4.6",
+      "maker": "xAI",
+      "harness": "grok",
+      "date": "2026-12-12",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Watermelon wedge on a board",
+          "category": "Still life fruit",
+          "image": "images/grok-4.6/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A red triangular slice with a dark teal rind and circular seeds sits overlapping a brown rectangle on a gray background.",
+            "strength": "Bold, readable color blocks: red fill, dark rind, and brown bar.",
+            "flaw": "Leftover construction outlines (green inner triangle and cyan circles) make the slice look unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, it's a watermelon wedge on a cutting board — I just never cleaned up those green triangle lines and cyan seed circles, so it still looks half-sketched.",
+          "elapsed_seconds": 271.4,
+          "cost_usd": 0.978,
+          "tokens": {
+            "input": 1448212,
+            "cached": 1323264,
+            "written": 0,
+            "output": 11080,
+            "reasoning": 7315
+          },
+          "command": "auto-paint --harness grok --model grok-4.6 --effort low",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 5
+        },
+        {
+          "effort": "high",
+          "subject": "coral-covered shipwreck",
+          "category": "Coral reefs",
+          "image": "images/grok-4.6/high.png",
+          "score": 6,
+          "judge": {
+            "description": "A maroon submarine with a black chimney, gray cabin, and many colorful circles sits underwater with a yellow fish, green seaweed, and a brown seabed.",
+            "strength": "Clean tool-drawn circles and a simple oval-and-triangle yellow fish sit in a complete underwater scene with dark blue water and a brown seabed.",
+            "flaw": "Dense overlapping circles of mixed sizes bury the hull so the submarine reads as a cluttered blob rather than a vehicle.",
+            "flaw_severity": "major"
+          },
+          "comment": "I went a bit heavy on the coral. Those overlapping circles swallowed the hull and now it's just a cluttered blob.",
+          "elapsed_seconds": 598.0,
+          "cost_usd": 0.9266,
+          "tokens": {
+            "input": 951905,
+            "cached": 796416,
+            "written": 0,
+            "output": 36237,
+            "reasoning": 32320
+          },
+          "command": "auto-paint --harness grok --model grok-4.6 --effort high",
+          "cost_label": "Estimated API cost (short context)",
+          "video_seconds": 166
         }
       ]
     }
