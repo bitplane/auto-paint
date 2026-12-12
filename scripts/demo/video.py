@@ -8,7 +8,7 @@ import re
 import subprocess
 from tempfile import TemporaryDirectory
 
-from .cards import HEIGHT, WIDTH, install_card, run_card
+from .cards import HEIGHT, WIDTH, effort_label, install_card, run_card
 
 FPS = 30
 CARD_FRAMES = 5 * FPS
@@ -206,8 +206,8 @@ def build(runs, settings, output):
             for index, run in enumerate(runs, 1):
                 duration, has_audio, segments = timeline(run.video, speed)
                 frames = max(1, round(edited_duration(segments, speed) * FPS))
-                if chapters[-1][0] != run.model:
-                    chapters.append((run.model, total_frames))
+                chapters.append((f"{run.model}, {effort_label(run.effort).lower()}" if run.effort else run.model,
+                                 total_frames))
                 add_clip(clips, encode_card(run_card(run), stage, f"{index:04d}-card"), CARD_FRAMES)
                 write_samples(voice, CARD_FRAMES * BYTES_PER_FRAME)
                 drawing = stage / f"{index:04d}-drawing.mp4"

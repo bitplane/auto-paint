@@ -12,6 +12,7 @@ import tomllib
 class Run:
     video: Path
     model: str
+    harness: str | None
     paintrs_version: str
     effort: str | None
     command: str
@@ -106,7 +107,7 @@ def read_run(row, base, default_paintrs_version):
     for name, value in (("elapsed_seconds", elapsed), ("cost_usd", cost)):
         if value is not None and (not math.isfinite(value) or value < 0):
             raise ValueError(f"{name} must be finite and nonnegative in {directory}")
-    return Run(video, model, paintrs_version, effort, command, elapsed, tokens, cost, label)
+    return Run(video, model, harness, paintrs_version, effort, command, elapsed, tokens, cost, label)
 
 
 def load_manifest(path):

@@ -73,12 +73,15 @@ def link(draw, y, address):
     draw.line((122, y + 27, 122 + round(width), y + 27), fill=LINK, width=2)
 
 
+def effort_label(effort):
+    return ("XHigh" if effort == "xhigh" else effort.capitalize()) + " effort"
+
+
 def run_card(run):
     image, draw = window()
     text(draw, 120, 144, run.model, 58, face="bold")
     if run.effort:
-        effort = "XHigh" if run.effort == "xhigh" else run.effort.capitalize()
-        text(draw, 124, 213, f"{effort} effort", 28, color=SECONDARY, right=494)
+        text(draw, 124, 213, effort_label(run.effort), 28, color=SECONDARY, right=494)
     text(draw, 508, 218, f"Paintrs {run.paintrs_version}", 23, color=SECONDARY)
     for y in (267, 534):
         draw.line((120, y, 863, y), fill=RULE, width=2)
