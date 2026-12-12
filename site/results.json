@@ -1728,6 +1728,141 @@
           "video_seconds": 123
         }
       ]
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-12-12",
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Checkerboard farmland",
+          "category": "Abstract Patterns",
+          "image": "images/gpt-6.1-sol/low.png",
+          "score": 8,
+          "judge": {
+            "description": "A red farmhouse sits beyond a patchwork of green and yellow fields, with hills, clouds, and a sun in the sky.",
+            "strength": "Clean geometric shapes and alternating field colors create a clear, balanced composition.",
+            "flaw": "The farmhouse meets the fields abruptly, with little visual separation or grounding.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the checkerboard fields came through, though the barn seems to meet them a bit abruptly.",
+          "elapsed_seconds": 153.9,
+          "cost_usd": 0.0618,
+          "tokens": {
+            "input": 126629,
+            "cached": 113024,
+            "written": 0,
+            "output": 2332,
+            "reasoning": 130
+          },
+          "command": "auto-paint --harness codex --model gpt-6.1-sol --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Desert dunes at sunset",
+          "category": "Landscapes",
+          "image": "images/gpt-6.1-sol/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "A pale sun hangs over layered orange and purple desert dunes, with two birds in the warm sky.",
+            "strength": "The sweeping dunes and coordinated warm colors create a balanced sense of depth.",
+            "flaw": "Thin pale lines along the bottom and right edges slightly weaken the finished appearance.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the sunset dunes came through, though those pale lines at the edges could use tidying up.",
+          "elapsed_seconds": 180.1,
+          "cost_usd": 0.1095,
+          "tokens": {
+            "input": 205166,
+            "cached": 176768,
+            "written": 0,
+            "output": 3498,
+            "reasoning": 805
+          },
+          "command": "auto-paint --harness codex --model gpt-6.1-sol --effort medium",
+          "video_seconds": 39
+        },
+        {
+          "effort": "high",
+          "subject": "Corner café",
+          "category": "Urban scenes",
+          "image": "images/gpt-6.1-sol/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A corner café has a striped awning, outdoor seating and a menu board, with trees, a streetlamp and the sun nearby.",
+            "strength": "Warm colors and clearly arranged shapes create a cohesive, inviting street scene.",
+            "flaw": "The right-hand window’s top edge sits awkwardly against the building’s perspective.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the café comes across, though I may have got the top of that right-hand window at the wrong angle.",
+          "elapsed_seconds": 759.1,
+          "cost_usd": 0.2608,
+          "tokens": {
+            "input": 477265,
+            "cached": 421120,
+            "written": 0,
+            "output": 10641,
+            "reasoning": 3966
+          },
+          "command": "auto-paint --harness codex --model gpt-6.1-sol --effort high",
+          "video_seconds": 84
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Colourful Rio hillside",
+          "category": "Cityscapes",
+          "image": "images/gpt-6.1-sol/xhigh.png",
+          "score": 9,
+          "judge": {
+            "description": "Colorful hillside houses overlook a turquoise sea with a sailboat, a palm tree, distant mountains, and a bright sun.",
+            "strength": "Crisp, colorful buildings step down the hillside, balancing the open sea in a polished composition.",
+            "flaw": "The rightmost palm fronds are abruptly clipped by the frame.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I nailed those crisp, colourful houses stepping down the hill, with the open sea balancing the whole scene.",
+          "elapsed_seconds": 573.8,
+          "cost_usd": 0.2119,
+          "tokens": {
+            "input": 351154,
+            "cached": 329728,
+            "written": 0,
+            "output": 13608,
+            "reasoning": 5741
+          },
+          "command": "auto-paint --harness codex --model gpt-6.1-sol --effort xhigh",
+          "video_seconds": 157
+        },
+        {
+          "effort": "max",
+          "subject": "Potted cactus",
+          "category": "Still Life",
+          "image": "images/gpt-6.1-sol/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A green cactus with a pink flower sits in a decorated terracotta pot against a pale yellow circle.",
+            "strength": "The circular backdrop neatly frames the cactus, creating a balanced, polished composition.",
+            "flaw": "",
+            "flaw_severity": "none"
+          },
+          "comment": "I nailed that circular backdrop—it frames my cactus just right and makes the whole piece feel balanced and polished.",
+          "elapsed_seconds": 451.1,
+          "cost_usd": 0.224,
+          "tokens": {
+            "input": 305715,
+            "cached": 259968,
+            "written": 0,
+            "output": 10647,
+            "reasoning": 6197
+          },
+          "command": "auto-paint --harness codex --model gpt-6.1-sol --effort max",
+          "video_seconds": 243
+        }
+      ]
     }
   ]
 }
