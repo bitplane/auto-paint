@@ -2100,6 +2100,31 @@
           "video_seconds": 5
         },
         {
+          "effort": "high",
+          "subject": "Storm waves crashing on cliffs",
+          "category": "Seascapes",
+          "image": "images/deepseek-v4.1-flash/high.png",
+          "score": 5,
+          "judge": {
+            "description": "A white snowy mountain above a light blue lake under a dark navy sky, with a jagged white burst over a dark brown hillside at the right edge.",
+            "strength": "The limited palette is handled well: the pale blue lake reads clearly as water against the dark navy sky and white snow.",
+            "flaw": "The jagged white burst on the right floats disconnected from the landscape, reading as an unexplained shape rather than part of the scene.",
+            "flaw_severity": "major"
+          },
+          "elapsed_seconds": 580.6,
+          "cost_usd": 0.0342,
+          "tokens": {
+            "input": 34358,
+            "cached": 798080,
+            "written": 0,
+            "output": 13734,
+            "reasoning": 23998
+          },
+          "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 83
+        },
+        {
           "effort": "max",
           "subject": "Dandelion clock in the grass",
           "category": "Flowers and Gardens",
@@ -2122,7 +2147,7 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort max",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 83
+          "video_seconds": 233
         }
       ]
     },
