@@ -60,7 +60,10 @@ main { max-width: 1120px; margin: 0 auto; }
   padding: 16px 20px;
 }
 
+.intro::after { content: ""; display: block; clear: both; }
 .intro p { max-width: 70ch; margin: 0 0 10px; }
+.intro .screenshot { float: right; width: min(40%, 411px); margin: 0 0 12px 24px; line-height: 0; }
+.intro .screenshot img { width: 100%; height: auto; box-shadow: 6px 6px 0 rgba(6, 90, 96, 0.35); }
 .intro .lede { font-size: 26px; font-weight: bold; line-height: 1.2; margin-bottom: 14px; }
 .intro .links { margin: 14px 0 0; }
 
@@ -213,6 +216,10 @@ dialog .window { margin: 0 12px 12px 0; }
 .run-body code { font: 13px/1.4 "Liberation Mono", Consolas, monospace; word-break: break-all; }
 .run-body .watch { margin: 14px 0 0; }
 .keys { margin: 0 10px 4px; color: var(--muted); font-size: 13px; text-align: right; }
+
+@media (max-width: 800px) {
+  .intro .screenshot { float: none; display: block; width: 100%; margin: 0 0 14px; }
+}
 
 @media (max-width: 560px) {
   body { padding: 12px 8px 40px; }
