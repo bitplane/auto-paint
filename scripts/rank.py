@@ -13,9 +13,14 @@ The fit is Plackett-Luce, which is Bradley-Terry for orderings: each picture
 has a score, and the chance of picking a picture as the best of a set is its
 share of exp(score) over the set. Each click is one such pick from what was
 left. A normal prior on the scores keeps them finite for a picture that has
-never lost, and the fit's covariance says how sure each score is. The next
-grid is built from the pairs whose order we're least sure of, so a new
-picture, whose score is unknown, comes up first and finds its place quickly.
+never lost, and the fit's covariance says how sure each score is.
+
+Each person's grids are chosen from a fit of their own answers alone, so
+everyone brings their own opinion rather than being steered towards what
+others already decided. The next grid is built from the pairs whose order
+that fit is least sure of, so a new picture, whose score is unknown, comes up
+first and finds its place quickly. The published ranking fits everyone's
+answers together.
 
 Every picture gets a range of places it could be in, from scores drawn from
 the fit's uncertainty: "12th, between 8th and 17th". The ranking is as good as
@@ -248,7 +253,8 @@ class Ranker:
         keys = sorted(found)
         answers = {judge: found for judge, found in read_answers().items() if found}
         every = [answer for judge_answers in answers.values() for answer in judge_answers]
-        result = state(keys, every, size)
+        # Only the judge's own answers choose their next grid.
+        result = state(keys, answers.get(judge, []), size)
         grid = list(result["next"])
         random.shuffle(grid)
         return {

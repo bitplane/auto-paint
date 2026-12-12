@@ -113,7 +113,7 @@ function render() {
 function showStatus(state) {
   const range = Math.round(state.typical_range / 2);
   status.textContent = `${judge}: ${state.mine} grids · everyone: ${state.everyone} grids from ${state.judges} ` +
-    `${state.judges === 1 ? "person" : "people"} · each picture placed within about ±${range} of ${state.pictures}`;
+    `${state.judges === 1 ? "person" : "people"} · your ranking places each picture within about ±${range} of ${state.pictures}`;
 }
 
 async function call(path, body) {

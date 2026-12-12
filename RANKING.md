@@ -24,8 +24,8 @@ model drew them is hidden.
 Each grid you finish is one line in `ranking/answers/<your name>.jsonl`. Stop whenever you like; the next
 time you start, you carry on. Add `?n=4` to the address for grids of four.
 
-The status line shows how precisely each picture is placed so far. A few hundred picks gets a decent
-ranking, and every grid after that sharpens it.
+The status line shows how precisely your own answers place each picture so far. A few hundred picks gets a
+decent ranking, and every grid after that sharpens it.
 
 ## Send them in
 
@@ -42,7 +42,9 @@ every picture so that those choices are as likely as possible, with a prior that
 never lost from running off to infinity. Each picture's range of places comes from scores drawn from the
 fit's uncertainty: 5% of draws put it above its range and 5% below.
 
-The next grid starts with the two pictures whose order the fit is least sure of, and adds the pictures with
-most to tell us about those. New pictures, which nobody has judged yet, come first.
+Your grids are chosen from your own answers only, so you bring your own opinion rather than being steered by
+what other people already decided. The next grid starts with the two pictures whose order your answers are
+least sure of, and adds the pictures with most to tell you about those. New pictures come first. The ranking
+on the site fits everyone's answers together.
 
 Pictures from a model that is later removed are ignored, so old answers never need changing.
