@@ -3184,6 +3184,32 @@
           "video_seconds": 140
         },
         {
+          "effort": "high",
+          "subject": "Geraniums in a window box",
+          "category": "Floral paintings",
+          "image": "images/inkling-2-small/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A simple flat digital painting of a white-trimmed blue window above a brown flower box filled with green shrubs, red berry-like blooms and one large purple bloom.",
+            "strength": "Near-symmetrical composition with bold color contrast between the turquoise wall, white frame, green foliage and red clusters.",
+            "flaw": "The central purple bloom is an unadorned circle with no petals or stem, so it reads a bit like a pasted-in shape rather than part of the arrangement.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the window box and geraniums come across, but that purple blob in the middle doesn't really read as a bloom. Not so sure about it.",
+          "elapsed_seconds": 536.6,
+          "cost_usd": 0.0828,
+          "tokens": {
+            "input": 119943,
+            "cached": 899456,
+            "written": 0,
+            "output": 6796,
+            "reasoning": 13085
+          },
+          "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort high",
+          "cost_label": "OpenRouter cost",
+          "video_seconds": 328
+        },
+        {
           "effort": "max",
           "subject": "Koi in a garden pond",
           "category": "Animals",
@@ -3207,7 +3233,7 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort max",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 328
+          "video_seconds": 479
         }
       ]
     },
