@@ -212,6 +212,7 @@ dialog .window { margin: 0 12px 12px 0; }
 .run-body dd { margin: 0; font-variant-numeric: tabular-nums; }
 .run-body code { font: 13px/1.4 "Liberation Mono", Consolas, monospace; word-break: break-all; }
 .run-body .watch { margin: 14px 0 0; }
+.keys { margin: 0 10px 4px; color: var(--muted); font-size: 13px; text-align: right; }
 
 @media (max-width: 560px) {
   body { padding: 12px 8px 40px; }

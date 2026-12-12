@@ -72,6 +72,8 @@ let models = [];
 let sortKey = "default";
 let ascending = false;
 const closed = new Set();
+let pageRuns = [];  // Every [model, run] pair in the order the page shows them, for arrow-key browsing.
+let current = null;
 
 const SORTS = {
   name: (model) => model.name.toLowerCase(),
@@ -137,6 +139,7 @@ function render() {
     if (!makers.has(model.maker)) makers.set(model.maker, []);
     makers.get(model.maker).push(model);
   }
+  pageRuns = [...makers.values()].flat().flatMap((model) => sortedRuns(model).map((run) => [model, run]));
   document.getElementById("models").replaceChildren(...[...makers].map(([maker, group]) => {
     const section = el("details", { class: "provider", open: !closed.has(maker) },
       el("summary", {},
@@ -189,7 +192,15 @@ function tile(model, run) {
   return button;
 }
 
+function step(offset) {
+  const index = pageRuns.findIndex(([model, run]) => model === current[0] && run === current[1]);
+  const next = pageRuns[(index + offset + pageRuns.length) % pageRuns.length];
+  history.replaceState(null, "", `#${next[0].id}/${next[1].effort}`);
+  openRun(...next);
+}
+
 function openRun(model, run) {
+  current = [model, run];
   const dialog = document.getElementById("run");
   const tokens = run.tokens || {};
   const judge = run.judge || {};
@@ -219,7 +230,8 @@ function openRun(model, run) {
       el("dt", {}, "Command"), el("dd", {}, el("code", {}, run.command))),
     video ? el("p", { class: "watch" }, el("a", { href: video }, "Watch this run")) : null,
   ].filter(Boolean));
-  dialog.showModal();
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
 }
 
 function showHash() {
@@ -243,6 +255,13 @@ function setup() {
     document.getElementById(id.slice(1))?.scrollIntoView({ block: "nearest" });
   });
   dialog.addEventListener("click", (event) => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener("keydown", (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+      event.preventDefault();
+      step(event.key === "ArrowRight" ? 1 : -1);
+    }
+  });
 
   for (const button of document.querySelectorAll("th button")) {
     button.addEventListener("click", () => {
