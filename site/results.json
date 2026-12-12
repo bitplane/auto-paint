@@ -1593,6 +1593,141 @@
           "video_seconds": 510
         }
       ]
+    },
+    {
+      "id": "claude-sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-12",
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Lavender hillside",
+          "category": "Flower Gardens",
+          "image": "images/claude-sonnet-5.5/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A simple landscape with a yellow sun in a light blue sky above purple hills and a green grassy foreground.",
+            "strength": "The flat, limited palette of blue, purple, pink, green and yellow is harmonious, and the sun is a clean, well-placed circle that balances the hills.",
+            "flaw": "The purple hill shapes are blocky and awkward, with odd notches and stray slivers near the base, and the pink bands look unexplained, so the landscape reads as rough.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I meant a lavender hillside, but the purple hills came out blocky, with weird notches at the bottom and pink stripes I can't explain.",
+          "elapsed_seconds": 90.6,
+          "cost_usd": 0.1073,
+          "tokens": {
+            "input": 78854,
+            "cached": 62061,
+            "written": 16775,
+            "output": 3398,
+            "reasoning": 778
+          },
+          "command": "auto-paint --harness claude --model sonnet --effort low",
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Castle on a misty mountain peak",
+          "category": "Fantasy Castles",
+          "image": "images/claude-sonnet-5.5/medium.png",
+          "score": 6,
+          "judge": {
+            "description": "A gray castle with red-roofed towers sits on top of a gray mountain, with white cloud shapes in front, against a light purple-blue sky.",
+            "strength": "The castle is clearly readable, with a symmetrical layout, three red-roofed towers, and a red door that contrasts well with the gray walls and sky. It sits as a clear focal point at the top of the mountain.",
+            "flaw": "The white cloud rectangles are blocky and sit on top of the mountain, so they look like flat panels or labels instead of clouds. They also cover much of the slope and crowd the bottom edge.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it's a castle on a mountain, but those blocky cloud rectangles look more like panels than mist.",
+          "elapsed_seconds": 73.9,
+          "cost_usd": 0.11,
+          "tokens": {
+            "input": 65557,
+            "cached": 47380,
+            "written": 18161,
+            "output": 3255,
+            "reasoning": 696
+          },
+          "command": "auto-paint --harness claude --model sonnet --effort medium",
+          "video_seconds": 29
+        },
+        {
+          "effort": "high",
+          "subject": "River bend in a red and gold valley",
+          "category": "Autumn Forests",
+          "image": "images/claude-sonnet-5.5/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A flat-style desert landscape with a pale sun, orange and dark red mountain ridges, a yellow plain, a winding blue river, and red and maroon rocky shapes in the foreground.",
+            "strength": "The warm palette is cohesive, and the layered mountain bands with the winding blue river create clear depth and a strong color contrast.",
+            "flaw": "The small dark triangle on the red foreground shape is unexplained and looks disconnected, and the river's edges are a little angular and abruptly cut off.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Well, there's a river bend and the red and gold is there, though that little dark triangle in the foreground is kind of random.",
+          "elapsed_seconds": 101.5,
+          "cost_usd": 0.1403,
+          "tokens": {
+            "input": 97162,
+            "cached": 77706,
+            "written": 19438,
+            "output": 5474,
+            "reasoning": 2162
+          },
+          "command": "auto-paint --harness claude --model sonnet --effort high",
+          "video_seconds": 47
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Balloon floating among clouds",
+          "category": "Hot Air Balloons",
+          "image": "images/claude-sonnet-5.5/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A red and yellow striped hot air balloon floats in a blue sky with fluffy white clouds and a yellow sun.",
+            "strength": "The balloon is a clear, centered focal point. Its curved red and yellow stripes are clean and symmetrical, and the warm colors stand out against the cool blue sky.",
+            "flaw": "The clouds are built from repeated, similar blobs. The bottom ones are cropped by the edge and meet at an abrupt vertical seam near the lower right. This looks a bit mechanical next to the more carefully drawn balloon.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the balloon works, but those clouds look pretty copy-pasted, and that seam at the bottom right is kind of awkward.",
+          "elapsed_seconds": 139.2,
+          "cost_usd": 0.1712,
+          "tokens": {
+            "input": 127957,
+            "cached": 109327,
+            "written": 18606,
+            "output": 8581,
+            "reasoning": 4633
+          },
+          "command": "auto-paint --harness claude --model sonnet --effort xhigh",
+          "video_seconds": 78
+        },
+        {
+          "effort": "max",
+          "subject": "Log cabin under snowy peaks",
+          "category": "Mountain landscapes",
+          "image": "images/claude-sonnet-5.5/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A snowy log cabin with smoking chimney sits in front of blue mountains, flanked by two snow-dusted pine trees and a stack of firewood.",
+            "strength": "The warm glowing yellow windows and brown logs stand out against the cool blue and white palette. The centered cabin, curling smoke and footprint path lead the eye, and the two pines frame it.",
+            "flaw": "The rock shading on the mountains is made of angular shards that look arbitrary, especially the pale slivers on the right peak. They are less refined than the cabin and trees, and the flat oval shadows on the snow add to the slightly unfinished look.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The cabin looks alright, I think, but the shading on the mountains is a bit random, and those flat oval shadows on the snow look sort of unfinished.",
+          "elapsed_seconds": 1388.4,
+          "cost_usd": 2.6069,
+          "tokens": {
+            "input": 3881076,
+            "cached": 3692870,
+            "written": 188116,
+            "output": 148498,
+            "reasoning": 114660
+          },
+          "command": "auto-paint --harness claude --model sonnet --effort max",
+          "video_seconds": 123
+        }
+      ]
     }
   ]
 }

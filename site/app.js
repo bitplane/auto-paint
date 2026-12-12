@@ -58,6 +58,7 @@ function summarise(model) {
   const scored = model.runs.filter((run) => run.score !== undefined);
   return {
     score: scored.length ? scored.reduce((total, run) => total + run.score, 0) / scored.length : undefined,
+    best: scored.length ? Math.max(...scored.map((run) => run.score)) : undefined,
     time: sum(model.runs, "elapsed_seconds"),
     cost: sum(model.runs, "cost_usd"),
   };
@@ -69,13 +70,15 @@ function sortedRuns(model) {
 }
 
 let models = [];
-let sortKey = "date";
+let sortKey = "score";
 let ascending = false;
+const closed = new Set();
 
 const SORTS = {
   name: (model) => model.name.toLowerCase(),
   maker: (model) => `${model.maker} ${model.name}`.toLowerCase(),
-  score: (model) => model.summary.score ?? -1,
+  // Average score, then the best single picture, so the more impressive of two equal averages wins.
+  score: (model) => (model.summary.score ?? -1) * 100 + (model.summary.best ?? -1),
   time: (model) => model.summary.time ?? Infinity,
   cost: (model) => model.summary.cost ?? Infinity,
   date: (model) => model.date,
@@ -88,7 +91,7 @@ function compare(x, y) {
 function render() {
   const key = SORTS[sortKey];
   const order = [...models].sort((a, b) =>
-    compare(key(a), key(b)) * (ascending ? 1 : -1) || compare(a.name.toLowerCase(), b.name.toLowerCase()));
+    compare(key(a), key(b)) * (ascending ? 1 : -1) || compare(b.date, a.date) || compare(a.name.toLowerCase(), b.name.toLowerCase()));
 
   for (const button of document.querySelectorAll("th button")) {
     if (button.dataset.sort === sortKey) button.setAttribute("aria-sort", ascending ? "ascending" : "descending");
@@ -105,7 +108,31 @@ function render() {
     el("td", { class: "num" }, month(model.date)),
   )));
 
-  document.getElementById("models").replaceChildren(...order.map(modelWindow));
+  // Group by maker. Each maker sits where its first model falls in the current sort.
+  const makers = new Map();
+  for (const model of order) {
+    if (!makers.has(model.maker)) makers.set(model.maker, []);
+    makers.get(model.maker).push(model);
+  }
+  document.getElementById("models").replaceChildren(...[...makers].map(([maker, group]) => {
+    const best = Math.max(...group.map((model) => model.summary.score ?? -1));
+    const section = el("details", { class: "provider", open: !closed.has(maker) },
+      el("summary", {},
+        el("span", { class: "provider-name" }, maker),
+        el("span", { class: "provider-meta" },
+          `${group.length} ${group.length === 1 ? "model" : "models"}` +
+          (best >= 0 ? ` · best average ${best.toFixed(1)}` : ""))),
+      group.map(modelWindow));
+    section.addEventListener("toggle", () => {
+      if (section.open) closed.delete(maker);
+      else closed.add(maker);
+    });
+    return section;
+  }));
+}
+
+function setAllOpen(open) {
+  for (const section of document.querySelectorAll("details.provider")) section.open = open;
 }
 
 function modelWindow(model) {
@@ -177,6 +204,8 @@ function showHash() {
   const [id, effort] = decodeURIComponent(location.hash.slice(1)).split("/");
   const model = models.find((candidate) => candidate.id === id);
   if (!model) return;
+  const section = document.getElementById(model.id).closest("details");
+  if (section) section.open = true;
   const run = model.runs.find((candidate) => candidate.effort === effort);
   if (run) openRun(model, run);
   else document.getElementById(model.id).scrollIntoView();
@@ -201,6 +230,10 @@ function setup() {
       render();
     });
   }
+
+  document.getElementById("expand-all").addEventListener("click", () => setAllOpen(true));
+  document.getElementById("collapse-all").addEventListener("click", () => setAllOpen(false));
+  window.addEventListener("hashchange", showHash);
 
   fetch("results.json")
     .then((response) => {

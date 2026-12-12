@@ -89,6 +89,42 @@ td a { color: var(--ink); text-decoration: none; font-weight: bold; }
 td a:hover, td a:focus { color: var(--link); text-decoration: underline; }
 td .note { color: var(--muted); }
 
+/* Makers, as collapsible groups on the desktop. */
+.toolbar { display: flex; align-items: center; gap: 8px; margin: 0 0 16px; color: #fff; }
+.toolbar span { margin-right: auto; font-weight: bold; }
+.toolbar button, .provider summary::before {
+  border: 2px solid;
+  border-color: var(--light) var(--dark) var(--dark) var(--light);
+  background: var(--face);
+  color: var(--ink);
+}
+.toolbar button { padding: 3px 10px; font: inherit; cursor: pointer; }
+.toolbar button:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+
+.provider { margin-bottom: 20px; }
+.provider summary {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 16px;
+  color: #fff;
+  cursor: pointer;
+  list-style: none;
+}
+.provider summary::-webkit-details-marker { display: none; }
+.provider summary::before {
+  content: "+";
+  align-self: center;
+  width: 20px;
+  height: 20px;
+  font: bold 15px/16px "Liberation Mono", monospace;
+  text-align: center;
+}
+.provider[open] summary::before { content: "−"; }
+.provider-name { font-size: 26px; font-weight: bold; }
+.provider-meta { opacity: 0.85; }
+.provider summary:focus-visible { outline: 2px dotted #fff; outline-offset: 4px; }
+
 /* One window per model. */
 .model .meta a { color: #fff; }
 .summary-line { margin: 0 0 14px; color: var(--muted); }
