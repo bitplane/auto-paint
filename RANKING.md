@@ -15,8 +15,12 @@ python3 scripts/rank.py serve
 
 Open http://127.0.0.1:8766/ and give your name, in lower case. You'll see a grid of nine pictures. Click the
 best, then the best of the rest, and so on; each one you pick leaves a gap. When one is left, or the rest
-look about the same (press Enter), a fresh grid comes. Number keys pick the picture with that number, and
-Backspace takes back a pick.
+are bad (press Enter), a fresh grid comes. Number keys pick the picture with that number, and Backspace
+takes back a pick.
+
+If a picture is so bad you never want to see it again, press its "Bin it" button, or Shift and its number.
+It leaves the grid, never comes back to you, and counts as worse than every picture in that grid you didn't
+bin.
 
 Judge the drawings as drawings: how good they are, and how well they show what they were meant to be. Which
 model drew them is hidden.

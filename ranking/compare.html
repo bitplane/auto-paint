@@ -19,13 +19,19 @@
   .pick:focus { outline: none; }
   .pick .caption { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .pick .key { font-weight: bold; color: var(--ink); margin-right: 6px; }
-  .gap { cursor: default; }
+  .gap .pick { cursor: default; }
   .gap .frame { visibility: hidden; }
   .gap .caption { visibility: hidden; }
   .slot { position: relative; }
   .slot .place { position: absolute; inset: 0 0 22px 0; display: none; align-items: center; justify-content: center;
                  border: 2px dashed var(--rule); font-size: 28px; font-weight: bold; color: var(--rule); }
   .gap .place { display: flex; }
+  .slot .bin { position: absolute; top: 6px; right: 6px; padding: 1px 7px; font: inherit; font-size: 13px; cursor: pointer;
+               border: 2px solid; border-color: var(--light) var(--dark) var(--dark) var(--light);
+               background: var(--face); color: var(--ink); opacity: 0.85; }
+  .slot .bin:hover, .slot .bin:focus-visible { opacity: 1; }
+  .slot .bin:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+  .gap .bin { display: none; }
   .bar { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
   .bar .status { margin-right: auto; color: var(--muted); }
   .bar button { padding: 3px 10px; font: inherit; cursor: pointer; border: 2px solid;
@@ -40,12 +46,12 @@
 <body>
 <main>
   <section class="window">
-    <h1 class="titlebar"><span>Which is the best drawing?</span><span class="hint">Click the best, then the best of the rest</span></h1>
+    <h1 class="titlebar"><span>Which is the best drawing?</span><span class="hint">Click the best, then the best of the rest. Bin any you never want to see again</span></h1>
     <div class="pane" id="pane">
       <div id="board" aria-live="polite"></div>
       <div class="bar">
         <span class="status" id="status"></span>
-        <button type="button" id="same" disabled>The rest are about the same (Enter)</button>
+        <button type="button" id="same" disabled>The rest are bad (Enter)</button>
         <button type="button" id="undo">Undo (Backspace)</button>
       </div>
     </div>
@@ -57,6 +63,8 @@ const size = Math.min(Math.max(parseInt(params.get("n") || "9", 10) || 9, 2), 16
 let judge = params.get("judge") || localStorage.getItem("judge") || "";
 let grid = [];    // [{image, subject}] in screen order
 let picked = [];  // image paths, best first
+let binned = [];  // image paths you never want to see again
+let actions = []; // "pick" or "bin", in the order you did them, for undo
 let busy = false;
 
 const board = document.getElementById("board");
@@ -78,9 +86,12 @@ function render() {
   board.replaceChildren();
   grid.forEach((picture, position) => {
     const place = picked.indexOf(picture.image);
+    const gone = place >= 0 || binned.includes(picture.image);
+    const slot = document.createElement("div");
+    slot.className = "slot" + (gone ? " gap" : "");
     const button = document.createElement("button");
     button.type = "button";
-    button.className = "pick slot" + (place >= 0 ? " gap" : "");
+    button.className = "pick";
     const frame = document.createElement("span");
     frame.className = "frame";
     const img = document.createElement("img");
@@ -91,29 +102,37 @@ function render() {
     caption.className = "caption";
     const marker = document.createElement("span");
     marker.className = "place";
-    if (place >= 0) {
-      marker.textContent = ordinal(place + 1);
+    if (gone) {
+      marker.textContent = place >= 0 ? ordinal(place + 1) : "Binned";
       button.disabled = true;
     } else {
       const number = document.createElement("span");
       number.className = "key";
       number.textContent = position + 1;
       caption.append(number);
-      button.dataset.key = position + 1;
+      slot.dataset.key = position + 1;
       button.addEventListener("click", () => pick(picture.image));
     }
     caption.append(picture.subject);
-    button.append(frame, caption, marker);
-    board.append(button);
+    button.append(frame, caption);
+    const bin = document.createElement("button");
+    bin.type = "button";
+    bin.className = "bin";
+    bin.textContent = "Bin it";
+    bin.title = `Never show me this again (Shift+${position + 1})`;
+    bin.addEventListener("click", () => throwAway(picture.image));
+    slot.append(button, bin, marker);
+    board.append(slot);
   });
-  same.disabled = picked.length === 0;
+  same.disabled = picked.length === 0 && binned.length === 0;
   layout();
 }
 
 function showStatus(state) {
   const range = Math.round(state.typical_range / 2);
   status.textContent = `${judge}: ${state.mine} grids · everyone: ${state.everyone} grids from ${state.judges} ` +
-    `${state.judges === 1 ? "person" : "people"} · your ranking places each picture within about ±${range} of ${state.pictures}`;
+    `${state.judges === 1 ? "person" : "people"} · your ranking places each picture within about ±${range} of ${state.pictures}` +
+    (state.binned ? ` · ${state.binned} binned` : "");
 }
 
 async function call(path, body) {
@@ -138,26 +157,41 @@ async function call(path, body) {
 function fresh(state) {
   grid = state.grid;
   picked = [];
+  binned = [];
+  actions = [];
   showStatus(state);
   render();
 }
 
 async function submit() {
   const shown = grid.map((picture) => picture.image);
-  fresh(await call("/api/answer", { judge, n: size, shown, picked }));
+  fresh(await call("/api/answer", { judge, n: size, shown, picked, binned }));
+}
+
+function next() {
+  // When one picture or none is left, there's nothing more to choose.
+  if (grid.length - picked.length - binned.length <= 1) submit();
+  else render();
 }
 
 function pick(image) {
-  if (busy || picked.includes(image)) return;
+  if (busy || picked.includes(image) || binned.includes(image)) return;
   picked.push(image);
-  if (grid.length - picked.length <= 1) submit();
-  else render();
+  actions.push("pick");
+  next();
+}
+
+function throwAway(image) {
+  if (busy || picked.includes(image) || binned.includes(image)) return;
+  binned.push(image);
+  actions.push("bin");
+  next();
 }
 
 async function undo() {
   if (busy) return;
-  if (picked.length) {
-    picked.pop();
+  if (actions.length) {
+    (actions.pop() === "pick" ? picked : binned).pop();
     render();
     return;
   }
@@ -165,18 +199,26 @@ async function undo() {
   showStatus(state);
   if (state.restore) {
     grid = state.restore.grid;
-    picked = state.restore.picked.slice(0, -1);
+    // The order of picks and bins isn't saved, so undo takes back the last pick, or the last bin if there were none.
+    picked = state.restore.picked;
+    binned = state.restore.binned;
+    if (picked.length) picked = picked.slice(0, -1);
+    else binned = binned.slice(0, -1);
+    actions = [...picked.map(() => "pick"), ...binned.map(() => "bin")];
     render();
   }
 }
 
-same.addEventListener("click", () => { if (!busy && picked.length) submit(); });
+same.addEventListener("click", () => { if (!busy && (picked.length || binned.length)) submit(); });
 document.getElementById("undo").addEventListener("click", undo);
 document.addEventListener("keydown", (event) => {
   if (!grid.length || event.target.tagName === "INPUT") return;
   if (event.key === "Enter") { event.preventDefault(); same.click(); }
   else if (event.key === "Backspace") { event.preventDefault(); undo(); }
-  else if (/^[1-9]$/.test(event.key)) board.querySelector(`[data-key="${event.key}"]`)?.click();
+  else if (/^Digit[1-9]$/.test(event.code)) {
+    const slot = board.querySelector(`[data-key="${event.code.slice(5)}"]`);
+    slot?.querySelector(event.shiftKey ? ".bin" : ".pick")?.click();
+  }
 });
 window.addEventListener("resize", layout);
 

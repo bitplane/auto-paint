@@ -3,16 +3,17 @@
 
 `serve` opens a page that shows a grid of pictures. You click the best, it
 goes, and you click the best of the rest, until one is left or you say the
-rest are about the same; then a fresh grid comes. Each grid is one line in
-ranking/answers/<judge>.jsonl, naming the pictures shown and the ones clicked,
-best first. Those files are the only state: the ranking is fitted from all of
+rest are bad; then a fresh grid comes. A picture you bin leaves the grid and
+is never shown to you again. Each grid is one line in
+ranking/answers/<judge>.jsonl, naming the pictures shown, the ones clicked,
+best first, and any binned. Those files are the only state: the ranking is fitted from all of
 them every time, so another person's answers merge by adding their file, and
 new pictures and removed models need nothing.
 
 The fit is Plackett-Luce, which is Bradley-Terry for orderings: each picture
 has a score, and the chance of picking a picture as the best of a set is its
 share of exp(score) over the set. Each click is one such pick from what was
-left. A normal prior on the scores keeps them finite for a picture that has
+left, and a binned picture loses to every picture in its grid that wasn't binned. A normal prior on the scores keeps them finite for a picture that has
 never lost, and the fit's covariance says how sure each score is.
 
 Each person's grids are chosen from a fit of their own answers alone, so
@@ -91,16 +92,26 @@ def choices(keys, answers):
     """
     index = {key: i for i, key in enumerate(keys)}
     groups = {}
+
+    def add(chosen, among):
+        groups.setdefault(len(among), ([], []))
+        groups[len(among)][0].append(chosen)
+        groups[len(among)][1].append(list(among))
+
     for answer in answers:
         left = [index[key] for key in answer["shown"] if key in index]
         for key in answer["picked"]:
             if key not in index:
                 continue
             if len(left) > 1:
-                groups.setdefault(len(left), ([], []))
-                groups[len(left)][0].append(index[key])
-                groups[len(left)][1].append(list(left))
+                add(index[key], left)
             left.remove(index[key])
+        # The rest, unordered among themselves, each beat every binned picture.
+        binned = [index[key] for key in answer.get("binned", []) if key in index]
+        for rest in left:
+            for bad in binned:
+                if rest not in binned:
+                    add(rest, [rest, bad])
     return {size: (np.array(picked), np.array(left)) for size, (picked, left) in groups.items()}
 
 
@@ -226,12 +237,13 @@ def check(options):
             if not isinstance(shown, list) or not isinstance(picked, list):
                 problems.append(f"{where}: needs a shown list and a picked list")
                 continue
+            binned = answer.get("binned", [])
             if any(not isinstance(key, str) or not IMAGE.match(key) for key in shown):
                 problems.append(f"{where}: shown has something that isn't a site picture path")
             elif len(shown) < 2 or len(set(shown)) != len(shown):
                 problems.append(f"{where}: shown needs two or more different pictures")
-            elif not picked or len(set(picked)) != len(picked) or any(key not in shown for key in picked):
-                problems.append(f"{where}: picked must be different pictures from shown, best first")
+            elif problem := answer_problem(shown, picked, binned):
+                problems.append(f"{where}: {problem}")
             gone += sum(key not in found for key in shown)
     for problem in problems:
         print(problem, file=sys.stderr)
@@ -242,6 +254,22 @@ def check(options):
         sys.exit(1)
 
 
+def answer_problem(shown, picked, binned):
+    if not isinstance(binned, list):
+        return "binned must be a list"
+    if len(set(picked)) != len(picked) or any(key not in shown for key in picked):
+        return "picked must be different pictures from shown, best first"
+    if len(set(binned)) != len(binned) or any(key not in shown or key in picked for key in binned):
+        return "binned must be pictures from shown that weren't picked"
+    if not picked and not binned:
+        return "a grid needs a pick or a binned picture"
+    return None
+
+
+def binned_by(answers):
+    return {key for answer in answers for key in answer.get("binned", [])}
+
+
 class Ranker:
     """The judging sessions behind the page."""
 
@@ -250,11 +278,12 @@ class Ranker:
 
     def payload(self, judge, size):
         found = pictures()
-        keys = sorted(found)
         answers = {judge: found for judge, found in read_answers().items() if found}
         every = [answer for judge_answers in answers.values() for answer in judge_answers]
-        # Only the judge's own answers choose their next grid.
-        result = state(keys, answers.get(judge, []), size)
+        # Only the judge's own answers choose their next grid, and nothing they've binned comes back.
+        mine = answers.get(judge, [])
+        keys = sorted(set(found) - binned_by(mine))
+        result = state(keys, mine, size)
         grid = list(result["next"])
         random.shuffle(grid)
         return {
@@ -263,18 +292,20 @@ class Ranker:
             "everyone": len(every),
             "judges": len(answers),
             "pictures": len(keys),
+            "binned": len(found) - len(keys),
             "typical_range": result["typical_range"],
         }
 
-    def answer(self, judge, shown, picked):
+    def answer(self, judge, shown, picked, binned):
         found = pictures()
         if len(set(shown)) != len(shown) or len(shown) < 2 or any(key not in found for key in shown):
             raise ValueError("unknown pictures shown")
-        if len(set(picked)) != len(picked) or not picked or any(key not in shown for key in picked):
-            raise ValueError("picked pictures must be among those shown")
+        if problem := answer_problem(shown, picked, binned):
+            raise ValueError(problem)
         file = answer_file(judge)
         file.parent.mkdir(parents=True, exist_ok=True)
-        line = {"shown": shown, "picked": picked, "time": datetime.now(UTC).isoformat(timespec="seconds")}
+        line = {"shown": shown, "picked": picked, **({"binned": binned} if binned else {}),
+                "time": datetime.now(UTC).isoformat(timespec="seconds")}
         with file.open("a", encoding="utf-8") as stream:
             stream.write(json.dumps(line) + "\n")
 
@@ -288,7 +319,8 @@ class Ranker:
         last = json.loads(lines[-1])
         found = pictures()
         return {"grid": [{"image": key, "subject": found[key]["subject"]} for key in last["shown"] if key in found],
-                "picked": [key for key in last["picked"] if key in found]}
+                "picked": [key for key in last["picked"] if key in found],
+                "binned": [key for key in last.get("binned", []) if key in found]}
 
 
 def handler(ranker):
@@ -334,7 +366,7 @@ def handler(ranker):
                 judge, size = body["judge"], min(max(int(body.get("n", 9)), 2), 16)
                 with ranker.lock:
                     if self.path == "/api/answer":
-                        ranker.answer(judge, body["shown"], body["picked"])
+                        ranker.answer(judge, body["shown"], body["picked"], body.get("binned", []))
                         return self.send_json(ranker.payload(judge, size))
                     if self.path == "/api/undo":
                         return self.send_json({"restore": ranker.undo(judge), **ranker.payload(judge, size)})
