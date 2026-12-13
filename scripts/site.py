@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import shutil
+import subprocess
 import sys
 
 from demo.runs import load_manifest, read_json
@@ -34,6 +35,8 @@ def save(results):
 def check(results):
     """Every image the JSON names exists, and every image in site/images is named."""
     named = set()
+    if results.get("video") and not results["video"].startswith("https://"):
+        raise ValueError("the compilation video must be an https:// URL")
     for model in results["models"]:
         if model.get("video") and not model["video"].startswith("https://"):
             raise ValueError(f"{model['id']}: video must be an https:// URL")
@@ -130,6 +133,7 @@ def add(options):
         "tier": options.tier if options.tier is not None else settings.get("tier", previous.get("tier")),
         "paintrs_version": runs[0].paintrs_version,
         "video": options.video or previous.get("video"),
+        "video_start": previous.get("video_start"),
         "runs": entries,
     }
     results["models"] = [m for m in results["models"] if m["id"] != model_id] + [
@@ -166,6 +170,109 @@ def link(options):
     print(f"{options.id}: {options.url or 'video link removed'}")
 
 
+def version(model):
+    """The version number in a model's name, such as (6, 3) for "GPT-6.3 Astra"."""
+    match = re.search(r"\d+(?:\.\d+)*", model["name"])
+    return tuple(int(part) for part in (match[0] if match else "0").split("."))
+
+
+def page_order(models):
+    """The page's default order (defaultOrder in site/app.js): makers by their latest test,
+    then flagship lines first, newest version first."""
+    latest = {}
+    for model in models:
+        latest[model["maker"]] = max(latest.get(model["maker"], ""), model["date"])
+    width = max(len(version(model)) for model in models)
+    order = sorted(models, key=lambda model: (  # missing version parts count as 0, as in app.js: 6 is 6.0
+        model["maker"], model.get("tier", 99), [-number for number in version(model)] + [0] * width, model["name"]))
+    return sorted(order, key=lambda model: latest[model["maker"]], reverse=True)  # stable, so ties keep the order above
+
+
+def stamp(seconds):
+    hours, rest = divmod(int(seconds), 3600)
+    return f"{hours}:{rest // 60:02d}:{rest % 60:02d}" if hours else f"{rest // 60}:{rest % 60:02d}"
+
+
+def compile_videos(options):
+    """Join every model's video into one, in page order, and record where each model starts."""
+    from demo.video import FPS, chapter_file, ffmpeg, probe  # needs Pillow, which the site build doesn't
+
+    output = options.output.resolve()
+    description = output.with_suffix(".txt")
+    if output.suffix.lower() != ".mp4" or output.exists() or description.exists():
+        raise ValueError(f"Choose an unused .mp4 output filename ({output})")
+    results = load()
+    order = page_order(results["models"])
+    videos = [options.videos.resolve() / f"auto-paint-{model['id']}.mp4" for model in order]
+    missing = [video.name for video in videos if not video.is_file()]
+    if missing:
+        raise ValueError(f"No video in {options.videos} for: {', '.join(missing)}")
+
+    starts, chapters, frames = [], [], 0
+    for model, video in zip(order, videos, strict=True):
+        info = probe(video)
+        picture = next(stream for stream in info["streams"] if stream["codec_type"] == "video")
+        if picture["r_frame_rate"] != f"{FPS}/1":
+            raise ValueError(f"{video.name} is not {FPS} fps")
+        starts.append(frames)
+        # Each model's own chapters, moved along; its install card becomes the model's chapter.
+        for index, chapter in enumerate(info["chapters"]):
+            title = model["name"] if index == 0 else chapter["tags"]["title"]
+            chapters.append((title, frames + round(float(chapter["start_time"]) * FPS)))
+        frames += int(picture["nb_frames"])
+
+    playlist = output.with_name(output.stem + ".concat.txt")
+    chapter_data = output.with_name(output.stem + ".ffmeta")
+    with playlist.open("w", encoding="utf-8", newline="\n") as clips:
+        clips.write("ffconcat version 1.0\n")
+        for video, start, end in zip(videos, starts, starts[1:] + [frames], strict=True):
+            clips.write(f"file '{video}'\nduration {(end - start) / FPS:.9f}\n")
+    chapter_file(chapter_data, chapters, frames)
+    try:
+        ffmpeg("-f", "concat", "-safe", 0, "-i", playlist, "-f", "ffmetadata", "-i", chapter_data,
+               "-map", "0:v:0", "-map", "0:a:0", "-map_metadata", 1, "-map_chapters", 1,
+               "-c", "copy", "-movflags", "+faststart", output)
+    finally:
+        playlist.unlink()
+        chapter_data.unlink()
+    streams = {stream["codec_type"]: stream for stream in probe(output)["streams"]}
+    if int(streams["video"]["nb_frames"]) != frames:
+        raise ValueError(f"Expected {frames} frames in {output.name}, got {streams['video']['nb_frames']}")
+    if abs(float(streams["audio"]["duration"]) - frames / FPS) > 0.5:
+        raise ValueError(f"The sound in {output.name} has drifted: {streams['audio']['duration']}s of {frames / FPS}s")
+
+    for model, start in zip(order, starts, strict=True):
+        model["video_start"] = start // FPS
+    results.pop("video", None)  # the old upload doesn't match these offsets
+    save(results)
+
+    lines = [f"{stamp(start / FPS)} {model['name']}" for model, start in zip(order, starts, strict=True)]
+    description.write_text(f"""Title: {len(order)} AI models draw in a Windows 98 paint program | Auto Paint
+
+Each model drew one picture at each reasoning effort in Paintrs, a Windows 98 style paint program, using only mouse and keyboard tools and screenshots. It chose each subject itself. At the end of each run it looks at the finished picture in a fresh session, without being told what it was meant to be, rates it out of 10 and says one last line about it. The rating is only there to set the tone of that line.
+
+Quiet stretches play at 8x speed. Narration plays at normal speed.
+
+{chr(10).join(lines)}
+
+All results, with a link to each picture's place in this video: https://bitplane.github.io/auto-paint/
+Auto Paint: https://github.com/bitplane/auto-paint
+Paintrs: https://github.com/bitplane/paintrs
+""", encoding="utf-8")
+    print(f"{output}: {len(order)} models, {stamp(frames / FPS)}")
+    print(f"{description}: {len(description.read_text(encoding='utf-8'))} characters")
+
+
+def link_compilation(options):
+    results = load()
+    if options.url:
+        results["video"] = options.url
+    else:
+        results.pop("video", None)
+    save(results)
+    print(f"compilation: {options.url or 'video link removed'}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -180,6 +287,11 @@ def main():
     linking = commands.add_parser("link", help="set or clear a model's video URL")
     linking.add_argument("id")
     linking.add_argument("url", nargs="?")
+    compiling = commands.add_parser("compile", help="join every model's video into one and record each model's start")
+    compiling.add_argument("videos", type=Path, help="folder holding auto-paint-<id>.mp4 for every model")
+    compiling.add_argument("output", type=Path, help="the joined .mp4; a YouTube description is written beside it")
+    compilation = commands.add_parser("link-compilation", help="set or clear the joined video's URL")
+    compilation.add_argument("url", nargs="?")
     removing = commands.add_parser("remove", help="delete a model and its drawings from the site")
     removing.add_argument("id")
     commands.add_parser("check", help="check results.json against site/images")
@@ -191,10 +303,14 @@ def main():
             link(options)
         elif options.command == "remove":
             remove(options)
+        elif options.command == "compile":
+            compile_videos(options)
+        elif options.command == "link-compilation":
+            link_compilation(options)
         else:
             check(load())
             print("ok")
-    except (OSError, ValueError, KeyError) as error:
+    except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"site: {error}\n")
     return 0
 

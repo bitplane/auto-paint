@@ -134,7 +134,8 @@
           "command": "auto-paint --harness codex --model terra --effort max",
           "video_seconds": 143
         }
-      ]
+      ],
+      "video_start": 8452
     },
     {
       "id": "claude-fable-5.2",
@@ -270,7 +271,8 @@
           "command": "auto-paint --harness claude --model fable --effort max",
           "video_seconds": 192
         }
-      ]
+      ],
+      "video_start": 775
     },
     {
       "id": "claude-haiku-5.5",
@@ -408,7 +410,8 @@
           "command": "auto-paint --harness claude --model haiku --effort max",
           "video_seconds": 151
         }
-      ]
+      ],
+      "video_start": 1721
     },
     {
       "id": "claude-opus-5.5",
@@ -544,7 +547,8 @@
           "command": "auto-paint --harness claude --model opus --effort max",
           "video_seconds": 222
         }
-      ]
+      ],
+      "video_start": 1041
     },
     {
       "id": "gpt-6-luna",
@@ -680,7 +684,8 @@
           "command": "auto-paint --harness codex --model luna --effort max",
           "video_seconds": 223
         }
-      ]
+      ],
+      "video_start": 8651
     },
     {
       "id": "gpt-6.2-astra",
@@ -816,7 +821,8 @@
           "command": "auto-paint --harness codex --model astra --effort max",
           "video_seconds": 328
         }
-      ]
+      ],
+      "video_start": 6659
     },
     {
       "id": "gpt-6.2-sol",
@@ -952,7 +958,8 @@
           "command": "auto-paint --harness codex --model sol --effort max",
           "video_seconds": 289
         }
-      ]
+      ],
+      "video_start": 7472
     },
     {
       "id": "grok-4.7",
@@ -1068,7 +1075,8 @@
           "cost_label": "Estimated API cost (short context)",
           "video_seconds": 296
         }
-      ]
+      ],
+      "video_start": 11533
     },
     {
       "id": "muse-ember-1.0",
@@ -1206,7 +1214,8 @@
           "cost_label": "Estimated API cost (short context)",
           "video_seconds": 471
         }
-      ]
+      ],
+      "video_start": 13298
     },
     {
       "id": "muse-spark-1.3",
@@ -1343,7 +1352,8 @@
           "cost_label": "Estimated API cost (contributor)",
           "video_seconds": 546
         }
-      ]
+      ],
+      "video_start": 12610
     },
     {
       "id": "muse-wonder-1.0",
@@ -1474,7 +1484,8 @@
           "command": "auto-paint --harness muse --model wonder --effort max",
           "video_seconds": 305
         }
-      ]
+      ],
+      "video_start": 12256
     },
     {
       "id": "gemini-4-argon",
@@ -1560,7 +1571,8 @@
           "cost_label": "Estimated API cost (November 2026 list price)",
           "video_seconds": 510
         }
-      ]
+      ],
+      "video_start": 2641
     },
     {
       "id": "gemini-4-carbon",
@@ -1646,7 +1658,8 @@
           "cost_label": "Estimated API cost (November 2026 list price)",
           "video_seconds": 371
         }
-      ]
+      ],
+      "video_start": 3236
     },
     {
       "id": "gemini-4-hydrogen",
@@ -1757,7 +1770,8 @@
           "cost_label": "Estimated API cost (November 2026 list price)",
           "video_seconds": 315
         }
-      ]
+      ],
+      "video_start": 4056
     },
     {
       "id": "gemini-4-neon",
@@ -1868,7 +1882,8 @@
           "cost_label": "Estimated API cost (November 2026 list price)",
           "video_seconds": 217
         }
-      ]
+      ],
+      "video_start": 3703
     },
     {
       "id": "gpt-6.3-astra",
@@ -2004,7 +2019,8 @@
           "command": "auto-paint --harness codex --model gpt-6.3-astra --effort max",
           "video_seconds": 510
         }
-      ]
+      ],
+      "video_start": 5897
     },
     {
       "id": "claude-sonnet-5.5",
@@ -2140,7 +2156,8 @@
           "command": "auto-paint --harness claude --model sonnet --effort max",
           "video_seconds": 123
         }
-      ]
+      ],
+      "video_start": 1373
     },
     {
       "id": "deepseek-v4.1-flash",
@@ -2231,7 +2248,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 233
         }
-      ]
+      ],
+      "video_start": 1936
     },
     {
       "id": "deepseek-v4.1-flash-oct-17",
@@ -2321,7 +2339,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 259
         }
-      ]
+      ],
+      "video_start": 2261
     },
     {
       "id": "glm-5.3-flash",
@@ -2412,7 +2431,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 340
         }
-      ]
+      ],
+      "video_start": 11114
     },
     {
       "id": "glm-5.4",
@@ -2501,7 +2521,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 229
         }
-      ]
+      ],
+      "video_start": 10529
     },
     {
       "id": "glm-5v-turbo",
@@ -2538,7 +2559,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 5
         }
-      ]
+      ],
+      "video_start": 10941
     },
     {
       "id": "gpt-5.6-luna",
@@ -2675,7 +2697,8 @@
           "command": "auto-paint --harness codex --model gpt-5.6-luna --effort max",
           "video_seconds": 261
         }
-      ]
+      ],
+      "video_start": 8933
     },
     {
       "id": "gpt-6-astra",
@@ -2811,7 +2834,8 @@
           "command": "auto-paint --harness codex --model gpt-6-astra --effort max",
           "video_seconds": 200
         }
-      ]
+      ],
+      "video_start": 7171
     },
     {
       "id": "gpt-6-sol",
@@ -2947,7 +2971,8 @@
           "command": "auto-paint --harness codex --model gpt-6-sol --effort max",
           "video_seconds": 229
         }
-      ]
+      ],
+      "video_start": 8147
     },
     {
       "id": "gpt-6.1-sol",
@@ -3083,7 +3108,8 @@
           "command": "auto-paint --harness codex --model gpt-6.1-sol --effort max",
           "video_seconds": 243
         }
-      ]
+      ],
+      "video_start": 7841
     },
     {
       "id": "gemini-3.8-flash",
@@ -3169,7 +3195,8 @@
           "cost_label": "Estimated API cost (December 2026 list price)",
           "video_seconds": 284
         }
-      ]
+      ],
+      "video_start": 4551
     },
     {
       "id": "grok-4.6",
@@ -3232,7 +3259,8 @@
           "cost_label": "Estimated API cost (short context)",
           "video_seconds": 166
         }
-      ]
+      ],
+      "video_start": 11969
     },
     {
       "id": "hy4",
@@ -3296,7 +3324,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 135
         }
-      ]
+      ],
+      "video_start": 9253
     },
     {
       "id": "inkling-2-small",
@@ -3411,7 +3440,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 479
         }
-      ]
+      ],
+      "video_start": 9561
     },
     {
       "id": "kimi-k3.1-pro",
@@ -3500,7 +3530,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 252
         }
-      ]
+      ],
+      "video_start": 5384
     },
     {
       "id": "mimo-v2.6-pro",
@@ -3589,7 +3620,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 214
         }
-      ]
+      ],
+      "video_start": 10209
     },
     {
       "id": "minimax-m4",
@@ -3679,7 +3711,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 305
         }
-      ]
+      ],
+      "video_start": 4974
     },
     {
       "id": "qwen3.8-max",
@@ -3795,7 +3828,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 398
         }
-      ]
+      ],
+      "video_start": 264
     },
     {
       "id": "qwen4-max",
@@ -3884,7 +3918,8 @@
           "cost_label": "OpenRouter cost",
           "video_seconds": 174
         }
-      ]
+      ],
+      "video_start": 0
     }
   ]
 }

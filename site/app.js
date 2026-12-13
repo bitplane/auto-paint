@@ -54,10 +54,13 @@ function month(iso) {
   return new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
 }
 
+// A model's own video if it has one, otherwise its place in the video of every model joined together.
 function videoAt(model, run) {
-  if (!model.video) return null;
-  const url = new URL(model.video);
-  if (run && run.video_seconds !== undefined) url.searchParams.set("t", run.video_seconds);
+  const start = model.video ? 0 : model.video_start;
+  if (!model.video && (!compilation || start === undefined)) return null;
+  const url = new URL(model.video || compilation);
+  const seconds = start + (run?.video_seconds ?? 0);
+  if (seconds) url.searchParams.set("t", seconds);
   return url.href;
 }
 
@@ -80,6 +83,7 @@ function sortedRuns(model) {
 }
 
 let models = [];
+let compilation = null;  // The URL of every model's video joined into one.
 let sortKey = "default";
 let ascending = false;
 const closed = new Set();
@@ -448,6 +452,7 @@ function setup() {
       return Promise.all([response.json(), people]);
     })
     .then(([data, people]) => {
+      compilation = data.video || null;
       ranking = people?.pictures?.length ? people : null;
       for (const entry of ranking?.pictures || []) ranked.set(entry.image, entry);
       models = data.models.map((model) => {
