@@ -73,12 +73,18 @@ A run that fails, or finishes without drawing anything, gets no result. Leave it
 
 Don't rank or describe models by their score. Each model rates its own picture, and the rating only sets the tone of its closing line.
 
-Once the video is on YouTube:
+Models go on YouTube in batches, joined into one video, rather than one upload each. Put each new model's video in one folder, then join the ones the site has no video for yet:
 
 ```sh
-python scripts/site.py link gpt-6.3-astra https://youtu.be/VIDEO_ID
+python scripts/site.py compile ~/Downloads/auto-paint-videos ~/Downloads/auto-paint-videos/batch-2.mp4
 ```
 
-The video link is optional. Without one, the page shows no video links. With one, each run links to its own start time.
+`compile` joins them in page order without re-encoding and records where each model starts. It writes `batch-2.txt` beside the video: a title and a description with a chapter per model. Upload the video with that text, then give the URL to the models in it:
+
+```sh
+python scripts/site.py link-compilation https://youtu.be/VIDEO_ID
+```
+
+Each run then links to its own start time in that video. A model with a video to itself takes `python scripts/site.py link <id> <url>` instead. Until a model has a URL, the page shows no video links for it. Uploads longer than 15 minutes need a phone-verified YouTube account.
 
 Commit `site/results.json` and `site/images/<id>/` and nothing else from the run. `python scripts/site.py check` fails if the JSON and the images disagree.

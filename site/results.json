@@ -135,7 +135,8 @@
           "video_seconds": 143
         }
       ],
-      "video_start": 8452
+      "video_start": 8452,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "claude-fable-5.2",
@@ -272,7 +273,8 @@
           "video_seconds": 192
         }
       ],
-      "video_start": 775
+      "video_start": 775,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "claude-haiku-5.5",
@@ -411,7 +413,8 @@
           "video_seconds": 151
         }
       ],
-      "video_start": 1721
+      "video_start": 1721,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "claude-opus-5.5",
@@ -548,7 +551,8 @@
           "video_seconds": 222
         }
       ],
-      "video_start": 1041
+      "video_start": 1041,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-6-luna",
@@ -685,7 +689,8 @@
           "video_seconds": 223
         }
       ],
-      "video_start": 8651
+      "video_start": 8651,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-6.2-astra",
@@ -822,7 +827,8 @@
           "video_seconds": 328
         }
       ],
-      "video_start": 6659
+      "video_start": 6659,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-6.2-sol",
@@ -959,7 +965,8 @@
           "video_seconds": 289
         }
       ],
-      "video_start": 7472
+      "video_start": 7472,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "grok-4.7",
@@ -1076,7 +1083,8 @@
           "video_seconds": 296
         }
       ],
-      "video_start": 11533
+      "video_start": 11533,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "muse-ember-1.0",
@@ -1215,7 +1223,8 @@
           "video_seconds": 471
         }
       ],
-      "video_start": 13298
+      "video_start": 13298,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "muse-spark-1.3",
@@ -1353,7 +1362,8 @@
           "video_seconds": 546
         }
       ],
-      "video_start": 12610
+      "video_start": 12610,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "muse-wonder-1.0",
@@ -1485,7 +1495,8 @@
           "video_seconds": 305
         }
       ],
-      "video_start": 12256
+      "video_start": 12256,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gemini-4-argon",
@@ -1572,7 +1583,8 @@
           "video_seconds": 510
         }
       ],
-      "video_start": 2641
+      "video_start": 2641,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gemini-4-carbon",
@@ -1659,7 +1671,8 @@
           "video_seconds": 371
         }
       ],
-      "video_start": 3236
+      "video_start": 3236,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gemini-4-hydrogen",
@@ -1771,7 +1784,8 @@
           "video_seconds": 315
         }
       ],
-      "video_start": 4056
+      "video_start": 4056,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gemini-4-neon",
@@ -1883,7 +1897,8 @@
           "video_seconds": 217
         }
       ],
-      "video_start": 3703
+      "video_start": 3703,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-6.3-astra",
@@ -2020,7 +2035,8 @@
           "video_seconds": 510
         }
       ],
-      "video_start": 5897
+      "video_start": 5897,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "claude-sonnet-5.5",
@@ -2157,7 +2173,8 @@
           "video_seconds": 123
         }
       ],
-      "video_start": 1373
+      "video_start": 1373,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "deepseek-v4.1-flash",
@@ -2249,7 +2266,8 @@
           "video_seconds": 233
         }
       ],
-      "video_start": 1936
+      "video_start": 1936,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "deepseek-v4.1-flash-oct-17",
@@ -2340,7 +2358,8 @@
           "video_seconds": 259
         }
       ],
-      "video_start": 2261
+      "video_start": 2261,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "glm-5.3-flash",
@@ -2432,7 +2451,8 @@
           "video_seconds": 340
         }
       ],
-      "video_start": 11114
+      "video_start": 11114,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "glm-5.4",
@@ -2522,7 +2542,8 @@
           "video_seconds": 229
         }
       ],
-      "video_start": 10529
+      "video_start": 10529,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "glm-5v-turbo",
@@ -2560,7 +2581,8 @@
           "video_seconds": 5
         }
       ],
-      "video_start": 10941
+      "video_start": 10941,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-5.6-luna",
@@ -2698,7 +2720,8 @@
           "video_seconds": 261
         }
       ],
-      "video_start": 8933
+      "video_start": 8933,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-6-astra",
@@ -2835,7 +2858,8 @@
           "video_seconds": 200
         }
       ],
-      "video_start": 7171
+      "video_start": 7171,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-6-sol",
@@ -2972,7 +2996,8 @@
           "video_seconds": 229
         }
       ],
-      "video_start": 8147
+      "video_start": 8147,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gpt-6.1-sol",
@@ -3109,7 +3134,8 @@
           "video_seconds": 243
         }
       ],
-      "video_start": 7841
+      "video_start": 7841,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "gemini-3.8-flash",
@@ -3196,7 +3222,8 @@
           "video_seconds": 284
         }
       ],
-      "video_start": 4551
+      "video_start": 4551,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "grok-4.6",
@@ -3260,7 +3287,8 @@
           "video_seconds": 166
         }
       ],
-      "video_start": 11969
+      "video_start": 11969,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "hy4",
@@ -3325,7 +3353,8 @@
           "video_seconds": 135
         }
       ],
-      "video_start": 9253
+      "video_start": 9253,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "inkling-2-small",
@@ -3441,7 +3470,8 @@
           "video_seconds": 479
         }
       ],
-      "video_start": 9561
+      "video_start": 9561,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "kimi-k3.1-pro",
@@ -3531,7 +3561,8 @@
           "video_seconds": 252
         }
       ],
-      "video_start": 5384
+      "video_start": 5384,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "mimo-v2.6-pro",
@@ -3621,7 +3652,8 @@
           "video_seconds": 214
         }
       ],
-      "video_start": 10209
+      "video_start": 10209,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "minimax-m4",
@@ -3712,7 +3744,8 @@
           "video_seconds": 305
         }
       ],
-      "video_start": 4974
+      "video_start": 4974,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "qwen3.8-max",
@@ -3829,7 +3862,8 @@
           "video_seconds": 398
         }
       ],
-      "video_start": 264
+      "video_start": 264,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     },
     {
       "id": "qwen4-max",
@@ -3919,7 +3953,8 @@
           "video_seconds": 174
         }
       ],
-      "video_start": 0
+      "video_start": 0,
+      "video": "https://youtu.be/6N3AXIgzW8c"
     }
   ]
 }

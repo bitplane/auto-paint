@@ -35,8 +35,6 @@ def save(results):
 def check(results):
     """Every image the JSON names exists, and every image in site/images is named."""
     named = set()
-    if results.get("video") and not results["video"].startswith("https://"):
-        raise ValueError("the compilation video must be an https:// URL")
     for model in results["models"]:
         if model.get("video") and not model["video"].startswith("https://"):
             raise ValueError(f"{model['id']}: video must be an https:// URL")
@@ -166,6 +164,7 @@ def link(options):
         model["video"] = options.url
     else:
         model.pop("video", None)
+    model.pop("video_start", None)  # the model's own video starts at 0
     save(results)
     print(f"{options.id}: {options.url or 'video link removed'}")
 
@@ -194,7 +193,7 @@ def stamp(seconds):
 
 
 def compile_videos(options):
-    """Join every model's video into one, in page order, and record where each model starts."""
+    """Join the videos of the models that aren't on YouTube yet, in page order, and record where each starts."""
     from demo.video import FPS, chapter_file, ffmpeg, probe  # needs Pillow, which the site build doesn't
 
     output = options.output.resolve()
@@ -202,7 +201,9 @@ def compile_videos(options):
     if output.suffix.lower() != ".mp4" or output.exists() or description.exists():
         raise ValueError(f"Choose an unused .mp4 output filename ({output})")
     results = load()
-    order = page_order(results["models"])
+    order = [model for model in page_order(results["models"]) if not model.get("video")]
+    if not order:
+        raise ValueError("Every model already has a video")
     videos = [options.videos.resolve() / f"auto-paint-{model['id']}.mp4" for model in order]
     missing = [video.name for video in videos if not video.is_file()]
     if missing:
@@ -243,11 +244,10 @@ def compile_videos(options):
 
     for model, start in zip(order, starts, strict=True):
         model["video_start"] = start // FPS
-    results.pop("video", None)  # the old upload doesn't match these offsets
     save(results)
 
     lines = [f"{stamp(start / FPS)} {model['name']}" for model, start in zip(order, starts, strict=True)]
-    description.write_text(f"""Title: {len(order)} AI models draw in a Windows 98 paint program | Auto Paint
+    description.write_text(f"""Title: {len(order)} AI {"model draws" if len(order) == 1 else "models draw"} in a Windows 98 paint program | Auto Paint
 
 Each model drew one picture at each reasoning effort in Paintrs, a Windows 98 style paint program, using only mouse and keyboard tools and screenshots. It chose each subject itself. At the end of each run it looks at the finished picture in a fresh session, without being told what it was meant to be, rates it out of 10 and says one last line about it. The rating is only there to set the tone of that line.
 
@@ -264,13 +264,15 @@ Paintrs: https://github.com/bitplane/paintrs
 
 
 def link_compilation(options):
+    """Give the joined video's URL to the models compile put in it."""
     results = load()
-    if options.url:
-        results["video"] = options.url
-    else:
-        results.pop("video", None)
+    joined = [model for model in results["models"] if "video_start" in model and not model.get("video")]
+    if not joined:
+        raise ValueError("No models are waiting for a joined video; run compile first")
+    for model in joined:
+        model["video"] = options.url
     save(results)
-    print(f"compilation: {options.url or 'video link removed'}")
+    print(f"{options.url}: {len(joined)} models")
 
 
 def main():
@@ -287,11 +289,11 @@ def main():
     linking = commands.add_parser("link", help="set or clear a model's video URL")
     linking.add_argument("id")
     linking.add_argument("url", nargs="?")
-    compiling = commands.add_parser("compile", help="join every model's video into one and record each model's start")
+    compiling = commands.add_parser("compile", help="join the videos of models with no video yet into one, recording each model's start")
     compiling.add_argument("videos", type=Path, help="folder holding auto-paint-<id>.mp4 for every model")
     compiling.add_argument("output", type=Path, help="the joined .mp4; a YouTube description is written beside it")
-    compilation = commands.add_parser("link-compilation", help="set or clear the joined video's URL")
-    compilation.add_argument("url", nargs="?")
+    compilation = commands.add_parser("link-compilation", help="set the joined video's URL on the models compile put in it")
+    compilation.add_argument("url")
     removing = commands.add_parser("remove", help="delete a model and its drawings from the site")
     removing.add_argument("id")
     commands.add_parser("check", help="check results.json against site/images")
