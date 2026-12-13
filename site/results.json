@@ -32,7 +32,9 @@
             "reasoning": 87
           },
           "command": "auto-paint --harness codex --model terra --effort low",
-          "video_seconds": 5
+          "video_seconds": 8457,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -57,7 +59,9 @@
             "reasoning": 159
           },
           "command": "auto-paint --harness codex --model terra --effort medium",
-          "video_seconds": 30
+          "video_seconds": 8482,
+          "clip_seconds": 30,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -82,7 +86,9 @@
             "reasoning": 330
           },
           "command": "auto-paint --harness codex --model terra --effort high",
-          "video_seconds": 63
+          "video_seconds": 8515,
+          "clip_seconds": 63,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -107,7 +113,9 @@
             "reasoning": 1546
           },
           "command": "auto-paint --harness codex --model terra --effort xhigh",
-          "video_seconds": 97
+          "video_seconds": 8549,
+          "clip_seconds": 97,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -132,11 +140,11 @@
             "reasoning": 6515
           },
           "command": "auto-paint --harness codex --model terra --effort max",
-          "video_seconds": 143
+          "video_seconds": 8595,
+          "clip_seconds": 143,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 8452,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "claude-fable-5.2",
@@ -170,7 +178,9 @@
             "reasoning": 687
           },
           "command": "auto-paint --harness claude --model fable --effort low",
-          "video_seconds": 5
+          "video_seconds": 780,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -195,7 +205,9 @@
             "reasoning": 1092
           },
           "command": "auto-paint --harness claude --model fable --effort medium",
-          "video_seconds": 43
+          "video_seconds": 818,
+          "clip_seconds": 43,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -220,7 +232,9 @@
             "reasoning": 3598
           },
           "command": "auto-paint --harness claude --model fable --effort high",
-          "video_seconds": 79
+          "video_seconds": 854,
+          "clip_seconds": 79,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -245,7 +259,9 @@
             "reasoning": 7260
           },
           "command": "auto-paint --harness claude --model fable --effort xhigh",
-          "video_seconds": 132
+          "video_seconds": 907,
+          "clip_seconds": 132,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -270,11 +286,11 @@
             "reasoning": 19658
           },
           "command": "auto-paint --harness claude --model fable --effort max",
-          "video_seconds": 192
+          "video_seconds": 967,
+          "clip_seconds": 192,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 775,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "claude-haiku-5.5",
@@ -309,7 +325,9 @@
           },
           "command": "auto-paint --harness claude --model haiku --effort low",
           "mismatch": true,
-          "video_seconds": 5
+          "video_seconds": 1726,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -335,7 +353,9 @@
           },
           "command": "auto-paint --harness claude --model haiku --effort medium",
           "mismatch": true,
-          "video_seconds": 35
+          "video_seconds": 1756,
+          "clip_seconds": 35,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -360,7 +380,9 @@
             "reasoning": 3640
           },
           "command": "auto-paint --harness claude --model haiku --effort high",
-          "video_seconds": 68
+          "video_seconds": 1789,
+          "clip_seconds": 68,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -385,7 +407,9 @@
             "reasoning": 5945
           },
           "command": "auto-paint --harness claude --model haiku --effort xhigh",
-          "video_seconds": 111
+          "video_seconds": 1832,
+          "clip_seconds": 111,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -410,11 +434,11 @@
             "reasoning": 37197
           },
           "command": "auto-paint --harness claude --model haiku --effort max",
-          "video_seconds": 151
+          "video_seconds": 1872,
+          "clip_seconds": 151,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 1721,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "claude-opus-5.5",
@@ -448,7 +472,9 @@
             "reasoning": 458
           },
           "command": "auto-paint --harness claude --model opus --effort low",
-          "video_seconds": 5
+          "video_seconds": 1046,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -473,7 +499,9 @@
             "reasoning": 1422
           },
           "command": "auto-paint --harness claude --model opus --effort medium",
-          "video_seconds": 28
+          "video_seconds": 1069,
+          "clip_seconds": 28,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -498,7 +526,9 @@
             "reasoning": 2478
           },
           "command": "auto-paint --harness claude --model opus --effort high",
-          "video_seconds": 79
+          "video_seconds": 1120,
+          "clip_seconds": 79,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -523,7 +553,9 @@
             "reasoning": 5197
           },
           "command": "auto-paint --harness claude --model opus --effort xhigh",
-          "video_seconds": 140
+          "video_seconds": 1181,
+          "clip_seconds": 140,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -548,11 +580,11 @@
             "reasoning": 36697
           },
           "command": "auto-paint --harness claude --model opus --effort max",
-          "video_seconds": 222
+          "video_seconds": 1263,
+          "clip_seconds": 222,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 1041,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-6-luna",
@@ -586,7 +618,9 @@
             "reasoning": 79
           },
           "command": "auto-paint --harness codex --model luna --effort low",
-          "video_seconds": 5
+          "video_seconds": 8656,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -611,7 +645,9 @@
             "reasoning": 1116
           },
           "command": "auto-paint --harness codex --model luna --effort medium",
-          "video_seconds": 36
+          "video_seconds": 8687,
+          "clip_seconds": 36,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -636,7 +672,9 @@
             "reasoning": 3789
           },
           "command": "auto-paint --harness codex --model luna --effort high",
-          "video_seconds": 88
+          "video_seconds": 8739,
+          "clip_seconds": 88,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -661,7 +699,9 @@
             "reasoning": 8782
           },
           "command": "auto-paint --harness codex --model luna --effort xhigh",
-          "video_seconds": 156
+          "video_seconds": 8807,
+          "clip_seconds": 156,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -686,11 +726,11 @@
             "reasoning": 7682
           },
           "command": "auto-paint --harness codex --model luna --effort max",
-          "video_seconds": 223
+          "video_seconds": 8874,
+          "clip_seconds": 223,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 8651,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-6.2-astra",
@@ -724,7 +764,9 @@
             "reasoning": 60
           },
           "command": "auto-paint --harness codex --model astra --effort low",
-          "video_seconds": 5
+          "video_seconds": 6664,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -749,7 +791,9 @@
             "reasoning": 192
           },
           "command": "auto-paint --harness codex --model astra --effort medium",
-          "video_seconds": 51
+          "video_seconds": 6710,
+          "clip_seconds": 51,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -774,7 +818,9 @@
             "reasoning": 1358
           },
           "command": "auto-paint --harness codex --model astra --effort high",
-          "video_seconds": 108
+          "video_seconds": 6767,
+          "clip_seconds": 108,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -799,7 +845,9 @@
             "reasoning": 3661
           },
           "command": "auto-paint --harness codex --model astra --effort xhigh",
-          "video_seconds": 232
+          "video_seconds": 6891,
+          "clip_seconds": 232,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -824,11 +872,11 @@
             "reasoning": 27884
           },
           "command": "auto-paint --harness codex --model astra --effort max",
-          "video_seconds": 328
+          "video_seconds": 6987,
+          "clip_seconds": 328,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 6659,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-6.2-sol",
@@ -862,7 +910,9 @@
             "reasoning": 151
           },
           "command": "auto-paint --harness codex --model sol --effort low",
-          "video_seconds": 5
+          "video_seconds": 7477,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -887,7 +937,9 @@
             "reasoning": 1756
           },
           "command": "auto-paint --harness codex --model sol --effort medium",
-          "video_seconds": 53
+          "video_seconds": 7525,
+          "clip_seconds": 53,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -912,7 +964,9 @@
             "reasoning": 4975
           },
           "command": "auto-paint --harness codex --model sol --effort high",
-          "video_seconds": 128
+          "video_seconds": 7600,
+          "clip_seconds": 128,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -937,7 +991,9 @@
             "reasoning": 4708
           },
           "command": "auto-paint --harness codex --model sol --effort xhigh",
-          "video_seconds": 222
+          "video_seconds": 7694,
+          "clip_seconds": 222,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -962,11 +1018,11 @@
             "reasoning": 24601
           },
           "command": "auto-paint --harness codex --model sol --effort max",
-          "video_seconds": 289
+          "video_seconds": 7761,
+          "clip_seconds": 289,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 7472,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "grok-4.7",
@@ -1001,7 +1057,9 @@
           },
           "command": "auto-paint --harness grok --model grok-4.7 --effort low",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 5
+          "video_seconds": 11538,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1028,7 +1086,9 @@
           "command": "auto-paint --harness grok --model grok-4.7 --effort medium",
           "mismatch": true,
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 138
+          "video_seconds": 11671,
+          "clip_seconds": 138,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1054,7 +1114,9 @@
           },
           "command": "auto-paint --harness grok --model grok-4.7 --effort high",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 221
+          "video_seconds": 11754,
+          "clip_seconds": 221,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -1080,11 +1142,11 @@
           },
           "command": "auto-paint --harness grok --model grok-4.7 --effort xhigh",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 296
+          "video_seconds": 11829,
+          "clip_seconds": 296,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 11533,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "muse-ember-1.0",
@@ -1118,7 +1180,9 @@
           },
           "command": "auto-paint --harness muse --model ember --effort low",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 5
+          "video_seconds": 13303,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1143,7 +1207,9 @@
           },
           "command": "auto-paint --harness muse --model ember --effort medium",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 67
+          "video_seconds": 13365,
+          "clip_seconds": 67,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1169,7 +1235,9 @@
           "command": "auto-paint --harness muse --model ember --effort high",
           "mismatch": true,
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 163
+          "video_seconds": 13461,
+          "clip_seconds": 163,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -1194,7 +1262,9 @@
           },
           "command": "auto-paint --harness muse --model ember --effort xhigh",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 383
+          "video_seconds": 13681,
+          "clip_seconds": 383,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -1220,11 +1290,11 @@
           "command": "auto-paint --harness muse --model ember --effort max",
           "mismatch": true,
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 471
+          "video_seconds": 13769,
+          "clip_seconds": 471,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 13298,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "muse-spark-1.3",
@@ -1258,7 +1328,9 @@
           },
           "command": "auto-paint --harness muse --model spark-1.3-contributor --effort low",
           "cost_label": "Estimated API cost (contributor)",
-          "video_seconds": 5
+          "video_seconds": 12615,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1284,7 +1356,9 @@
           "command": "auto-paint --harness muse --model spark-1.3-contributor --effort medium",
           "mismatch": true,
           "cost_label": "Estimated API cost (contributor)",
-          "video_seconds": 105
+          "video_seconds": 12715,
+          "clip_seconds": 105,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1309,7 +1383,9 @@
           },
           "command": "auto-paint --harness muse --model spark-1.3-contributor --effort high",
           "cost_label": "Estimated API cost (contributor)",
-          "video_seconds": 274
+          "video_seconds": 12884,
+          "clip_seconds": 274,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -1334,7 +1410,9 @@
           },
           "command": "auto-paint --harness muse --model spark-1.3-contributor --effort xhigh",
           "cost_label": "Estimated API cost (contributor)",
-          "video_seconds": 415
+          "video_seconds": 13025,
+          "clip_seconds": 415,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -1359,11 +1437,11 @@
           },
           "command": "auto-paint --harness muse --model spark-1.3-contributor --effort max",
           "cost_label": "Estimated API cost (contributor)",
-          "video_seconds": 546
+          "video_seconds": 13156,
+          "clip_seconds": 546,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 12610,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "muse-wonder-1.0",
@@ -1396,7 +1474,9 @@
             "reasoning": 1708
           },
           "command": "auto-paint --harness muse --model wonder --effort low",
-          "video_seconds": 5
+          "video_seconds": 12261,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1420,7 +1500,9 @@
             "reasoning": 2601
           },
           "command": "auto-paint --harness muse --model wonder --effort medium",
-          "video_seconds": 55
+          "video_seconds": 12311,
+          "clip_seconds": 55,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1444,7 +1526,9 @@
             "reasoning": 2482
           },
           "command": "auto-paint --harness muse --model wonder --effort high",
-          "video_seconds": 117
+          "video_seconds": 12373,
+          "clip_seconds": 117,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -1468,7 +1552,9 @@
             "reasoning": 9647
           },
           "command": "auto-paint --harness muse --model wonder --effort xhigh",
-          "video_seconds": 199
+          "video_seconds": 12455,
+          "clip_seconds": 199,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -1492,11 +1578,11 @@
             "reasoning": 3295
           },
           "command": "auto-paint --harness muse --model wonder --effort max",
-          "video_seconds": 305
+          "video_seconds": 12561,
+          "clip_seconds": 305,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 12256,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gemini-4-argon",
@@ -1530,7 +1616,9 @@
           },
           "command": "auto-paint --harness agy --model argon --effort low",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 5
+          "video_seconds": 2646,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1555,7 +1643,9 @@
           },
           "command": "auto-paint --harness agy --model argon --effort medium",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 357
+          "video_seconds": 2998,
+          "clip_seconds": 357,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1580,11 +1670,11 @@
           },
           "command": "auto-paint --harness agy --model argon --effort high",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 510
+          "video_seconds": 3151,
+          "clip_seconds": 510,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 2641,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gemini-4-carbon",
@@ -1618,7 +1708,9 @@
           },
           "command": "auto-paint --harness agy --model carbon --effort low",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 5
+          "video_seconds": 3241,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1643,7 +1735,9 @@
           },
           "command": "auto-paint --harness agy --model carbon --effort medium",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 232
+          "video_seconds": 3468,
+          "clip_seconds": 232,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1668,11 +1762,11 @@
           },
           "command": "auto-paint --harness agy --model carbon --effort high",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 371
+          "video_seconds": 3607,
+          "clip_seconds": 371,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 3236,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gemini-4-hydrogen",
@@ -1706,7 +1800,9 @@
           },
           "command": "auto-paint --harness agy --model hydrogen --effort low",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 5
+          "video_seconds": 4061,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1731,7 +1827,9 @@
           },
           "command": "auto-paint --harness agy --model hydrogen --effort medium",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 181
+          "video_seconds": 4237,
+          "clip_seconds": 181,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1756,7 +1854,9 @@
           },
           "command": "auto-paint --harness agy --model hydrogen --effort high",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 233
+          "video_seconds": 4289,
+          "clip_seconds": 233,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -1781,11 +1881,11 @@
           },
           "command": "auto-paint --harness agy --model hydrogen --effort xhigh",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 315
+          "video_seconds": 4371,
+          "clip_seconds": 315,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 4056,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gemini-4-neon",
@@ -1819,7 +1919,9 @@
           },
           "command": "auto-paint --harness agy --model neon --effort low",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 5
+          "video_seconds": 3708,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1844,7 +1946,9 @@
           },
           "command": "auto-paint --harness agy --model neon --effort medium",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 60
+          "video_seconds": 3763,
+          "clip_seconds": 60,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1869,7 +1973,9 @@
           },
           "command": "auto-paint --harness agy --model neon --effort high",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 136
+          "video_seconds": 3839,
+          "clip_seconds": 136,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -1894,11 +2000,11 @@
           },
           "command": "auto-paint --harness agy --model neon --effort xhigh",
           "cost_label": "Estimated API cost (November 2026 list price)",
-          "video_seconds": 217
+          "video_seconds": 3920,
+          "clip_seconds": 217,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 3703,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-6.3-astra",
@@ -1932,7 +2038,9 @@
             "reasoning": 30
           },
           "command": "auto-paint --harness codex --model gpt-6.3-astra --effort low",
-          "video_seconds": 5
+          "video_seconds": 5902,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -1957,7 +2065,9 @@
             "reasoning": 206
           },
           "command": "auto-paint --harness codex --model gpt-6.3-astra --effort medium",
-          "video_seconds": 65
+          "video_seconds": 5962,
+          "clip_seconds": 65,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -1982,7 +2092,9 @@
             "reasoning": 1146
           },
           "command": "auto-paint --harness codex --model gpt-6.3-astra --effort high",
-          "video_seconds": 141
+          "video_seconds": 6038,
+          "clip_seconds": 141,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -2007,7 +2119,9 @@
             "reasoning": 3496
           },
           "command": "auto-paint --harness codex --model gpt-6.3-astra --effort xhigh",
-          "video_seconds": 304
+          "video_seconds": 6201,
+          "clip_seconds": 304,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2032,11 +2146,11 @@
             "reasoning": 9844
           },
           "command": "auto-paint --harness codex --model gpt-6.3-astra --effort max",
-          "video_seconds": 510
+          "video_seconds": 6407,
+          "clip_seconds": 510,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 5897,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "claude-sonnet-5.5",
@@ -2070,7 +2184,9 @@
             "reasoning": 778
           },
           "command": "auto-paint --harness claude --model sonnet --effort low",
-          "video_seconds": 5
+          "video_seconds": 1378,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -2095,7 +2211,9 @@
             "reasoning": 696
           },
           "command": "auto-paint --harness claude --model sonnet --effort medium",
-          "video_seconds": 29
+          "video_seconds": 1402,
+          "clip_seconds": 29,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2120,7 +2238,9 @@
             "reasoning": 2162
           },
           "command": "auto-paint --harness claude --model sonnet --effort high",
-          "video_seconds": 47
+          "video_seconds": 1420,
+          "clip_seconds": 47,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -2145,7 +2265,9 @@
             "reasoning": 4633
           },
           "command": "auto-paint --harness claude --model sonnet --effort xhigh",
-          "video_seconds": 78
+          "video_seconds": 1451,
+          "clip_seconds": 78,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2170,11 +2292,11 @@
             "reasoning": 114660
           },
           "command": "auto-paint --harness claude --model sonnet --effort max",
-          "video_seconds": 123
+          "video_seconds": 1496,
+          "clip_seconds": 123,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 1373,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "deepseek-v4.1-flash",
@@ -2209,7 +2331,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 1941,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2236,7 +2360,9 @@
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort high",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 83
+          "video_seconds": 2019,
+          "clip_seconds": 83,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2263,11 +2389,11 @@
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash --effort max",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 233
+          "video_seconds": 2169,
+          "clip_seconds": 233,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 1936,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "deepseek-v4.1-flash-oct-17",
@@ -2302,7 +2428,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash-1017 --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 2266,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2329,7 +2457,9 @@
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash-1017 --effort high",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 90
+          "video_seconds": 2351,
+          "clip_seconds": 90,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2355,11 +2485,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/deepseek/deepseek-v4.1-flash-1017 --effort max",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 259
+          "video_seconds": 2520,
+          "clip_seconds": 259,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 2261,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "glm-5.3-flash",
@@ -2395,7 +2525,9 @@
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort low",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 11119,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2422,7 +2554,9 @@
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort high",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 189
+          "video_seconds": 11303,
+          "clip_seconds": 189,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2448,11 +2582,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.3-flash --effort max",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 340
+          "video_seconds": 11454,
+          "clip_seconds": 340,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 11114,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "glm-5.4",
@@ -2487,7 +2621,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.4 --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 10534,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2513,7 +2649,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.4 --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 120
+          "video_seconds": 10649,
+          "clip_seconds": 120,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2539,11 +2677,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5.4 --effort max",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 229
+          "video_seconds": 10758,
+          "clip_seconds": 229,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 10529,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "glm-5v-turbo",
@@ -2578,11 +2716,11 @@
           "command": "auto-paint --harness opencode --model openrouter/z-ai/glm-5v-turbo",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 10946,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 10941,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-5.6-luna",
@@ -2616,7 +2754,9 @@
             "reasoning": 685
           },
           "command": "auto-paint --harness codex --model gpt-5.6-luna --effort low",
-          "video_seconds": 5
+          "video_seconds": 8938,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -2642,7 +2782,9 @@
           },
           "command": "auto-paint --harness codex --model gpt-5.6-luna --effort medium",
           "mismatch": true,
-          "video_seconds": 63
+          "video_seconds": 8996,
+          "clip_seconds": 63,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2667,7 +2809,9 @@
             "reasoning": 2897
           },
           "command": "auto-paint --harness codex --model gpt-5.6-luna --effort high",
-          "video_seconds": 139
+          "video_seconds": 9072,
+          "clip_seconds": 139,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -2692,7 +2836,9 @@
             "reasoning": 5602
           },
           "command": "auto-paint --harness codex --model gpt-5.6-luna --effort xhigh",
-          "video_seconds": 198
+          "video_seconds": 9131,
+          "clip_seconds": 198,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2717,11 +2863,11 @@
             "reasoning": 5936
           },
           "command": "auto-paint --harness codex --model gpt-5.6-luna --effort max",
-          "video_seconds": 261
+          "video_seconds": 9194,
+          "clip_seconds": 261,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 8933,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-6-astra",
@@ -2755,7 +2901,9 @@
             "reasoning": 246
           },
           "command": "auto-paint --harness codex --model gpt-6-astra --effort low",
-          "video_seconds": 5
+          "video_seconds": 7176,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -2780,7 +2928,9 @@
             "reasoning": 222
           },
           "command": "auto-paint --harness codex --model gpt-6-astra --effort medium",
-          "video_seconds": 51
+          "video_seconds": 7222,
+          "clip_seconds": 51,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2805,7 +2955,9 @@
             "reasoning": 1151
           },
           "command": "auto-paint --harness codex --model gpt-6-astra --effort high",
-          "video_seconds": 102
+          "video_seconds": 7273,
+          "clip_seconds": 102,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -2830,7 +2982,9 @@
             "reasoning": 3543
           },
           "command": "auto-paint --harness codex --model gpt-6-astra --effort xhigh",
-          "video_seconds": 142
+          "video_seconds": 7313,
+          "clip_seconds": 142,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2855,11 +3009,11 @@
             "reasoning": 8142
           },
           "command": "auto-paint --harness codex --model gpt-6-astra --effort max",
-          "video_seconds": 200
+          "video_seconds": 7371,
+          "clip_seconds": 200,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 7171,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-6-sol",
@@ -2893,7 +3047,9 @@
             "reasoning": 460
           },
           "command": "auto-paint --harness codex --model gpt-6-sol --effort low",
-          "video_seconds": 5
+          "video_seconds": 8152,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -2918,7 +3074,9 @@
             "reasoning": 1706
           },
           "command": "auto-paint --harness codex --model gpt-6-sol --effort medium",
-          "video_seconds": 44
+          "video_seconds": 8191,
+          "clip_seconds": 44,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -2943,7 +3101,9 @@
             "reasoning": 3696
           },
           "command": "auto-paint --harness codex --model gpt-6-sol --effort high",
-          "video_seconds": 80
+          "video_seconds": 8227,
+          "clip_seconds": 80,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -2968,7 +3128,9 @@
             "reasoning": 5846
           },
           "command": "auto-paint --harness codex --model gpt-6-sol --effort xhigh",
-          "video_seconds": 153
+          "video_seconds": 8300,
+          "clip_seconds": 153,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -2993,11 +3155,11 @@
             "reasoning": 8545
           },
           "command": "auto-paint --harness codex --model gpt-6-sol --effort max",
-          "video_seconds": 229
+          "video_seconds": 8376,
+          "clip_seconds": 229,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 8147,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gpt-6.1-sol",
@@ -3031,7 +3193,9 @@
             "reasoning": 130
           },
           "command": "auto-paint --harness codex --model gpt-6.1-sol --effort low",
-          "video_seconds": 5
+          "video_seconds": 7846,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -3056,7 +3220,9 @@
             "reasoning": 805
           },
           "command": "auto-paint --harness codex --model gpt-6.1-sol --effort medium",
-          "video_seconds": 39
+          "video_seconds": 7880,
+          "clip_seconds": 39,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3081,7 +3247,9 @@
             "reasoning": 3966
           },
           "command": "auto-paint --harness codex --model gpt-6.1-sol --effort high",
-          "video_seconds": 84
+          "video_seconds": 7925,
+          "clip_seconds": 84,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -3106,7 +3274,9 @@
             "reasoning": 5741
           },
           "command": "auto-paint --harness codex --model gpt-6.1-sol --effort xhigh",
-          "video_seconds": 157
+          "video_seconds": 7998,
+          "clip_seconds": 157,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -3131,11 +3301,11 @@
             "reasoning": 6197
           },
           "command": "auto-paint --harness codex --model gpt-6.1-sol --effort max",
-          "video_seconds": 243
+          "video_seconds": 8084,
+          "clip_seconds": 243,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 7841,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "gemini-3.8-flash",
@@ -3169,7 +3339,9 @@
           },
           "command": "auto-paint --harness agy --model gemini-3.8-flash --effort low",
           "cost_label": "Estimated API cost (December 2026 list price)",
-          "video_seconds": 5
+          "video_seconds": 4556,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -3194,7 +3366,9 @@
           },
           "command": "auto-paint --harness agy --model gemini-3.8-flash --effort medium",
           "cost_label": "Estimated API cost (December 2026 list price)",
-          "video_seconds": 173
+          "video_seconds": 4724,
+          "clip_seconds": 173,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3219,11 +3393,11 @@
           },
           "command": "auto-paint --harness agy --model gemini-3.8-flash --effort high",
           "cost_label": "Estimated API cost (December 2026 list price)",
-          "video_seconds": 284
+          "video_seconds": 4835,
+          "clip_seconds": 284,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 4551,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "grok-4.6",
@@ -3258,7 +3432,9 @@
           },
           "command": "auto-paint --harness grok --model grok-4.6 --effort low",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 5
+          "video_seconds": 11974,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3284,11 +3460,11 @@
           },
           "command": "auto-paint --harness grok --model grok-4.6 --effort high",
           "cost_label": "Estimated API cost (short context)",
-          "video_seconds": 166
+          "video_seconds": 12135,
+          "clip_seconds": 166,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 11969,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "hy4",
@@ -3324,7 +3500,9 @@
           "command": "auto-paint --harness opencode --model openrouter/tencent/hy4 --effort low",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 9258,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3350,11 +3528,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/tencent/hy4 --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 135
+          "video_seconds": 9388,
+          "clip_seconds": 135,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 9253,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "inkling-2-small",
@@ -3389,7 +3567,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 9566,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -3415,7 +3595,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort medium",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 140
+          "video_seconds": 9701,
+          "clip_seconds": 140,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3441,7 +3623,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 328
+          "video_seconds": 9889,
+          "clip_seconds": 328,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -3467,11 +3651,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/thinkingmachines/inkling-2-small --effort max",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 479
+          "video_seconds": 10040,
+          "clip_seconds": 479,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 9561,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "kimi-k3.1-pro",
@@ -3506,7 +3690,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/moonshotai/kimi-k3.1-pro --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 5389,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3532,7 +3718,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/moonshotai/kimi-k3.1-pro --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 107
+          "video_seconds": 5491,
+          "clip_seconds": 107,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -3558,11 +3746,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/moonshotai/kimi-k3.1-pro --effort max",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 252
+          "video_seconds": 5636,
+          "clip_seconds": 252,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 5384,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "mimo-v2.6-pro",
@@ -3597,7 +3785,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/xiaomi/mimo-v2.6-pro --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 10214,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -3623,7 +3813,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/xiaomi/mimo-v2.6-pro --effort medium",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 97
+          "video_seconds": 10306,
+          "clip_seconds": 97,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3649,11 +3841,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/xiaomi/mimo-v2.6-pro --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 214
+          "video_seconds": 10423,
+          "clip_seconds": 214,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 10209,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "minimax-m4",
@@ -3688,7 +3880,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m4 --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 4979,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3714,7 +3908,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m4 --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 124
+          "video_seconds": 5098,
+          "clip_seconds": 124,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "max",
@@ -3741,11 +3937,11 @@
           "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m4 --effort max",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 305
+          "video_seconds": 5279,
+          "clip_seconds": 305,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 4974,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "qwen3.8-max",
@@ -3780,7 +3976,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 269,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "medium",
@@ -3806,7 +4004,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort medium",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 161
+          "video_seconds": 425,
+          "clip_seconds": 161,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3832,7 +4032,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 312
+          "video_seconds": 576,
+          "clip_seconds": 312,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -3859,11 +4061,11 @@
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen3.8-max-0902 --effort xhigh",
           "mismatch": true,
           "cost_label": "OpenRouter cost",
-          "video_seconds": 398
+          "video_seconds": 662,
+          "clip_seconds": 398,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 264,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     },
     {
       "id": "qwen4-max",
@@ -3898,7 +4100,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-max --effort low",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 5
+          "video_seconds": 5,
+          "clip_seconds": 5,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "high",
@@ -3924,7 +4128,9 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-max --effort high",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 127
+          "video_seconds": 127,
+          "clip_seconds": 127,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         },
         {
           "effort": "xhigh",
@@ -3950,11 +4156,11 @@
           },
           "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-max --effort xhigh",
           "cost_label": "OpenRouter cost",
-          "video_seconds": 174
+          "video_seconds": 174,
+          "clip_seconds": 174,
+          "video": "https://youtu.be/6N3AXIgzW8c"
         }
-      ],
-      "video_start": 0,
-      "video": "https://youtu.be/6N3AXIgzW8c"
+      ]
     }
   ]
 }

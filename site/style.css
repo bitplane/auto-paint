@@ -205,6 +205,9 @@ td .note { color: var(--muted); }
 .tile .score { font-weight: normal; color: var(--muted); font-size: 13px; }
 .tile .stats { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; margin-top: 2px; }
 
+.cell { display: flex; flex-direction: column; }
+.watch-link { align-self: flex-start; margin-top: 3px; font-size: 13px; }
+
 .loading { color: #fff; }
 
 /* The people's ranking. */

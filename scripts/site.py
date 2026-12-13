@@ -36,9 +36,11 @@ def check(results):
     """Every image the JSON names exists, and every image in site/images is named."""
     named = set()
     for model in results["models"]:
-        if model.get("video") and not model["video"].startswith("https://"):
-            raise ValueError(f"{model['id']}: video must be an https:// URL")
         for run in model["runs"]:
+            if run.get("video") and not run["video"].startswith("https://"):
+                raise ValueError(f"{model['id']}: video must be an https:// URL")
+            if run.get("video") and "video_seconds" not in run:
+                raise ValueError(f"{model['id']}: {run['image']} has a video but no time in it")
             named.add(run["image"])
             if not (SITE / run["image"]).is_file():
                 raise ValueError(f"{model['id']}: missing {run['image']}")
@@ -83,7 +85,8 @@ def add(options):
 
     results = load()
     previous = next((model for model in results["models"] if model["id"] == model_id), {})
-    old_offsets = {run.get("effort"): run["video_seconds"] for run in previous.get("runs", []) if "video_seconds" in run}
+    # A run already on the site keeps its video link; the effort and wall-clock time pick out the same run.
+    same_run = {(run.get("effort"), run.get("elapsed_seconds")): run for run in previous.get("runs", [])}
     for run in previous.get("runs", []):
         (SITE / run["image"]).unlink(missing_ok=True)
     images = SITE / "images" / model_id
@@ -116,10 +119,12 @@ def add(options):
             entry["mismatch"] = True  # the closing line is what the reviewer saw instead
         if run.cost_label != DEFAULT_COST_LABEL:
             entry["cost_label"] = run.cost_label
+        old = same_run.get((entry["effort"], entry["elapsed_seconds"]), {})
         if offset is None:
-            offset = old_offsets.get(run.effort)
-        if offset is not None:
-            entry["video_seconds"] = offset
+            offset = old.get("clip_seconds")
+        entry["clip_seconds"] = offset  # where the run starts in the model's own video file
+        if old.get("video"):  # the upload still shows this run, even if its own video has been rebuilt
+            entry["video"], entry["video_seconds"] = old["video"], old["video_seconds"]
         entries.append({key: value for key, value in entry.items() if value not in (None, {})})
 
     model = {
@@ -130,8 +135,6 @@ def add(options):
         "date": min(started(run.video.parent) for run in runs),
         "tier": options.tier if options.tier is not None else settings.get("tier", previous.get("tier")),
         "paintrs_version": runs[0].paintrs_version,
-        "video": options.video or previous.get("video"),
-        "video_start": previous.get("video_start"),
         "runs": entries,
     }
     results["models"] = [m for m in results["models"] if m["id"] != model_id] + [
@@ -160,11 +163,14 @@ def link(options):
     model = next((model for model in results["models"] if model["id"] == options.id), None)
     if model is None:
         raise ValueError(f"No model {options.id}; known: {', '.join(m['id'] for m in results['models'])}")
-    if options.url:
-        model["video"] = options.url
-    else:
-        model.pop("video", None)
-    model.pop("video_start", None)  # the model's own video starts at 0
+    for run in model["runs"]:
+        if options.url:
+            if "clip_seconds" not in run:
+                raise ValueError(f"{options.id}: re-add it with --timing so each run's start is known")
+            run["video"], run["video_seconds"] = options.url, run["clip_seconds"]
+        else:
+            run.pop("video", None)
+            run.pop("video_seconds", None)
     save(results)
     print(f"{options.id}: {options.url or 'video link removed'}")
 
@@ -193,7 +199,7 @@ def stamp(seconds):
 
 
 def compile_videos(options):
-    """Join the videos of the models that aren't on YouTube yet, in page order, and record where each starts."""
+    """Join the videos of models with pictures not on YouTube yet, in page order, and record where each picture starts."""
     from demo.video import FPS, chapter_file, ffmpeg, probe  # needs Pillow, which the site build doesn't
 
     output = options.output.resolve()
@@ -201,9 +207,12 @@ def compile_videos(options):
     if output.suffix.lower() != ".mp4" or output.exists() or description.exists():
         raise ValueError(f"Choose an unused .mp4 output filename ({output})")
     results = load()
-    order = [model for model in page_order(results["models"]) if not model.get("video")]
+    order = [model for model in page_order(results["models"]) if any(not run.get("video") for run in model["runs"])]
     if not order:
-        raise ValueError("Every model already has a video")
+        raise ValueError("Every picture already has a video")
+    unknown = [model["id"] for model in order if any("clip_seconds" not in run for run in model["runs"])]
+    if unknown:
+        raise ValueError(f"Re-add with --timing so each run's start is known: {', '.join(unknown)}")
     videos = [options.videos.resolve() / f"auto-paint-{model['id']}.mp4" for model in order]
     missing = [video.name for video in videos if not video.is_file()]
     if missing:
@@ -243,7 +252,9 @@ def compile_videos(options):
         raise ValueError(f"The sound in {output.name} has drifted: {streams['audio']['duration']}s of {frames / FPS}s")
 
     for model, start in zip(order, starts, strict=True):
-        model["video_start"] = start // FPS
+        for run in model["runs"]:
+            if not run.get("video"):
+                run["video_seconds"] = start // FPS + run["clip_seconds"]
     save(results)
 
     lines = [f"{stamp(start / FPS)} {model['name']}" for model, start in zip(order, starts, strict=True)]
@@ -264,15 +275,16 @@ Paintrs: https://github.com/bitplane/paintrs
 
 
 def link_compilation(options):
-    """Give the joined video's URL to the models compile put in it."""
+    """Give the joined video's URL to the pictures compile put in it."""
     results = load()
-    joined = [model for model in results["models"] if "video_start" in model and not model.get("video")]
+    joined = [run for model in results["models"] for run in model["runs"]
+              if "video_seconds" in run and not run.get("video")]
     if not joined:
-        raise ValueError("No models are waiting for a joined video; run compile first")
-    for model in joined:
-        model["video"] = options.url
+        raise ValueError("No pictures are waiting for a joined video; run compile first")
+    for run in joined:
+        run["video"] = options.url
     save(results)
-    print(f"{options.url}: {len(joined)} models")
+    print(f"{options.url}: {len(joined)} pictures")
 
 
 def main():
@@ -283,16 +295,15 @@ def main():
     adding.add_argument("--timing", type=Path, help="the .timing.json written beside the model's video")
     adding.add_argument("--id", help="site id; defaults to the run title as a slug")
     adding.add_argument("--maker", help="who makes the model; defaults from the harness")
-    adding.add_argument("--video", help="YouTube URL of the model's video")
     adding.add_argument("--tier", type=int,
                         help="1 for the maker's flagship line, then 2, 3... for cheaper lines; the page lists low tiers first")
-    linking = commands.add_parser("link", help="set or clear a model's video URL")
+    linking = commands.add_parser("link", help="set or clear the video of a model that has one to itself")
     linking.add_argument("id")
     linking.add_argument("url", nargs="?")
-    compiling = commands.add_parser("compile", help="join the videos of models with no video yet into one, recording each model's start")
+    compiling = commands.add_parser("compile", help="join the videos of models whose pictures have no video yet, recording each picture's start")
     compiling.add_argument("videos", type=Path, help="folder holding auto-paint-<id>.mp4 for every model")
     compiling.add_argument("output", type=Path, help="the joined .mp4; a YouTube description is written beside it")
-    compilation = commands.add_parser("link-compilation", help="set the joined video's URL on the models compile put in it")
+    compilation = commands.add_parser("link-compilation", help="set the joined video's URL on the pictures compile put in it")
     compilation.add_argument("url")
     removing = commands.add_parser("remove", help="delete a model and its drawings from the site")
     removing.add_argument("id")

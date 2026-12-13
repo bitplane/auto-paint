@@ -54,13 +54,19 @@ function month(iso) {
   return new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
 }
 
-// Several models can share one video; video_start is where this model's part begins.
-function videoAt(model, run) {
-  if (!model.video) return null;
-  const url = new URL(model.video);
-  const seconds = (model.video_start ?? 0) + (run?.video_seconds ?? 0);
-  if (seconds) url.searchParams.set("t", seconds);
+// Each picture links to the video it's in, at the second its run starts. Many pictures share a video.
+function videoAt(run) {
+  if (!run.video) return null;
+  const url = new URL(run.video);
+  if (run.video_seconds) url.searchParams.set("t", run.video_seconds);
   return url.href;
+}
+
+// A tile is a button that opens the picture, with a link under it to watch the run being drawn.
+function withVideo(button, run) {
+  const video = videoAt(run);
+  return el("div", { class: "cell" }, button,
+    video ? el("a", { class: "watch-link", href: video, target: "_blank", rel: "noopener" }, "▶ Watch it draw") : null);
 }
 
 function sum(runs, key) {
@@ -222,7 +228,7 @@ function bestTile(model, run, entry, best) {
     history.replaceState(null, "", `#${model.id}/${runKey(run)}`);
     openRun(model, run);
   });
-  return button;
+  return withVideo(button, run);
 }
 
 function setAllOpen(open) {
@@ -230,7 +236,6 @@ function setAllOpen(open) {
 }
 
 function modelWindow(model) {
-  const video = videoAt(model);
   const { time, cost } = model.summary;
   return el("section", { class: "window model", id: model.id, "aria-labelledby": `${model.id}-title` },
     el("h2", { class: "titlebar" },
@@ -239,8 +244,7 @@ function modelWindow(model) {
     el("div", { class: "pane" },
       el("p", { class: "summary-line" },
         "Total time ", el("strong", {}, duration(time)),
-        " · total cost ", el("strong", {}, money(cost)),
-        video ? [" · ", el("a", { href: video }, "Watch the video")] : null),
+        " · total cost ", el("strong", {}, money(cost))),
       el("div", { class: "runs" }, sortedRuns(model).map((run) => tile(model, run)))));
 }
 
@@ -260,7 +264,7 @@ function tile(model, run) {
     history.replaceState(null, "", `#${model.id}/${runKey(run)}`);
     openRun(model, run);
   });
-  return button;
+  return withVideo(button, run);
 }
 
 // The list the arrow keys move through: the one the picture was opened from, if it's in it.
@@ -296,7 +300,7 @@ function openRun(model, run) {
     tokens.cached !== undefined ? `${count(tokens.cached)} cached` : null,
     tokens.written ? `${count(tokens.written)} written` : null,
   ].filter(Boolean).join(", ");
-  const video = videoAt(model, run);
+  const video = videoAt(run);
   const place = ranked.get(run.image);
 
   document.getElementById("run-title").textContent = run.effort ? `${model.name}, ${effortName(run.effort).toLowerCase()} effort` : model.name;
@@ -320,7 +324,7 @@ function openRun(model, run) {
         count(tokens.output) + (tokens.reasoning !== undefined ? ` (${count(tokens.reasoning)} reasoning)` : "")),
       el("dt", {}, "Paintrs"), el("dd", {}, model.paintrs_version),
       el("dt", {}, "Command"), el("dd", {}, el("code", {}, run.command))),
-    video ? el("p", { class: "watch" }, el("a", { href: video }, "Watch this run")) : null,
+    video ? el("p", { class: "watch" }, el("a", { href: video, target: "_blank", rel: "noopener" }, "▶ Watch it draw")) : null,
   ].filter(Boolean));
   if (!dialog.open) dialog.showModal();
   preloadNeighbours();
