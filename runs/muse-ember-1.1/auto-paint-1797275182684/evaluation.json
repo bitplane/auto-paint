@@ -1,0 +1,62 @@
+{
+  "description": "A grid of alternating green, yellow, and brown squares in four rows and six columns.",
+  "flaw": "The uniform repeating grid has no focal variation or detail beyond the color pattern.",
+  "flaw_severity": "minor",
+  "intended_subject": "Checkerboard fields from above - bold rectangular crop fields in a checkerboard grid, aerial patchwork view",
+  "line": "I think the checkerboard comes through, though it's really just flat squares with nothing standing out.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "All squares are evenly sized, tightly aligned, and filled with flat consistent colors to the edges.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f4-a91d-7d32-9e98-0e8908a44258",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 621,
+          "reasoning_tokens": 531
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f4-a91d-7d32-9e98-0e8908a44258",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f4-c4dd-7270-8b96-028e0e44eda5",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19305,
+          "model": "muse-ember-1.1",
+          "output_tokens": 395,
+          "reasoning_tokens": 341
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f4-c4dd-7270-8b96-028e0e44eda5",
+        "kind": "run"
+      }
+    }
+  }
+}

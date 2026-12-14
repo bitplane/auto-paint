@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape paintings",
+      "Portrait paintings",
+      "Animal paintings",
+      "Flower paintings",
+      "Seascape paintings",
+      "Architectural paintings",
+      "Abstract paintings",
+      "Still life paintings",
+      "Cityscape paintings",
+      "Celestial paintings"
+    ],
+    "selected": "Abstract paintings",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f2-e710-7a90-88ac-f326bf9f1f20",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 293,
+          "reasoning_tokens": 243
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f2-e710-7a90-88ac-f326bf9f1f20",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainbow over green hills",
+      "Sun setting behind purple mountains",
+      "Blue waves on yellow sand",
+      "Red triangles as mountains",
+      "Circle grapes on a vine",
+      "Striped fish in blue water",
+      "Checkerboard fields from above",
+      "White moon over black rooftops"
+    ],
+    "opening": "How about patchwork squares in greens and golds seen from above?",
+    "selected": "Checkerboard fields from above",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f2-f990-7430-9651-60f8c8a7cc78",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 927,
+          "reasoning_tokens": 692
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f2-f990-7430-9651-60f8c8a7cc78",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

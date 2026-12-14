@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Plants",
+      "Architecture",
+      "Vehicles",
+      "Seascapes",
+      "Still lifes",
+      "Abstract art",
+      "Fantasy scenes"
+    ],
+    "selected": "Abstract art",
+    "selected_index": 8,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-5b7c-7ce3-84bc-80dc06399536",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 379,
+          "reasoning_tokens": 306
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-5b7c-7ce3-84bc-80dc06399536",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "big red circle over blue waves",
+      "yellow triangles behind purple hills",
+      "black zigzags across an orange sky",
+      "green squares floating like city blocks",
+      "pink and teal swirling ribbons",
+      "white diamond moon over dark mountains",
+      "long rainbow stripes under an orange sun",
+      "blue and gray checkerboard sea"
+    ],
+    "opening": "I'll finish with a blue and gray checkerboard sea.",
+    "selected": "blue and gray checkerboard sea",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-6d1b-72d0-beba-e7e65276c046",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1424,
+          "reasoning_tokens": 1164
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-6d1b-72d0-beba-e7e65276c046",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

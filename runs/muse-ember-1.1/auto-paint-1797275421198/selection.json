@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "landscapes",
+      "portraits",
+      "animals",
+      "flowers",
+      "buildings",
+      "vehicles",
+      "abstract designs",
+      "seascapes",
+      "still lifes",
+      "fantasy scenes"
+    ],
+    "selected": "buildings",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f6-8aab-7652-9ad5-9c10fab1151f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 172,
+          "reasoning_tokens": 130
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f6-8aab-7652-9ad5-9c10fab1151f",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "terraced houses in a row",
+      "striped lighthouse on rocks",
+      "windmill on a hill",
+      "glass skyscraper",
+      "red barn in a field",
+      "stone church with steeple",
+      "block of flats with balconies",
+      "castle on a cliff"
+    ],
+    "opening": "Let me paint a striped lighthouse standing on grey rocks by the sea.",
+    "selected": "striped lighthouse on rocks",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f6-962c-7843-a2a0-9930e5ab2fa8",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 930,
+          "reasoning_tokens": 669
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f6-962c-7843-a2a0-9930e5ab2fa8",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

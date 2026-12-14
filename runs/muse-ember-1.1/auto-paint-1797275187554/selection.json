@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Nature landscapes",
+      "City scenes",
+      "Human portraits",
+      "Animals and wildlife",
+      "Abstract patterns",
+      "Still life objects",
+      "Space scenes",
+      "Ocean scenes",
+      "Historic landmarks",
+      "Fantasy worlds"
+    ],
+    "selected": "Abstract patterns",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f2-f9fa-7fc3-9b1c-0bebe27ec322",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 282,
+          "reasoning_tokens": 236
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f2-f9fa-7fc3-9b1c-0bebe27ec322",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Polka dot beach umbrella",
+      "Rainbow-striped hot air balloon",
+      "Checked picnic blanket with basket",
+      "Spotted giraffe",
+      "Striped lighthouse by zigzag waves",
+      "Patchwork quilt on a bed",
+      "Dotted city skyline at sunset",
+      "Spotted ladybird on a leaf"
+    ],
+    "opening": "Let me do a rainbow-striped hot air balloon in a blue sky.",
+    "selected": "Rainbow-striped hot air balloon",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f3-0b05-71f2-a533-ffb9f4920aa1",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 956,
+          "reasoning_tokens": 686
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f3-0b05-71f2-a533-ffb9f4920aa1",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

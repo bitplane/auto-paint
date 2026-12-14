@@ -1,0 +1,62 @@
+{
+  "description": "A bearded farmer in a yellow hat and blue overalls stands among sunflowers under a blue sky with clouds and the sun.",
+  "flaw": "The large beard covers most of the farmer's face and the small tan mouth oval inside it looks like it is floating, making the expression unclear.",
+  "flaw_severity": "minor",
+  "intended_subject": "Farmer in a straw hat in a sunflower field",
+  "line": "I think it reads as a farmer in sunflowers, though the big beard swallows his face a bit and that mouth looks lost in there.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The symmetrical composition centers the farmer and frames him with matched sunflowers, a sun, and clouds in a clean flat palette of simple solid shapes.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27610-f48a-7582-8d1c-d68ef7fcb2ac",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1597,
+          "reasoning_tokens": 1475
+        }
+      ],
+      "run_stream": {
+        "id": "01a27610-f48a-7582-8d1c-d68ef7fcb2ac",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27611-459b-78d2-8813-be291fd8145e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19331,
+          "model": "muse-ember-1.1",
+          "output_tokens": 501,
+          "reasoning_tokens": 434
+        }
+      ],
+      "run_stream": {
+        "id": "01a27611-459b-78d2-8813-be291fd8145e",
+        "kind": "run"
+      }
+    }
+  }
+}

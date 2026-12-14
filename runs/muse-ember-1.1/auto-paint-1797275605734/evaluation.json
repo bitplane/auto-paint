@@ -1,0 +1,62 @@
+{
+  "description": "A three-by-four grid of alternating blue and gray squares, where blue squares show white waves and the top-left blue square also shows a white circle above its wave.",
+  "flaw": "The top-left white circle has jagged pixel edges and reads more like a blob than a sun or moon.",
+  "flaw_severity": "minor",
+  "intended_subject": "Blue and gray checkerboard sea with bold squares, horizon and sun",
+  "line": "I think the checkerboard sea reads okay, though that sun in the corner still looks a bit blobby to me.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The alternating blue and gray squares are evenly aligned with solid colors and consistent white wave shapes.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27603-bc3f-72d3-aad4-7937b62dd5f6",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1074,
+          "reasoning_tokens": 963
+        }
+      ],
+      "run_stream": {
+        "id": "01a27603-bc3f-72d3-aad4-7937b62dd5f6",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27603-e19e-7341-88d9-3d0516e77513",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19320,
+          "model": "muse-ember-1.1",
+          "output_tokens": 514,
+          "reasoning_tokens": 454
+        }
+      ],
+      "run_stream": {
+        "id": "01a27603-e19e-7341-88d9-3d0516e77513",
+        "kind": "run"
+      }
+    }
+  }
+}

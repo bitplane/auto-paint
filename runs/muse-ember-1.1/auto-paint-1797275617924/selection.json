@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Abstract art",
+      "Seascapes",
+      "Cityscapes",
+      "Botanical art",
+      "Architecture",
+      "Fantasy scenes"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-8b26-77f0-a52d-097e6ad768d3",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 13044,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 726,
+          "reasoning_tokens": 629
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-8b26-77f0-a52d-097e6ad768d3",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a bowl of three lemons on a table",
+      "sunflowers in a tall glass vase",
+      "a stack of books with reading glasses",
+      "a teapot and cup beside a window",
+      "bread and apples in a woven basket",
+      "a watering can full of daisies",
+      "chess pieces on a checked board",
+      "paint tubes and brushes in a jar"
+    ],
+    "opening": "I'll paint three bright lemons in a blue bowl on a plain table.",
+    "selected": "a bowl of three lemons on a table",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-a631-7470-b021-826e9155e451",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-ember-1.1",
+          "output_tokens": 819,
+          "reasoning_tokens": 533
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-a631-7470-b021-826e9155e451",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

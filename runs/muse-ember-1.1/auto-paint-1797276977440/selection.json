@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Buildings",
+      "Vehicles",
+      "Seascapes",
+      "Still lifes",
+      "Abstract art",
+      "Space scenes"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760e-49c1-7863-84ee-9c6bc3ef9ca7",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 477,
+          "reasoning_tokens": 426
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760e-49c1-7863-84ee-9c6bc3ef9ca7",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red barn in a wheat field at sunset",
+      "Snowy cabin among pine trees",
+      "Desert dunes under a hot sun",
+      "Coastal lighthouse on cliffs",
+      "Autumn river valley with a bridge",
+      "Lavender field with a windmill",
+      "Green terraced hills in fog",
+      "Volcano island in a calm sea"
+    ],
+    "opening": "Let me paint smooth sand dunes curving under a huge pale sun.",
+    "selected": "Desert dunes under a hot sun",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760e-5fce-7691-8b54-182bf2de3e61",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 912,
+          "reasoning_tokens": 637
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760e-5fce-7691-8b54-182bf2de3e61",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

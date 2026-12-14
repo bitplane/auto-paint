@@ -1,0 +1,62 @@
+{
+  "description": "A colorful hot air balloon with a rainbow-striped envelope flies between two blue clouds under a yellow sun.",
+  "flaw": "A small black square floats disconnected between the balloon and its basket, and the basket ropes end unevenly.",
+  "flaw_severity": "minor",
+  "intended_subject": "Rainbow-striped hot air balloon",
+  "line": "I think the rainbow balloon reads all right, though that stray black square and the uneven ropes look a bit off.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The balloon uses clean, centered concentric ovals in a clear rainbow sequence, making it the strong focal point.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f6-3ef5-7991-a46a-090be9193411",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 12020,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 467,
+          "reasoning_tokens": 344
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f6-3ef5-7991-a46a-090be9193411",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f6-5d28-7ac2-a728-5224329390d9",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19302,
+          "model": "muse-ember-1.1",
+          "output_tokens": 264,
+          "reasoning_tokens": 223
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f6-5d28-7ac2-a728-5224329390d9",
+        "kind": "run"
+      }
+    }
+  }
+}

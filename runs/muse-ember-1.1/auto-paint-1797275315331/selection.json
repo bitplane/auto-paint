@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Cityscapes",
+      "Seascapes",
+      "Abstract compositions",
+      "Fantasy scenes",
+      "Historical scenes",
+      "Botanical illustrations"
+    ],
+    "selected": "Portraits",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f4-ed31-7e80-bc42-765be17e44a9",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 278,
+          "reasoning_tokens": 232
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f4-ed31-7e80-bc42-765be17e44a9",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a smiling woman with curly black hair",
+      "an elderly man with a white beard",
+      "a young girl with two braided pigtails",
+      "a woman wearing a bright red headscarf",
+      "a boy in a blue baseball cap",
+      "a clown with a red nose",
+      "a bride and groom side by side",
+      "a girl with a flower in her hair"
+    ],
+    "opening": "Let me do an elderly man with a white beard and round glasses.",
+    "selected": "an elderly man with a white beard",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f4-fa17-7073-85e5-c458c78cbd6b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1405,
+          "reasoning_tokens": 1105
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f4-fa17-7073-85e5-c458c78cbd6b",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

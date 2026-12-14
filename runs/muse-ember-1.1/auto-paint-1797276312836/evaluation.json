@@ -1,0 +1,62 @@
+{
+  "description": "The picture shows a bowl of colorful fruit on a table between two chairs, with a window, a red lamp, and a framed apple picture on a yellow wall.",
+  "flaw": "The fruit behind the central red apple is partly obscured and blends into colored blobs.",
+  "flaw_severity": "minor",
+  "intended_subject": "Kitchen table with fruit bowl - bold shapes, centered table, large bowl of colorful fruit on top, chairs and warm kitchen background",
+  "line": "I think it turned out okay, though the fruit behind the red apple is a bit muddled and hard to separate.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clear symmetrical composition with the blue fruit bowl centered as the focal point against the pale yellow wall.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760b-e4de-7540-9cf1-35d92918cf86",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1093,
+          "reasoning_tokens": 986
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760b-e4de-7540-9cf1-35d92918cf86",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760c-1838-77a3-a3c6-8a0fc86ab371",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19327,
+          "model": "muse-ember-1.1",
+          "output_tokens": 498,
+          "reasoning_tokens": 455
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760c-1838-77a3-a3c6-8a0fc86ab371",
+        "kind": "run"
+      }
+    }
+  }
+}

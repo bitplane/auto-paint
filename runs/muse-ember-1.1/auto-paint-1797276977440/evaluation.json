@@ -1,0 +1,62 @@
+{
+  "description": "A minimal desert landscape shows a yellow sun with red triangular rays above orange, brown, and red layered hills under a blue sky.",
+  "flaw": "The red triangular rays float detached around the slightly irregular yellow sun polygon.",
+  "flaw_severity": "minor",
+  "intended_subject": "Desert dunes under a hot sun",
+  "line": "I suppose the dunes and sun came through alright, even if those red rays look a bit detached floating around it.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold flat color bands fill the lower half and create clear layered depth across the frame.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27613-fd60-7472-9c93-9ecb7502ff13",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 892,
+          "reasoning_tokens": 797
+        }
+      ],
+      "run_stream": {
+        "id": "01a27613-fd60-7472-9c93-9ecb7502ff13",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27614-30de-74d1-9e53-e1a6b5f37435",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19298,
+          "model": "muse-ember-1.1",
+          "output_tokens": 619,
+          "reasoning_tokens": 539
+        }
+      ],
+      "run_stream": {
+        "id": "01a27614-30de-74d1-9e53-e1a6b5f37435",
+        "kind": "run"
+      }
+    }
+  }
+}

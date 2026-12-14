@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape paintings",
+      "Portrait paintings",
+      "Animal paintings",
+      "Cityscape paintings",
+      "Seascape paintings",
+      "Abstract paintings",
+      "Still life paintings",
+      "Fantasy paintings",
+      "Interior paintings",
+      "Historical paintings"
+    ],
+    "selected": "Interior paintings",
+    "selected_index": 8,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27604-259c-7bc2-b221-080e417ce4f3",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 640,
+          "reasoning_tokens": 546
+        }
+      ],
+      "run_stream": {
+        "id": "01a27604-259c-7bc2-b221-080e417ce4f3",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Cozy living room with sofa",
+      "Kitchen table with fruit bowl",
+      "Bedroom with bed and window",
+      "Home office desk and chair",
+      "Dining room long table",
+      "Bathroom tub and mirror",
+      "Fireplace with armchairs",
+      "Entry hallway with door"
+    ],
+    "opening": "Let me paint a kitchen table with a fruit bowl and chairs.",
+    "selected": "Kitchen table with fruit bowl",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27604-4353-7e13-a80e-d4c46755e8fb",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1749,
+          "reasoning_tokens": 1501
+        }
+      ],
+      "run_stream": {
+        "id": "01a27604-4353-7e13-a80e-d4c46755e8fb",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

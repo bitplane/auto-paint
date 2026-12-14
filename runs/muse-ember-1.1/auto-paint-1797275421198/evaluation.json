@@ -1,0 +1,62 @@
+{
+  "description": "A red and white striped lighthouse stands on rocks in blue sea under a sunny sky with clouds.",
+  "flaw": "The grey and olive rocks at the base are awkwardly shaped and partially obscure the bottom of the lighthouse.",
+  "flaw_severity": "minor",
+  "intended_subject": null,
+  "line": "I think the lighthouse reads okay, though the rocks at the bottom are awkward and do cover a bit too much of it.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered lighthouse has a clear symmetric shape and bold flat red, white, black, and blue colors that make it instantly recognizable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-31aa-7f22-b5af-d5b8665b4655",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 13172,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-ember-1.1",
+          "output_tokens": 415,
+          "reasoning_tokens": 289
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-31aa-7f22-b5af-d5b8665b4655",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-5797-7cb0-bc84-a67f4d7152bb",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19297,
+          "model": "muse-ember-1.1",
+          "output_tokens": 443,
+          "reasoning_tokens": 400
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-5797-7cb0-bc84-a67f4d7152bb",
+        "kind": "run"
+      }
+    }
+  }
+}

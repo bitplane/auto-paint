@@ -1,0 +1,62 @@
+{
+  "description": "A dark blue bowl heaped with yellow fruit and topped with a green leaf sits on a brown table against a light blue background.",
+  "flaw": "The yellow contents form one jagged undifferentiated blob with no individual fruit shapes or rind detail.",
+  "flaw_severity": "major",
+  "intended_subject": "A bowl of three lemons on a table, bold shapes",
+  "line": "I tried for three lemons, but they melted into one jagged yellow blob in the bowl, which is a bit embarrassing.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Centered composition uses flat contrasting colors to clearly separate the light-blue background, brown table, dark-blue bowl, and yellow contents.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275ff-f898-7ca1-a38b-b0afee6ef32a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1198,
+          "reasoning_tokens": 1064
+        }
+      ],
+      "run_stream": {
+        "id": "01a275ff-f898-7ca1-a38b-b0afee6ef32a",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27600-2c79-7bd0-8597-84d1c22178a9",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19323,
+          "model": "muse-ember-1.1",
+          "output_tokens": 764,
+          "reasoning_tokens": 679
+        }
+      ],
+      "run_stream": {
+        "id": "01a27600-2c79-7bd0-8597-84d1c22178a9",
+        "kind": "run"
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "description": "A brown owl with large black eyes and a white belly sits on a brown branch against a bright turquoise background.",
+  "flaw": "The thin outer wing outlines form detached loops separate from the solid wings.",
+  "flaw_severity": "minor",
+  "intended_subject": "Owl perched on a branch",
+  "line": "I suppose the owl reads fine, though those wing outlines do look a bit detached.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The centered, symmetrical composition and high-contrast turquoise background make the owl immediately readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760d-e366-7820-84a3-de112843e7b9",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-ember-1.1",
+          "output_tokens": 903,
+          "reasoning_tokens": 810
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760d-e366-7820-84a3-de112843e7b9",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760e-10a7-7430-a109-8bbeef916ac6",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19296,
+          "model": "muse-ember-1.1",
+          "output_tokens": 523,
+          "reasoning_tokens": 488
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760e-10a7-7430-a109-8bbeef916ac6",
+        "kind": "run"
+      }
+    }
+  }
+}

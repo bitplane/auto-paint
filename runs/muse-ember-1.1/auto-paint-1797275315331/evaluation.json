@@ -1,0 +1,62 @@
+{
+  "description": "A front-facing portrait of an old man with white hair and a beard, peach skin, and a dark blue robe on a light purple background.",
+  "flaw": "The three gray vertical stripes on the beard look arbitrary and distract from the face.",
+  "flaw_severity": "minor",
+  "intended_subject": "Elderly man with a white beard, bold bust portrait",
+  "line": "I think the old man and his white beard come through, even if those gray stripes on the beard still look a bit off to me.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Strong symmetry and bold flat color blocks make the old man's face and beard read clearly at a glance.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-1549-7a13-8218-69765c597c8c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 609,
+          "reasoning_tokens": 506
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-1549-7a13-8218-69765c597c8c",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a275f9-31cd-7051-a7ec-f131ff0de8d7",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19312,
+          "model": "muse-ember-1.1",
+          "output_tokens": 411,
+          "reasoning_tokens": 345
+        }
+      ],
+      "run_stream": {
+        "id": "01a275f9-31cd-7051-a7ec-f131ff0de8d7",
+        "kind": "run"
+      }
+    }
+  }
+}

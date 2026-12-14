@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Human portraits",
+      "Animals and wildlife",
+      "Plants and flowers",
+      "Buildings and cities",
+      "Food and everyday objects",
+      "Vehicles and transport",
+      "Outer space scenes",
+      "Historical events",
+      "Abstract compositions"
+    ],
+    "selected": "Human portraits",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760c-46eb-7853-8499-0e4e295ed66b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1217,
+          "reasoning_tokens": 1167
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760c-46eb-7853-8499-0e4e295ed66b",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Woman in a red hat with a yellow umbrella",
+      "Old man reading a newspaper on a bench",
+      "Little girl blowing soap bubbles",
+      "Astronaut in a white helmet in space",
+      "Bride and groom holding hands",
+      "Street musician with a guitar",
+      "Doctor with a stethoscope and clipboard",
+      "Farmer in a straw hat in a sunflower field"
+    ],
+    "opening": "I'll show a farmer in a straw hat in a field of sunflowers.",
+    "selected": "Farmer in a straw hat in a sunflower field",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2760c-7809-7552-86c9-45a42a361b9b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1417,
+          "reasoning_tokens": 1135
+        }
+      ],
+      "run_stream": {
+        "id": "01a2760c-7809-7552-86c9-45a42a361b9b",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

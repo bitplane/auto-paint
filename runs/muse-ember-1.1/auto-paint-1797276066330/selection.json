@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Plants",
+      "Buildings",
+      "Vehicles",
+      "Food and drink",
+      "Still lifes",
+      "Abstract compositions",
+      "Fantasy scenes"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27600-62b5-7760-8fe3-28b00709ef5f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1792,
+          "reasoning_tokens": 1750
+        }
+      ],
+      "run_stream": {
+        "id": "01a27600-62b5-7760-8fe3-28b00709ef5f",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Goldfish in a round bowl",
+      "Elephant under an acacia tree",
+      "Owl perched on a branch",
+      "Penguin on pale ice",
+      "Butterfly on a pink flower",
+      "Horse grazing in a field",
+      "Sea turtle over coral",
+      "Cat asleep on a rug"
+    ],
+    "opening": "I'll do a brown owl sitting on a branch under the moon.",
+    "selected": "Owl perched on a branch",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27600-aedf-7bd0-a32e-3912da71c5f1",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19159,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1641,
+          "reasoning_tokens": 1366
+        }
+      ],
+      "run_stream": {
+        "id": "01a27600-aedf-7bd0-a32e-3912da71c5f1",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}
