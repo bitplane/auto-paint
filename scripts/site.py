@@ -140,6 +140,8 @@ def read_entry(model_id, model, folder, problems):
         "cost_usd": None if run.cost is None else round(run.cost, 4),
         "tokens": run.tokens,
         "command": run.command,
+        "harness": run.harness,
+        "paintrs_version": run.paintrs_version,
         "clip_seconds": extra.get("clip_seconds"),  # where the run starts in its model's own video file
         "video": extra.get("video"),
         "video_seconds": extra.get("seconds"),
@@ -193,12 +195,10 @@ def collect():
             "id": directory.name,
             "name": model["name"],
             "maker": maker,
-            "harness": first.harness,
             "date": min(started(folder) for _, _, folder in entries),  # when it was tested
             "released": model.get("released"),  # when it came out, for the release order
             "family": model.get("family"),  # its line, such as "GPT Sol": versions in release order
             "tier": model.get("tier"),  # 1 for the maker's flagship line, then 2, 3... for cheaper lines
-            "paintrs_version": first.paintrs_version,
             "runs": [entry for entry, _, _ in entries],
         }.items() if value is not None})
         folders |= {entry["image"]: folder for entry, _, folder in entries}

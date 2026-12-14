@@ -16,9 +16,22 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
+// Which of the model's runs at this effort it is, from 1: anyone can add runs, so there may be several.
+function runNumber(model, run) {
+  const same = sortedRuns(model).filter((other) => other.effort === run.effort);
+  return same.indexOf(run) + 1;
+}
+
 // The part of a run's link after the model id: its effort, or "run" for a model with no effort settings.
-function runKey(run) {
-  return run.effort || "run";
+// Further runs at the same effort use their picture's name, which never changes.
+function runKey(model, run) {
+  return runNumber(model, run) === 1 ? run.effort || "run" : run.image.split("/").pop().replace(/\.png$/, "");
+}
+
+// "High", or "High 2" for the second run at high effort.
+function runName(model, run) {
+  const number = runNumber(model, run);
+  return effortName(run.effort) + (number > 1 ? ` ${number}` : "");
 }
 
 function effortName(effort) {
@@ -92,6 +105,7 @@ function summarise(model) {
   };
 }
 
+// Effort order; runs at the same effort stay in results.json's order, which is when they were drawn.
 function sortedRuns(model) {
   const rank = (run) => (EFFORTS.includes(run.effort) ? EFFORTS.indexOf(run.effort) : EFFORTS.length);
   return [...model.runs].sort((a, b) => rank(a) - rank(b));
@@ -262,11 +276,12 @@ function bestTile(model, run, entry, best) {
     el("span", { class: "caption" },
       el("span", { class: "place" }, ordinal(entry.place)),
       el("span", { class: "range", title: "Where it could really be" }, placeRange(entry))),
-    el("span", { class: "model-name" }, run.effort ? `${model.name}, ${effortName(run.effort).toLowerCase()}` : model.name),
+    el("span", { class: "model-name" }, run.effort || runNumber(model, run) > 1
+      ? `${model.name}, ${runName(model, run).toLowerCase()}` : model.name),
     el("span", { class: "subject" }, run.subject || ""));
   button.addEventListener("click", () => {
     browse = best.map(([bestModel, bestRun]) => [bestModel, bestRun]);
-    history.replaceState(null, "", `#${model.id}/${runKey(run)}`);
+    history.replaceState(null, "", `#${model.id}/${runKey(model, run)}`);
     openRun(model, run);
   });
   return withVideo(button, run);
@@ -296,7 +311,7 @@ function tile(model, run) {
     el("span", { class: "frame" },
       el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480, loading: "lazy" })),
     el("span", { class: "caption" },
-      el("span", { class: "effort" }, effortName(run.effort)),
+      el("span", { class: "effort" }, runName(model, run)),
       el("span", { class: "score", title: "The model's rating of its own picture" },
         run.score === undefined ? "" : `rates it ${run.score}/10`)),
     el("span", { class: "subject" }, run.subject || ""),
@@ -304,7 +319,7 @@ function tile(model, run) {
     el("span", { class: "stats" }, `${duration(run.elapsed_seconds)} · ${money(run.cost_usd)}`));
   button.addEventListener("click", () => {
     browse = pageRuns;
-    history.replaceState(null, "", `#${model.id}/${runKey(run)}`);
+    history.replaceState(null, "", `#${model.id}/${runKey(model, run)}`);
     openRun(model, run);
   });
   return withVideo(button, run);
@@ -320,7 +335,7 @@ function step(offset) {
   const list = browsing();
   const index = list.findIndex(([model, run]) => model === current[0] && run === current[1]);
   const next = list[(index + offset + list.length) % list.length];
-  history.replaceState(null, "", `#${next[0].id}/${runKey(next[1])}`);
+  history.replaceState(null, "", `#${next[0].id}/${runKey(...next)}`);
   openRun(...next);
 }
 
@@ -352,7 +367,9 @@ function openRun(model, run) {
   const peoplePlace = placeIn("people");
   const modelsPlace = placeIn("models");
 
-  document.getElementById("run-title").textContent = run.effort ? `${model.name}, ${effortName(run.effort).toLowerCase()} effort` : model.name;
+  const number = runNumber(model, run);
+  document.getElementById("run-title").textContent = [model.name, run.effort ? `${effortName(run.effort).toLowerCase()} effort` : null,
+    number > 1 ? `run ${number}` : null].filter(Boolean).join(", ");
   dialog.querySelector(".run-body").replaceChildren(...[
     el("span", { class: "frame" }, el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480 })),
     el("h3", {}, run.subject || "Untitled"),
@@ -371,7 +388,7 @@ function openRun(model, run) {
       el("dt", {}, "Input tokens"), el("dd", {}, count(tokens.input) + (notes ? ` (${notes})` : "")),
       el("dt", {}, "Output tokens"), el("dd", {},
         count(tokens.output) + (tokens.reasoning !== undefined ? ` (${count(tokens.reasoning)} reasoning)` : "")),
-      el("dt", {}, "Paintrs"), el("dd", {}, model.paintrs_version),
+      el("dt", {}, "Paintrs"), el("dd", {}, run.paintrs_version),
       el("dt", {}, "Command"), el("dd", {}, el("code", {}, run.command))),
     video ? el("p", { class: "watch" }, el("a", { href: video, target: "_blank", rel: "noopener" }, "▶ Watch it draw")) : null,
   ].filter(Boolean));
@@ -693,7 +710,7 @@ function droppedRun(model, run) {
 }
 
 function showHash() {
-  const [id, effort] = decodeURIComponent(location.hash.slice(1)).split("/");
+  const [id, key] = decodeURIComponent(location.hash.slice(1)).split("/");
   if (!id || TABS.includes(id)) {
     if (document.getElementById("run").open) document.getElementById("run").close();
     if (currentTab !== (id || "ranking")) window.scrollTo(0, 0);
@@ -705,7 +722,8 @@ function showHash() {
   showTab("models");
   const section = document.getElementById(model.id).closest("details");
   if (section) section.open = true;
-  const run = model.runs.find((candidate) => runKey(candidate) === effort);
+  const run = model.runs.find((candidate) => runKey(model, candidate) === key)
+    || model.runs.find((candidate) => candidate.image.endsWith(`/${key}.png`));
   if (run) openRun(model, run);
   else document.getElementById(model.id).scrollIntoView();
 }
