@@ -50,8 +50,11 @@
   </section>
 
   <section class="window" id="best" aria-labelledby="best-title" hidden>
-    <h2 class="titlebar" id="best-title"><span>Best pictures</span><span class="hint">Ranked by people, not by the models</span></h2>
+    <h2 class="titlebar" id="best-title"><span>Best pictures</span><span class="hint">Ranked by people or by AI judges, never by the models themselves</span></h2>
     <div class="pane">
+      <p class="best-by" id="best-by" role="group" aria-label="Whose ranking" hidden>
+        <button type="button" data-by="people" aria-pressed="true">People</button><button type="button" data-by="models" aria-pressed="false">AI judges</button>
+      </p>
       <p class="best-intro" id="best-intro"></p>
       <div class="runs" id="best-runs"></div>
       <p class="best-more"><button type="button" id="best-all" hidden></button></p>

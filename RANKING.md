@@ -52,3 +52,32 @@ least sure of, and adds the pictures with most to tell you about those. New pict
 on the site fits everyone's answers together.
 
 Pictures from a model that is later removed are ignored, so old answers never need changing.
+
+## AI judges
+
+AI models judge too, as an experiment, and their picks make a second ranking that the page can switch to.
+They never mix with people's: their answers go in `ranking/judges/`, and `rank.py publish` fits them into
+`site/ranking-models.json` on their own, every AI judge pooled.
+
+```sh
+python3 scripts/judge.py claude-opus-5.5 --model claude-opus-5-5 --grids 50
+python3 scripts/judge.py claude-opus-5.5 --model claude-opus-5-5 --replay gaz
+```
+
+A judge sees one image laid out like the ranking page: nine pictures, each captioned with its number and
+what it was meant to be. It never sees which model drew them, nor any file name or address. It runs with no
+tools from an empty folder, and answers with its picks, best first, and anything it bins.
+
+Like a person, it carries on from its own answers, and is shown the grid they are least sure about.
+`--replay PERSON` gives it the grids that person answered instead, so the two can be set side by side:
+
+```sh
+python3 scripts/rank.py compare gaz claude-opus-5.5 --models
+```
+
+This says how often they put two pictures in the same order, how often their best picks match, whether
+the judge leans towards any maker's pictures where they disagree, and how alike the two whole rankings are.
+
+A judge's file is named for its model and version, as the site names models (`claude-opus-5.5`,
+`gpt-6.1-terra`), and every answer records the harness, model id, effort, layout and prompt version that
+produced it, so answers given with different settings can be told apart later.

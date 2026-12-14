@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Have an AI model rank the site's pictures the way a person does on the ranking page.
+
+Each grid is drawn as one image laid out like the page, three by three, each
+picture captioned with what it was meant to be and nothing else: no model
+names, paths or URLs reach the judge. It answers with its picks, best first,
+and any it bins, and the answer goes in ranking/judges/<judge>.jsonl with the
+settings that produced it, so later runs with other settings can be told apart.
+
+By default the judge carries on from its own answers: like a person, it is
+shown the grid its own ranking so far is least sure about. --replay PERSON
+gives it the grids a person answered instead, which `rank.py compare` can
+then set side by side.
+
+    judge.py claude-opus-5.5 --model claude-opus-5-5 --grids 50
+    judge.py claude-opus-5.5 --model claude-opus-5-5 --replay gaz
+
+Name a judge for its model and version, as the site names models where it can (claude-opus-5.5,
+gpt-6.1-terra), so answers can be filtered by maker and family later; --model is the id the
+harness wants, if that differs.
+
+Only the claude harness (Claude Code's `claude -p`, stripped of its own
+prompt, tools and MCP servers) is written so far.
+"""
+
+import argparse
+import base64
+from concurrent.futures import ThreadPoolExecutor
+from datetime import UTC, datetime
+import io
+import json
+from pathlib import Path
+import random
+import subprocess
+import tempfile
+import threading
+
+from PIL import Image, ImageDraw, ImageFont
+
+import rank
+
+PROMPT_VERSION = 1  # bump when PROMPT changes, so answers to different wordings can be told apart
+PROMPT = """Which is the best drawing?
+
+These {n} pictures were each drawn by an AI model in a Windows 98 style paint program, using \
+the mouse and keyboard. Under each is what it was meant to be.
+
+Judge them the way a person would on the ranking page: pick the best, then the best of the \
+rest, and so on. You can stop whenever you think the rest are bad, and you can bin any \
+picture you never want to see again (a binned picture counts as worse than every picture \
+you didn't bin).
+
+Reply with only a JSON object, no other text:
+{{"picked": [numbers, best first], "binned": [numbers], "why": "one sentence on your top pick"}}"""
+SYSTEM = "You judge drawings. Answer with the JSON object asked for and nothing else."
+FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+
+
+def sheet(grid, subjects):
+    """The grid as the ranking page shows it: three by three, half size, numbered captions underneath."""
+    width, height, caption, gap = 360, 240, 22, 12
+    try:
+        font = ImageFont.truetype(FONT, 14)
+    except OSError:
+        font = ImageFont.load_default(14)
+    rows = (len(grid) + 2) // 3
+    board = Image.new("RGB", (3 * width + 2 * gap, rows * (height + caption) + (rows - 1) * gap), "#c0c0c0")
+    draw = ImageDraw.Draw(board)
+    for i, key in enumerate(grid):
+        x, y = (i % 3) * (width + gap), (i // 3) * (height + caption + gap)
+        board.paste(Image.open(rank.SITE / key).convert("RGB").reduce(2), (x, y))
+        draw.text((x + 2, y + height + 3), f"{i + 1}. {subjects[key]}"[:44], fill="black", font=font)
+    out = io.BytesIO()
+    board.save(out, "PNG", optimize=True)
+    return out.getvalue()
+
+
+def ask_claude(picture, prompt, settings, workdir):
+    """One fresh `claude -p` call with only the picture and the question. Returns (reply text, cost)."""
+    message = {"type": "user", "message": {"role": "user", "content": [
+        {"type": "image", "source": {"type": "base64", "media_type": "image/png",
+                                     "data": base64.b64encode(picture).decode()}},
+        {"type": "text", "text": prompt}]}}
+    command = ["claude", "-p", "--model", settings["model"], "--input-format", "stream-json",
+               "--output-format", "stream-json", "--verbose", "--max-turns", "1", "--tools", "",
+               "--strict-mcp-config", "--disable-slash-commands", "--no-session-persistence", "--system-prompt", SYSTEM]
+    if settings.get("effort"):
+        command += ["--effort", settings["effort"]]
+    done = subprocess.run(command, input=json.dumps(message) + "\n", capture_output=True, text=True,
+                          cwd=workdir, timeout=900)
+    for line in reversed(done.stdout.splitlines()):
+        event = json.loads(line) if line.startswith("{") else {}
+        if event.get("type") == "result":
+            return event.get("result", ""), event.get("total_cost_usd")
+    raise RuntimeError(f"claude gave no result: {done.stderr[-400:]}")
+
+
+HARNESSES = {"claude": ask_claude}
+
+
+def judge_grid(grid, subjects, settings, workdir):
+    """Ask about one grid; returns the answer line, or raises."""
+    grid = list(grid)
+    random.shuffle(grid)  # the order a person saw it in says nothing
+    text, cost = HARNESSES[settings["harness"]](sheet(grid, subjects), PROMPT.format(n=len(grid)), settings, workdir)
+    reply = json.loads(text[text.index("{"):text.rindex("}") + 1])
+    picked = [grid[n - 1] for n in reply.get("picked", []) if 1 <= n <= len(grid)]
+    picked = list(dict.fromkeys(picked))
+    binned = [grid[n - 1] for n in reply.get("binned", []) if 1 <= n <= len(grid) and grid[n - 1] not in picked]
+    if problem := rank.answer_problem(grid, picked, list(dict.fromkeys(binned))):
+        raise ValueError(problem)
+    return {"shown": grid, "picked": picked, **({"binned": binned} if binned else {}), "why": reply.get("why"),
+            "judge": settings, "cost_usd": cost, "time": datetime.now(UTC).isoformat(timespec="seconds")}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("name", help="the judge's file name: the model and its version, such as claude-opus-5.5")
+    parser.add_argument("--model", help="the id the harness is given; defaults to the name")
+    parser.add_argument("--harness", default="claude", choices=sorted(HARNESSES))
+    parser.add_argument("--effort", help="reasoning effort, if the model takes one")
+    parser.add_argument("--grids", type=int, help="how many grids to judge (default 20, or all of a replay)")
+    parser.add_argument("--replay", metavar="PERSON", help="judge the grids this person answered instead")
+    parser.add_argument("--jobs", type=int, default=4, help="grids at once when replaying (default 4)")
+    options = parser.parse_args()
+
+    out = rank.JUDGES / f"{options.name}.jsonl"
+    if not rank.JUDGE.match(options.name):
+        raise SystemExit("a judge's name is lower-case letters, digits, dots and dashes")
+    settings = {"harness": options.harness, "model": options.model or options.name,
+                **({"effort": options.effort} if options.effort else {}), "layout": "grid", "prompt": PROMPT_VERSION}
+    found = rank.pictures()
+    subjects = {key: picture["subject"] or "?" for key, picture in found.items()}
+    lock = threading.Lock()
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    def mine():
+        return rank.read_answers(rank.JUDGES).get(options.name, [])
+
+    def save(line):
+        with lock, out.open("a", encoding="utf-8") as stream:
+            stream.write(json.dumps(line) + "\n")
+        print(f"picked {len(line['picked'])}, binned {len(line.get('binned', []))}, "
+              f"${line['cost_usd'] or 0:.3f}: {line['why']}", flush=True)
+
+    with tempfile.TemporaryDirectory() as workdir:  # no project files for the judge to find
+        if options.replay:
+            done = {tuple(sorted(answer["shown"])) for answer in mine()}
+            grids = [answer["shown"] for answer in rank.judge_answers(options.replay)
+                     if all(key in found for key in answer["shown"]) and tuple(sorted(answer["shown"])) not in done]
+            print(f"{len(grids)} of {options.replay}'s grids still to judge", flush=True)
+
+            def one(grid):
+                for attempt in (1, 2):
+                    try:
+                        return save(judge_grid(grid, subjects, settings, workdir))
+                    except Exception as error:
+                        print(f"attempt {attempt} failed: {error}", flush=True)
+
+            with ThreadPoolExecutor(options.jobs) as pool:
+                list(pool.map(one, grids[:options.grids]))
+            return
+
+        # Carry on from its own answers, one grid at a time: each answer changes which grid is most useful next.
+        failures = 0
+        for _ in range(options.grids or 20):
+            answers = mine()
+            keys = sorted(set(found) - rank.binned_by(answers))
+            grid = rank.state(keys, answers)["next"]
+            try:
+                save(judge_grid(grid, subjects, settings, workdir))
+            except Exception as error:
+                failures += 1
+                print(f"failed: {error}", flush=True)
+                if failures >= 3:
+                    raise SystemExit("three failures; stopping")
+
+
+if __name__ == "__main__":
+    main()

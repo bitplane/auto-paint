@@ -236,6 +236,22 @@ td.maker .logo { vertical-align: -3px; margin-right: 6px; }
   color: var(--ink);
 }
 .best-more button:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+/* People's ranking or the AI judges': two buttons that stay pushed in, like a Win98 toolbar. */
+.best-by { margin: 0 0 12px; }
+.best-by button {
+  padding: 3px 14px;
+  font: inherit;
+  cursor: pointer;
+  border: 2px solid;
+  border-color: var(--light) var(--dark) var(--dark) var(--light);
+  background: var(--face);
+  color: var(--ink);
+}
+.best-by button[aria-pressed="true"] {
+  border-color: var(--dark) var(--light) var(--light) var(--dark);
+  background: var(--light);
+  font-weight: bold;
+}
 
 /* Run details. */
 dialog {

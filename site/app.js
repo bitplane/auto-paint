@@ -105,8 +105,12 @@ const closed = new Set();
 let pageRuns = [];  // Every [model, run] pair in the order the page shows them, for arrow-key browsing.
 let browse = null;  // The list the open picture was opened from: pageRuns, or the best pictures in order.
 let current = null;
-let ranking = null;  // ranking.json, when people have ranked the pictures.
-const ranked = new Map();  // Picture path to its {place, low, high}.
+// People's ranking (ranking.json) and the AI judges' (ranking-models.json), kept apart: either may be missing.
+const rankings = { people: null, models: null };
+const placesBy = { people: new Map(), models: new Map() };  // Picture path to its {place, low, high}, per ranking.
+let rankedBy = "people";  // Which ranking the best pictures and the Best place column follow.
+let ranking = null;  // rankings[rankedBy].
+let ranked = new Map();  // placesBy[rankedBy].
 let showAllBest = false;
 // A mismatch's closing line is the reviewer's description, read out in place of the joke.
 const MISMATCH = "Not what it meant to draw: that's what the reviewer saw instead.";
@@ -205,18 +209,41 @@ function bestRuns() {
     .map((entry) => [...byImage.get(entry.image), entry]);
 }
 
+// Point the page at one ranking, and give each model the place of its best picture in it.
+function useRanking(which) {
+  rankedBy = rankings[which] ? which : "people";
+  ranking = rankings[rankedBy];
+  ranked = placesBy[rankedBy];
+  for (const model of models) {
+    const places = model.runs.map((run) => ranked.get(run.image)?.place).filter((place) => place !== undefined);
+    if (places.length) model.summary.place = Math.min(...places);
+    else delete model.summary.place;
+  }
+  for (const button of document.querySelectorAll("#best-by button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.by === rankedBy));
+    button.hidden = !rankings[button.dataset.by];
+  }
+  document.getElementById("best-by").hidden = !(rankings.people && rankings.models);
+  document.getElementById("place-head").querySelector("button").title = rankedBy === "people"
+    ? "Where the model's best picture is in the people's ranking"
+    : "Where the model's best picture is in the AI judges' ranking";
+}
+
 function renderBest() {
   const best = bestRuns();
   const section = document.getElementById("best");
   section.hidden = best.length === 0;
   if (!best.length) return;
-  const people = ranking.judges === 1 ? "1 person" : `${ranking.judges} people`;
   const unranked = models.reduce((total, model) => total + model.runs.length, 0) - best.length;
+  const who = rankedBy === "people"
+    ? `Ranked by ${ranking.judges === 1 ? "1 person" : `${ranking.judges} people`} picking favourites from grids of pictures, `
+    : `Ranked by ${ranking.judges === 1 ? "an AI model" : `${ranking.judges} AI models`} (${ranking.names.join(", ")}) ` +
+      "shown the same grids a person sees, with only what each picture was meant to be: never which model drew it. ";
   document.getElementById("best-intro").replaceChildren(
-    `Ranked by ${people} picking favourites from grids of pictures, ${count(ranking.grids)} grids so far. `,
+    who, `${count(ranking.grids)} grids so far. `,
     "The range under each place is how sure the ranking is: a picture marked 12th, 8th–17th could really be anywhere from 8th to 17th. ",
     unranked ? `${unranked} newer ${unranked === 1 ? "picture hasn't" : "pictures haven't"} been ranked yet. ` : "",
-    el("a", { href: "https://github.com/bitplane/auto-paint/blob/master/RANKING.md" }, "Add your own picks"), ".");
+    ...(rankedBy === "people" ? [el("a", { href: "https://github.com/bitplane/auto-paint/blob/master/RANKING.md" }, "Add your own picks"), "."] : []));
   const shown = showAllBest ? best : best.slice(0, BEST_SHOWN);
   document.getElementById("best-runs").replaceChildren(...shown.map(([model, run, entry]) => bestTile(model, run, entry, best)));
   const more = document.getElementById("best-all");
@@ -317,7 +344,13 @@ function openRun(model, run) {
     tokens.written ? `${count(tokens.written)} written` : null,
   ].filter(Boolean).join(", ");
   const video = videoAt(run);
-  const place = ranked.get(run.image);
+  const placeIn = (which) => {
+    const entry = placesBy[which].get(run.image);
+    return entry ? `${ordinal(entry.place)} of ${rankings[which].pictures.length}` +
+      (entry.low === entry.high ? "" : ` (somewhere ${placeRange(entry)})`) : null;
+  };
+  const peoplePlace = placeIn("people");
+  const modelsPlace = placeIn("models");
 
   document.getElementById("run-title").textContent = run.effort ? `${model.name}, ${effortName(run.effort).toLowerCase()} effort` : model.name;
   dialog.querySelector(".run-body").replaceChildren(...[
@@ -327,8 +360,8 @@ function openRun(model, run) {
     run.comment ? el("blockquote", {}, run.comment) : null,
     run.comment && run.mismatch ? el("p", { class: "mismatch" }, MISMATCH) : null,
     el("dl", {},
-      place ? [el("dt", {}, "People's ranking"), el("dd", {},
-        `${ordinal(place.place)} of ${ranking.pictures.length}` + (place.low === place.high ? "" : ` (somewhere ${placeRange(place)})`))] : null,
+      peoplePlace ? [el("dt", {}, "People's ranking"), el("dd", {}, peoplePlace)] : null,
+      modelsPlace ? [el("dt", {}, "AI judges' ranking"), el("dd", {}, modelsPlace)] : null,
       el("dt", {}, "Self-rating"), el("dd", {}, run.score === undefined ? "—" : `${run.score}/10`),
       judge.description ? [el("dt", {}, "It sees"), el("dd", {}, judge.description)] : null,
       judge.strength ? [el("dt", {}, "Strength"), el("dd", {}, judge.strength)] : null,
@@ -456,29 +489,36 @@ function setup() {
     renderBest();
     if (!showAllBest) document.getElementById("best").scrollIntoView({ block: "nearest" });
   });
+  for (const button of document.querySelectorAll("#best-by button")) {
+    button.addEventListener("click", () => {
+      useRanking(button.dataset.by);
+      render();
+      renderBest();
+    });
+  }
   document.getElementById("default-order").addEventListener("click", () => {
     sortKey = "default";
     render();
   });
   window.addEventListener("hashchange", showHash);
 
-  // The ranking is optional: until people have ranked the pictures there's no ranking.json.
-  const people = fetch("ranking.json").then((response) => (response.ok ? response.json() : null)).catch(() => null);
+  // The rankings are optional: until someone has ranked the pictures there's no ranking file.
+  const optional = (path) => fetch(path).then((response) => (response.ok ? response.json() : null)).catch(() => null);
+  const people = optional("ranking.json");
+  const judged = optional("ranking-models.json");
   fetch("results.json")
     .then((response) => {
       if (!response.ok) throw new Error(`results.json: HTTP ${response.status}`);
-      return Promise.all([response.json(), people]);
+      return Promise.all([response.json(), people, judged]);
     })
-    .then(([data, people]) => {
+    .then(([data, people, judged]) => {
       makerInfo = data.makers || {};
-      ranking = people?.pictures?.length ? people : null;
-      for (const entry of ranking?.pictures || []) ranked.set(entry.image, entry);
-      models = data.models.map((model) => {
-        const places = model.runs.map((run) => ranked.get(run.image)?.place).filter((place) => place !== undefined);
-        const summary = summarise(model);
-        if (places.length) summary.place = Math.min(...places);
-        return { ...model, summary };
-      });
+      for (const [which, found] of [["people", people], ["models", judged]]) {
+        rankings[which] = found?.pictures?.length ? found : null;
+        for (const entry of rankings[which]?.pictures || []) placesBy[which].set(entry.image, entry);
+      }
+      models = data.models.map((model) => ({ ...model, summary: summarise(model) }));
+      useRanking(rankings.people ? "people" : "models");
       render();
       renderBest();
       showHash();

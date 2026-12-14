@@ -2,3 +2,4 @@
 /auto-paint*
 __pycache__/
 site/ranking.json
+site/ranking-models.json

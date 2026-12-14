@@ -30,6 +30,11 @@ those ranges are narrow.
 `show` prints the ranking, `publish` writes it to site/ranking.json for the
 results page (the Pages workflow does this on every deploy), and `check`
 makes sure every answer file is well formed (CI does this on pull requests).
+
+AI models judge too, through scripts/judge.py. Their answers go in
+ranking/judges/<model id>.jsonl, never among people's, and are fitted into a
+ranking of their own, site/ranking-models.json, with every model pooled.
+`compare` says how far any two judges, people or models, agree.
 """
 
 import argparse
@@ -49,13 +54,15 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 ANSWERS = ROOT / "ranking" / "answers"
+JUDGES = ROOT / "ranking" / "judges"  # AI models' answers: ranked apart from people's
 PAGE = ROOT / "ranking" / "compare.html"
 PUBLISHED = SITE / "ranking.json"
+PUBLISHED_MODELS = SITE / "ranking-models.json"
 
 PRIOR_SD = 2.0
 # The percentiles that bound a picture's range of places.
 RANGE = (5, 95)
-JUDGE = re.compile(r"^[a-z0-9][a-z0-9-]{0,31}$")
+JUDGE = re.compile(r"^[a-z0-9][a-z0-9.-]{0,47}$")  # an AI judge is named for its model and version, dots and all
 IMAGE = re.compile(r"^images/[a-z0-9.-]+/[a-z0-9]+\.png$")
 
 
@@ -65,20 +72,20 @@ def pictures():
     for model in json.loads((SITE / "results.json").read_text(encoding="utf-8"))["models"]:
         for run in model["runs"]:
             found[run["image"]] = {"image": run["image"], "subject": run["subject"],
-                                   "model": model["name"], "effort": run.get("effort")}
+                                   "model": model["name"], "maker": model["maker"], "effort": run.get("effort")}
     return found
 
 
 def answer_file(judge):
     if not JUDGE.match(judge):
-        raise ValueError("a judge's name is lower-case letters, digits and dashes")
+        raise ValueError("a judge's name is lower-case letters, digits, dots and dashes")
     return ANSWERS / f"{judge}.jsonl"
 
 
-def read_answers():
-    """Everyone's answers, as {judge: [answer, ...]}."""
+def read_answers(folder=ANSWERS):
+    """Everyone's answers in folder, as {judge: [answer, ...]}."""
     found = {}
-    for file in sorted(ANSWERS.glob("*.jsonl")) if ANSWERS.exists() else []:
+    for file in sorted(folder.glob("*.jsonl")) if folder.exists() else []:
         found[file.stem] = [json.loads(line) for line in file.read_text(encoding="utf-8").splitlines() if line.strip()]
     return found
 
@@ -180,7 +187,7 @@ def state(keys, answers, size=9, start=None, draws=400):
 def show(options):
     found = pictures()
     keys = sorted(found)
-    answers = read_answers()
+    answers = read_answers(JUDGES if options.models else ANSWERS)
     every = [answer for judge_answers in answers.values() for answer in judge_answers]
     result = state(keys, every)
     seen = {key for answer in every for key in answer["shown"]}
@@ -194,9 +201,15 @@ def show(options):
 
 
 def publish(options):
-    """Write the ranking of every picture someone has been shown to site/ranking.json."""
+    """Write people's ranking to site/ranking.json and the AI judges' to site/ranking-models.json."""
     found = pictures()
-    answers = {judge: found_answers for judge, found_answers in read_answers().items() if found_answers}
+    publish_one(found, ANSWERS, PUBLISHED, "person", "people")
+    publish_one(found, JUDGES, PUBLISHED_MODELS, "AI judge", "AI judges")
+
+
+def publish_one(found, folder, path, one, many):
+    """The ranking of every picture the judges in folder have been shown."""
+    answers = {judge: found_answers for judge, found_answers in read_answers(folder).items() if found_answers}
     every = [answer for judge_answers in answers.values() for answer in judge_answers]
     shown = sorted({key for answer in every for key in answer["shown"] if key in found})
     ranked = []
@@ -206,23 +219,103 @@ def publish(options):
                   for place, i in enumerate(result["order"], 1)]
     published = {
         "judges": len(answers),
+        **({"names": sorted(answers)} if folder == JUDGES else {}),  # models are named; people aren't
         "grids": len(every),
         "clicks": sum(len(answer["picked"]) for answer in every),
         "pictures": ranked,
     }
-    PUBLISHED.write_text(json.dumps(published, indent=1) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(published, indent=1) + "\n", encoding="utf-8")
     print(f"Ranked {len(ranked)} of {len(found)} pictures from {len(every)} grids by {len(answers)} "
-          f"{'person' if len(answers) == 1 else 'people'}; wrote {PUBLISHED.relative_to(ROOT)}")
+          f"{one if len(answers) == 1 else many}; wrote {path.relative_to(ROOT)}")
+
+
+def judge_answers(name):
+    """One judge's answers, a person's or a model's."""
+    for folder in (ANSWERS, JUDGES):
+        file = folder / f"{name}.jsonl"
+        if file.is_file():
+            return [json.loads(line) for line in file.read_text(encoding="utf-8").splitlines() if line.strip()]
+    known = sorted(file.stem for folder in (ANSWERS, JUDGES) if folder.exists() for file in folder.glob("*.jsonl"))
+    raise SystemExit(f"No judge {name!r}; known: {', '.join(known)}")
+
+
+def tiers(answer):
+    """Each picture's tier in an answer: picks 0, 1, 2…, then the rest tied, then the binned tied last."""
+    tier = {key: i for i, key in enumerate(answer["picked"])}
+    binned = set(answer.get("binned", []))
+    for key in answer["shown"]:
+        tier.setdefault(key, len(answer["picked"]) + (key in binned))
+    return tier
+
+
+def rank_correlation(x, y):
+    """Spearman's: 1 when two lists of scores put things in the same order, 0 when unrelated."""
+    return float(np.corrcoef(np.argsort(np.argsort(x)), np.argsort(np.argsort(y)))[0, 1])
+
+
+def compare(options):
+    """How far the second judge agrees with the first, on the grids they both answered and over the whole ranking."""
+    found = pictures()
+    first, second = judge_answers(options.first), judge_answers(options.second)
+    grids = {tuple(sorted(answer["shown"])): answer for answer in first}
+    both = [(grids[key], answer) for answer in second if (key := tuple(sorted(answer["shown"]))) in grids]
+    print(f"{options.first}: {len(first)} grids, {options.second}: {len(second)} grids, {len(both)} grids in both")
+    if both:
+        same = ordered = top = top3 = 0
+        lean = {}  # maker: [times second put it higher than first did, lower]
+        for a, b in both:
+            ta, tb = tiers(a), tiers(b)
+            for x, y in ((x, y) for i, x in enumerate(a["shown"]) for y in a["shown"][i + 1:]):
+                if ta[x] == ta[y] or tb[x] == tb[y]:
+                    continue
+                ordered += 1
+                same += (ta[x] < ta[y]) == (tb[x] < tb[y])
+                makers = {found[key]["maker"] for key in (x, y) if key in found}
+                if (ta[x] < ta[y]) != (tb[x] < tb[y]) and len(makers) == 2:
+                    for key, other in ((x, y), (y, x)):
+                        if key in found:
+                            lean.setdefault(found[key]["maker"], [0, 0])[0 if tb[key] < tb[other] else 1] += 1
+            if a["picked"] and b["picked"]:
+                top += a["picked"][0] == b["picked"][0]
+                top3 += b["picked"][0] in a["picked"][:3]
+        n = len(both)
+        print(f"  pairs in the same order: {same}/{ordered} = {same / max(ordered, 1):.0%} (a coin toss gets 50%)")
+        print(f"  same best pick: {top}/{n} = {top / n:.0%}; {options.second}'s best in {options.first}'s top three: "
+              f"{top3}/{n} = {top3 / n:.0%} (chance with 9 pictures: 11%, 33%)")
+        print(f"  where they disagree about two makers' pictures, {options.second} put each maker higher / lower:")
+        for maker, (higher, lower) in sorted(lean.items(), key=lambda item: -sum(item[1])):
+            if higher + lower >= 10:
+                print(f"    {maker:18} {higher:4} / {lower:<4} ({higher / (higher + lower):.0%} higher)")
+    keys = sorted({key for answer in first + second for key in answer["shown"] if key in found})
+    seen = [key for key in keys if any(key in answer["shown"] for answer in first)
+            and any(key in answer["shown"] for answer in second)]
+    if len(seen) >= 3:
+        x, y = fit(seen, first)[0], fit(seen, second)[0]
+        print(f"  whole ranking of the {len(seen)} pictures both have seen: rank correlation {rank_correlation(x, y):.2f} "
+              f"(1 is the same order, 0 unrelated)")
+        by_model = {}
+        for key, a, b in zip(seen, x, y):
+            by_model.setdefault(found[key]["model"], []).append((a, b))
+        names = sorted(by_model)
+        mx = [np.mean([a for a, _ in by_model[name]]) for name in names]
+        my = [np.mean([b for _, b in by_model[name]]) for name in names]
+        print(f"  models by their pictures' average score: rank correlation {rank_correlation(mx, my):.2f}")
+        if options.models:
+            place_x = {names[i]: place for place, i in enumerate(np.argsort(mx)[::-1], 1)}
+            place_y = {names[i]: place for place, i in enumerate(np.argsort(my)[::-1], 1)}
+            print(f"\n  {'model':30} {options.first[:12]:>12} {options.second[:12]:>12}")
+            for name in sorted(names, key=place_x.get):
+                print(f"  {name:30} {place_x[name]:12} {place_y[name]:12}")
 
 
 def check(options):
     """Every answer file is well formed. Pictures that are no longer on the site are fine: their model was removed."""
     found = pictures()
     problems, gone = [], 0
-    files = sorted(ANSWERS.glob("*")) if ANSWERS.exists() else []
+    files = [file for folder in (ANSWERS, JUDGES) if folder.exists() for file in sorted(folder.glob("*"))]
     for file in files:
         if file.suffix != ".jsonl" or not JUDGE.match(file.stem):
-            problems.append(f"{file.name}: answer files are named <judge>.jsonl, lower-case letters, digits and dashes")
+            problems.append(f"{file.name}: answer files are named <judge>.jsonl, lower-case letters, digits, dots and dashes")
             continue
         for number, line in enumerate(file.read_text(encoding="utf-8").splitlines(), 1):
             where = f"{file.name}:{number}"
@@ -244,6 +337,8 @@ def check(options):
                 problems.append(f"{where}: shown needs two or more different pictures")
             elif problem := answer_problem(shown, picked, binned):
                 problems.append(f"{where}: {problem}")
+            elif file.parent == JUDGES and not isinstance(answer.get("judge", {}).get("model"), str):
+                problems.append(f"{where}: an AI judge's answer says which model gave it, under judge.model")
             gone += sum(key not in found for key in shown)
     for problem in problems:
         print(problem, file=sys.stderr)
@@ -392,8 +487,15 @@ def main():
     serving = commands.add_parser("serve", help="open the page that asks for the best pictures")
     serving.add_argument("--port", type=int, default=8766)
     serving.set_defaults(run=serve)
-    commands.add_parser("show", help="print the ranking").set_defaults(run=show)
-    commands.add_parser("publish", help="write the ranking to site/ranking.json").set_defaults(run=publish)
+    showing = commands.add_parser("show", help="print the ranking")
+    showing.add_argument("--models", action="store_true", help="the AI judges' ranking, not people's")
+    showing.set_defaults(run=show)
+    comparing = commands.add_parser("compare", help="how far two judges, people or AI models, agree")
+    comparing.add_argument("first", help="a judge: an answer file's name without .jsonl, such as gaz or claude-opus-5.5")
+    comparing.add_argument("second")
+    comparing.add_argument("--models", action="store_true", help="also list both judges' order of the models")
+    comparing.set_defaults(run=compare)
+    commands.add_parser("publish", help="write people's ranking and the AI judges' to site/").set_defaults(run=publish)
     commands.add_parser("check", help="make sure every answer file is well formed").set_defaults(run=check)
     options = parser.parse_args()
     options.run(options)
