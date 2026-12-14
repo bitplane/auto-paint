@@ -44,19 +44,33 @@ jobs:
           python scripts/smoke.py ${{ matrix.binary }} --watch --ffprobe
           python scripts/smoke.py ${{ matrix.binary }} --no-narrate --ffprobe
 
-  ranking:
+  site:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
       - name: Build the results site from runs/
         run: python scripts/site.py build
+      # The runs a pull request adds, with their pictures, on its checks page.
+      - name: List the runs this pull request changes
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          PICTURES: https://raw.githubusercontent.com/${{ github.event.pull_request.head.repo.full_name }}/${{ github.event.pull_request.head.sha }}/
+        run: python scripts/site.py review "$BASE" --pictures "$PICTURES" >> "$GITHUB_STEP_SUMMARY"
       - run: pip install numpy
       - name: Check every picture ranking answer file
         run: python scripts/rank.py check
       - name: Fit the ranking
         run: python scripts/rank.py publish
+      # Download it and run python -m http.server -d site to see the page as it would be.
+      - name: Keep the built site for a preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site

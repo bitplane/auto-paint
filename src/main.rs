@@ -23,7 +23,7 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 use std::sync::Arc;
 use std::sync::atomic::AtomicBool;
-use std::time::{SystemTime, UNIX_EPOCH};
+use std::time::{Instant, SystemTime, UNIX_EPOCH};
 
 type Result<T> = std::result::Result<T, Box<dyn Error + Send + Sync>>;
 
@@ -216,16 +216,53 @@ fn default_prompt(output: Option<&Path>, reference: Option<&Path>) -> String {
 }
 
 fn run() -> Result<()> {
+    let started = Instant::now();
     let options = Options::parse();
     if let Some(address) = options.mcp_stdio {
         return mcp::relay(address);
     }
     let run = Run::new(options)?;
+    let output = run.output.clone();
+    let settings = benchmark_options(&run.options);
     if run.options.no_watch {
-        drawing::run(run, Arc::new(AtomicBool::new(false)), None)
+        drawing::run(run, Arc::new(AtomicBool::new(false)), None)?;
     } else {
-        watch::run(run)
+        watch::run(run)?;
     }
+    if output.join("drawing.mp4").is_file() {
+        write_benchmark(&output, settings, started.elapsed().as_secs_f64())?;
+    }
+    Ok(())
+}
+
+/// The options that shaped the run, as scripts/site.py reads them from benchmark.json.
+fn benchmark_options(options: &Options) -> serde_json::Value {
+    let mut settings = serde_json::json!({"harness": options.harness.name()});
+    if let Some(model) = &options.model {
+        settings["model"] = model.as_str().into();
+    }
+    if let Some(effort) = options.effort {
+        settings["effort"] = effort.as_str().into();
+    }
+    if options.smoke_test {
+        settings["smoke_test"] = true.into();
+    }
+    settings
+}
+
+fn write_benchmark(output: &Path, options: serde_json::Value, elapsed: f64) -> Result<()> {
+    let mut benchmark = serde_json::json!({
+        "elapsed_seconds": (elapsed * 1000.0).round() / 1000.0,
+        "options": options,
+        "auto_paint_version": env!("CARGO_PKG_VERSION"),
+    });
+    if let Some(version) = option_env!("PAINTRS_VERSION") {
+        benchmark["paintrs_version"] = version.into();
+    }
+    let mut text = serde_json::to_string_pretty(&benchmark)?;
+    text.push('\n');
+    std::fs::write(output.join("benchmark.json"), text)?;
+    Ok(())
 }
 
 fn main() -> ExitCode {

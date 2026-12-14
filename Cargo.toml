@@ -7,6 +7,8 @@ description = "Watch Codex, Claude, Antigravity, OpenCode, Grok, or Muse Code dr
 license = "MIT"
 repository = "https://github.com/bitplane/auto-paint"
 readme = "README.md"
+# The results site and its runs live in the repo, not the crate.
+exclude = ["/runs", "/site", "/ranking", "/.github"]
 
 [dependencies]
 base64 = "0.22"

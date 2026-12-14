@@ -492,11 +492,43 @@ def link_compilation(options):
     print(f"{options.url}: {len(joined)} pictures")
 
 
+def review(options):
+    """Print a Markdown table of the runs a branch adds, changes or removes since options.base, for a pull request."""
+    changed = subprocess.run(["git", "diff", "--name-only", f"{options.base}...HEAD", "--", "runs/"],
+                             cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+    folders = sorted({Path(*Path(name).parts[:3]) for name in changed if len(Path(name).parts) >= 4})
+    settings = sorted({name for name in changed if len(Path(name).parts) == 3 or Path(name).name == "makers.toml"})
+    results, found = collect()
+    runs = {found[run["image"]].relative_to(ROOT): (model, run) for model in results["models"] for run in model["runs"]}
+    print(f"### Runs in this branch\n\n{len(folders)} run {'folder' if len(folders) == 1 else 'folders'} changed.\n")
+    if folders:
+        print("| Picture | Model | Effort | Subject | Auto Paint | Paintrs | Time | Cost | Video |")
+        print("|---|---|---|---|---|---|---|---|---|")
+    for folder in folders:
+        if folder not in runs:
+            print(f"| | removed: `{folder.as_posix()}` | | | | | | | |")
+            continue
+        model, run = runs[folder]
+        benchmark = read_json(ROOT / folder / "benchmark.json")
+        picture = f'<img src="{options.pictures}{folder.as_posix()}/drawing.png" width="180">' if options.pictures else ""
+        cells = [picture, model["name"], run.get("effort") or "default", run.get("subject", ""),
+                 benchmark.get("auto_paint_version", "not recorded"), run.get("paintrs_version", ""),
+                 f"{run['elapsed_seconds']:.0f}s" if "elapsed_seconds" in run else "",
+                 f"${run['cost_usd']:.3f}" if "cost_usd" in run else "",
+                 f"[link]({run['video']})" if run.get("video") else "none"]
+        print("| " + " | ".join(str(cell).replace("|", "\\|") for cell in cells) + " |")
+    if settings:
+        print("\nSettings changed: " + ", ".join(f"`{name}`" for name in settings))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("build", help="write site/results.json and site/images/ from runs/")
     commands.add_parser("check", help="check runs/ without writing anything")
+    reviewing = commands.add_parser("review", help="list the runs a branch changes, as Markdown for a pull request")
+    reviewing.add_argument("base", help="the commit the branch started from")
+    reviewing.add_argument("--pictures", help="URL prefix that a run's drawing.png path is added to, to show the pictures")
     adding = commands.add_parser("add", help="copy a demo manifest's runs into runs/<id>/")
     adding.add_argument("manifest", type=Path)
     adding.add_argument("--timing", type=Path, help="the .timing.json written beside the model's video")
@@ -522,6 +554,8 @@ def main():
             results, _ = collect()
             check_dropped()
             print(f"ok: {len(results['models'])} models, {sum(len(model['runs']) for model in results['models'])} runs")
+        elif options.command == "review":
+            review(options)
         elif options.command == "add":
             add(options)
         elif options.command == "link":

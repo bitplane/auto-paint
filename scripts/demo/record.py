@@ -48,10 +48,12 @@ def record(binary, args, paintrs_version):
         if any(arg in ("--help", "-h", "--version", "-V") for arg in args):
             return 0
         raise ValueError("Auto Paint exited without a drawing.mp4 recording")
+    path = output / "benchmark.json"
+    if path.is_file():
+        return 0  # Auto Paint after 0.2.4 writes its own
     metadata = {"elapsed_seconds": round(time.monotonic() - started, 3), "options": options}
     if paintrs_version:
         metadata["paintrs_version"] = paintrs_version
-    path = output / "benchmark.json"
     with path.open("x", encoding="utf-8") as handle:
         json.dump(metadata, handle, indent=2)
         handle.write("\n")
