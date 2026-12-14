@@ -4573,6 +4573,7 @@
           },
           "comment": "I think the castle came out alright, though those identical lollipop trees and the path running off the edge are a bit rough.",
           "elapsed_seconds": 629.9,
+          "cost_usd": 0.0185,
           "tokens": {
             "input": 1526540,
             "cached": 1462596,
@@ -4580,10 +4581,10 @@
             "reasoning": 5963
           },
           "command": "auto-paint --harness muse --model muse-ember-1.1 --effort low",
-          "cost_label": "Harness-reported cost",
+          "cost_label": "Estimated at Ember 1.0 price",
           "clip_seconds": 5,
-          "video_seconds": 1417,
-          "video": "https://youtu.be/irHozjsaKv8"
+          "video": "https://youtu.be/irHozjsaKv8",
+          "video_seconds": 1417
         },
         {
           "effort": "medium",
@@ -4599,6 +4600,7 @@
           },
           "comment": "I think the plant came out okay, though I did crop that saucer at the bottom a bit.",
           "elapsed_seconds": 329.2,
+          "cost_usd": 0.0116,
           "tokens": {
             "input": 746148,
             "cached": 702048,
@@ -4606,10 +4608,10 @@
             "reasoning": 4711
           },
           "command": "auto-paint --harness muse --model muse-ember-1.1 --effort medium",
-          "cost_label": "Harness-reported cost",
+          "cost_label": "Estimated at Ember 1.0 price",
           "clip_seconds": 156,
-          "video_seconds": 1568,
-          "video": "https://youtu.be/irHozjsaKv8"
+          "video": "https://youtu.be/irHozjsaKv8",
+          "video_seconds": 1568
         },
         {
           "effort": "high",
@@ -4625,6 +4627,7 @@
           },
           "comment": "I did mean to show tiny fairy houses in giant flowers, but I left most of the canvas empty purple and crammed the cluster into the top right.",
           "elapsed_seconds": 2310.7,
+          "cost_usd": 0.0675,
           "tokens": {
             "input": 4678063,
             "cached": 4543776,
@@ -4632,10 +4635,10 @@
             "reasoning": 36716
           },
           "command": "auto-paint --harness muse --model muse-ember-1.1 --effort high",
-          "cost_label": "Harness-reported cost",
+          "cost_label": "Estimated at Ember 1.0 price",
           "clip_seconds": 243,
-          "video_seconds": 1655,
-          "video": "https://youtu.be/irHozjsaKv8"
+          "video": "https://youtu.be/irHozjsaKv8",
+          "video_seconds": 1655
         },
         {
           "effort": "xhigh",
@@ -4651,6 +4654,7 @@
           },
           "comment": "I think the dunes and cactus read all right, though the big cactus did come out a bit boxy.",
           "elapsed_seconds": 211.2,
+          "cost_usd": 0.0162,
           "tokens": {
             "input": 855805,
             "cached": 802900,
@@ -4658,10 +4662,10 @@
             "reasoning": 9105
           },
           "command": "auto-paint --harness muse --model muse-ember-1.1 --effort xhigh",
-          "cost_label": "Harness-reported cost",
+          "cost_label": "Estimated at Ember 1.0 price",
           "clip_seconds": 434,
-          "video_seconds": 1846,
-          "video": "https://youtu.be/irHozjsaKv8"
+          "video": "https://youtu.be/irHozjsaKv8",
+          "video_seconds": 1846
         },
         {
           "effort": "max",
@@ -4677,6 +4681,7 @@
           },
           "comment": "I think the pink flower reads clearly, though those stray blue marks were not quite what I intended.",
           "elapsed_seconds": 696.7,
+          "cost_usd": 0.0509,
           "tokens": {
             "input": 3401426,
             "cached": 3288332,
@@ -4684,10 +4689,10 @@
             "reasoning": 35704
           },
           "command": "auto-paint --harness muse --model muse-ember-1.1 --effort max",
-          "cost_label": "Harness-reported cost",
+          "cost_label": "Estimated at Ember 1.0 price",
           "clip_seconds": 508,
-          "video_seconds": 1920,
-          "video": "https://youtu.be/irHozjsaKv8"
+          "video": "https://youtu.be/irHozjsaKv8",
+          "video_seconds": 1920
         }
       ]
     },
