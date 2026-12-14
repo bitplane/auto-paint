@@ -144,7 +144,6 @@ td { padding: 5px 10px; border-bottom: 1px solid #eceef3; white-space: nowrap; }
 .num, .num button { text-align: right; }
 td a { color: var(--ink); text-decoration: none; font-weight: bold; }
 td a:hover, td a:focus { color: var(--link); text-decoration: underline; }
-td .note { color: var(--muted); }
 
 /* Makers, as collapsible groups on the desktop. */
 .toolbar { display: flex; align-items: center; gap: 8px; margin: 0 0 16px; color: #fff; }
@@ -199,8 +198,17 @@ td.maker .logo { vertical-align: -3px; margin-right: 6px; }
 
 .runs {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(196px, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 16px;
+}
+.runs .row-start { grid-column-start: 1; }
+.runs:not(.expanded) .extra { display: none; }
+.runs-more { margin: 14px 0 0; text-align: center; }
+/* Too narrow for five across: the runs flow, still a row at a time. */
+@media (max-width: 900px) {
+  .runs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .runs .row-start { grid-column-start: auto; }
+  .runs .gap { display: none; }
 }
 
 .tile {
@@ -253,7 +261,7 @@ td.maker .logo { vertical-align: -3px; margin-right: 6px; }
 .tile .range { color: var(--muted); font-size: 13px; }
 .tile .model-name { font-size: 14px; line-height: 1.35; }
 .best-more { margin: 16px 0 0; text-align: center; }
-.best-more button {
+.best-more button, .runs-more button {
   padding: 3px 14px;
   font: inherit;
   cursor: pointer;
@@ -262,7 +270,7 @@ td.maker .logo { vertical-align: -3px; margin-right: 6px; }
   background: var(--face);
   color: var(--ink);
 }
-.best-more button:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+.best-more button:active, .runs-more button:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
 /* People's ranking or the AI judges': two buttons that stay pushed in, like a Win98 toolbar. */
 .best-by { margin: 0 0 12px; }
 .best-by button {

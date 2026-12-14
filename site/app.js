@@ -119,6 +119,16 @@ function sortedRuns(model) {
   return [...model.runs].sort((a, b) => rank(a) - rank(b));
 }
 
+// A model's runs as rows: the first run at each of its efforts, then the second, and so on, so each
+// effort keeps its own column. An effort with fewer runs leaves a gap (null) in the later rows.
+function runRows(model) {
+  const efforts = [...Map.groupBy(sortedRuns(model), (run) => run.effort).values()];
+  const depth = Math.max(...efforts.map((runs) => runs.length));
+  return Array.from({ length: depth }, (_, row) => efforts.map((runs) => runs[row] || null));
+}
+
+const ROWS_SHOWN = 3;  // A model window shows this many rows of runs, and a button for the rest.
+
 let models = [];
 let makerInfo = {};  // Maker name to {logo}, from results.json.
 let sortKey = "default";
@@ -190,8 +200,7 @@ function render() {
 
   document.getElementById("place-head").hidden = !ranking;
   document.querySelector("#summary tbody").replaceChildren(...order.map((model) => el("tr", {},
-    el("td", {}, el("a", { href: `#${model.id}` }, model.name),
-      model.runs.length === EFFORTS.length ? null : el("span", { class: "note" }, ` (${model.runs.length} runs)`)),
+    el("td", {}, el("a", { href: `#${model.id}` }, model.name)),
     el("td", { class: "maker" }, logo(model.maker, 16), model.maker),
     ranking ? el("td", { class: "num" }, model.summary.place === undefined ? "—" : ordinal(model.summary.place)) : null,
     el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
@@ -207,7 +216,7 @@ function render() {
     if (!makers.has(model.maker)) makers.set(model.maker, []);
     makers.get(model.maker).push(model);
   }
-  pageRuns = [...makers.values()].flat().flatMap((model) => sortedRuns(model).map((run) => [model, run]));
+  pageRuns = [...makers.values()].flat().flatMap((model) => runRows(model).flat().filter(Boolean).map((run) => [model, run]));
   document.getElementById("models").replaceChildren(...[...makers].map(([maker, group]) => {
     const section = el("details", { class: "provider", open: !closed.has(maker) },
       el("summary", {},
@@ -311,7 +320,26 @@ function modelWindow(model) {
       el("p", { class: "summary-line" },
         "Total time ", el("strong", {}, duration(time)),
         " · total cost ", el("strong", {}, money(cost))),
-      el("div", { class: "runs" }, sortedRuns(model).map((run) => tile(model, run)))));
+      runGrid(model)));
+}
+
+// Each row starts in the first column, so the efforts line up down the window.
+function runGrid(model) {
+  const rows = runRows(model);
+  const grid = el("div", { class: "runs" }, rows.flatMap((row, number) => row.map((run, column) => {
+    const cell = run ? tile(model, run) : el("div", { class: "gap" });
+    if (column === 0) cell.classList.add("row-start");
+    if (number >= ROWS_SHOWN) cell.classList.add("extra");
+    return cell;
+  })));
+  const hidden = rows.slice(ROWS_SHOWN).flat().filter(Boolean).length;
+  if (!hidden) return grid;
+  const button = el("button", { type: "button" }, `More (${hidden})`);
+  button.addEventListener("click", () => {
+    const open = grid.classList.toggle("expanded");
+    button.textContent = open ? "Fewer" : `More (${hidden})`;
+  });
+  return [grid, el("p", { class: "runs-more" }, button)];
 }
 
 function tile(model, run) {
