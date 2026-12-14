@@ -146,7 +146,7 @@ let current = null;
 // People's ranking (ranking.json) and the AI judges' (ranking-models.json), kept apart: either may be missing.
 const rankings = { people: null, models: null };
 const placesBy = { people: new Map(), models: new Map() };  // Picture path to its {place, low, high}, per ranking.
-let rankedBy = "people";  // Which ranking the best pictures and the Best place column follow.
+let rankedBy = "models";  // Which ranking the best pictures and the Best place column follow.
 let ranking = null;  // rankings[rankedBy].
 let ranked = new Map();  // placesBy[rankedBy].
 let showAllBest = false;
@@ -256,7 +256,7 @@ function bestEffortPlace(model, which) {
 
 // Point the page at one ranking, and give each model its best effort's place in it.
 function useRanking(which) {
-  rankedBy = rankings[which] ? which : "people";
+  rankedBy = rankings[which] ? which : which === "models" ? "people" : "models";
   ranking = rankings[rankedBy];
   ranked = placesBy[rankedBy];
   for (const model of models) {
@@ -471,7 +471,8 @@ function showTab(tab) {
 // The Charts tab: one point per model, x chosen from a few measures, y its place in a ranking.
 const SVG = "http://www.w3.org/2000/svg";
 const CHART = { width: 1000, height: 560, left: 64, right: 24, top: 18, bottom: 52 };
-const chart = { x: "released", y: "average", by: "people", hidden: new Set(), drawn: false };
+// The AI judges' ranking by default: they have seen every picture, and people only some.
+const chart = { x: "released", y: "average", by: "models", hidden: new Set(), drawn: false };
 
 const X_AXES = {
   released: {
@@ -912,7 +913,13 @@ function setup() {
         for (const entry of rankings[which]?.pictures || []) placesBy[which].set(entry.image, entry);
       }
       models = data.models.map((model) => ({ ...model, summary: summarise(model) }));
-      useRanking(rankings.people ? "people" : "models");
+      useRanking("models");
+      if (!rankings.models) {
+        chart.by = "people";
+        for (const button of document.querySelectorAll("#chart-by button")) {
+          button.setAttribute("aria-pressed", String(button.dataset.value === "people"));
+        }
+      }
       render();
       renderBest();
       showHash();

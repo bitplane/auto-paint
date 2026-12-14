@@ -19,7 +19,7 @@
       <a class="screenshot" href="https://github.com/bitplane/paintrs"><img src="paintrs.png" width="822" height="640" alt="Paintrs, a Windows 98 style paint program, with a drawing of a house, a tree and a smiling sun"></a>
       <p class="lede">AI models drawing in a Windows 98 paint program.</p>
       <p>Each model picks a subject and draws it in <a href="https://github.com/bitplane/paintrs">Paintrs</a> using the mouse, keyboard and screenshots, at each reasoning effort, narrating as it goes. Then it rates its own work, and some models are far more pleased with themselves than others.</p>
-      <p>The pictures are ranked by people and by AI judges, in the window below.</p>
+      <p>The pictures are ranked by AI judges and by people, in the window below.</p>
       <p class="links"><a href="https://github.com/bitplane/auto-paint">Run it yourself</a> · <a href="results.json">Raw results (JSON)</a></p>
     </div>
     <div class="pane tab-lede" data-tab="models" hidden>
@@ -38,7 +38,7 @@
     <h2 class="titlebar" id="best-title"><span>Best pictures</span></h2>
     <div class="pane">
       <p class="best-by" id="best-by" role="group" aria-label="Whose ranking" hidden>
-        <button type="button" data-by="people" aria-pressed="true">People</button><button type="button" data-by="models" aria-pressed="false">AI judges</button>
+        <button type="button" data-by="models" aria-pressed="true">AI judges</button><button type="button" data-by="people" aria-pressed="false">People</button>
       </p>
       <p class="best-intro" id="best-intro"></p>
       <div class="runs" id="best-runs"></div>
@@ -93,7 +93,7 @@
       <div class="chart-controls">
         <p class="toggles" id="chart-x" role="group" aria-label="Across"><span>Across</span><button type="button" data-value="released" aria-pressed="true">Release date</button><button type="button" data-value="cost" aria-pressed="false">Cost per picture</button><button type="button" data-value="score" aria-pressed="false">Self-rating</button></p>
         <p class="toggles" id="chart-y" role="group" aria-label="Place by"><span>Place by</span><button type="button" data-value="average" aria-pressed="true">Average picture</button><button type="button" data-value="best" aria-pressed="false">Best effort</button></p>
-        <p class="toggles" id="chart-by" role="group" aria-label="Ranked by"><span>Ranked by</span><button type="button" data-value="people" aria-pressed="true">People</button><button type="button" data-value="models" aria-pressed="false">AI judges</button></p>
+        <p class="toggles" id="chart-by" role="group" aria-label="Ranked by"><span>Ranked by</span><button type="button" data-value="models" aria-pressed="true">AI judges</button><button type="button" data-value="people" aria-pressed="false">People</button></p>
       </div>
       <p class="chart-makers" id="chart-makers" role="group" aria-label="Makers shown"></p>
       <div class="chart" id="chart"></div>
