@@ -40,7 +40,11 @@
       <p class="best-by" id="best-by" role="group" aria-label="Whose ranking" hidden>
         <button type="button" data-by="models" aria-pressed="true">AI judges</button><button type="button" data-by="people" aria-pressed="false">People</button>
       </p>
+      <p class="best-by" id="best-group" role="group" aria-label="Group by">
+        <button type="button" data-group="maker" aria-pressed="false">Maker</button><button type="button" data-group="model" aria-pressed="true">Model</button><button type="button" data-group="effort" aria-pressed="false">Model and effort</button><button type="button" data-group="picture" aria-pressed="false">Every picture</button>
+      </p>
       <p class="best-intro" id="best-intro"></p>
+      <p class="best-intro" id="best-how"></p>
       <div class="runs" id="best-runs"></div>
       <p class="best-more"><button type="button" id="best-all" hidden></button></p>
     </div>
@@ -107,6 +111,13 @@
   </div>
 </main>
 
+<dialog id="group" aria-labelledby="group-title">
+  <div class="window">
+    <h2 class="titlebar"><span id="group-title"></span><button class="close" aria-label="Close" autofocus>×</button></h2>
+    <div class="pane group-body"></div>
+    <p class="keys">← → to browse · Esc to close</p>
+  </div>
+</dialog>
 <dialog id="run" aria-labelledby="run-title">
   <div class="window">
     <h2 class="titlebar"><span id="run-title"></span><button class="close" aria-label="Close" autofocus>×</button></h2>

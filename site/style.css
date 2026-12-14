@@ -394,6 +394,8 @@ dialog .window { margin: 0 12px 12px 0; }
 .run-body code { font: 13px/1.4 "Liberation Mono", Consolas, monospace; word-break: break-all; }
 .run-body .watch { margin: 14px 0 0; }
 .keys { margin: 0 10px 4px; color: var(--muted); font-size: 13px; text-align: right; }
+.group-place { margin: 0 0 14px; }
+.runs.group-top { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 @media (max-width: 800px) {
   .intro .screenshot { float: none; display: block; width: 100%; margin: 0 0 14px; }
@@ -404,5 +406,6 @@ dialog .window { margin: 0 12px 12px 0; }
   .window { box-shadow: 6px 6px 0 var(--desk-shadow); }
   .pane { padding: 12px; margin: 8px 4px 4px; }
   .runs { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .runs.group-top { grid-template-columns: repeat(2, 1fr); }
   .titlebar .hint { display: none; }
 }

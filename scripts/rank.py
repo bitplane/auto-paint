@@ -240,6 +240,34 @@ def places_of(scores):
     return np.median(places, axis=0), low, high
 
 
+def ranked(scores, entries):
+    """entries, one per column of scores (draws by columns), best first, each given its place and range."""
+    _, low, high = places_of(scores)
+    order = np.argsort(-scores.mean(axis=0))
+    return [{**entries[i], "place": place, "low": int(low[i]), "high": int(high[i])} for place, i in enumerate(order, 1)]
+
+
+def group_places(keys, drawn, found):
+    """Each model at each effort, by the average of its pictures, and each maker, by its best model's best
+    effort: the groups the ranking page can show in place of single pictures."""
+    by_model = by_model_and_effort(keys, found)
+    names = sorted(by_model)
+    columns, entries = [], []
+    for name in names:
+        means = effort_means(drawn, by_model[name])
+        for column, (effort, positions) in enumerate(by_model[name].items()):
+            columns.append(means[:, column])
+            entries.append({"id": name, "effort": effort, "pictures": len(positions)})
+    efforts = ranked(np.stack(columns, axis=1), entries)
+
+    maker_of = {key.split("/")[1]: found[key]["maker"] for key in keys}
+    makers = sorted(set(maker_of.values()))
+    bests = {name: effort_means(drawn, by_model[name]).max(axis=-1) for name in names}
+    scores = np.stack([np.max([bests[name] for name in names if maker_of[name] == maker], axis=0) for maker in makers], axis=1)
+    makers = ranked(scores, [{"maker": maker, "models": sum(maker_of[name] == maker for name in names)} for maker in makers])
+    return efforts, makers
+
+
 def model_places(keys, drawn, found):
     """Each model's place among the models two ways: by the average score of its ranked pictures,
     effort by effort, and by its best effort, an effort's score being the average of its pictures.
@@ -276,6 +304,7 @@ def publish_one(found, folder, path, one, many):
         ranked = [{"image": shown[i], "place": place, "low": int(result["low"][i]), "high": int(result["high"][i])}
                   for place, i in enumerate(result["order"], 1)]
         models = model_places(shown, result["drawn"], found)
+        efforts, makers = group_places(shown, result["drawn"], found)
     published = {
         "judges": len(answers),
         **({"names": sorted(answers)} if folder == JUDGES else {}),  # models are named; people aren't
@@ -283,6 +312,8 @@ def publish_one(found, folder, path, one, many):
         "clicks": sum(len(answer["picked"]) for answer in every),
         "pictures": ranked,
         "models": models if len(shown) >= 2 else [],
+        "efforts": efforts if len(shown) >= 2 else [],
+        "makers": makers if len(shown) >= 2 else [],
     }
     path.write_text(json.dumps(published, indent=1) + "\n", encoding="utf-8")
     print(f"Ranked {len(ranked)} of {len(found)} pictures from {len(every)} grids by {len(answers)} "

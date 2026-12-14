@@ -150,6 +150,9 @@ let rankedBy = "models";  // Which ranking the best pictures and the Best place 
 let ranking = null;  // rankings[rankedBy].
 let ranked = new Map();  // placesBy[rankedBy].
 let showAllBest = false;
+let bestGroup = "model";  // What one tile in Best pictures stands for: a maker, a model, a model at one effort, or a picture.
+let groupList = [];  // The grouped entries Best pictures shows, for the popup's arrow keys.
+let groupIndex = 0;
 // A mismatch's closing line is the reviewer's description, read out in place of the joke.
 const MISMATCH = "Not what it meant to draw: that's what the reviewer saw instead.";
 const BEST_SHOWN = 20;  // Four rows of five at full width.
@@ -224,7 +227,7 @@ function render() {
   }
   pageRuns = [...makers.values()].flat().flatMap((model) => runRows(model).flat().filter(Boolean).map((run) => [model, run]));
   document.getElementById("models").replaceChildren(...[...makers].map(([maker, group]) => {
-    const section = el("details", { class: "provider", open: !closed.has(maker) },
+    const section = el("details", { class: "provider", open: !closed.has(maker), "data-maker": maker },
       el("summary", {},
         logo(maker, 24),
         el("span", { class: "provider-name" }, maker),
@@ -289,11 +292,130 @@ function renderBest() {
     "The range under each place is how sure the ranking is: a picture marked 12th, 8th–17th could really be anywhere from 8th to 17th. ",
     unranked ? `${unranked} newer ${unranked === 1 ? "picture hasn't" : "pictures haven't"} been ranked yet. ` : "",
     ...(rankedBy === "people" ? [el("a", { href: "https://github.com/bitplane/auto-paint/blob/master/RANKING.md" }, "Add your own picks"), "."] : []));
-  const shown = showAllBest ? best : best.slice(0, BEST_SHOWN);
-  document.getElementById("best-runs").replaceChildren(...shown.map(([model, run, entry]) => bestTile(model, run, entry, best)));
+  document.getElementById("best-how").textContent = GROUP_HOW[bestGroup];
+  for (const button of document.querySelectorAll("#best-group button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.group === bestGroup));
+  }
+  const entries = bestGroup === "picture" ? null : groupEntries(bestGroup);
+  const total = entries ? entries.length : best.length;
+  const tiles = entries
+    ? entries.map((entry, index) => groupTile(entry, () => openGroup(entries, index)))
+    : best.map(([model, run, entry]) => bestTile(model, run, entry, best));
+  document.getElementById("best-runs").replaceChildren(...(showAllBest ? tiles : tiles.slice(0, BEST_SHOWN)));
   const more = document.getElementById("best-all");
-  more.hidden = best.length <= BEST_SHOWN;
-  more.textContent = showAllBest ? `Show the top ${BEST_SHOWN}` : `Show all ${best.length}`;
+  more.hidden = total <= BEST_SHOWN;
+  more.textContent = showAllBest ? `Show the top ${BEST_SHOWN}` : `Show all ${total}`;
+}
+
+const GROUP_HOW = {
+  maker: "Each maker is placed by its best model.",
+  model: "Each model is placed by its best effort, an effort scoring the average of its pictures, so more runs make a place surer, not better.",
+  effort: "Each model at each effort is placed by the average of its pictures.",
+  picture: "",
+};
+
+// Best pictures grouped: each entry is {place: {place, low, high}, model, run (the picture on its tile), title,
+// name, note, children()}, best first. children() gives the top of the level below, for the popup.
+function groupEntries(level, within) {
+  const byId = new Map(models.map((model) => [model.id, model]));
+  const placeOf = (run) => ranked.get(run.image)?.place ?? Infinity;
+  const bestOf = (runs) => [...runs].sort((a, b) => placeOf(a) - placeOf(b))[0];
+  const rankedAt = (model, effort) => model.runs.filter((run) => (run.effort ?? null) === effort && ranked.has(run.image));
+
+  if (level === "maker") {
+    return (ranking.makers || []).flatMap((entry) => {
+      const top = groupEntries("model", entry.maker)[0];
+      return top ? [{ place: entry, model: top.model, run: top.run, title: entry.maker, name: entry.maker, maker: entry.maker,
+        note: `${entry.models} ${entry.models === 1 ? "model" : "models"}`,
+        children: () => groupEntries("model", entry.maker).slice(0, 3) }] : [];
+    });
+  }
+  if (level === "model") {
+    return (ranking.models || []).filter((entry) => !within || byId.get(entry.id)?.maker === within)
+      .sort((a, b) => a.best - b.best).flatMap((entry) => {
+        const model = byId.get(entry.id);
+        const runs = model ? rankedAt(model, entry.best_effort) : [];
+        return runs.length ? [{ place: { place: entry.best, low: entry.best_low, high: entry.best_high }, model, run: bestOf(runs),
+          title: model.name, name: model.name,
+          note: entry.best_effort ? `Best at ${effortName(entry.best_effort).toLowerCase()} effort` : "",
+          children: () => groupEntries("effort", model.id).slice(0, 3) }] : [];
+      });
+  }
+  // A model at one effort: within a model's popup it's named for its effort alone.
+  return (ranking.efforts || []).filter((entry) => !within || entry.id === within).flatMap((entry) => {
+    const model = byId.get(entry.id);
+    const runs = model ? rankedAt(model, entry.effort) : [];
+    if (!runs.length) return [];
+    const effort = entry.effort ? `${effortName(entry.effort).toLowerCase()} effort` : null;
+    return [{ place: entry, model, run: bestOf(runs), title: [model.name, effort].filter(Boolean).join(", "),
+      name: within ? effortName(entry.effort) : [model.name, effort && effortName(entry.effort).toLowerCase()].filter(Boolean).join(", "),
+      note: `${entry.pictures} ${entry.pictures === 1 ? "picture" : "pictures"}`,
+      children: () => runs.sort((a, b) => placeOf(a) - placeOf(b)).slice(0, 3).map((run) => ({
+        place: ranked.get(run.image), model, run, name: runName(model, run), note: run.subject || "" })) }];
+  });
+}
+
+function groupTile(entry, open) {
+  const button = el("button", { class: "tile", type: "button" },
+    el("span", { class: "frame" },
+      el("img", { src: entry.run.image, alt: entry.run.subject || "", width: 720, height: 480, loading: "lazy" })),
+    el("span", { class: "caption" },
+      el("span", { class: "place" }, ordinal(entry.place.place)),
+      el("span", { class: "range", title: "Where it could really be" }, placeRange(entry.place))),
+    el("span", { class: "model-name" }, entry.name),
+    el("span", { class: "subject" }, entry.note));
+  button.addEventListener("click", open);
+  return el("div", { class: "cell" }, button);
+}
+
+// A grouped entry's popup: its place, a link to all of it, and the top three of the level below.
+function openGroup(entries, index) {
+  groupList = entries;
+  groupIndex = index;
+  const entry = entries[index];
+  const dialog = document.getElementById("group");
+  const of = entries.length;
+  document.getElementById("group-title").textContent = entry.title;
+  const link = entry.maker
+    ? el("a", { href: "#models" }, `${entry.maker}'s models`)
+    : el("a", { href: `#${entry.model.id}` }, `All of ${entry.model.name}'s pictures`);
+  if (entry.maker) {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      dialog.close();
+      showMaker(entry.maker);
+    });
+  } else {
+    link.addEventListener("click", () => dialog.close());
+  }
+  const children = entry.children();
+  const pictures = children.map((child) => [child.model, child.run]);
+  dialog.querySelector(".group-body").replaceChildren(
+    el("p", { class: "group-place" }, `${ordinal(entry.place.place)} of ${of}`,
+      entry.place.low === entry.place.high ? "" : `, could be ${placeRange(entry.place)}`, ". ", entry.note ? `${entry.note}. ` : "", link),
+    el("div", { class: "runs group-top" }, children.map((child) => groupTile(child, () => {
+      dialog.close();
+      if (entry.maker) {
+        history.replaceState(null, "", `#${child.model.id}`);
+        showHash();
+        return;
+      }
+      browse = pictures;
+      history.replaceState(null, "", `#${child.model.id}/${runKey(child.model, child.run)}`);
+      openRun(child.model, child.run);
+    }))));
+  if (!dialog.open) dialog.showModal();
+}
+
+// The Models tab, scrolled to one maker's section, opened.
+function showMaker(maker) {
+  history.replaceState(null, "", "#models");
+  showTab("models");
+  const section = [...document.querySelectorAll("details.provider")].find((node) => node.dataset.maker === maker);
+  if (!section) return;
+  section.open = true;
+  closed.delete(maker);
+  section.scrollIntoView();
 }
 
 function placeRange(entry) {
@@ -878,6 +1000,22 @@ function setup() {
 
   document.getElementById("expand-all").addEventListener("click", () => setAllOpen(true));
   document.getElementById("collapse-all").addEventListener("click", () => setAllOpen(false));
+  const group = document.getElementById("group");
+  group.querySelector(".close").addEventListener("click", () => group.close());
+  group.addEventListener("click", (event) => { if (event.target === group) group.close(); });
+  group.addEventListener("keydown", (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+      event.preventDefault();
+      openGroup(groupList, (groupIndex + (event.key === "ArrowRight" ? 1 : -1) + groupList.length) % groupList.length);
+    }
+  });
+  for (const button of document.querySelectorAll("#best-group button")) {
+    button.addEventListener("click", () => {
+      bestGroup = button.dataset.group;
+      renderBest();
+    });
+  }
   document.getElementById("best-all").addEventListener("click", () => {
     showAllBest = !showAllBest;
     renderBest();
