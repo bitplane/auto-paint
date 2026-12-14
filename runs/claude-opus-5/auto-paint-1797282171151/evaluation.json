@@ -1,0 +1,120 @@
+{
+  "description": "A flat, stylized lavender field with rows receding to a distant farmhouse and cypress trees, with hills, a yellow sun, clouds and birds in a blue sky.",
+  "flaw": "The lumpy purple blob in the lower-left foreground reads as an unresolved smudge: it lies across the rows without following their perspective or matching any other shape.",
+  "flaw_severity": "minor",
+  "intended_subject": "A lavender field in bloom — bold converging rows of purple lavender under a bright sky, with distant hills and a stone farmhouse",
+  "line": "The rows came out better than I expected. That purple lump in the corner was meant to be a near bush, but it ignores the perspective — probably should go.",
+  "matches": true,
+  "model": "claude-opus-5",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The lavender rows converge cleanly on a single vanishing point at the horizon, giving the flat shapes convincing depth and pulling the eye to the little farmhouse.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1424,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1424,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.037214,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1424,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1424,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 907,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1424,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1424,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.037214,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 907,
+          "provider": "firstParty",
+          "thinkingTokens": 547,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 907,
+      "output_tokens_details": {
+        "thinking_tokens": 547
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1603,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1603,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.022215,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1603,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1603,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 247,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1603,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1603,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.022215,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 247,
+          "provider": "firstParty",
+          "thinkingTokens": 129,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 247,
+      "output_tokens_details": {
+        "thinking_tokens": 129
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

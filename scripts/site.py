@@ -274,6 +274,12 @@ def store_runs(directory, model, rows, runs, offsets):
         values = [row.get(key) for row in rows]
         if values[0] is not None and values.count(values[0]) == len(values) and model.get(key, values[0]) == values[0]:
             model[key] = values[0]
+    # Each run is stored under its folder's name, so two runs with the same name would overwrite one another.
+    # Runs started in parallel can be named for the same millisecond.
+    names = [run.video.parent.name for run in runs]
+    if clashes := sorted({name for name in names if names.count(name) > 1}):
+        raise ValueError(f"two runs in the manifest share a folder name, {', '.join(clashes)}: rename one, "
+                         "such as a millisecond later, before adding them")
     directory.mkdir(parents=True, exist_ok=True)
     write_toml(directory / "model.toml", model)
 
