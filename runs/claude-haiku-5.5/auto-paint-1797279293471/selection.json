@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Cityscapes",
+      "Fantasy worlds",
+      "Outer space",
+      "Festivals and celebrations",
+      "Sports and action"
+    ],
+    "selected": "Sports and action",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 388,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 388,
+      "cache_read_input_tokens": 806,
+      "estimated_cost_usd": 0.00229536,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 388,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 388,
+          "cache_read_input_tokens": 806,
+          "input_tokens": 2,
+          "output_tokens": 4419,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 388,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 388,
+          "cacheReadInputTokens": 806,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00229536,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 4419,
+          "provider": "firstParty",
+          "thinkingTokens": 4293,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 4419,
+      "output_tokens_details": {
+        "thinking_tokens": 4293
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Surfer riding a breaking wave",
+      "Ice skater mid-spin",
+      "Footballer taking a penalty kick",
+      "Basketball player going up for a dunk",
+      "Race car taking a tight corner",
+      "Archer drawing back a bow",
+      "Rock climber on a steep cliff",
+      "Paraglider over rolling hills"
+    ],
+    "opening": "I'll paint a surfer riding a breaking wave.",
+    "selected": "Surfer riding a breaking wave",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 783,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 783,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.00845032,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 783,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 783,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 16576,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 783,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 783,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00845032,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 16576,
+          "provider": "firstParty",
+          "thinkingTokens": 16193,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 16576,
+      "output_tokens_details": {
+        "thinking_tokens": 16193
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Still Life with Flowers",
+      "Animals and Wildlife",
+      "City Streets and Architecture",
+      "Portraits and People",
+      "Fruits and Food",
+      "Outer Space and Planets",
+      "Underwater Scenes",
+      "Festivals and Celebrations"
+    ],
+    "selected": "Still Life with Flowers",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1195,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1195,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01601,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1195,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1195,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 162,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1195,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1195,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01601,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 162,
+          "provider": "firstParty",
+          "thinkingTokens": 13,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 162,
+      "output_tokens_details": {
+        "thinking_tokens": 13
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "sunflowers in a vase",
+      "roses in a glass jar",
+      "tulips in a jug",
+      "daisies in a mason jar",
+      "potted cactus with flowers",
+      "lavender bundle on a table",
+      "single poppy in a bottle",
+      "fruit bowl with flowers"
+    ],
+    "opening": "I'll paint tall yellow sunflowers in a blue vase on a table.",
+    "selected": "sunflowers in a vase",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1340,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1340,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02396,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1340,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1340,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 422,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1340,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1340,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02396,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 422,
+          "provider": "firstParty",
+          "thinkingTokens": 20,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 422,
+      "output_tokens_details": {
+        "thinking_tokens": 20
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

@@ -1,0 +1,120 @@
+{
+  "description": "A white comet with a long yellow and orange tail streaks diagonally across a dark blue night sky scattered with white stars and sparkles.",
+  "flaw": "The wide end of the comet tail is clipped awkwardly by the top-right corner of the frame, slightly truncating the focal shape.",
+  "flaw_severity": "minor",
+  "intended_subject": "Comet streaking past stars in a night sky",
+  "line": "Think the comet came through okay, though yeah, I let the tail run off the top corner—maybe should've pulled it in a bit.",
+  "matches": true,
+  "model": "claude-fable-5",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The strong diagonal tail with two-tone yellow-orange shading creates dynamic movement and depth, and the varied star shapes fill the sky with intentional balance.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2006,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2006,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.08249000000000001,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2006,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2006,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 847,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 2006,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2006,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.08249000000000001,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 847,
+          "provider": "firstParty",
+          "thinkingTokens": 244,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 847,
+      "output_tokens_details": {
+        "thinking_tokens": 244
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1560,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1560,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04282,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1560,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1560,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 232,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1560,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1560,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04282,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 232,
+          "provider": "firstParty",
+          "thinkingTokens": 46,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 232,
+      "output_tokens_details": {
+        "thinking_tokens": 46
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

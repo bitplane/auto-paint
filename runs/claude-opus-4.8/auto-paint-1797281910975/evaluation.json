@@ -1,0 +1,120 @@
+{
+  "description": "Three yellow sunflowers with brown centers on green stems grow from a red flower pot against a blue sky above brown ground.",
+  "flaw": "The green leaves and stems are blobby and awkwardly placed, reading as disconnected lumps rather than natural foliage.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sunflowers in a blue vase",
+  "line": "I think the sunflowers came out alright, though yeah, the leaves ended up more like green blobs than actual foliage.",
+  "matches": true,
+  "model": "claude-opus-4-8",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The three sunflowers are cleanly rendered with crisp starburst petals and consistent brown centers, forming a balanced triangular arrangement.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2010,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2010,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.027435,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2010,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2010,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 293,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 2010,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2010,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.027435,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 293,
+          "provider": "firstParty",
+          "thinkingTokens": 24,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 293,
+      "output_tokens_details": {
+        "thinking_tokens": 24
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1545,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1545,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.021635,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1545,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1545,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 247,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1545,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1545,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.021635,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 247,
+          "provider": "firstParty",
+          "thinkingTokens": 136,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 247,
+      "output_tokens_details": {
+        "thinking_tokens": 136
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

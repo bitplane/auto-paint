@@ -1,0 +1,120 @@
+{
+  "description": "A phoenix with a yellow body and red-and-orange wings spread wide rises from a row of jagged flames against a dark blue sky.",
+  "flaw": "The bird's head is small and plain with a crude square eye, and the tail feathers merge awkwardly into the flame peaks, blurring where the bird ends and the fire begins.",
+  "flaw_severity": "minor",
+  "intended_subject": "A phoenix rising from flames against a night sky",
+  "line": "I think it reads as a phoenix, though the head's a bit small and I'm not sure where the tail stops and the fire starts.",
+  "matches": true,
+  "model": "claude-fable-5-2",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Bold symmetrical composition with a tight warm palette of red, orange and yellow that pops against the navy background and echoes between the wings and the flames.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1406,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1406,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0341876,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1406,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1406,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 289,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1406,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1406,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0341876,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 289,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 289,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1544,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1544,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0292,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1544,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1544,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 112,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1544,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1544,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0292,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 112,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

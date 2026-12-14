@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Birds",
+      "Underwater Reefs",
+      "Mountain Landscapes",
+      "Hot Air Balloons",
+      "Flower Gardens",
+      "Carnival Scenes",
+      "Stained Glass Windows",
+      "Fruit Still Life",
+      "Fantasy Dragons",
+      "Desert Sunsets"
+    ],
+    "selected": "Carnival Scenes",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01174,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1548,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1548,
+          "output_tokens": 160,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01174,
+          "inputTokens": 1548,
+          "maxOutputTokens": 64000,
+          "outputTokens": 160,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 160,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ferris wheel at dusk",
+      "Striped circus tent",
+      "Carousel horse",
+      "Popcorn stand",
+      "Clown juggling balls",
+      "Row of red balloons",
+      "Roller coaster hill",
+      "Ring toss booth"
+    ],
+    "opening": "Painting a bunch of red balloons floating up on strings.",
+    "selected": "Row of red balloons",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.018035,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1692,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1692,
+          "output_tokens": 383,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.018035,
+          "inputTokens": 1692,
+          "maxOutputTokens": 64000,
+          "outputTokens": 383,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 383,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

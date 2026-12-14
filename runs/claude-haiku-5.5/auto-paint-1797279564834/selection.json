@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still life",
+      "Animals",
+      "Cityscapes",
+      "Seascapes",
+      "Fantasy worlds",
+      "Outer space",
+      "Festivals and parades",
+      "Sports and games"
+    ],
+    "selected": "Fantasy worlds",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 388,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 388,
+      "cache_read_input_tokens": 806,
+      "estimated_cost_usd": 0.00304136,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 388,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 388,
+          "cache_read_input_tokens": 806,
+          "input_tokens": 2,
+          "output_tokens": 5911,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 388,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 388,
+          "cacheReadInputTokens": 806,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00304136,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 5911,
+          "provider": "firstParty",
+          "thinkingTokens": 5789,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 5911,
+      "output_tokens_details": {
+        "thinking_tokens": 5789
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating sky island with waterfalls",
+      "Dragon over a mountain castle",
+      "Giant spotted mushroom forest",
+      "Sunken coral city",
+      "Ice palace under aurora lights",
+      "Ruined obelisk under twin moons",
+      "Rainbow bridge over a stormy sea",
+      "Lava fortress inside a volcano"
+    ],
+    "opening": "Let me paint a ruined obelisk under twin moons.",
+    "selected": "Ruined obelisk under twin moons",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 786,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 786,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.01060742,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 786,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 786,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 20889,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 786,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 786,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01060742,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 20889,
+          "provider": "firstParty",
+          "thinkingTokens": 20495,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 20889,
+      "output_tokens_details": {
+        "thinking_tokens": 20495
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-haiku-5-5"
+}

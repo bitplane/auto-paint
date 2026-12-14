@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals and Wildlife",
+      "Seascapes",
+      "Cityscapes",
+      "Flowers and Botanicals",
+      "Fantasy Scenes",
+      "Outer Space",
+      "Abstract Patterns"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1194,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1194,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.020249999999999997,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1194,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1194,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 332,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1194,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1194,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.020249999999999997,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 332,
+          "provider": "firstParty",
+          "thinkingTokens": 193,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 332,
+      "output_tokens_details": {
+        "thinking_tokens": 193
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Downtown skyline at sunset",
+      "Suspension bridge at dusk",
+      "Rainy city street",
+      "City rooftops with water towers",
+      "Cable car on a hill",
+      "Harbor skyline at night",
+      "City intersection with traffic light",
+      "Paris rooftops with Eiffel Tower"
+    ],
+    "opening": "Let's do a suspension bridge stretching across the river at dusk.",
+    "selected": "Suspension bridge at dusk",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1336,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1336,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.057745000000000005,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1336,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1336,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 1775,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1336,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1336,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.057745000000000005,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1775,
+          "provider": "firstParty",
+          "thinkingTokens": 1364,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1775,
+      "output_tokens_details": {
+        "thinking_tokens": 1364
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

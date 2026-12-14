@@ -1,0 +1,120 @@
+{
+  "description": "A geometric, angular phoenix or firebird in orange and yellow spreads its wings wide above a dark circular void, with small yellow triangle sparks floating around it.",
+  "flaw": "The wings are cropped at the left and right edges, cutting off the tips and making the composition feel cramped for such a wide-spanning subject.",
+  "flaw_severity": "major",
+  "intended_subject": "Phoenix Rising from Ashes",
+  "line": "I did manage a phoenix, though I kind of forgot phoenixes have wingtips and just... cropped them off like I was trimming a receipt.",
+  "matches": true,
+  "model": "claude-sonnet-4-6",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "The bold, high-contrast color palette of orange, yellow, red, and black gives the bird strong visual presence and clearly communicates fire and energy.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1872,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1872,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.015231,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1872,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1872,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 266,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1872,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1872,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.015231,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 266,
+          "provider": "firstParty",
+          "thinkingTokens": 48,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 266,
+      "output_tokens_details": {
+        "thinking_tokens": 48
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1402,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1402,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.010536,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1402,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1402,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 141,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1402,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1402,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.010536,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 141,
+          "provider": "firstParty",
+          "thinkingTokens": 37,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 141,
+      "output_tokens_details": {
+        "thinking_tokens": 37
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

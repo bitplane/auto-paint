@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers and Plants",
+      "Cityscapes",
+      "Underwater Scenes",
+      "Still Life",
+      "People and Portraits",
+      "Abstract Patterns",
+      "Outer Space",
+      "Vehicles"
+    ],
+    "selected": "Vehicles",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1191,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1191,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04869,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1191,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1191,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 497,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1191,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1191,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04869,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 497,
+          "provider": "firstParty",
+          "thinkingTokens": 343,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 497,
+      "output_tokens_details": {
+        "thinking_tokens": 343
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red double-decker bus on a city street",
+      "Steam train crossing a stone bridge",
+      "Sailboat on a calm sea at sunset",
+      "Rocket launching into a starry sky",
+      "Retro camper van parked at the beach",
+      "Hot air balloon over rolling hills",
+      "Tractor in a golden wheat field",
+      "Bicycle leaning against a brick wall"
+    ],
+    "opening": "I'll go for a bicycle leaning against an old brick wall.",
+    "selected": "Bicycle leaning against a brick wall",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 780,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 780,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.11510800000000002,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 780,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 780,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 1987,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 780,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 780,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.11510800000000002,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1987,
+          "provider": "firstParty",
+          "thinkingTokens": 1520,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1987,
+      "output_tokens_details": {
+        "thinking_tokens": 1520
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-fable-5-1"
+}

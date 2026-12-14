@@ -1,0 +1,120 @@
+{
+  "description": "A blue bicycle with black spoked wheels stands on a gray pavement in front of a red brick wall.",
+  "flaw": "The handlebars are a thin, crude bent line that looks far less finished than the rest of the bike, and the chain lines around the crank are a bit messy.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bicycle leaning against a red brick wall on a gray sidewalk",
+  "line": "The wheels came out alright, I think, but yeah, the handlebars are basically a bent wire. Ran out of steam up there, maybe.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The wheels are cleanly drawn with evenly spaced spokes and soft shadows beneath them, grounding the bike convincingly against the varied-tone brick wall.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1429,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1429,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.1434445,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1429,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1429,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 2294,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1429,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1429,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.1434445,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 2294,
+          "provider": "firstParty",
+          "thinkingTokens": 2002,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2294,
+      "output_tokens_details": {
+        "thinking_tokens": 2002
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1569,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1569,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04725,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1569,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1569,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 317,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1569,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1569,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04725,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 317,
+          "provider": "firstParty",
+          "thinkingTokens": 199,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 317,
+      "output_tokens_details": {
+        "thinking_tokens": 199
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Wild animals",
+      "Natural landscapes",
+      "City architecture",
+      "Food and drink",
+      "Vehicles and transport",
+      "Plants and flowers",
+      "Outer space",
+      "Underwater life",
+      "Fantasy and mythology",
+      "Sports and recreation"
+    ],
+    "selected": "Wild animals",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1173,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1173,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.005926000000000001,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1173,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1173,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 123,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1173,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1173,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.005926000000000001,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 123,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 123,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "giraffe eating acacia leaves",
+      "penguin on an ice floe",
+      "fox curled up in snow",
+      "humpback whale breaching",
+      "owl on a moonlit branch",
+      "frog on a lily pad",
+      "elephant spraying water",
+      "bear catching a salmon"
+    ],
+    "opening": "Coming up: a penguin on an ice floe.",
+    "selected": "penguin on an ice floe",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1314,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1314,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.00868,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1314,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1314,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 342,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1314,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1314,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00868,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 342,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 342,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5-5"
+}

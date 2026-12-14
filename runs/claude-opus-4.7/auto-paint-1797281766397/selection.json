@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wild Animals",
+      "Floral Arrangements",
+      "Abstract Patterns",
+      "Underwater Scenes",
+      "Outer Space",
+      "Cityscapes",
+      "Food and Drinks",
+      "Vehicles and Transportation",
+      "Mythical Creatures"
+    ],
+    "selected": "Natural Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.023765,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1548,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1548,
+          "output_tokens": 641,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.023765,
+          "inputTokens": 1548,
+          "maxOutputTokens": 64000,
+          "outputTokens": 641,
+          "provider": "firstParty",
+          "thinkingTokens": 478,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 641,
+      "output_tokens_details": {
+        "thinking_tokens": 478
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy Mountain Peak",
+      "Desert Sand Dunes",
+      "Tropical Beach Sunset",
+      "Autumn Forest",
+      "Cascading Waterfall",
+      "Erupting Volcano",
+      "Arctic Iceberg",
+      "Lavender Field"
+    ],
+    "opening": "I'll sketch out some rolling sand dunes with a lone cactus and hot sun.",
+    "selected": "Desert Sand Dunes",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.047735,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1692,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1692,
+          "output_tokens": 1571,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.047735,
+          "inputTokens": 1692,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1571,
+          "provider": "firstParty",
+          "thinkingTokens": 1126,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1571,
+      "output_tokens_details": {
+        "thinking_tokens": 1126
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

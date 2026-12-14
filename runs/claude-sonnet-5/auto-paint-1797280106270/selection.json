@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "Underwater Scenes",
+      "Outer Space",
+      "Flowers and Plants",
+      "Fantasy Creatures",
+      "Vehicles",
+      "Food and Drinks",
+      "Abstract Patterns",
+      "Weather and Seasons"
+    ],
+    "selected": "Vehicles",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1229,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1229,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0062900000000000005,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1229,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1229,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 137,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1229,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1229,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0062900000000000005,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 137,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 137,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red Pickup Truck on a Dirt Road",
+      "Yellow School Bus at a Stop Sign",
+      "Sailboat on Calm Blue Water",
+      "Vintage Biplane in a Cloudy Sky",
+      "Subway Train Pulling Into a Station",
+      "Hot Air Balloon Over Green Hills",
+      "Motorcycle Parked by a Brick Wall",
+      "Cargo Ship Docked at a Harbor"
+    ],
+    "opening": "I'm picturing a white sailboat drifting on calm blue water.",
+    "selected": "Sailboat on Calm Blue Water",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1370,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1370,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.010454,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1370,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1370,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 497,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1370,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1370,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.010454,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 497,
+          "provider": "firstParty",
+          "thinkingTokens": 21,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 497,
+      "output_tokens_details": {
+        "thinking_tokens": 21
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5"
+}

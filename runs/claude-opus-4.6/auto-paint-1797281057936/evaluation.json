@@ -1,0 +1,120 @@
+{
+  "description": "A brown-framed window on a beige wall with a flower box holding red flowers and green foliage, set against a blue sky background.",
+  "flaw": "The flowers and foliage are blobby shapes without definition, making them look unfinished compared to the crisp window frame.",
+  "flaw_severity": "minor",
+  "intended_subject": "Window box with geraniums",
+  "line": "Yeah, the window box is there but I guess the flowers ended up as red blobs — maybe I leaned too hard into the bold shapes thing.",
+  "matches": true,
+  "model": "claude-opus-4-6",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Clean color blocking and a clear, readable composition that immediately communicates the subject.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.014265,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1873,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1873,
+          "output_tokens": 196,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.014265,
+          "inputTokens": 1873,
+          "maxOutputTokens": 64000,
+          "outputTokens": 196,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.00943,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1381,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1381,
+          "output_tokens": 101,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.00943,
+          "inputTokens": 1381,
+          "maxOutputTokens": 64000,
+          "outputTokens": 101,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

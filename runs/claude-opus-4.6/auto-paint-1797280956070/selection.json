@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "Outer Space",
+      "Underwater Scenes",
+      "City Skylines",
+      "Flowers & Gardens",
+      "Food & Drinks",
+      "Fantasy Creatures",
+      "Vehicles",
+      "Weather & Seasons"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.009655,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1146,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1146,
+          "output_tokens": 157,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.009655,
+          "inputTokens": 1146,
+          "maxOutputTokens": 64000,
+          "outputTokens": 157,
+          "provider": "firstParty",
+          "thinkingTokens": 49,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 157,
+      "output_tokens_details": {
+        "thinking_tokens": 49
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "Astronaut floating in space",
+      "Rocket launching from Earth",
+      "Lunar landscape with Earth rising",
+      "Spiral galaxy",
+      "Space station orbiting Earth",
+      "Comet streaking through the cosmos",
+      "Solar system lineup"
+    ],
+    "opening": "How about all the planets lined up in a row with the Sun?",
+    "selected": "Solar system lineup",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01573,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1246,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1246,
+          "output_tokens": 380,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.01573,
+          "inputTokens": 1246,
+          "maxOutputTokens": 64000,
+          "outputTokens": 380,
+          "provider": "firstParty",
+          "thinkingTokens": 69,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 380,
+      "output_tokens_details": {
+        "thinking_tokens": 69
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-6"
+}

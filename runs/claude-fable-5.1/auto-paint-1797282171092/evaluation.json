@@ -1,0 +1,120 @@
+{
+  "description": "A cyclist in a yellow shirt and red helmet rides a red bicycle along a grey road past green grass under a turquoise sky with clouds and a yellow sun.",
+  "flaw": "The rider's body is anatomically disjointed: the torso floats above the frame with a stick arm and a single leg that doesn't clearly connect to the pedals, and the head is a detached oval with the helmet tilted away.",
+  "flaw_severity": "minor",
+  "intended_subject": "A cyclist in a yellow jersey riding a road bike",
+  "line": "Well, the bike reads as a bike at least, though I'll admit the rider's sort of hovering over it with one leg and a head that's wandered off on its own.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Clear, readable scene with a bold flat-color palette and the bike's crossed frame lines convincingly suggesting a real bicycle.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1429,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1429,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0442945,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1429,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1429,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 311,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1429,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1429,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0442945,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 311,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 311,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1596,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1596,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03804,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1596,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1596,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 122,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1596,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1596,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03804,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 122,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 122,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

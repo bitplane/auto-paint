@@ -1,0 +1,120 @@
+{
+  "description": "Green and purple northern lights wind across a starry night sky above a lake, with dark pine trees on snowy ground.",
+  "flaw": "The aurora's folds end in abrupt vertical edges, most visibly at the left end of the middle fold, where the curtain looks cut off instead of curling or fading into the sky.",
+  "flaw_severity": "minor",
+  "intended_subject": "Green and violet northern lights curving over black pine trees on a snowy lakeshore at night",
+  "line": "Yep, I made that big S-shaped aurora sweep your eye right down to its reflection in the lake, and I framed it with pines too. Nailed it.",
+  "matches": true,
+  "model": "claude-opus-5-5",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The sweeping S-shaped aurora, with a bright lower edge and layered green, blue and purple bands, leads the eye down to its reflection in the lake, framed by pines on both sides.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1406,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1406,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.0172914,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1406,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1406,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 296,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1406,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1406,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0172914,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 296,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 296,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1551,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1551,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.014856,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1551,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1551,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 122,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1551,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1551,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.014856,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 122,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 122,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Floral gardens",
+      "Tropical seascapes",
+      "Sunset landscapes",
+      "Autumn forests",
+      "City street scenes",
+      "Abstract color fields",
+      "Still life fruit",
+      "Festival celebrations",
+      "Underwater reefs",
+      "Fantasy skies"
+    ],
+    "selected": "Abstract color fields",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 389,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 389,
+      "cache_read_input_tokens": 806,
+      "estimated_cost_usd": 0.00015556,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 389,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 389,
+          "cache_read_input_tokens": 806,
+          "input_tokens": 2,
+          "output_tokens": 139,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 389,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 389,
+          "cacheReadInputTokens": 806,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00015556,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 139,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 139,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunset over a flat horizon",
+      "Stacked hot air balloons",
+      "Lighthouse beam at night",
+      "Patchwork quilt on a line",
+      "Wheat field under big clouds",
+      "Koi pond from above",
+      "City skyline at dusk",
+      "Tide pools along a shore"
+    ],
+    "opening": "Picture a dark teal sky cut by one bright white beam.",
+    "selected": "Lighthouse beam at night",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 786,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 786,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.00036642,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 786,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 786,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 407,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 786,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 786,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00036642,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 407,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 407,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-haiku-5-5"
+}

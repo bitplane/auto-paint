@@ -1,0 +1,120 @@
+{
+  "description": "A row of five red oval balloons with thin black strings hanging down.",
+  "flaw": "The rightmost balloon is cropped by the edge and lacks a string, breaking the pattern.",
+  "flaw_severity": "major",
+  "intended_subject": "Row of red balloons",
+  "line": "Yeah, that's a row of red balloons... though I sort of ran out of canvas on the right one and forgot to give it a string.",
+  "matches": true,
+  "model": "claude-opus-4-7",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "Consistent, evenly spaced balloon shapes with clean solid red fill.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2358,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2358,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.029459999999999997,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 6,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2358,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2358,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6,
+          "output_tokens": 234,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 2358,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2358,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.029459999999999997,
+          "inputTokens": 6,
+          "maxOutputTokens": 64000,
+          "outputTokens": 234,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 234,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.012475,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1850,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1850,
+          "output_tokens": 129,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.012475,
+          "inputTokens": 1850,
+          "maxOutputTokens": 64000,
+          "outputTokens": 129,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 129,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

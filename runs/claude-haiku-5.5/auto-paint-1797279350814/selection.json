@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Vibrant landscapes",
+      "Floral still lifes",
+      "Tropical seascapes",
+      "Sunset skies",
+      "Abstract color fields",
+      "Festive street scenes",
+      "Garden portraits",
+      "Fantasy creatures",
+      "Autumn forests",
+      "Marketplace fruit bowls"
+    ],
+    "selected": "Tropical seascapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 388,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 388,
+      "cache_read_input_tokens": 806,
+      "estimated_cost_usd": 0.00015886,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 388,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 388,
+          "cache_read_input_tokens": 806,
+          "input_tokens": 2,
+          "output_tokens": 146,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 388,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 388,
+          "cacheReadInputTokens": 806,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00015886,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 146,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 146,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Overwater bungalows at sunset",
+      "Palm-fringed sandy cove",
+      "Sailboat on a coral reef lagoon",
+      "Lighthouse on a rocky tropical islet",
+      "Outrigger canoe at dawn",
+      "Humpback whale breaching offshore",
+      "Thatched fishing village on stilts",
+      "Stormy sky over a turquoise bay"
+    ],
+    "opening": "Imagine a dark whale arching out of deep blue",
+    "selected": "Humpback whale breaching offshore",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 786,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 786,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.00037142,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 786,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 786,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 417,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 786,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 786,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00037142,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 417,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 417,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-haiku-5-5"
+}

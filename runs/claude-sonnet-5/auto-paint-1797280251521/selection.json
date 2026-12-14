@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers and Plants",
+      "Abstract Patterns",
+      "Underwater Scenes",
+      "Outer Space",
+      "Fantasy Creatures",
+      "Food and Drinks",
+      "Vehicles",
+      "Portraits and Faces"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1229,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1229,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0062900000000000005,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1229,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1229,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 137,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1229,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1229,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0062900000000000005,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 137,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 137,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet with moons",
+      "Rocket launching from a crater",
+      "Astronaut floating on a tether",
+      "Shooting stars over a dark hill",
+      "UFO beaming light over a field",
+      "Galaxy spiral with bright core",
+      "Space station orbiting a blue planet",
+      "Comet streaking past distant stars"
+    ],
+    "opening": "I'll paint a small station circling a blue planet below it.",
+    "selected": "Space station orbiting a blue planet",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1370,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1370,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.009774,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1370,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1370,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 429,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1370,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1370,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.009774,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 429,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 429,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5"
+}

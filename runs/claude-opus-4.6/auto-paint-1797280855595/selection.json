@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "Flowers",
+      "Space Scenes",
+      "Underwater Life",
+      "City Skylines",
+      "Food & Fruit",
+      "Vehicles",
+      "Fantasy Creatures",
+      "Weather & Seasons"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.008280000000000001,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1146,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1146,
+          "output_tokens": 102,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.008280000000000001,
+          "inputTokens": 1146,
+          "maxOutputTokens": 64000,
+          "outputTokens": 102,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 102,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert mesa at sunset",
+      "Snowy mountain lake",
+      "Rolling green hills with a farmhouse",
+      "Tropical beach with palm trees",
+      "Autumn forest path",
+      "Volcanic island in the ocean",
+      "Misty canyon river",
+      "Northern lights over tundra"
+    ],
+    "opening": "Let me draw a calm alpine lake reflecting snow-capped peaks.",
+    "selected": "Snowy mountain lake",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0139,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1245,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1245,
+          "output_tokens": 307,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.0139,
+          "inputTokens": 1245,
+          "maxOutputTokens": 64000,
+          "outputTokens": 307,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 307,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-6"
+}

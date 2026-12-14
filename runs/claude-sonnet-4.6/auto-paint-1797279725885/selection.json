@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Underwater Scenes",
+      "Fantasy Castles",
+      "Outer Space",
+      "Wild Animals",
+      "Blooming Gardens",
+      "Festive Celebrations",
+      "Mythical Creatures",
+      "Ancient Ruins",
+      "Vibrant Cityscapes"
+    ],
+    "selected": "Vibrant Cityscapes",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1146,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1146,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.00942,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1146,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1146,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 169,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1146,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1146,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.00942,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 169,
+          "provider": "firstParty",
+          "thinkingTokens": 52,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 169,
+      "output_tokens_details": {
+        "thinking_tokens": 52
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Neon Night Market",
+      "Dawn Rooftops",
+      "Rainy Crosswalk",
+      "Subway Platform Rush",
+      "Rooftop Skyline View",
+      "Fire Escape Alley",
+      "City River at Dusk",
+      "Corner Diner at Night"
+    ],
+    "opening": "Painting a street stall strip glowing under layered neon signs.",
+    "selected": "Neon Night Market",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1250,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1250,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.023079,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1250,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1250,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 1038,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1250,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1250,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.023079,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 1038,
+          "provider": "firstParty",
+          "thinkingTokens": 662,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1038,
+      "output_tokens_details": {
+        "thinking_tokens": 662
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-4-6"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical landscapes",
+      "Underwater sea life",
+      "City skylines at night",
+      "Outer space scenes",
+      "Flower gardens",
+      "Festival and carnival scenes",
+      "Jungle animals",
+      "Hot air balloons and flight",
+      "Fantasy castles and dragons",
+      "Abstract geometric patterns"
+    ],
+    "selected": "Tropical landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1185,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1185,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016585000000000003,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1185,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1185,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 189,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1185,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1185,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.016585000000000003,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 189,
+          "provider": "firstParty",
+          "thinkingTokens": 11,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 189,
+      "output_tokens_details": {
+        "thinking_tokens": 11
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Palm-fringed beach at sunset",
+      "Volcano rising over jungle",
+      "Turquoise lagoon with coral reef",
+      "Banana plantation on a hillside",
+      "Waterfall in a rainforest gorge",
+      "Stilt huts over calm water",
+      "Mangrove swamp at low tide",
+      "Rice terraces under monsoon clouds"
+    ],
+    "opening": "Painting a mangrove swamp at low tide.",
+    "selected": "Mangrove swamp at low tide",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1329,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1329,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0234,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1329,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1329,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 404,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1329,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1329,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0234,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 404,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 404,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-5"
+}

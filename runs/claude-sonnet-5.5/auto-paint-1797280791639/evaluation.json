@@ -1,0 +1,120 @@
+{
+  "description": "A Day of the Dead sugar skull with flower-ringed eyes, surrounded by marigolds, pink blossoms and colorful dots on a purple background.",
+  "flaw": "The teeth are small, crowded rounded boxes strung over the mouth line, so the smile looks like a chain of beads and is fussier than the rest of the design.",
+  "flaw_severity": "minor",
+  "intended_subject": "A Day of the Dead sugar skull with marigold eyes, a forehead flower, stitched smile, and marigolds around it",
+  "line": "Look at my big white skull popping off that deep purple, with flowers framing it in the corners. Yeah, I knew exactly what I was doing.",
+  "matches": true,
+  "model": "claude-sonnet-5-5",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The nearly mirrored layout sets the large white skull boldly against deep purple, with corner flowers framing it and bright, cleanly outlined decorations.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1410,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1410,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.0283217,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1410,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1410,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 2262,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1410,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1410,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0283217,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 2262,
+          "provider": "firstParty",
+          "thinkingTokens": 1967,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2262,
+      "output_tokens_details": {
+        "thinking_tokens": 1967
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1567,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1567,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.011622,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1567,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1567,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 535,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1567,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1567,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.011622,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 535,
+          "provider": "firstParty",
+          "thinkingTokens": 416,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 535,
+      "output_tokens_details": {
+        "thinking_tokens": 416
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

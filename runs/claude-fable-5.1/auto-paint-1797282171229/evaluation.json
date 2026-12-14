@@ -1,0 +1,120 @@
+{
+  "description": "A brown blossom branch with pink and magenta five-petal flowers stretches across a periwinkle sky with two white clouds.",
+  "flaw": "The branch has visible overlapping stroke seams and uneven joints where twigs meet, and the flat sky and cloud placement feel generic.",
+  "flaw_severity": "minor",
+  "intended_subject": "Cherry blossom branch against a blue sky",
+  "line": "Fair point about the rough twig joints and that sky looking a bit stock—at least the blossoms seem to have landed where I hoped.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The branch sweeps diagonally across the frame with tapering twigs, and the alternating light pink and magenta blossoms give a pleasing, balanced rhythm.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1429,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1429,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0427945,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1429,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1429,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 281,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1429,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1429,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0427945,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 281,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 281,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1562,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1562,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03851,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1562,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1562,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 145,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1562,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1562,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03851,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 145,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 145,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

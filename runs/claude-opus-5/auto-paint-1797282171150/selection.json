@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Underwater Scenes",
+      "Animals",
+      "Flowers and Plants",
+      "Outer Space",
+      "Cityscapes",
+      "Food and Drink",
+      "Vehicles",
+      "Weather and Sky",
+      "Abstract Patterns"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1184,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1184,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.027325,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1184,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1184,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 619,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1184,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1184,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.027325,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 619,
+          "provider": "firstParty",
+          "thinkingTokens": 211,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 619,
+      "output_tokens_details": {
+        "thinking_tokens": 211
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox asleep in the snow",
+      "Barn owl under a full moon",
+      "Elephant silhouette at sunset",
+      "Goldfish in a glass bowl",
+      "Flamingo in a shallow lagoon",
+      "Penguin huddle on an ice floe",
+      "Ladybug on a green leaf",
+      "Flock of sheep on a hill"
+    ],
+    "opening": "Going with a barn owl on a bare branch under a full moon.",
+    "selected": "Barn owl under a full moon",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1323,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1323,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.051140000000000005,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1323,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1323,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 1516,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1323,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1323,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.051140000000000005,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1516,
+          "provider": "firstParty",
+          "thinkingTokens": 1096,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1516,
+      "output_tokens_details": {
+        "thinking_tokens": 1096
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-5"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers",
+      "Underwater Scenes",
+      "Cityscapes",
+      "Space and Cosmos",
+      "Mythical Creatures",
+      "Vehicles",
+      "Food and Drink",
+      "Musical Instruments"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01283,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1551,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1551,
+          "output_tokens": 203,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01283,
+          "inputTokens": 1551,
+          "maxOutputTokens": 64000,
+          "outputTokens": 203,
+          "provider": "firstParty",
+          "thinkingTokens": 54,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 203,
+      "output_tokens_details": {
+        "thinking_tokens": 54
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Manhattan skyline at dusk",
+      "Parisian street with Eiffel Tower",
+      "Venetian canal with gondola",
+      "Tokyo alley with neon signs",
+      "Golden Gate Bridge in fog",
+      "London rooftops with Big Ben",
+      "Rainy city crosswalk at night",
+      "Santorini white village on cliffs"
+    ],
+    "opening": "Painting a row of London rooftops with Big Ben peeking over the chimneys.",
+    "selected": "London rooftops with Big Ben",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.023115000000000004,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1693,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1693,
+          "output_tokens": 586,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.023115000000000004,
+          "inputTokens": 1693,
+          "maxOutputTokens": 64000,
+          "outputTokens": 586,
+          "provider": "firstParty",
+          "thinkingTokens": 76,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 586,
+      "output_tokens_details": {
+        "thinking_tokens": 76
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

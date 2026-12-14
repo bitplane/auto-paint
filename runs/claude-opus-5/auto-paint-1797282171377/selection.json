@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical fish",
+      "Hot air balloons",
+      "Desert sunsets",
+      "Wildflower meadows",
+      "Carnival rides",
+      "City skylines at night",
+      "Exotic birds",
+      "Fruit still life",
+      "Sailboats in harbor",
+      "Outer space planets"
+    ],
+    "selected": "Outer space planets",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1184,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1184,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0153,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1184,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1184,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 138,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1184,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1184,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0153,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 138,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 138,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed gas giant",
+      "Red desert planet with two moons",
+      "Ice planet with blue glow",
+      "Planet rising over a crater field",
+      "Lava planet",
+      "Planet with a passing comet",
+      "Row of planets in a line",
+      "Green planet with a thin ring"
+    ],
+    "opening": "I'll do a red desert planet with two moons.",
+    "selected": "Red desert planet with two moons",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1326,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1326,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02187,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1326,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1326,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 344,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1326,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1326,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02187,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 344,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 344,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-5"
+}

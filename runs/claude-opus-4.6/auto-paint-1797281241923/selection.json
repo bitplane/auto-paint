@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers",
+      "Space Scenes",
+      "Underwater Life",
+      "City Skylines",
+      "Food & Drinks",
+      "Vehicles",
+      "Fantasy Creatures",
+      "Portraits"
+    ],
+    "selected": "City Skylines",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01223,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1146,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1146,
+          "output_tokens": 260,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.01223,
+          "inputTokens": 1146,
+          "maxOutputTokens": 64000,
+          "outputTokens": 260,
+          "provider": "firstParty",
+          "thinkingTokens": 157,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 260,
+      "output_tokens_details": {
+        "thinking_tokens": 157
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Manhattan sunset silhouette",
+      "Tokyo neon nightscape",
+      "Dubai futuristic towers",
+      "San Francisco foggy morning",
+      "London Thames evening",
+      "Chicago lakefront winter",
+      "Hong Kong harbour lights",
+      "Paris rooftop panorama"
+    ],
+    "opening": "I'm going to paint the Manhattan skyline at sunset.",
+    "selected": "Manhattan sunset silhouette",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01716,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1247,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1247,
+          "output_tokens": 437,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.01716,
+          "inputTokens": 1247,
+          "maxOutputTokens": 64000,
+          "outputTokens": 437,
+          "provider": "firstParty",
+          "thinkingTokens": 123,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 437,
+      "output_tokens_details": {
+        "thinking_tokens": 123
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-6"
+}

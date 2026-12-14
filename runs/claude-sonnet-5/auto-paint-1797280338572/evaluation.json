@@ -1,0 +1,120 @@
+{
+  "description": "A stylized tan bird- or dinosaur-like creature with a long neck and legs stands atop a large brown rocky mountain, flanked by gray mountains under a blue sky.",
+  "flaw": "A dark brown trapezoid shape overlaps the creature's head/beak area, making that part of the figure look disconnected and hard to read.",
+  "flaw_severity": "major",
+  "intended_subject": "A griffin (eagle head/wings, lion body) perched on a rocky mountain cliff",
+  "line": "Well, it's on the cliff like I wanted, but that beak turned into a weird floating brown trapezoid. Oops.",
+  "matches": true,
+  "model": "claude-sonnet-5",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "Clean flat color fills and a clear layered landscape with mountains in the background.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2045,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2045,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.014064,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2045,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2045,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 588,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 2045,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2045,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.014064,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 588,
+          "provider": "firstParty",
+          "thinkingTokens": 320,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 588,
+      "output_tokens_details": {
+        "thinking_tokens": 320
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1609,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1609,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.00801,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1609,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1609,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 157,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1609,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1609,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00801,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 157,
+          "provider": "firstParty",
+          "thinkingTokens": 43,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 157,
+      "output_tokens_details": {
+        "thinking_tokens": 43
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

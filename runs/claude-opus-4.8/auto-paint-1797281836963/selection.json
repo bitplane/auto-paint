@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Mountain landscapes",
+      "Tropical birds",
+      "Still life flowers",
+      "Underwater coral reefs",
+      "City skylines at sunset",
+      "Hot air balloons",
+      "Farmers' market produce",
+      "Autumn forest scenes",
+      "Carnival and fairground rides",
+      "Abstract geometric patterns"
+    ],
+    "selected": "Carnival and fairground rides",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1194,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1194,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01595,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1194,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1194,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 160,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1194,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1194,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01595,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 160,
+          "provider": "firstParty",
+          "thinkingTokens": 7,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 160,
+      "output_tokens_details": {
+        "thinking_tokens": 7
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ferris wheel at night",
+      "Carousel with horses",
+      "Red and white circus tent",
+      "Hot air balloon ride",
+      "Bumper cars arena",
+      "Roller coaster loop",
+      "Spinning teacup ride",
+      "Fairground food stand"
+    ],
+    "opening": "I'm going for a big top tent with a flag on top.",
+    "selected": "Red and white circus tent",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1340,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1340,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.023385,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1340,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1340,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 399,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1340,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1340,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.023385,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 399,
+          "provider": "firstParty",
+          "thinkingTokens": 13,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 399,
+      "output_tokens_details": {
+        "thinking_tokens": 13
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

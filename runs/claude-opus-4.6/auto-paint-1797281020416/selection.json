@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "Flowers",
+      "Outer Space",
+      "Ocean Life",
+      "Cityscapes",
+      "Food",
+      "Vehicles",
+      "Fantasy Creatures",
+      "Portraits"
+    ],
+    "selected": "Fantasy Creatures",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.014955,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1146,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1146,
+          "output_tokens": 369,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.014955,
+          "inputTokens": 1146,
+          "maxOutputTokens": 64000,
+          "outputTokens": 369,
+          "provider": "firstParty",
+          "thinkingTokens": 271,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 369,
+      "output_tokens_details": {
+        "thinking_tokens": 271
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "dragon on a mountain",
+      "unicorn in a moonlit meadow",
+      "phoenix rising from flames",
+      "mermaid on the rocks",
+      "griffin guarding a castle gate",
+      "fairy in a mushroom ring",
+      "kraken attacking a ship",
+      "centaur archer in the forest"
+    ],
+    "opening": "For this one, a centaur draws a bow among tall pines.",
+    "selected": "centaur archer in the forest",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.018455,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1246,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1246,
+          "output_tokens": 489,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.018455,
+          "inputTokens": 1246,
+          "maxOutputTokens": 64000,
+          "outputTokens": 489,
+          "provider": "firstParty",
+          "thinkingTokens": 158,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 489,
+      "output_tokens_details": {
+        "thinking_tokens": 158
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-6"
+}

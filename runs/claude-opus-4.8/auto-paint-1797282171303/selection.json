@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Underwater scenes",
+      "Wild animals",
+      "Flowers and gardens",
+      "People and portraits",
+      "Cities and architecture",
+      "Outer space",
+      "Food and drink",
+      "Vehicles and transport",
+      "Fantasy creatures"
+    ],
+    "selected": "Underwater scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1194,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1194,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.025025,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1194,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1194,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 523,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1194,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1194,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.025025,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 523,
+          "provider": "firstParty",
+          "thinkingTokens": 354,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 523,
+      "output_tokens_details": {
+        "thinking_tokens": 354
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Coral reef",
+      "Sunken shipwreck",
+      "Sea turtle",
+      "Yellow submarine",
+      "Scuba diver",
+      "Jellyfish",
+      "Treasure chest",
+      "Anglerfish"
+    ],
+    "opening": "Going dark and deep with an anglerfish and its glowing lure.",
+    "selected": "Anglerfish",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1337,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1337,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.05530500000000001,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1337,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1337,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 1677,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1337,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1337,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.05530500000000001,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1677,
+          "provider": "firstParty",
+          "thinkingTokens": 1288,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1677,
+      "output_tokens_details": {
+        "thinking_tokens": 1288
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

@@ -1,0 +1,120 @@
+{
+  "description": "A brown deer with thin antlers bends down to drink from a blue pond, with ripples at its muzzle, green grass, bushes, and round-topped trees against a yellow sky.",
+  "flaw": "The angular neck piece meets the head and body awkwardly, and the antlers are sparse stray lines that read more like scribbles than antlers.",
+  "flaw_severity": "minor",
+  "intended_subject": "Deer drinking at a forest stream",
+  "line": "Looks like the deer came through, I think — though fair point on the neck, and those antlers were a bit of a guess that stayed a guess.",
+  "matches": true,
+  "model": "claude-fable-5",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The concentric white ripple rings around the deer's muzzle clearly sell the drinking action and tie the animal into the pond.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1424,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1424,
+      "cache_read_input_tokens": 582,
+      "estimated_cost_usd": 0.063382,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1424,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1424,
+          "cache_read_input_tokens": 582,
+          "input_tokens": 2,
+          "output_tokens": 686,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1424,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1424,
+          "cacheReadInputTokens": 582,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.063382,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 686,
+          "provider": "firstParty",
+          "thinkingTokens": 401,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 686,
+      "output_tokens_details": {
+        "thinking_tokens": 401
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1560,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1560,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04867,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1560,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1560,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 349,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1560,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1560,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04867,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 349,
+          "provider": "firstParty",
+          "thinkingTokens": 154,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 349,
+      "output_tokens_details": {
+        "thinking_tokens": 154
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Ocean Scenes",
+      "City Skylines",
+      "Wildlife Portraits",
+      "Floral Arrangements",
+      "Space and Galaxies",
+      "Mythical Creatures",
+      "Festive Celebrations",
+      "Ancient Ruins",
+      "Underwater Worlds"
+    ],
+    "selected": "Tropical Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1146,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1146,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.008955,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1146,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1146,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 138,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1146,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1146,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.008955,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 138,
+          "provider": "firstParty",
+          "thinkingTokens": 21,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 138,
+      "output_tokens_details": {
+        "thinking_tokens": 21
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Palm-Fringed Sunset Beach",
+      "Jungle Waterfall",
+      "Coral Reef Shallows",
+      "Rice Terraces at Dawn",
+      "Mangrove Creek",
+      "Volcanic Island Shore",
+      "Rainforest Canopy Path",
+      "Thatched Hut Lagoon"
+    ],
+    "opening": "I'll paint a white cascade tumbling into a mossy green pool.",
+    "selected": "Jungle Waterfall",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1247,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1247,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.013761000000000002,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1247,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1247,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 418,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1247,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1247,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.013761000000000002,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 418,
+          "provider": "firstParty",
+          "thinkingTokens": 24,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 418,
+      "output_tokens_details": {
+        "thinking_tokens": 24
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-4-6"
+}

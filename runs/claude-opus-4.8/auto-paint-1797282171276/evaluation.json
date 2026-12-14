@@ -1,0 +1,120 @@
+{
+  "description": "A brown treasure chest with gold bands and a keyhole lock sits atop a pile of gold coins mixed with red, blue, and green gems.",
+  "flaw": "The large empty white area above the chest leaves the subject bottom-heavy and awkwardly cropped against open space.",
+  "flaw_severity": "minor",
+  "intended_subject": "A wooden treasure chest with gold bands, a lock, and spilling gold coins and gems",
+  "line": "I think the chest turned out okay, though I left way too much blank space up top—kind of sitting there bottom-heavy, I guess.",
+  "matches": true,
+  "model": "claude-opus-4-8",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The chest reads clearly with consistent gold banding, corner studs, and a tidy keyhole lock plate that adds convincing detail.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2010,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2010,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03161,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2010,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2010,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 460,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 2010,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2010,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03161,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 460,
+          "provider": "firstParty",
+          "thinkingTokens": 191,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 460,
+      "output_tokens_details": {
+        "thinking_tokens": 191
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1560,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1560,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.022935,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1560,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1560,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 293,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1560,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1560,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.022935,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 293,
+          "provider": "firstParty",
+          "thinkingTokens": 178,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 293,
+      "output_tokens_details": {
+        "thinking_tokens": 178
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

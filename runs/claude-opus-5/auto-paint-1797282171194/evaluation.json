@@ -1,0 +1,120 @@
+{
+  "description": "Bumper cars at a fairground: five riders in colored cars under a lit ceiling grid and a red \"BUMPER CARS\" sign.",
+  "flaw": "The yellow car at far left is clipped by the frame edge and collides with the red car, so their overlap reads as a muddle instead of clear depth.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bumper car arena: dark glossy floor, striped barrier wall, colorful bumper cars with poles, and overhead lights",
+  "line": "Glad the bumper cars read clearly, I think. That left yellow car running off the edge into the red one does turn into a bit of a pile-up, though.",
+  "matches": true,
+  "model": "claude-opus-5",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Layered flat bands — navy ceiling, red-and-white checkered skirt, black floor — plus gray shadow ellipses create convincing depth from very simple shapes.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2002,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2002,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03938,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2002,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2002,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 774,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 2002,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2002,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03938,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 774,
+          "provider": "firstParty",
+          "thinkingTokens": 286,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 774,
+      "output_tokens_details": {
+        "thinking_tokens": 286
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1588,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1588,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.018889999999999997,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1588,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1588,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 120,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1588,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1588,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.018889999999999997,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 120,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 120,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

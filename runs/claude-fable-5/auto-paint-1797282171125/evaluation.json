@@ -1,0 +1,120 @@
+{
+  "description": "A carnival balloon dart game with two rows of colorful balloons on a wall, a dart mid-flight with a red pop burst, and two spare darts lying on the counter below.",
+  "flaw": "The red burst star floats in empty space next to the dart instead of on a balloon, so the central popping action appears disconnected from any target.",
+  "flaw_severity": "major",
+  "intended_subject": "Balloon dart game: colorful balloons pinned to a cork board with a dart flying at them, one popped",
+  "line": "Well, that's awkward — my dart apparently popped the air itself, since the burst is just floating next to the balloons instead of on one.",
+  "matches": true,
+  "model": "claude-fable-5",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "Consistent, well-formed balloons with white highlights and strings arranged in orderly rows, giving a clean, cohesive carnival-booth composition.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1424,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1424,
+      "cache_read_input_tokens": 582,
+      "estimated_cost_usd": 0.063982,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1424,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1424,
+          "cache_read_input_tokens": 582,
+          "input_tokens": 2,
+          "output_tokens": 698,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1424,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1424,
+          "cacheReadInputTokens": 582,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.063982,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 698,
+          "provider": "firstParty",
+          "thinkingTokens": 191,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 698,
+      "output_tokens_details": {
+        "thinking_tokens": 191
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1587,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1587,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.042460000000000005,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1587,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1587,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 214,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1587,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1587,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.042460000000000005,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 214,
+          "provider": "firstParty",
+          "thinkingTokens": 25,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 214,
+      "output_tokens_details": {
+        "thinking_tokens": 25
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

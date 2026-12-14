@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Birds",
+      "Underwater Reefs",
+      "Mountain Landscapes",
+      "Hot Air Balloons",
+      "Flower Gardens",
+      "City Skylines at Sunset",
+      "Carnival Scenes",
+      "Fruit Still Lifes",
+      "Butterflies and Insects",
+      "Abstract Geometric Patterns"
+    ],
+    "selected": "Carnival Scenes",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.012155,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1551,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1551,
+          "output_tokens": 176,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.012155,
+          "inputTokens": 1551,
+          "maxOutputTokens": 64000,
+          "outputTokens": 176,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 176,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ferris wheel at dusk",
+      "Striped carnival tent",
+      "Carousel with horses",
+      "Popcorn and cotton candy stand",
+      "Clown juggling balls",
+      "Hot air balloon ride",
+      "Ring toss game booth",
+      "Fireworks over the fair"
+    ],
+    "opening": "How about a spinning carousel with a few painted horses?",
+    "selected": "Carousel with horses",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0214,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1695,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1695,
+          "output_tokens": 517,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0214,
+          "inputTokens": 1695,
+          "maxOutputTokens": 64000,
+          "outputTokens": 517,
+          "provider": "firstParty",
+          "thinkingTokens": 78,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 517,
+      "output_tokens_details": {
+        "thinking_tokens": 78
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "Flowers and Plants",
+      "Ocean and Sea Life",
+      "Space and Galaxies",
+      "Abstract Patterns",
+      "Fantasy Creatures",
+      "Food and Fruit",
+      "Vehicles",
+      "Weather and Sky"
+    ],
+    "selected": "Weather and Sky",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1229,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1229,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.00871,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1229,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1229,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 379,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1229,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1229,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00871,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 379,
+          "provider": "firstParty",
+          "thinkingTokens": 236,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 379,
+      "output_tokens_details": {
+        "thinking_tokens": 236
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainbow over green hills",
+      "Thunderstorm with lightning",
+      "Sunset over the ocean",
+      "Snowfall over a pine forest",
+      "Tornado over a prairie",
+      "Crescent moon over mountains",
+      "Foggy hills at sunrise",
+      "Northern lights over snow"
+    ],
+    "opening": "Here's a fiery sunset glowing over the ocean horizon.",
+    "selected": "Sunset over the ocean",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 6053,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 6053,
+      "cache_read_input_tokens": 1372,
+      "estimated_cost_usd": 0.07760439999999999,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 4,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 4681,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 4681,
+          "cache_read_input_tokens": 1372,
+          "input_tokens": 2,
+          "output_tokens": 632,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 6053,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 6053,
+          "cacheReadInputTokens": 1372,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.07760439999999999,
+          "inputTokens": 4,
+          "maxOutputTokens": 64000,
+          "outputTokens": 5311,
+          "provider": "firstParty",
+          "thinkingTokens": 4429,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 5311,
+      "output_tokens_details": {
+        "thinking_tokens": 4429
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5"
+}

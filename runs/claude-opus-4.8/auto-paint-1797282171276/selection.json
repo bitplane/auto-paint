@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers and plants",
+      "Underwater scenes",
+      "Outer space",
+      "Cityscapes",
+      "Food and drink",
+      "Vehicles",
+      "Weather phenomena",
+      "Fantasy creatures"
+    ],
+    "selected": "Underwater scenes",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1197,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1197,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01773,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1197,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1197,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 230,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1197,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1197,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01773,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 230,
+          "provider": "firstParty",
+          "thinkingTokens": 68,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 230,
+      "output_tokens_details": {
+        "thinking_tokens": 68
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Coral reef",
+      "Sunken pirate ship",
+      "Yellow submarine",
+      "Scuba diver",
+      "Jellyfish",
+      "Sea turtle",
+      "Treasure chest",
+      "School of fish"
+    ],
+    "opening": "Going to paint an open treasure chest spilling gold coins.",
+    "selected": "Treasure chest",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1340,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1340,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.041984999999999995,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1340,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1340,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 1143,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1340,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1340,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.041984999999999995,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1143,
+          "provider": "firstParty",
+          "thinkingTokens": 763,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1143,
+      "output_tokens_details": {
+        "thinking_tokens": 763
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

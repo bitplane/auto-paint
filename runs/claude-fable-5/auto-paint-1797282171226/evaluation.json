@@ -1,0 +1,120 @@
+{
+  "description": "A cartoon bird flies over two snow-capped mountains beneath a yellow sun and white clouds in a bright teal sky.",
+  "flaw": "The bird's angular wings and tail meet the body awkwardly, making the focal subject look slightly disjointed.",
+  "flaw_severity": "minor",
+  "intended_subject": "A griffin soaring over mountains",
+  "line": "The mountains seem to have landed, anyway—fair point on the wings, they do sort of bolt onto the body, which might be why my griffin passes for a regular bird.",
+  "matches": true,
+  "model": "claude-fable-5",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clean, balanced composition with crisp overlapping snow-capped mountains and well-placed sun and clouds.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2006,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2006,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.07029,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2006,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2006,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 603,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 2006,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2006,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.07029,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 603,
+          "provider": "firstParty",
+          "thinkingTokens": 162,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 603,
+      "output_tokens_details": {
+        "thinking_tokens": 162
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1530,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1530,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.06132,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1530,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1530,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 614,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1530,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1530,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.06132,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 614,
+          "provider": "firstParty",
+          "thinkingTokens": 488,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 614,
+      "output_tokens_details": {
+        "thinking_tokens": 488
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

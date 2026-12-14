@@ -1,0 +1,120 @@
+{
+  "description": "A blocky, pixel-art style front view of a Minecraft-like character or creeper, built from rectangular colored blocks in green, gray, teal, and white.",
+  "flaw": "The subject is cropped tightly and cut off at all edges, so the full figure is never visible and the composition feels incomplete.",
+  "flaw_severity": "major",
+  "intended_subject": "Jungle Waterfall with bold shapes - sky, rocky cliff, cascading water, tropical foliage, and pool",
+  "line": "A blocky, pixel-art style front view of a Minecraft-like character or creeper, built from rectangular colored blocks in green, gray, teal, and white.",
+  "matches": false,
+  "model": "claude-sonnet-4-6",
+  "reaction": "mismatch",
+  "score": 6,
+  "strength": "The color palette is deliberate and consistent, clearly evoking a Minecraft/pixel-art aesthetic with well-chosen block colors for each body region.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1872,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1872,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016116,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1872,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1872,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 325,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1872,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1872,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.016116,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 325,
+          "provider": "firstParty",
+          "thinkingTokens": 68,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 325,
+      "output_tokens_details": {
+        "thinking_tokens": 68
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1421,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1421,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01008,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1421,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1421,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 103,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1421,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1421,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.01008,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 103,
+          "provider": "firstParty",
+          "thinkingTokens": 31,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 103,
+      "output_tokens_details": {
+        "thinking_tokens": 31
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

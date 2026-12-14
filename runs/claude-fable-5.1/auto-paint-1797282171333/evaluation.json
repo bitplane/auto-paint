@@ -1,0 +1,120 @@
+{
+  "description": "A cartoon owl with big white eyes sits on a brown branch under a full yellow moon in a dark blue starry night sky.",
+  "flaw": "The branch has a hard rectangular cut at the left edge with an odd angled stub, and the owl's feet float slightly above the branch rather than gripping it.",
+  "flaw_severity": "minor",
+  "intended_subject": "An owl perched on a branch under a full moon",
+  "line": "Owl, branch, moon, all there I think, though I'll admit the branch end looks sawn off and the owl seems to be hovering a bit instead of holding on.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clean, well-balanced composition with the owl offset left and the moon on the right, and the large eyes give the owl a clear, appealing focal point.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1429,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1429,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0426945,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1429,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1429,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 279,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1429,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1429,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0426945,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 279,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 279,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1560,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1560,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03847,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1560,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1560,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 145,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1560,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1560,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03847,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 145,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 145,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

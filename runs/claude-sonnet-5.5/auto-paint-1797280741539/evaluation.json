@@ -1,0 +1,120 @@
+{
+  "description": "A potted Venus flytrap with toothy red jaws snapping at a fly, with motion lines and the word \"SNAP!\"",
+  "flaw": "The stems and jaw base overlap awkwardly behind the pot, with a stray green segment and crossing outlines that muddle how the large head connects to its stem.",
+  "flaw_severity": "minor",
+  "intended_subject": "A Venus flytrap snapping its toothed jaws shut on a fly, growing from a terracotta pot",
+  "line": "I think the snap came through. How that head is hooked to its stem, behind the pot, I couldn't really tell you.",
+  "matches": true,
+  "model": "claude-sonnet-5-5",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The huge open jaws, with rows of yellow teeth around the fly, make a bold focal point that reads instantly, helped by flat contrasting colors and clean outlines.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1410,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1410,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.008581700000000001,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1410,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1410,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 288,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1410,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1410,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.008581700000000001,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 288,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 288,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1570,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1570,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.008164,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1570,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1570,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 188,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1570,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1570,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.008164,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 188,
+          "provider": "firstParty",
+          "thinkingTokens": 79,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 188,
+      "output_tokens_details": {
+        "thinking_tokens": 79
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

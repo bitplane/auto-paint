@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Underwater Scenes",
+      "Outer Space",
+      "City Skylines",
+      "Flower Gardens",
+      "Fantasy Creatures",
+      "Abstract Patterns",
+      "Weather and Sky",
+      "Food and Sweets",
+      "Vehicles and Machines"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1184,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1184,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02275,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1184,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1184,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 436,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1184,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1184,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02275,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 436,
+          "provider": "firstParty",
+          "thinkingTokens": 11,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 436,
+      "output_tokens_details": {
+        "thinking_tokens": 11
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Concentric rainbow rings",
+      "Blue and white checkerboard grid",
+      "Orange polka dots on teal",
+      "Zigzag chevron stripes",
+      "Overlapping translucent circles",
+      "Black and white spiral",
+      "Mosaic of colored triangles",
+      "Nested squares in warm tones"
+    ],
+    "opening": "This one's zigzag chevron stripes.",
+    "selected": "Zigzag chevron stripes",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1328,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1328,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02284,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1328,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1328,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 382,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1328,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1328,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02284,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 382,
+          "provider": "firstParty",
+          "thinkingTokens": 20,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 382,
+      "output_tokens_details": {
+        "thinking_tokens": 20
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-5"
+}

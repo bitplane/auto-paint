@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers & Plants",
+      "Outer Space",
+      "Underwater Scenes",
+      "Cityscapes",
+      "Food & Treats",
+      "Fantasy Creatures",
+      "Abstract Patterns",
+      "Vehicles"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1188,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1188,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.05843,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1188,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1188,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 693,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1188,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1188,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.05843,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 693,
+          "provider": "firstParty",
+          "thinkingTokens": 322,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 693,
+      "output_tokens_details": {
+        "thinking_tokens": 322
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert sunset with cacti",
+      "Snowy mountain lake",
+      "Windmill on rolling hills",
+      "Palm tree beach",
+      "Lavender field at dusk",
+      "Northern lights over pines",
+      "Rice terraces",
+      "Lighthouse on a sea cliff"
+    ],
+    "opening": "Let me do a snowy mountain lake.",
+    "selected": "Snowy mountain lake",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 773,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 773,
+      "cache_read_input_tokens": 556,
+      "estimated_cost_usd": 0.07303599999999999,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 773,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 773,
+          "cache_read_input_tokens": 556,
+          "input_tokens": 2,
+          "output_tokens": 1140,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 773,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 773,
+          "cacheReadInputTokens": 556,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.07303599999999999,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1140,
+          "provider": "firstParty",
+          "thinkingTokens": 772,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1140,
+      "output_tokens_details": {
+        "thinking_tokens": 772
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-fable-5"
+}

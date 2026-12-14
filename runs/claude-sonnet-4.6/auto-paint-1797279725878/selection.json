@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Fantasy Creatures",
+      "Space Scenes",
+      "Underwater Life",
+      "Fruit & Food",
+      "Architecture",
+      "Weather & Skies",
+      "Vehicles",
+      "Geometric Patterns"
+    ],
+    "selected": "Weather & Skies",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1146,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1146,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.010860000000000002,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1146,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1146,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 265,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1146,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1146,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.010860000000000002,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 265,
+          "provider": "firstParty",
+          "thinkingTokens": 161,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 265,
+      "output_tokens_details": {
+        "thinking_tokens": 161
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert Heatwave",
+      "Aurora Borealis",
+      "Prairie Tornado",
+      "Roadside Rainbow",
+      "City Blizzard",
+      "Ocean Thunderstorm",
+      "Morning Valley Fog",
+      "Sunset Stormclouds"
+    ],
+    "opening": "Here's a funnel cloud bearing down on a wide open wheat field.",
+    "selected": "Prairie Tornado",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1248,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1248,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03071699999999999,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1248,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1248,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 1548,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1248,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1248,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.03071699999999999,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 1548,
+          "provider": "firstParty",
+          "thinkingTokens": 1175,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1548,
+      "output_tokens_details": {
+        "thinking_tokens": 1175
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-4-6"
+}

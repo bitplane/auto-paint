@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers and Plants",
+      "Food and Drink",
+      "Vehicles",
+      "Buildings and Cityscapes",
+      "Outer Space",
+      "Underwater Scenes",
+      "People and Portraits",
+      "Abstract Patterns"
+    ],
+    "selected": "Buildings and Cityscapes",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1192,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1192,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03066,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1192,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1192,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 136,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1192,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1192,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03066,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 136,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 136,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Night skyline with lit windows",
+      "Red brick lighthouse on a cliff",
+      "Row of pastel townhouses",
+      "Golden Gate style suspension bridge",
+      "Old windmill in a flat field",
+      "Rainy street with a neon sign",
+      "Eiffel Tower at sunset",
+      "Snowy village church with a steeple"
+    ],
+    "opening": "Let me do a striped lighthouse standing on a rocky cliff.",
+    "selected": "Red brick lighthouse on a cliff",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1339,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1339,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04715,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1339,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1339,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 407,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1339,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1339,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04715,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 407,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 407,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-fable-5-1"
+}

@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 245.088,
+  "options": {
+    "effort": "medium",
+    "harness": "claude",
+    "model": "claude-opus-4-8"
+  },
+  "paintrs_version": "0.1.4"
+}

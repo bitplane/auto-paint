@@ -1,0 +1,120 @@
+{
+  "description": "A nighttime tornado scene with a gray funnel descending to a green ground, flanked by two white lightning bolts and two small black house silhouettes on either side.",
+  "flaw": "The scattered yellow rectangles in the storm clouds read as ambiguous — their identity as windows, debris, or decorative marks is unclear — which adds visual noise without reinforcing the scene's narrative.",
+  "flaw_severity": "minor",
+  "intended_subject": "Prairie Tornado — dramatic funnel cloud over flat green prairie, bold shapes, clear composition",
+  "line": "Glad the funnel reads okay, though honestly I'm not sure what I was going for with those yellow rectangles either.",
+  "matches": true,
+  "model": "claude-sonnet-4-6",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered tornado funnel is cleanly shaped with a confident taper, and the symmetric framing of lightning bolts and houses on each side shows deliberate, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1872,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1872,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.028220999999999996,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1872,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1872,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 1132,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1872,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1872,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.028220999999999996,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 1132,
+          "provider": "firstParty",
+          "thinkingTokens": 896,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1132,
+      "output_tokens_details": {
+        "thinking_tokens": 896
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1427,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1427,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016641,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1427,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1427,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 538,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1427,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1427,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.016641,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 538,
+          "provider": "firstParty",
+          "thinkingTokens": 440,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 538,
+      "output_tokens_details": {
+        "thinking_tokens": 440
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

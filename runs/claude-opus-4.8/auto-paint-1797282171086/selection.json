@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Flowers and Plants",
+      "Animals and Wildlife",
+      "Portraits and People",
+      "Still Life",
+      "Cityscapes and Architecture",
+      "Outer Space and Astronomy",
+      "Food and Drink",
+      "Abstract Patterns"
+    ],
+    "selected": "Outer Space and Astronomy",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1194,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1194,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01585,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1194,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1194,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 156,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1194,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1194,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01585,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 156,
+          "provider": "firstParty",
+          "thinkingTokens": 11,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 156,
+      "output_tokens_details": {
+        "thinking_tokens": 11
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Crescent moon over hills",
+      "Ringed planet Saturn",
+      "Comet with a long tail",
+      "Rocket launching upward",
+      "Solar eclipse",
+      "Starry constellation",
+      "Astronaut floating in space",
+      "Spiral galaxy"
+    ],
+    "opening": "Time for a swirling spiral galaxy glowing against deep space.",
+    "selected": "Spiral galaxy",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1341,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1341,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.024044999999999997,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1341,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1341,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 425,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1341,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1341,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.024044999999999997,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 425,
+          "provider": "firstParty",
+          "thinkingTokens": 23,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 425,
+      "output_tokens_details": {
+        "thinking_tokens": 23
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

@@ -1,0 +1,120 @@
+{
+  "description": "Several pink jellyfish of varying sizes drift through a dark blue deep-sea background, surrounded by small glowing dots suggesting particles or bioluminescence.",
+  "flaw": "The gray diagonal lines in the upper-right area are visually unexplained and clash with the otherwise consistent underwater scene.",
+  "flaw_severity": "minor",
+  "intended_subject": "Jellyfish swarm in deep water",
+  "line": "Yeah, those gray lines up top weren't really planned—might've been going for light rays but honestly they just look like stray marks. Rest turned out okay I think.",
+  "matches": true,
+  "model": "claude-opus-4-6",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Effective sense of depth achieved by scaling the jellyfish across the scene, paired with a cohesive pink-on-navy color palette that creates a strong underwater atmosphere.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02499,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1873,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1873,
+          "output_tokens": 625,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.02499,
+          "inputTokens": 1873,
+          "maxOutputTokens": 64000,
+          "outputTokens": 625,
+          "provider": "firstParty",
+          "thinkingTokens": 408,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 625,
+      "output_tokens_details": {
+        "thinking_tokens": 408
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.012325,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1405,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1405,
+          "output_tokens": 212,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.012325,
+          "inputTokens": 1405,
+          "maxOutputTokens": 64000,
+          "outputTokens": 212,
+          "provider": "firstParty",
+          "thinkingTokens": 103,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 212,
+      "output_tokens_details": {
+        "thinking_tokens": 103
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "description": "A red fox with black legs and a white-tipped tail stands in a snowy field with pine trees, falling snow, a pale sun, and paw prints trailing behind it.",
+  "flaw": "The fox's legs are stiff, uneven black slabs with awkward angles and a stray white gap between the front legs, making the stance look clumsy compared with the cleaner body and tail.",
+  "flaw_severity": "minor",
+  "intended_subject": "A red fox standing in a snowy field with pine trees and a pale winter sky",
+  "line": "I think it reads as a fox in the snow, though the legs came out a bit like black planks.",
+  "matches": true,
+  "model": "claude-fable-5-2",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The fox is instantly readable and well placed, with a bold red silhouette that pops against the cool blue and white winter palette, and the paw prints and shadow ground it in the scene.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1406,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1406,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.035067600000000004,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1406,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1406,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 311,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1406,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1406,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.035067600000000004,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 311,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 311,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1576,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1576,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.029232,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1576,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1576,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 100,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1576,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1576,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.029232,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 100,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

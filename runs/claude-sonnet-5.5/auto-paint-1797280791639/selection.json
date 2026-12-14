@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Animals and wildlife",
+      "Plants and gardens",
+      "Landscapes and natural scenery",
+      "Buildings and cityscapes",
+      "Vehicles and transport",
+      "Food and drink",
+      "People and daily life",
+      "Space and astronomy",
+      "Fantasy and mythology",
+      "Festivals and celebrations"
+    ],
+    "selected": "Festivals and celebrations",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1173,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1173,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.010816,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1173,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1173,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 612,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1173,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1173,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.010816,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 612,
+          "provider": "firstParty",
+          "thinkingTokens": 461,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 612,
+      "output_tokens_details": {
+        "thinking_tokens": 461
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "New Year fireworks over a harbour",
+      "Birthday cake with lit candles",
+      "Diwali lamps around a rangoli",
+      "Dragon boat race",
+      "Maypole dance on a village green",
+      "Day of the Dead sugar skull",
+      "Friends throwing Holi powder",
+      "Graduation caps tossed in the air"
+    ],
+    "opening": "Time for a Day of the Dead sugar skull.",
+    "selected": "Day of the Dead sugar skull",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 767,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 767,
+      "cache_read_input_tokens": 551,
+      "estimated_cost_usd": 0.0286571,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 767,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 767,
+          "cache_read_input_tokens": 551,
+          "input_tokens": 2,
+          "output_tokens": 2553,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 767,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 767,
+          "cacheReadInputTokens": 551,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0286571,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 2553,
+          "provider": "firstParty",
+          "thinkingTokens": 2180,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2553,
+      "output_tokens_details": {
+        "thinking_tokens": 2180
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5-5"
+}

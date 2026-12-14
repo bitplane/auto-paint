@@ -1,0 +1,120 @@
+{
+  "description": "A yellow megaphone or spotlight on a white post, with a yellow beam fanning right, against a navy sky above green ground.",
+  "flaw": "The beam is cut off hard at the right edge, and the object reads ambiguously as a megaphone or a spotlight, so the subject is less clear than it could be.",
+  "flaw_severity": "minor",
+  "intended_subject": "Lighthouse beam at night: navy sky, white lighthouse tower on the left, bright yellow beam sweeping right, dark ground at the bottom.",
+  "line": "I think that came out about right, though the beam gets chopped off at the edge and the light could pass for a megaphone.",
+  "matches": true,
+  "model": "claude-haiku-5-5",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Strong color contrast: the bright yellow beam stands out clearly against the deep navy background, and the flat shapes are cleanly filled.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1431,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1431,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.00066518,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1431,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1431,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 746,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1431,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1431,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00066518,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 746,
+          "provider": "firstParty",
+          "thinkingTokens": 467,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 746,
+      "output_tokens_details": {
+        "thinking_tokens": 467
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1594,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1594,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0005695,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1594,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1594,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 501,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1594,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1594,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0005695,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 501,
+          "provider": "firstParty",
+          "thinkingTokens": 393,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 501,
+      "output_tokens_details": {
+        "thinking_tokens": 393
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

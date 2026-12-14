@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 130.933,
+  "options": {
+    "effort": "high",
+    "harness": "claude",
+    "model": "claude-fable-5-2"
+  },
+  "paintrs_version": "0.1.4"
+}

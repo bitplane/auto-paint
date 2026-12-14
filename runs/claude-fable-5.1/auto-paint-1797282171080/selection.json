@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Underwater Scenes",
+      "Outer Space Vistas",
+      "Flower Gardens",
+      "City Skylines",
+      "Wild Animals",
+      "Fantasy Creatures",
+      "Abstract Patterns",
+      "Food and Desserts",
+      "Festive Celebrations"
+    ],
+    "selected": "Outer Space Vistas",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1191,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1191,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03119,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1191,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1191,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 147,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1191,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1191,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03119,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 147,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 147,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet over a cratered moon",
+      "Astronaut floating above Earth",
+      "Comet streaking past a red planet",
+      "Rocket launching from a desert pad",
+      "Nebula with scattered stars",
+      "Space station orbiting a gas giant",
+      "Asteroid belt in deep space",
+      "Lunar rover on the Moon"
+    ],
+    "opening": "How about a bright comet sweeping past a red planet.",
+    "selected": "Comet streaking past a red planet",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1336,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1336,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04664,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1336,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1336,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 398,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1336,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1336,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04664,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 398,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 398,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-fable-5-1"
+}

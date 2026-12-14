@@ -1,0 +1,120 @@
+{
+  "description": "Anubis, the jackal-headed Egyptian god, holds up a golden scale weighing a red heart against a white feather in front of a glowing orange sun.",
+  "flaw": "The neck area is muddled: the striped headdress has an odd arch-shaped gap over the collar, and the collar's flat-cut ends jut out over the orange sun instead of wrapping the shoulders.",
+  "flaw_severity": "minor",
+  "intended_subject": "Anubis standing before a giant sun disc, arms raised to hold a golden balance, with a red heart in the left pan and the white feather of Maat in the right pan",
+  "line": "I stretched that golden scale right across the canvas and put a big orange sun behind Anubis, so good luck looking anywhere else.",
+  "matches": true,
+  "model": "claude-opus-5-5",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The near-symmetrical composition is clear and deliberate: the golden scale spans the canvas, heart and feather balance each side, and the orange sun disk makes the black figure stand out.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1406,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1406,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.07809139999999999,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1406,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1406,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 3336,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1406,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1406,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.07809139999999999,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 3336,
+          "provider": "firstParty",
+          "thinkingTokens": 3018,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 3336,
+      "output_tokens_details": {
+        "thinking_tokens": 3018
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1599,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1599,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01868,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1599,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1599,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 294,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1599,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1599,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01868,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 294,
+          "provider": "firstParty",
+          "thinkingTokens": 179,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 294,
+      "output_tokens_details": {
+        "thinking_tokens": 179
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

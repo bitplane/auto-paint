@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes and scenery",
+      "Animals and wildlife",
+      "Food and drink",
+      "Vehicles and transport",
+      "Buildings and architecture",
+      "Space and astronomy",
+      "Plants and flowers",
+      "Fantasy creatures and myths",
+      "Sports and games",
+      "Underwater ocean life"
+    ],
+    "selected": "Fantasy creatures and myths",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1169,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1169,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.024599999999999997,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1169,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1169,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 147,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1169,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1169,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.024599999999999997,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 147,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 147,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A red dragon curled on a pile of gold",
+      "A white unicorn beside a moonlit pond",
+      "A phoenix rising from flames",
+      "A mermaid sitting on a sea rock at sunset",
+      "A kraken pulling down a sailing ship",
+      "A one-eyed cyclops outside a mountain cave",
+      "Pegasus flying over clouds",
+      "A troll under a stone bridge"
+    ],
+    "opening": "Let me try a phoenix rising out of the flames.",
+    "selected": "A phoenix rising from flames",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1316,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1316,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.038751999999999995,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1316,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1316,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 442,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1316,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1316,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.038751999999999995,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 442,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 442,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-fable-5-2"
+}

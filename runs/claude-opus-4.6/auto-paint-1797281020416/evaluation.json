@@ -1,0 +1,120 @@
+{
+  "description": "A simple landscape with several brown tree trunks standing on a flat green field against a light blue sky.",
+  "flaw": "The tree trunks lack canopies, branches, or any detail, and they cluster at the edges leaving a large empty center, making the scene look unfinished overall.",
+  "flaw_severity": "major",
+  "intended_subject": "Centaur archer in a forest with bold shapes",
+  "line": "A simple landscape with several brown tree trunks standing on a flat green field against a light blue sky.",
+  "matches": false,
+  "model": "claude-opus-4-6",
+  "reaction": "mismatch",
+  "score": 3,
+  "strength": "Clean, straight geometric shapes and a crisp horizon line create a clear division between sky and ground.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.025365,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1873,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1873,
+          "output_tokens": 640,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.025365,
+          "inputTokens": 1873,
+          "maxOutputTokens": 64000,
+          "outputTokens": 640,
+          "provider": "firstParty",
+          "thinkingTokens": 437,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 640,
+      "output_tokens_details": {
+        "thinking_tokens": 437
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01319,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1393,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1393,
+          "output_tokens": 249,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.01319,
+          "inputTokens": 1393,
+          "maxOutputTokens": 64000,
+          "outputTokens": 249,
+          "provider": "firstParty",
+          "thinkingTokens": 176,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 249,
+      "output_tokens_details": {
+        "thinking_tokens": 176
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

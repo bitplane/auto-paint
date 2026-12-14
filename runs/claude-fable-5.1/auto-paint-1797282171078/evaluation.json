@@ -1,0 +1,120 @@
+{
+  "description": "A red and white striped lighthouse on a grassy grey cliff beams light into a lavender sky with a yellow sun, above blue water with white wave lines.",
+  "flaw": "The lighthouse stripes and beam are slightly jagged and the horizon line of the sea stops abruptly against the cliff, leaving the sea-sky edge a bit stiff.",
+  "flaw_severity": "minor",
+  "intended_subject": "Red brick lighthouse on a cliff",
+  "line": "The lighthouse is there, I think, though the stripes came out a bit jagged and the sea just sort of stops at the cliff. Not sure the edge holds up.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold, clean flat colors and a clear cliff-to-sea composition make the lighthouse read instantly as the focal point.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1429,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1429,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0432945,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1429,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1429,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 291,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1429,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1429,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0432945,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 291,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 291,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1572,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1572,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04066,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1572,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1572,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 184,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1572,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1572,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04066,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 184,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 184,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

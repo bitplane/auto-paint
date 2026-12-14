@@ -1,0 +1,120 @@
+{
+  "description": "A white unicorn with a colorful striped mane and tail stands on grass at night under a starry sky and full moon.",
+  "flaw": "The lighter green grass patches sit as isolated ellipses on the dark green ground, making the lawn look like floating oval decals rather than a continuous field.",
+  "flaw_severity": "minor",
+  "intended_subject": "Unicorn standing in a moonlit meadow, bold flat shapes: dark night sky with full moon and stars, rolling green meadow silhouette, white unicorn with rainbow mane/tail and golden horn",
+  "line": "Not sure the grass patches read as a field — might just look like ovals floating on the ground.",
+  "matches": true,
+  "model": "claude-sonnet-5",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The mane/tail is rendered as neatly layered pink, blue, and purple stripes that give it a flowing, ribbon-like look.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2045,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2045,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.015204,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2045,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2045,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 702,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 2045,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2045,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.015204,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 702,
+          "provider": "firstParty",
+          "thinkingTokens": 431,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 702,
+      "output_tokens_details": {
+        "thinking_tokens": 431
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1645,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1645,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.008604,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1645,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1645,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 202,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1645,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1645,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.008604,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 202,
+          "provider": "firstParty",
+          "thinkingTokens": 100,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 202,
+      "output_tokens_details": {
+        "thinking_tokens": 100
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

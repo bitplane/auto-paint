@@ -1,0 +1,120 @@
+{
+  "description": "A carousel with a red and yellow striped canopy topped by a flag, three white horse figures on a black platform, set against blue sky and green grass.",
+  "flaw": "The three horses read as vague blobby shapes that don't clearly resemble horses, weakening the main subject.",
+  "flaw_severity": "major",
+  "intended_subject": "A colorful carousel with horses under a striped tent roof",
+  "line": "Yeah, the canopy came out nice, but my horses ended up looking more like three potatoes glued to a platform. Sorry about that.",
+  "matches": true,
+  "model": "claude-opus-4-7",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "The red and yellow striped canopy radiates cleanly from the center pole, giving the carousel a strong symmetrical focal point.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2358,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2358,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.032435,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 6,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2358,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2358,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6,
+          "output_tokens": 353,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 2358,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2358,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.032435,
+          "inputTokens": 6,
+          "maxOutputTokens": 64000,
+          "outputTokens": 353,
+          "provider": "firstParty",
+          "thinkingTokens": 73,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 353,
+      "output_tokens_details": {
+        "thinking_tokens": 73
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0148,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1905,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1905,
+          "output_tokens": 211,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0148,
+          "inputTokens": 1905,
+          "maxOutputTokens": 64000,
+          "outputTokens": 211,
+          "provider": "firstParty",
+          "thinkingTokens": 77,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 211,
+      "output_tokens_details": {
+        "thinking_tokens": 77
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

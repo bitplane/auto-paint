@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Wild animals",
+      "Natural landscapes",
+      "Underwater life",
+      "Plants and flowers",
+      "Food and drink",
+      "Vehicles and travel",
+      "Architecture and cityscapes",
+      "Space and astronomy",
+      "People and daily life",
+      "Fantasy and mythology"
+    ],
+    "selected": "Plants and flowers",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1173,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1173,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.005996,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1173,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1173,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 130,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1173,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1173,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.005996,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 130,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 130,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower field under a blue sky",
+      "Potted cactus on a windowsill",
+      "Water lilies on a pond",
+      "Cherry blossom branch",
+      "Vase of red tulips",
+      "Hanging fern in a macramé holder",
+      "Venus flytrap catching a fly",
+      "Dandelion clock blowing in the wind"
+    ],
+    "opening": "I fancy painting a Venus flytrap catching a fly.",
+    "selected": "Venus flytrap catching a fly",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 765,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 765,
+      "cache_read_input_tokens": 551,
+      "estimated_cost_usd": 0.0074491,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 765,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 765,
+          "cache_read_input_tokens": 551,
+          "input_tokens": 2,
+          "output_tokens": 433,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 765,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 765,
+          "cacheReadInputTokens": 551,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0074491,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 433,
+          "provider": "firstParty",
+          "thinkingTokens": 58,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 433,
+      "output_tokens_details": {
+        "thinking_tokens": 58
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5-5"
+}

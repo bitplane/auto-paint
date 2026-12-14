@@ -1,0 +1,120 @@
+{
+  "description": "A top-down view of green lily pads floating on a blue pond, two of them topped with pink and white water lilies with yellow centers.",
+  "flaw": "The notch wedges on the ringed pads poke past the pad edges into the teal rims, especially top-left where the tip juts out awkwardly, and the bottom-right pad lacks a rim like the others.",
+  "flaw_severity": "minor",
+  "intended_subject": "Pink water lilies on green lily pads floating on a blue pond",
+  "line": "I think they read as water lilies, though that notch poking out of the top-left pad wasn't exactly the plan.",
+  "matches": true,
+  "model": "claude-fable-5-2",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean, crisp flat shapes and a harmonious limited palette; the pink star-shaped lilies pop against the dark green pads and the pads are balanced nicely across the canvas.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1406,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1406,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0349076,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1406,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1406,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 307,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1406,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1406,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0349076,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 307,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 307,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1567,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1567,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.029368,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1567,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1567,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 107,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1567,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1567,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.029368,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 107,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

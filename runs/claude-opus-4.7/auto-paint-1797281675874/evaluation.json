@@ -1,0 +1,120 @@
+{
+  "description": "A cluster of red tomatoes or strawberries with green tops sitting on a pale oval plate.",
+  "flaw": "The composition sits far off-center in the lower right, leaving a large empty area.",
+  "flaw_severity": "major",
+  "intended_subject": "Strawberries in a glass bowl",
+  "line": "Yeah, my strawberries ended up huddled in the lower right corner like they're trying to escape the bowl. Lot of empty space up top, sorry.",
+  "matches": true,
+  "model": "claude-opus-4-7",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The overlapping red circles create a convincing pile effect on the plate.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2358,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2358,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.029459999999999997,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 6,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2358,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2358,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6,
+          "output_tokens": 234,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 2358,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2358,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.029459999999999997,
+          "inputTokens": 6,
+          "maxOutputTokens": 64000,
+          "outputTokens": 234,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 234,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.013775,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1860,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1860,
+          "output_tokens": 179,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.013775,
+          "inputTokens": 1860,
+          "maxOutputTokens": 64000,
+          "outputTokens": 179,
+          "provider": "firstParty",
+          "thinkingTokens": 39,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 179,
+      "output_tokens_details": {
+        "thinking_tokens": 39
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

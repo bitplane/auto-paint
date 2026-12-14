@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Still Life",
+      "Portraits",
+      "Seascapes",
+      "Flowers and Plants",
+      "Cityscapes",
+      "Abstract Patterns",
+      "Fantasy Creatures",
+      "Space and Cosmos"
+    ],
+    "selected": "Space and Cosmos",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1197,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1197,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016655,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1197,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1197,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 187,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1197,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1197,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.016655,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 187,
+          "provider": "firstParty",
+          "thinkingTokens": 55,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 187,
+      "output_tokens_details": {
+        "thinking_tokens": 55
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "A crescent moon",
+      "A rocket launch",
+      "A total solar eclipse",
+      "A floating astronaut",
+      "A bright comet",
+      "A spiral galaxy",
+      "A flying saucer"
+    ],
+    "opening": "Let's swirl a spiral galaxy with a bright glowing core.",
+    "selected": "A spiral galaxy",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1341,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1341,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.032045,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1341,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1341,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 745,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1341,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1341,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.032045,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 745,
+          "provider": "firstParty",
+          "thinkingTokens": 349,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 745,
+      "output_tokens_details": {
+        "thinking_tokens": 349
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

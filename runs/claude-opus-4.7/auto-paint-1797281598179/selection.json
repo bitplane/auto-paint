@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Abstract Geometric Patterns",
+      "Underwater Scenes",
+      "Fantasy Creatures",
+      "Bustling Cityscapes",
+      "Floral Still Lifes",
+      "Outer Space Vistas",
+      "Festive Celebrations",
+      "Whimsical Food Illustrations",
+      "Vibrant Birds"
+    ],
+    "selected": "Festive Celebrations",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.014015,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1548,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1548,
+          "output_tokens": 251,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.014015,
+          "inputTokens": 1548,
+          "maxOutputTokens": 64000,
+          "outputTokens": 251,
+          "provider": "firstParty",
+          "thinkingTokens": 68,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 251,
+      "output_tokens_details": {
+        "thinking_tokens": 68
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Birthday cake with lit candles",
+      "New Year's fireworks over a skyline",
+      "Decorated Christmas tree with presents",
+      "Row of Diwali diya lamps",
+      "Jack-o-lantern on a porch",
+      "Easter basket of eggs",
+      "Lit Hanukkah menorah",
+      "Star piñata on a branch"
+    ],
+    "opening": "Going to draw a decorated Christmas tree with presents underneath.",
+    "selected": "Decorated Christmas tree with presents",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.05598499999999999,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1692,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1692,
+          "output_tokens": 1901,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.05598499999999999,
+          "inputTokens": 1692,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1901,
+          "provider": "firstParty",
+          "thinkingTokens": 1447,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1901,
+      "output_tokens_details": {
+        "thinking_tokens": 1447
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

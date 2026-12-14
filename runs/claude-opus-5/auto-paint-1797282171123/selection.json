@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Sunset Landscapes",
+      "Underwater Scenes",
+      "Blooming Gardens",
+      "Wild Animals",
+      "City Skylines",
+      "Outer Space",
+      "Festival Celebrations",
+      "Fruits and Sweets",
+      "Musical Instruments",
+      "Abstract Patterns"
+    ],
+    "selected": "Festival Celebrations",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1184,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1184,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.035525,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1184,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1184,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 947,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1184,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1184,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.035525,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 947,
+          "provider": "firstParty",
+          "thinkingTokens": 456,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 947,
+      "output_tokens_details": {
+        "thinking_tokens": 456
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fireworks over a harbour skyline",
+      "Row of Diwali lamps on a doorstep",
+      "Dragon dance under red lanterns",
+      "Sky lanterns over a river at dusk",
+      "Holi powder cloud over a crowd",
+      "Marigold Day of the Dead altar",
+      "Sunrise hot air balloon festival",
+      "Maypole dancers on the village green"
+    ],
+    "opening": "Let's do a red dragon weaving under paper lanterns.",
+    "selected": "Dragon dance under red lanterns",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 776,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 776,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.059995999999999994,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 776,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 776,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 2078,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 776,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 776,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.059995999999999994,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 2078,
+          "provider": "firstParty",
+          "thinkingTokens": 1636,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2078,
+      "output_tokens_details": {
+        "thinking_tokens": 1636
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-5"
+}

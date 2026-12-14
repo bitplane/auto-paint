@@ -1,0 +1,120 @@
+{
+  "description": "Three colorful fairground stalls lit up at night beneath a string of festive bulb lights, with stars and a moon in the dark sky.",
+  "flaw": "The interiors of all three stalls are almost completely dark and empty, leaving the focal display areas looking unfinished and making it hard to read what kind of stalls they are.",
+  "flaw_severity": "major",
+  "intended_subject": "Neon Night Market with colorful stalls, neon signs, and string lights against a dark night sky",
+  "line": "I got the string lights looking nice, but I basically forgot to put anything inside the stalls — they're just dark boxes, which is a weird look for a market.",
+  "matches": true,
+  "model": "claude-sonnet-4-6",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "The string of festival lights is the standout element — the varied colored bulbs (red, cyan, yellow, magenta, orange) on a drooping wire are carefully spaced and give the whole scene lively, festive atmosphere.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1872,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1872,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.021066,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1872,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1872,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 655,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1872,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1872,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.021066,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 655,
+          "provider": "firstParty",
+          "thinkingTokens": 414,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 655,
+      "output_tokens_details": {
+        "thinking_tokens": 414
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1441,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1441,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016095,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1441,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1441,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 496,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1441,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1441,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.016095,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 496,
+          "provider": "firstParty",
+          "thinkingTokens": 389,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 496,
+      "output_tokens_details": {
+        "thinking_tokens": 389
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

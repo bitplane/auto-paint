@@ -1,0 +1,120 @@
+{
+  "description": "A dark red hot air balloon with a brown basket floats over layered green hills under a yellow sun and a white cloud in a blue sky.",
+  "flaw": "The thin black support lines connecting the balloon to the basket look sketchy and uneven compared to the crisp, solid shapes used everywhere else.",
+  "flaw_severity": "minor",
+  "intended_subject": "Hot air balloon with a striped envelope and basket, floating in a blue sky with a sun, above rolling green hills — bold cartoon style with clear simple shapes",
+  "line": "Guess the balloon and hills came out alright, though those support lines are a bit sketchy - I probably rushed them.",
+  "matches": true,
+  "model": "claude-sonnet-5",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean, well-balanced composition with a strong complementary color scheme between the maroon balloon and the green/blue landscape.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2045,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2045,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.023234,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2045,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2045,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 1505,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 2045,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2045,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.023234,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1505,
+          "provider": "firstParty",
+          "thinkingTokens": 1232,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1505,
+      "output_tokens_details": {
+        "thinking_tokens": 1232
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1631,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1631,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.013888,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1631,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1631,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 736,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1631,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1631,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.013888,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 736,
+          "provider": "firstParty",
+          "thinkingTokens": 626,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 736,
+      "output_tokens_details": {
+        "thinking_tokens": 626
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

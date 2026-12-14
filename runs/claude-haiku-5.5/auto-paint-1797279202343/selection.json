@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Floral still lifes",
+      "Fruit still lifes",
+      "Cityscapes",
+      "Portraits",
+      "Animals and wildlife",
+      "Abstract compositions",
+      "Fantasy worlds",
+      "Sunsets and skies"
+    ],
+    "selected": "Fruit still lifes",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1194,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1194,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0003075,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1194,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1194,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 137,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1194,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1194,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0003075,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 137,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 137,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red apples in a wicker basket",
+      "Lemons on a blue plate",
+      "Bunch of purple grapes",
+      "Sliced watermelon on a table",
+      "Pears in a clay bowl",
+      "Orange and banana still life",
+      "Strawberries in a glass jar",
+      "Pineapple beside a cut mango"
+    ],
+    "opening": "I'll paint a round basket heaped with red apples.",
+    "selected": "Red apples in a wicker basket",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1338,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1338,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0004678,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1338,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1338,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 400,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1338,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1338,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0004678,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 400,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 400,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical landscapes",
+      "Still life with fruit",
+      "Underwater sea life",
+      "Birds and butterflies",
+      "City skylines at sunset",
+      "Abstract geometric patterns",
+      "Flower gardens",
+      "Festival celebrations",
+      "Hot air balloons in the sky",
+      "Fantasy creatures"
+    ],
+    "selected": "Festival celebrations",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1194,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1194,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.015725,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1194,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1194,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 151,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1194,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1194,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.015725,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 151,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 151,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fireworks over a city skyline",
+      "Diwali candles on a doorstep",
+      "Chinese dragon parade",
+      "Oktoberfest beer tent",
+      "Hot air balloons at a fiesta",
+      "Carnival parade float",
+      "Christmas tree with lights",
+      "Lantern festival on water"
+    ],
+    "opening": "Here's a bright float covered in flowers rolling past the crowd.",
+    "selected": "Carnival parade float",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1337,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1337,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.024505,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1337,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1337,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 445,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1337,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1337,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.024505,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 445,
+          "provider": "firstParty",
+          "thinkingTokens": 18,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 445,
+      "output_tokens_details": {
+        "thinking_tokens": 18
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

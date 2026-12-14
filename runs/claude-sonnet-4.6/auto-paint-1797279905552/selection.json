@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Abstract Geometric Patterns",
+      "Ocean and Sea Life",
+      "Festive Celebrations",
+      "Exotic Wildlife",
+      "Fantasy Castles and Kingdoms",
+      "Vibrant Cityscapes",
+      "Blooming Flower Gardens",
+      "Outer Space Scenes",
+      "Mythical Creatures"
+    ],
+    "selected": "Fantasy Castles and Kingdoms",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1146,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1146,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.009555,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1146,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1146,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 178,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1146,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1146,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.009555,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 178,
+          "provider": "firstParty",
+          "thinkingTokens": 51,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 178,
+      "output_tokens_details": {
+        "thinking_tokens": 51
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating Island Castle",
+      "Underwater Kingdom",
+      "Ice Palace at Dawn",
+      "Cloud Kingdom",
+      "Obsidian Lava Fortress",
+      "Treetop Kingdom",
+      "Dragon's Mountain Keep",
+      "Moonlit Ruined Castle"
+    ],
+    "opening": "A castle perched on a rocky island drifting through open sky.",
+    "selected": "Floating Island Castle",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1250,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1250,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.022929,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1250,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1250,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 1028,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1250,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1250,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.022929,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 1028,
+          "provider": "firstParty",
+          "thinkingTokens": 673,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1028,
+      "output_tokens_details": {
+        "thinking_tokens": 673
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-4-6"
+}

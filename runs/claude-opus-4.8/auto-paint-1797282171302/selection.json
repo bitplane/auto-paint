@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Floral Still Lifes",
+      "Animals and Wildlife",
+      "Underwater Seascapes",
+      "City Skylines",
+      "Fantasy Creatures",
+      "Outer Space Scenes",
+      "Fruit and Food",
+      "Festive Celebrations",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1195,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1195,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016085000000000002,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1195,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1195,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 165,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1195,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1195,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.016085000000000002,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 165,
+          "provider": "firstParty",
+          "thinkingTokens": 15,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 165,
+      "output_tokens_details": {
+        "thinking_tokens": 15
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Concentric circles",
+      "Diagonal stripes",
+      "Checkerboard grid",
+      "Polka dots",
+      "Triangle mosaic",
+      "Wavy lines",
+      "Spiral swirl",
+      "Color blocks"
+    ],
+    "opening": "Let's lay down bold slanted bands crossing the whole canvas.",
+    "selected": "Diagonal stripes",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1339,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1339,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0232,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1339,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1339,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 392,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1339,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1339,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0232,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 392,
+          "provider": "firstParty",
+          "thinkingTokens": 21,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 392,
+      "output_tokens_details": {
+        "thinking_tokens": 21
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}
