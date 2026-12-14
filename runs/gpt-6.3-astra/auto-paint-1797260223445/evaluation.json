@@ -1,0 +1,28 @@
+{
+  "description": "A windmill stands on a grassy floating island with a waterfall spilling into the clouds beneath a bright sun.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "A floating island with a red-capped windmill, cypress trees and a waterfall spilling into clouds",
+  "line": "I made that turquoise waterfall pop against the purple cliffs, and I put the windmill in just the right spot to balance it all.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 10,
+  "strength": "The vivid turquoise waterfall contrasts beautifully with the angular purple cliffs, and the carefully placed windmill balances the composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 306,
+      "reasoning_output_tokens": 232
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12281,
+      "output_tokens": 45,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

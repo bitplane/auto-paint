@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Ocean Scenes",
+      "Urban Cityscapes",
+      "Human Portraits",
+      "Wildlife Scenes",
+      "Still-Life Arrangements",
+      "Fantasy Worlds",
+      "Outer-Space Scenes",
+      "Abstract Patterns",
+      "Historical Scenes"
+    ],
+    "selected": "Urban Cityscapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 191,
+      "reasoning_output_tokens": 136
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy neon intersection",
+      "Rooftop sunset",
+      "Old-town tram street",
+      "Snowy skyline park",
+      "Elevated city train",
+      "Riverside skyline at dawn",
+      "Lantern market alley",
+      "Downtown construction cranes"
+    ],
+    "opening": "I'll fill a narrow alley with bright awnings and hanging lanterns.",
+    "selected": "Lantern market alley",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12462,
+      "output_tokens": 447,
+      "reasoning_output_tokens": 247
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

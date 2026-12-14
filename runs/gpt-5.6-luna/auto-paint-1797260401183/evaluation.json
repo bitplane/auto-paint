@@ -1,0 +1,28 @@
+{
+  "description": "A bright orange seahorse swims among green seaweed and blue bubbles underwater.",
+  "flaw": "The seaweed shapes and dark branch-like strokes are uneven and loosely controlled.",
+  "flaw_severity": "minor",
+  "intended_subject": "A seahorse among swaying seaweed",
+  "line": "I think the seahorse reads clearly, though I could have kept the seaweed shapes and dark strokes more even.",
+  "matches": true,
+  "model": "gpt-5.6-luna",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered seahorse is highly recognizable, with clear contrasting colors and a pleasing underwater composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11696,
+      "output_tokens": 173,
+      "reasoning_output_tokens": 92
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11247,
+      "output_tokens": 102,
+      "reasoning_output_tokens": 58
+    }
+  }
+}

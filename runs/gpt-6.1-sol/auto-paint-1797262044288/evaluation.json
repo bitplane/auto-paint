@@ -1,0 +1,28 @@
+{
+  "description": "A yellow submarine floats among fish and bubbles above a sandy seabed with seaweed, coral, and a starfish.",
+  "flaw": "The lower fin’s overlapping dark outlines make its attachment to the hull look awkward.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold yellow submarine cruising above a sandy seabed with coral, fish, and bubbles.",
+  "line": "I think it works, though my overlapping outlines make the lower fin look a bit stuck on.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright yellow submarine stands out clearly against the dark teal water in a balanced underwater scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 1076,
+      "reasoning_output_tokens": 987
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13235,
+      "output_tokens": 242,
+      "reasoning_output_tokens": 203
+    }
+  }
+}

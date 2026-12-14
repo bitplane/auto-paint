@@ -1,0 +1,28 @@
+{
+  "description": "A red tram travels up a steep city street beneath overhead wires, with green buildings and an orange sun behind it.",
+  "flaw": "The tram’s wheels appear as uneven black fragments beneath its body, weakening the otherwise clean shapes.",
+  "flaw_severity": "minor",
+  "intended_subject": "A red tram climbing a steep city street",
+  "line": "I think the uphill tram comes across, though the wheels seem to have come apart a bit.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The diagonal street, wires, and tram create a cohesive uphill composition with bold, coordinated colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 90,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13228,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

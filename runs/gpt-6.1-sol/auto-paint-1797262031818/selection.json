@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "People and Portraits",
+      "Animals and Wildlife",
+      "Flowers and Gardens",
+      "Still Life",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Patterns",
+      "Everyday Life"
+    ],
+    "selected": "City Scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13058,
+      "output_tokens": 50,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy bus stop",
+      "Rooftop water towers",
+      "Canal bridge",
+      "Night market",
+      "Tram on a steep street",
+      "City park fountain",
+      "Harbour skyline",
+      "Corner café"
+    ],
+    "opening": "I'll draw a yellow tram climbing between pastel houses.",
+    "selected": "Tram on a steep street",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13130,
+      "output_tokens": 230,
+      "reasoning_output_tokens": 28
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

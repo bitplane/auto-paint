@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals and wildlife",
+      "People and portraits",
+      "Cities and architecture",
+      "Food and drink",
+      "Vehicles and transport",
+      "Fantasy worlds",
+      "Space and astronomy",
+      "Everyday objects",
+      "Abstract designs"
+    ],
+    "selected": "Animals and wildlife",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 172,
+      "reasoning_output_tokens": 119
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fox in a snowy field",
+      "Sea turtle over coral",
+      "Owl on a moonlit branch",
+      "Elephant at a watering hole",
+      "Penguins on an ice floe",
+      "Butterfly in a flower garden",
+      "Deer in an autumn forest",
+      "Dolphin jumping from the sea"
+    ],
+    "opening": "A dolphin leaps above a simple wave on a sunny day.",
+    "selected": "Dolphin jumping from the sea",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12615,
+      "output_tokens": 249,
+      "reasoning_output_tokens": 37
+    }
+  },
+  "model": "gpt-6-sol"
+}

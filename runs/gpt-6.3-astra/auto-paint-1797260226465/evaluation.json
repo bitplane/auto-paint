@@ -1,0 +1,28 @@
+{
+  "description": "A winding river flows between snow-covered pine trees beneath a low sun and distant mountains.",
+  "flaw": "Several distant pines near the center merge into a dark patch, losing their individual outlines.",
+  "flaw_severity": "minor",
+  "intended_subject": "A snowy pine forest framing a winding stream at sunset",
+  "line": "I nailed that warm sky against the blue snow, and my winding river leads your eye right to the glowing sun.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The winding river draws the eye toward the glowing sun, and the warm sky contrasts beautifully with the blue snow.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 368,
+      "reasoning_output_tokens": 280
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11885,
+      "output_tokens": 104,
+      "reasoning_output_tokens": 61
+    }
+  }
+}

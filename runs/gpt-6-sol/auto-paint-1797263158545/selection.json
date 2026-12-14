@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Urban scenes",
+      "People and portraits",
+      "Animals",
+      "Plants and flowers",
+      "Still lifes",
+      "Vehicles and machines",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract compositions"
+    ],
+    "selected": "Urban scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 322,
+      "reasoning_output_tokens": 274
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Corner bakery",
+      "Rainy bus stop",
+      "Rooftop water tower",
+      "Nighttime laundromat",
+      "Street market stall",
+      "Subway entrance",
+      "Canal footbridge",
+      "Construction crane"
+    ],
+    "opening": "A few people wait under a bus shelter in the rain.",
+    "selected": "Rainy bus stop",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12614,
+      "output_tokens": 308,
+      "reasoning_output_tokens": 128
+    }
+  },
+  "model": "gpt-6-sol"
+}

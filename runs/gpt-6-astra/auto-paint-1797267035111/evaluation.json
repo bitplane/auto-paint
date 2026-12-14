@@ -1,0 +1,28 @@
+{
+  "description": "An elephant drinks from a pond in a dry landscape with a flat-topped tree and a pale sun.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "Elephant drinking at a watering hole in a bold savanna landscape",
+  "line": "I nailed those clean shapes and made my cool gray elephant and teal pond pop against the warm sand.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The cool gray elephant and teal pond stand out clearly against the warm sandy landscape, with clean shapes and coherent shading.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 1788,
+      "reasoning_output_tokens": 1713
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13142,
+      "output_tokens": 272,
+      "reasoning_output_tokens": 232
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Wildlife scenes",
+      "Fantasy worlds",
+      "Outer space",
+      "Underwater life",
+      "Cityscapes",
+      "Landscapes",
+      "Still life",
+      "Portraits",
+      "Vehicles",
+      "Seasonal celebrations"
+    ],
+    "selected": "Fantasy worlds",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating island village",
+      "Dragon's crystal cave",
+      "Moonlit mushroom forest",
+      "Underwater mermaid palace",
+      "Desert city on a giant turtle",
+      "Rainbow bridge to a cloud castle",
+      "Icy wizard tower",
+      "Portal in an enchanted garden"
+    ],
+    "opening": "I'll show a glowing round portal surrounded by flowers and vines.",
+    "selected": "Portal in an enchanted garden",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12460,
+      "output_tokens": 251,
+      "reasoning_output_tokens": 42
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

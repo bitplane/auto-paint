@@ -1,0 +1,28 @@
+{
+  "description": "A bright yellow meteor streaks across a dark blue night sky above black pine trees and scattered stars.",
+  "flaw": "Several green triangular shapes around the tree bases look disconnected and unfinished.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bright golden comet above a bold silhouette of pine trees at night",
+  "line": "I think the comet and pines read, though the green triangles at the bases need cleaning up.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The glowing meteor has a clear focal point and strong contrast against the night sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 237,
+      "reasoning_output_tokens": 157
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12551,
+      "output_tokens": 76,
+      "reasoning_output_tokens": 36
+    }
+  }
+}

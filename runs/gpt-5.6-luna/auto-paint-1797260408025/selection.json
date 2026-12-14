@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Wildlife",
+      "Portraits",
+      "Still Lifes",
+      "Seascapes",
+      "Fantasy Worlds",
+      "Space Scenes",
+      "Botanical Gardens",
+      "Festivals"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11085,
+      "output_tokens": 131,
+      "reasoning_output_tokens": 80
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Mountain lake",
+      "Desert dunes",
+      "Coastal lighthouse",
+      "Autumn forest path",
+      "Tropical waterfall",
+      "Snowy village",
+      "Lavender fields",
+      "River canyon"
+    ],
+    "opening": "I’ll paint a winding river between tall red canyon walls.",
+    "selected": "River canyon",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11158,
+      "output_tokens": 295,
+      "reasoning_output_tokens": 113
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A stylized desert sunset with a large sun, mountains, cacti, and a black road leading toward the horizon.",
+  "flaw": "The road’s jagged edges and abrupt crop at the bottom feel slightly rough.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bold desert highway at sunset",
+  "line": "I think the desert highway at sunset came through, though the road edge is a bit rough where it hits the bottom.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean geometric layers and strong contrasting colors create a clear, balanced desert scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 159,
+      "reasoning_output_tokens": 73
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 12032,
+      "input_tokens": 12549,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

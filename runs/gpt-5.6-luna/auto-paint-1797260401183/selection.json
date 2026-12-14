@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Botanical Scenes",
+      "Cityscapes",
+      "Portraits",
+      "Still Lifes",
+      "Ocean Life",
+      "Space Scenes",
+      "Fantasy Worlds",
+      "Geometric Abstractions"
+    ],
+    "selected": "Ocean Life",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11085,
+      "output_tokens": 50,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Whale breaching at sunset",
+      "Sea turtle over coral reef",
+      "Octopus in a rocky tide pool",
+      "Dolphins riding ocean waves",
+      "Jellyfish drifting in deep water",
+      "Seahorse among swaying seaweed",
+      "Shark beneath a fishing boat",
+      "Penguins diving near icebergs"
+    ],
+    "opening": "Show a tiny seahorse clinging to green seaweed on the seafloor.",
+    "selected": "Seahorse among swaying seaweed",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11157,
+      "output_tokens": 264,
+      "reasoning_output_tokens": 43
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

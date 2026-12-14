@@ -1,0 +1,28 @@
+{
+  "description": "Two smiling bees fly beside a golden honeycomb dripping with honey, surrounded by flowers and sparkles on a dark teal background.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "A golden honeycomb dripping with honey between two flying honeybees",
+  "line": "I lined up those hexagons perfectly, made the honey shine, and put a bee on each side to balance it all out.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 10,
+  "strength": "The carefully aligned hexagons, bright honey highlights and balanced placement of the bees create a polished, cohesive composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 182,
+      "reasoning_output_tokens": 103
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12281,
+      "output_tokens": 45,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

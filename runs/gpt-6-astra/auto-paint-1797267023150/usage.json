@@ -1,0 +1,11 @@
+{
+  "backend": "codex",
+  "model": "gpt-6-astra",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 106279,
+    "input_tokens": 124478,
+    "output_tokens": 1999,
+    "reasoning_output_tokens": 203
+  }
+}

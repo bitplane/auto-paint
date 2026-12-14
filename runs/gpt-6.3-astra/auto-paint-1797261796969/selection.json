@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animal Kingdom",
+      "City Life",
+      "Outer Space",
+      "Underwater Worlds",
+      "Fantasy Realms",
+      "People and Portraits",
+      "Flowers and Plants",
+      "Vehicles and Transport",
+      "Abstract Patterns"
+    ],
+    "selected": "Natural Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy mountain lake",
+      "Desert sand dunes",
+      "Rocky sea arch",
+      "Birch forest in autumn",
+      "Jungle waterfall",
+      "Volcano at night",
+      "Lavender hills",
+      "Arctic icebergs"
+    ],
+    "opening": "I'll draw a stone arch rising out of the sea.",
+    "selected": "Rocky sea arch",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12203,
+      "output_tokens": 179,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A black cat sits on the sill of an arched window, watching two birds fly above the rooftops at sunset.",
+  "flaw": "The tail blends into the shadow beneath the front paws, making the toes hard to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "A black cat sitting on a windowsill above the rooftops at sunset",
+  "line": "I got that golden sun and dark cat balanced just right, and I bet you followed the cat’s gaze straight to those birds.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The pale gold sun on the left balances the cat’s dark silhouette on the right, with the birds drawing the eye along the cat’s gaze.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 1293,
+      "reasoning_output_tokens": 1175
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14206,
+      "output_tokens": 539,
+      "reasoning_output_tokens": 493
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A purple owl with large yellow eyes sits on a brown branch beneath a pale yellow moon and stars in a dark blue sky.",
+  "flaw": "The branch has noticeably uneven, angular edges and an awkward shape.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bold owl perched on a moonlit tree",
+  "line": "I think the owl and moonlit tree read clearly, though the branch came out a bit awkward.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The owl, moon, and stars form a clear, balanced nighttime scene with strong contrasting colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 140,
+      "reasoning_output_tokens": 52
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12556,
+      "output_tokens": 38,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

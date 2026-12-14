@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 784.934,
+  "options": {
+    "effort": "high",
+    "harness": "codex",
+    "model": "gpt-6.3-astra"
+  },
+  "paintrs_version": "0.1.4"
+}

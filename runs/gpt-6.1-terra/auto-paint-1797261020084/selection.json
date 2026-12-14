@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals",
+      "Plants and flowers",
+      "People",
+      "Buildings and cities",
+      "Vehicles",
+      "Food and drink",
+      "Outer space",
+      "Mythical creatures",
+      "Abstract patterns"
+    ],
+    "selected": "Plants and flowers",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 139,
+      "reasoning_output_tokens": 91
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower in a pot",
+      "Desert cactus",
+      "Cherry blossom branch",
+      "Water lilies",
+      "Tulip field",
+      "Hanging ivy",
+      "Dandelion clock",
+      "Pine forest"
+    ],
+    "opening": "Let's paint a row of pine trees in the snow.",
+    "selected": "Pine forest",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13067,
+      "output_tokens": 308,
+      "reasoning_output_tokens": 70
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

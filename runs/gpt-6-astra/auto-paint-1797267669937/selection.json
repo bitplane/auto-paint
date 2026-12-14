@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Urban scenes",
+      "People and portraits",
+      "Animals and wildlife",
+      "Flowers and plants",
+      "Food and still lifes",
+      "Vehicles and machines",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract patterns"
+    ],
+    "selected": "Abstract patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 317,
+      "reasoning_output_tokens": 265
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Patchwork farmland",
+      "Concentric pond ripples",
+      "Striped desert dunes",
+      "Blocky city skyline",
+      "Checkerboard café",
+      "Diamond kite sky",
+      "Circular flower garden",
+      "Mosaic fish shoal"
+    ],
+    "opening": "I’ll paint a mosaic shoal of fish.",
+    "selected": "Mosaic fish shoal",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13062,
+      "output_tokens": 1047,
+      "reasoning_output_tokens": 796
+    }
+  },
+  "model": "gpt-6-astra"
+}

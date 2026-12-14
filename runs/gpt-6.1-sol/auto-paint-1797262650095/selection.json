@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "People and Portraits",
+      "Animals and Wildlife",
+      "Plants and Flowers",
+      "Food and Drink",
+      "Buildings and Cityscapes",
+      "Vehicles and Machines",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Art"
+    ],
+    "selected": "Food and Drink",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13058,
+      "output_tokens": 572,
+      "reasoning_output_tokens": 516
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Pancakes with syrup",
+      "Lemonade stand",
+      "Sushi platter",
+      "Watermelon picnic",
+      "Pizza in an open box",
+      "Ice cream cone",
+      "Teapot and two cups",
+      "Soup pot on a stove"
+    ],
+    "opening": "I'll paint a stack of pancakes with syrup.",
+    "selected": "Pancakes with syrup",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13131,
+      "output_tokens": 1607,
+      "reasoning_output_tokens": 1436
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

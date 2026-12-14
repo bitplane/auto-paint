@@ -1,0 +1,28 @@
+{
+  "description": "A red car drives down a road toward a city skyline under a bright yellow sun.",
+  "flaw": "The city and road edges are abruptly cropped, slightly constraining the sense of depth.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bold San Francisco cable car climbing a steep hill",
+  "line": "A red car drives down a road toward a city skyline under a bright yellow sun.",
+  "matches": false,
+  "model": "gpt-5.6-terra",
+  "reaction": "mismatch",
+  "score": 8,
+  "strength": "Bold geometric shapes, vivid colors, and a centered car create a clear, energetic composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 222,
+      "reasoning_output_tokens": 139
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12551,
+      "output_tokens": 76,
+      "reasoning_output_tokens": 55
+    }
+  }
+}

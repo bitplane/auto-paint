@@ -1,0 +1,28 @@
+{
+  "description": "A smiling orange octopus spreads its arms underwater among fish, bubbles, seaweed, and a starfish.",
+  "flaw": "Two arms partly blend together where they overlap below and to the left of the face.",
+  "flaw_severity": "minor",
+  "intended_subject": "A coral-orange octopus with eight curling arms on a teal seabed",
+  "line": "I made that bright orange pop against the deep teal and swept those arms around the face just right.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The bright orange octopus stands out against the deep teal water, and its sweeping arms frame the face.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14702,
+      "output_tokens": 485,
+      "reasoning_output_tokens": 378
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14248,
+      "output_tokens": 163,
+      "reasoning_output_tokens": 123
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Plants and Flowers",
+      "Food and Drink",
+      "Space Scenes",
+      "Fantasy Worlds",
+      "Abstract Art"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 67,
+      "reasoning_output_tokens": 17
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert highway at sunset",
+      "Snowy cabin in pine woods",
+      "Tropical beach with palm tree",
+      "Mountain lake reflection",
+      "Lavender field and farmhouse",
+      "Clifftop lighthouse",
+      "Autumn park path",
+      "Rice terraces at dawn"
+    ],
+    "opening": "I'll paint a long road through red desert hills under an orange sky.",
+    "selected": "Desert highway at sunset",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12461,
+      "output_tokens": 200,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

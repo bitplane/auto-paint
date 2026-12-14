@@ -1,0 +1,28 @@
+{
+  "description": "A colorful simple forest scene with trees framing a glowing arched doorway and a purple path.",
+  "flaw": "The doorway and path are cropped abruptly at the bottom edge, making the composition feel unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "an enchanted forest doorway at twilight",
+  "line": "I went for an enchanted forest doorway at twilight, though I rather carelessly let the path and doorway fall off the bottom.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "Clear central arch and strong contrasting colors create an easy-to-read focal point.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 111,
+      "reasoning_output_tokens": 29
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12549,
+      "output_tokens": 75,
+      "reasoning_output_tokens": 30
+    }
+  }
+}

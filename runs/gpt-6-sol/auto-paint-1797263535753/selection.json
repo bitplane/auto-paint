@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "People",
+      "Animals",
+      "Plants",
+      "Food and Drink",
+      "Vehicles",
+      "Fantasy Scenes",
+      "Abstract Art"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 213,
+      "reasoning_output_tokens": 167
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Coastal lighthouse",
+      "Desert mesas",
+      "Alpine lake",
+      "Rice terraces",
+      "Wheat field",
+      "Winter pine forest",
+      "Volcano at sunset",
+      "Canyon waterfall"
+    ],
+    "opening": "A dark volcano stands against an orange sky.",
+    "selected": "Volcano at sunset",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12615,
+      "output_tokens": 295,
+      "reasoning_output_tokens": 135
+    }
+  },
+  "model": "gpt-6-sol"
+}

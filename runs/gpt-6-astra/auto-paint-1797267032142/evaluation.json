@@ -1,0 +1,28 @@
+{
+  "description": "Red and yellow tulips stand in a blue jug on a peach-colored table against a cream background.",
+  "flaw": "Several stems and leaves merge at the jug’s opening, making their overlaps slightly hard to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold bouquet of red, coral, and golden tulips in a deep blue jug",
+  "line": "I nailed that balanced fan of tulips, and my carefully placed highlights make the whole painting feel finished.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The balanced fan of flowers and carefully placed highlights create a cohesive, finished composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 570,
+      "reasoning_output_tokens": 484
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 119,
+      "reasoning_output_tokens": 78
+    }
+  }
+}

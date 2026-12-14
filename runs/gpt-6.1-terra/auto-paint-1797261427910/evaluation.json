@@ -1,0 +1,28 @@
+{
+  "description": "A hanging brown planter overflows with trailing green vines and leaves.",
+  "flaw": "Thin black lines above the planter rim look unfinished.",
+  "flaw_severity": "minor",
+  "intended_subject": "Hanging ivy in a terracotta pot",
+  "line": "I think the ivy came through, though those black lines above the pot look a bit unfinished.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The angular leaves and varied greens give the trailing vines a cohesive shape.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11904,
+      "input_tokens": 13605,
+      "output_tokens": 130,
+      "reasoning_output_tokens": 62
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13137,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

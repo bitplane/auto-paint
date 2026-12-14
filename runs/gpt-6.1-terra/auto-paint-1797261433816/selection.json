@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Animals",
+      "Plants and Flowers",
+      "People and Portraits",
+      "Food and Drink",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Everyday Objects",
+      "Abstract Patterns"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 338,
+      "reasoning_output_tokens": 286
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Moon rocket launch",
+      "Ringed planet",
+      "Astronaut with a flag",
+      "Desert flying saucer",
+      "Earthrise",
+      "Comet and the Sun",
+      "Spiral galaxy",
+      "Orbiting space station"
+    ],
+    "opening": "I'd paint an astronaut planting a flag on the Moon.",
+    "selected": "Astronaut with a flag",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11904,
+      "input_tokens": 13066,
+      "output_tokens": 832,
+      "reasoning_output_tokens": 655
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

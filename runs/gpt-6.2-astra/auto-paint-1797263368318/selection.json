@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "People and Portraits",
+      "Animal Life",
+      "Plants and Flowers",
+      "Cities and Architecture",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Myths and Legends",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 78,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Terraced rice fields",
+      "Rainy crosswalk",
+      "Quilt on a clothesline",
+      "Swimming pool lanes",
+      "Harbour at dusk",
+      "Citrus stall",
+      "Jazz piano",
+      "Moths around a porch light"
+    ],
+    "opening": "Round red umbrellas dot the white stripes of a crosswalk.",
+    "selected": "Rainy crosswalk",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14112,
+      "output_tokens": 271,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

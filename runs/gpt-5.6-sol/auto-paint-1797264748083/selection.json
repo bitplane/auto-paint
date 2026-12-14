@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Urban scenes",
+      "Still life",
+      "Portraits",
+      "Wildlife",
+      "Seascapes",
+      "Fantasy worlds",
+      "Space scenes",
+      "Abstract art",
+      "Everyday life"
+    ],
+    "selected": "Still life",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 46,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Breakfast tray",
+      "Rainy-day boots",
+      "Artist's desk",
+      "Market fruit crate",
+      "Candle and books",
+      "Seaside souvenirs",
+      "Kitchen herbs",
+      "Sewing basket"
+    ],
+    "opening": "I'll paint brushes in a jar, two paint tubes, and a sketchbook.",
+    "selected": "Artist's desk",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12460,
+      "output_tokens": 203,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

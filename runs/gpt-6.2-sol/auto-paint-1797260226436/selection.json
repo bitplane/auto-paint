@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Plants and Flowers",
+      "Animal Life",
+      "People and Portraits",
+      "Buildings and Cityscapes",
+      "Vehicles and Machines",
+      "Food and Drink",
+      "Everyday Objects",
+      "Fantasy and Mythology",
+      "Abstract Shapes and Patterns"
+    ],
+    "selected": "Everyday Objects",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 317,
+      "reasoning_output_tokens": 232
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Toast in a toaster",
+      "A backyard clothesline",
+      "A bedside alarm clock",
+      "A garden watering can",
+      "Keys in a dish",
+      "A dustpan and brush",
+      "Headphones on a monitor",
+      "An open lunchbox"
+    ],
+    "opening": "Lamplight falls across a round red alarm clock.",
+    "selected": "A bedside alarm clock",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14164,
+      "output_tokens": 975,
+      "reasoning_output_tokens": 696
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

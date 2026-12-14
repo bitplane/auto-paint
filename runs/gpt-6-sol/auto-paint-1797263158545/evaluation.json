@@ -1,0 +1,28 @@
+{
+  "description": "A person stands at a bus stop on a rainy night, with buildings and a road around them.",
+  "flaw": "The thick black shelter roof feels slightly heavy compared with the rest of the drawing.",
+  "flaw_severity": "minor",
+  "intended_subject": "Rainy bus stop",
+  "line": "I think the rainy bus stop reads clearly, though I may have made the shelter roof a bit too heavy.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The clean geometric shapes and bright rain against the dark sky make the scene easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 601,
+      "reasoning_output_tokens": 516
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12704,
+      "output_tokens": 95,
+      "reasoning_output_tokens": 53
+    }
+  }
+}

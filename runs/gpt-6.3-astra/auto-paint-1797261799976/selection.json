@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "Cities and Architecture",
+      "People and Portraits",
+      "Outer Space",
+      "Underwater Worlds",
+      "Fantasy and Magic",
+      "Vehicles and Transport",
+      "Abstract Patterns"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "Astronaut on the Moon",
+      "Rocket launch",
+      "Spiral galaxy",
+      "Mars rover",
+      "Solar eclipse",
+      "Passing comet",
+      "Alien flying saucer"
+    ],
+    "opening": "I'll paint a silver saucer shining a green beam onto a tiny planet.",
+    "selected": "Alien flying saucer",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12202,
+      "output_tokens": 192,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

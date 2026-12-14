@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife",
+      "Portraits",
+      "Still Life",
+      "Fantasy",
+      "Space",
+      "Food",
+      "Festivals"
+    ],
+    "selected": "Festivals",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12363,
+      "output_tokens": 44,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lantern festival",
+      "Carnival parade",
+      "Harvest fair",
+      "Beach bonfire",
+      "Diwali rangoli",
+      "Hot air balloon festival",
+      "Winter ice festival",
+      "Music festival"
+    ],
+    "opening": "I’ll paint a glowing ice castle beneath falling snow.",
+    "selected": "Winter ice festival",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12435,
+      "output_tokens": 183,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-luna"
+}

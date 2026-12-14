@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Ocean scenes",
+      "People and portraits",
+      "Animals and wildlife",
+      "Still life arrangements",
+      "Cities and architecture",
+      "Fantasy worlds",
+      "Outer space",
+      "Abstract compositions",
+      "Festivals and celebrations"
+    ],
+    "selected": "Abstract compositions",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13058,
+      "output_tokens": 156,
+      "reasoning_output_tokens": 104
+    }
+  },
+  "idea": {
+    "candidates": [
+      "City skyline at dusk",
+      "Sailboats on a quiet bay",
+      "Desert road",
+      "Flowers in a blue vase",
+      "Mountain lake",
+      "Sunlit kitchen table",
+      "Rainy street corner",
+      "Bird on a branch"
+    ],
+    "opening": "I'll draw a dark road winding between orange dunes.",
+    "selected": "Desert road",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13130,
+      "output_tokens": 237,
+      "reasoning_output_tokens": 37
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "An orange octopus spreads its curling tentacles beneath a rocky underwater arch, surrounded by seaweed and bubbles.",
+  "flaw": "The overlapping tentacles on the left are difficult to follow individually.",
+  "flaw_severity": "minor",
+  "intended_subject": "A coral-orange octopus in a rocky underwater den",
+  "line": "I think the den comes across, though I may have tied the left tentacles in a bit of a knot.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The dark cave frames the bright orange octopus, creating a clear focal point.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 172,
+      "reasoning_output_tokens": 90
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13221,
+      "output_tokens": 99,
+      "reasoning_output_tokens": 56
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A white-and-red rocket blasts upward through clouds against a dark blue sky dotted with stars.",
+  "flaw": "The blocky white cloud shapes obscure much of the rocket’s yellow exhaust.",
+  "flaw_severity": "minor",
+  "intended_subject": "A red-and-white rocket lifting off through a deep blue sky, with orange exhaust and bold smoke clouds",
+  "line": "I think the rocket reads clearly, though those blocky clouds do cover quite a bit of the exhaust.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered rocket, bright colors, and simple sky details make the subject easy to recognize.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 183,
+      "reasoning_output_tokens": 101
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12539,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

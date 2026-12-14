@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "People",
+      "Animals",
+      "Plants",
+      "Landscapes",
+      "Architecture",
+      "Vehicles",
+      "Food and Drink",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 206,
+      "reasoning_output_tokens": 138
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Terraced rice fields",
+      "Rain on a lily pond",
+      "A kitchen washing line",
+      "A night train",
+      "A crate of oranges",
+      "A spinning record",
+      "Geese at dusk",
+      "A hillside village"
+    ],
+    "opening": "Blue rings overlap between lily pads, each with a little wedge missing.",
+    "selected": "Rain on a lily pond",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14112,
+      "output_tokens": 863,
+      "reasoning_output_tokens": 583
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

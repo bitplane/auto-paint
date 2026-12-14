@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Animals",
+      "People",
+      "Plants",
+      "Food",
+      "Vehicles",
+      "Buildings",
+      "Fantasy scenes"
+    ],
+    "selected": "Food",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 86,
+      "reasoning_output_tokens": 43
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Pancake stack",
+      "Sushi platter",
+      "Pizza slice",
+      "Fruit bowl",
+      "Ramen bowl",
+      "Ice-cream cone",
+      "Taco trio",
+      "Croissant and coffee"
+    ],
+    "opening": "I’ll paint pancakes with butter and syrup.",
+    "selected": "Pancake stack",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12459,
+      "output_tokens": 533,
+      "reasoning_output_tokens": 361
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

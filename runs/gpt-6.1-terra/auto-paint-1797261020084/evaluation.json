@@ -1,0 +1,28 @@
+{
+  "description": "Pine trees stand before layered mountains beneath a large orange sun and two birds.",
+  "flaw": "Some diagonal edges look slightly jagged.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold pine forest beneath a sunset sky",
+  "line": "I think the forest came through, though some of my diagonal edges look a bit jagged.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Layered shapes and a restrained color palette create a clear sense of depth.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 148,
+      "reasoning_output_tokens": 78
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13139,
+      "output_tokens": 82,
+      "reasoning_output_tokens": 43
+    }
+  }
+}

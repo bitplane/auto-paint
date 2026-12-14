@@ -1,0 +1,28 @@
+{
+  "description": "A teal dragon curls around three glowing eggs beneath a full moon in a starry mountain landscape.",
+  "flaw": "On the right, the tail blends into the pointed blue rocks, making its outline hard to follow.",
+  "flaw_severity": "minor",
+  "intended_subject": "An ice dragon curled around three luminous eggs in a glacial nest",
+  "line": "I curled my dragon around those three glowing eggs so your gaze follows its body right up to that golden eye.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The curve of the dragon’s body frames the three pale eggs and leads the eye up to its golden eye.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 281,
+      "reasoning_output_tokens": 173
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14195,
+      "output_tokens": 40,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

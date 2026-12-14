@@ -1,0 +1,28 @@
+{
+  "description": "A dolphin leaps above dark blue water beneath a yellow sun.",
+  "flaw": "The pale line along the dolphin’s belly is uneven.",
+  "flaw_severity": "minor",
+  "intended_subject": "A dolphin jumping from the sea",
+  "line": "I think the dolphin reads clearly, though I could even out the pale line along its belly.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The dolphin’s clear silhouette and bright, balanced colors make the scene easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11392,
+      "input_tokens": 13157,
+      "output_tokens": 150,
+      "reasoning_output_tokens": 79
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11392,
+      "input_tokens": 12693,
+      "output_tokens": 88,
+      "reasoning_output_tokens": 49
+    }
+  }
+}

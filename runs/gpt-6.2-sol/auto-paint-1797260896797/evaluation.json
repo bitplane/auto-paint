@@ -1,0 +1,28 @@
+{
+  "description": "A cinema with a glowing marquee stands beneath a large yellow moon and a few stars.",
+  "flaw": "The moon has a short, flat bottom edge that interrupts its circular silhouette.",
+  "flaw_severity": "minor",
+  "intended_subject": "An Art Deco cinema with a glowing marquee at dusk",
+  "line": "I nailed it with crisp rectangles and warm yellows against deep purple—the marquee is the first thing you see.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp rectangular shapes and warm yellows against deep purples make the marquee a clear focal point.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14702,
+      "output_tokens": 98,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14233,
+      "output_tokens": 40,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

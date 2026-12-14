@@ -1,0 +1,28 @@
+{
+  "description": "A yellow school bus drives on a gray road beneath a blue sky with clouds and a sun.",
+  "flaw": "The small front window makes the bus cab look slightly cramped.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold side-view yellow school bus",
+  "line": "I think the school bus reads clearly, though I may have made the front window a bit too small.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean geometric shapes and bright, consistent colors make the scene easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 236,
+      "reasoning_output_tokens": 159
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12698,
+      "output_tokens": 83,
+      "reasoning_output_tokens": 42
+    }
+  }
+}

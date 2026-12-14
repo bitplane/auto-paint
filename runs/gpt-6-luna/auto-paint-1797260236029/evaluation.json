@@ -1,0 +1,28 @@
+{
+  "description": "Two cartoon women are shown side by side against a yellow oval, one with a flower in her hair and the other with long brown hair.",
+  "flaw": "Both figures’ torsos end abruptly at the bottom edge.",
+  "flaw_severity": "minor",
+  "intended_subject": "Two sisters standing close together, shown as bold colorful portraits",
+  "line": "I think the two sisters come through, though I may have cut their torsos off at the bottom.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright colors and clean, simple shapes make the two figures easy to distinguish.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 712,
+      "reasoning_output_tokens": 625
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12532,
+      "output_tokens": 123,
+      "reasoning_output_tokens": 82
+    }
+  }
+}

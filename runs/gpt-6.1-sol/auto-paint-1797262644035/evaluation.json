@@ -1,0 +1,28 @@
+{
+  "description": "A white mountain goat with long, curved dark horns stands on a rocky cliff above layered mountains beneath a pale sun.",
+  "flaw": "The overlapping front legs are difficult to distinguish near the hooves.",
+  "flaw_severity": "minor",
+  "intended_subject": "A mountain goat standing on a rocky alpine ledge",
+  "line": "I think it looks like a mountain goat, though I may have merged the front legs a bit near the hooves.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean angular shapes and a restrained palette create convincing depth across the mountain landscape.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 285,
+      "reasoning_output_tokens": 203
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13222,
+      "output_tokens": 109,
+      "reasoning_output_tokens": 65
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Portraits",
+      "Still Life",
+      "Architecture",
+      "Underwater Scenes",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Vehicles",
+      "Abstract Art"
+    ],
+    "selected": "Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13058,
+      "output_tokens": 100,
+      "reasoning_output_tokens": 55
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Astronaut at a porthole",
+      "Baker holding a loaf",
+      "Girl in a yellow raincoat",
+      "Pirate with a red bandana",
+      "Grandmother with a teacup",
+      "Swimmer in goggles",
+      "Queen with a paper crown",
+      "Violinist mid-song"
+    ],
+    "opening": "Let's paint a swimmer wearing blue goggles and a red cap.",
+    "selected": "Swimmer in goggles",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13130,
+      "output_tokens": 321,
+      "reasoning_output_tokens": 114
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

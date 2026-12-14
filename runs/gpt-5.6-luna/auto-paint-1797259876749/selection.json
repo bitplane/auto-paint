@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Portraits",
+      "Still Lifes",
+      "Cityscapes",
+      "Seascapes",
+      "Space Scenes",
+      "Botanical Studies",
+      "Fantasy Worlds",
+      "Abstract Art"
+    ],
+    "selected": "Animals",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11085,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Penguin on an ice floe",
+      "Elephant by a watering hole",
+      "Fox in a snowy forest",
+      "Turtle swimming over coral",
+      "Cat watching a goldfish bowl",
+      "Giraffe beneath an acacia tree",
+      "Owl on a moonlit branch",
+      "Frog on a lily pad"
+    ],
+    "opening": "An owl rests on a branch beneath a yellow crescent moon.",
+    "selected": "Owl on a moonlit branch",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11156,
+      "output_tokens": 245,
+      "reasoning_output_tokens": 37
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

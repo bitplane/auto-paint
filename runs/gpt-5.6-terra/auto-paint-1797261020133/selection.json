@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Space scenes",
+      "Underwater worlds",
+      "Fantasy realms",
+      "Vehicles",
+      "Food"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 106,
+      "reasoning_output_tokens": 60
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Tokyo crossing at dusk",
+      "Venice canal with gondola",
+      "New York rooftop skyline",
+      "Paris street café",
+      "San Francisco cable car hill",
+      "Dubai skyline at night",
+      "Amsterdam canal houses",
+      "Rainy London street"
+    ],
+    "opening": "I’ll paint a red cable car climbing between neat painted houses.",
+    "selected": "San Francisco cable car hill",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12461,
+      "output_tokens": 303,
+      "reasoning_output_tokens": 77
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

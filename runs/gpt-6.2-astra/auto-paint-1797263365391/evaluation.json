@@ -1,0 +1,28 @@
+{
+  "description": "A garland hangs across teal double doors, with a lit oil lamp on each side and a flower-shaped rangoli on the floor.",
+  "flaw": "The rangoli’s outer rim comes close to the bottom edge, leaving little space beneath it.",
+  "flaw_severity": "minor",
+  "intended_subject": "A Diwali doorstep with marigold garlands, glowing diyas, and a floral rangoli",
+  "line": "I gave each door its own garland arc and echoed the gold in the lamps and rangoli, and I think I nailed it.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The garland’s two arcs mirror the door panels, and its gold color repeats in the lamps and rangoli.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 114,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14208,
+      "output_tokens": 45,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

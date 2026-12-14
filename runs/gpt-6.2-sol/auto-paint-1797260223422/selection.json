@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "People and Portraits",
+      "Animals and Wildlife",
+      "Plants and Flowers",
+      "Landscapes and Seascapes",
+      "Buildings and Cityscapes",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Space and Planets",
+      "Fantasy and Mythology",
+      "Abstract Art and Patterns"
+    ],
+    "selected": "Landscapes and Seascapes",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 89,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "White Chalk Cliffs",
+      "Desert Rock Arch",
+      "Snowy Mountain Village",
+      "Rice Terraces",
+      "Pine Forest Waterfall",
+      "Fishing Harbor",
+      "Prairie Thunderstorm",
+      "Iceberg at Sunset"
+    ],
+    "opening": "I’ll paint white cliffs above a strip of turquoise sea.",
+    "selected": "White Chalk Cliffs",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14168,
+      "output_tokens": 405,
+      "reasoning_output_tokens": 132
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

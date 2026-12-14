@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "People and Portraits",
+      "Wildlife",
+      "City Scenes",
+      "Still Life",
+      "Underwater Worlds",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Vehicles and Machines",
+      "Abstract Patterns"
+    ],
+    "selected": "Still Life",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 204,
+      "reasoning_output_tokens": 153
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Blue jug and lemons",
+      "Muddy boots",
+      "Sewing supplies",
+      "Chess pieces",
+      "Candle and pears",
+      "Seashell collection",
+      "Tea and biscuits",
+      "Tools on a bench"
+    ],
+    "opening": "I'll draw scissors, two thread spools and a red pincushion.",
+    "selected": "Sewing supplies",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 13059,
+      "input_tokens": 13201,
+      "output_tokens": 194,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-astra"
+}

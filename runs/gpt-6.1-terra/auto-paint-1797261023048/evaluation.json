@@ -1,0 +1,28 @@
+{
+  "description": "A black hole is surrounded by glowing orange and yellow rings in a starry sky.",
+  "flaw": "A few pale highlight streaks in the disk look uneven.",
+  "flaw_severity": "minor",
+  "intended_subject": "A glowing black hole with an orange and violet accretion disk surrounded by stars",
+  "line": "I nailed that centered black hole and those layered colors—they really make the whole scene pop.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The centered black hole and layered colors create a striking, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 544,
+      "reasoning_output_tokens": 454
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13143,
+      "output_tokens": 256,
+      "reasoning_output_tokens": 218
+    }
+  }
+}

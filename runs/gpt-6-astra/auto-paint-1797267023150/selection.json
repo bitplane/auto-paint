@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Animal Life",
+      "Plant Life",
+      "Human Portraits",
+      "Everyday Objects",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Forms",
+      "Underwater Scenes"
+    ],
+    "selected": "Everyday Objects",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red kettle on a stove",
+      "Trainers by the door",
+      "Desk lamp and notebook",
+      "Umbrella in a bucket",
+      "Toast on a plate",
+      "Glasses on a book",
+      "Striped towel on a rail",
+      "Watering can by a flowerpot"
+    ],
+    "opening": "I'll place round black glasses across a closed red book.",
+    "selected": "Glasses on a book",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13063,
+      "output_tokens": 228,
+      "reasoning_output_tokens": 30
+    }
+  },
+  "model": "gpt-6-astra"
+}

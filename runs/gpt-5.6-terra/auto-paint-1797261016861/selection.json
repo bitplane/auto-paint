@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Seascapes and coastlines",
+      "Cityscapes and architecture",
+      "Portraits and people",
+      "Animals and wildlife",
+      "Plants and gardens",
+      "Food and still life",
+      "Space and celestial scenes",
+      "Fantasy worlds",
+      "Abstract compositions"
+    ],
+    "selected": "Space and celestial scenes",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 82,
+      "reasoning_output_tokens": 21
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet over a moon",
+      "Rocket launch from Mars",
+      "Astronaut planting a flag",
+      "Spiral galaxy",
+      "Solar eclipse",
+      "Comet above pine trees",
+      "Colourful nebula cloud",
+      "Earth seen from orbit"
+    ],
+    "opening": "A blue comet streaks over a dark forest silhouette.",
+    "selected": "Comet above pine trees",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12462,
+      "output_tokens": 285,
+      "reasoning_output_tokens": 87
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

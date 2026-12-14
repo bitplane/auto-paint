@@ -1,0 +1,28 @@
+{
+  "description": "A simple landscape with mountains, water, clouds, and a yellow lightning bolt or sunbeam under a dark sky.",
+  "flaw": "The central yellow lightning bolt is disconnected and awkwardly placed, weakening the focal composition.",
+  "flaw_severity": "major",
+  "intended_subject": "A dramatic stormy ocean with towering waves, dark clouds, lightning, and a small sailboat",
+  "line": "A simple landscape with mountains, water, clouds, and a yellow lightning bolt or sunbeam under a dark sky.",
+  "matches": false,
+  "model": "gpt-5.6-luna",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "Clear color blocking creates a recognizable mountain-and-water landscape.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11696,
+      "output_tokens": 80,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11257,
+      "output_tokens": 63,
+      "reasoning_output_tokens": 42
+    }
+  }
+}

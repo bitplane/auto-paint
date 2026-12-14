@@ -1,0 +1,28 @@
+{
+  "description": "Pink blossoms and green leaves line a dark branch crossing a peach-colored sun, with a few loose petals nearby.",
+  "flaw": "The branch junction beneath the largest blossom forms a bulky dark patch that draws attention from the flowers.",
+  "flaw_severity": "minor",
+  "intended_subject": "A sweeping cherry blossom branch with bold pink flowers on a warm cream background",
+  "line": "I think the blossoms came through, though I may have made that branch junction a bit too heavy.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The sweeping diagonal branch balances the round sun, and the restrained colors feel cohesive.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 854,
+      "reasoning_output_tokens": 750
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13228,
+      "output_tokens": 114,
+      "reasoning_output_tokens": 74
+    }
+  }
+}

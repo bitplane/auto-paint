@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animals",
+      "People",
+      "Plants and Flowers",
+      "Cities and Buildings",
+      "Food and Drink",
+      "Vehicles",
+      "Outer Space",
+      "Fantasy and Mythology",
+      "Abstract Shapes and Patterns"
+    ],
+    "selected": "Animals",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 529,
+      "reasoning_output_tokens": 453
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Cat asleep on a windowsill",
+      "Whale leaping from the sea",
+      "Camel on a sand dune",
+      "Frog on a lily pad",
+      "Penguin sliding on ice",
+      "Moth at a porch light",
+      "Chameleon on a branch",
+      "Snail climbing a mushroom"
+    ],
+    "opening": "Picture a penguin sliding down an icy slope on its belly.",
+    "selected": "Penguin sliding on ice",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14162,
+      "output_tokens": 2353,
+      "reasoning_output_tokens": 2070
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

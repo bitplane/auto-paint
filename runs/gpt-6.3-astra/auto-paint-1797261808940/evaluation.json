@@ -1,0 +1,28 @@
+{
+  "description": "A volcano erupts beneath a purple and orange sky, sending glowing lava down its slopes into the water.",
+  "flaw": "A few airborne rocks blend into the dark smoke above the crater.",
+  "flaw_severity": "minor",
+  "intended_subject": "An erupting island volcano with a blazing lava fountain, towering ash cloud, and molten rivers flowing to the sea",
+  "line": "I nailed that winding yellow and orange lava—it pops against the dark purple slope and leads your eye straight to the water.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The winding yellow and orange lava stands out beautifully against the dark purple mountainside and leads the eye toward the water.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 379,
+      "reasoning_output_tokens": 291
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12299,
+      "output_tokens": 140,
+      "reasoning_output_tokens": 96
+    }
+  }
+}

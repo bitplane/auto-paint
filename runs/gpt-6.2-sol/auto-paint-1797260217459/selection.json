@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Plants",
+      "Still Lifes",
+      "Everyday Life",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Art"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 71,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Cloud Island",
+      "Mushroom Market",
+      "Desert Moon Gate",
+      "Whale Kingdom",
+      "Ice Lantern Village",
+      "Dragon's Bath",
+      "Hollow Tree Library",
+      "Ghost Train Crossing"
+    ],
+    "opening": "I'll send a pale purple train across a black bridge at dusk.",
+    "selected": "Ghost Train Crossing",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14163,
+      "output_tokens": 268,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

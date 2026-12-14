@@ -1,0 +1,28 @@
+{
+  "description": "A café with a red-and-cream striped awning, yellow windows, outdoor seating, a sidewalk sign, a streetlamp, and a potted tree.",
+  "flaw": "The outdoor chairs have uneven, slightly awkward leg and seat connections.",
+  "flaw_severity": "minor",
+  "intended_subject": "A sunlit corner café with a red striped awning and sidewalk tables",
+  "line": "I think the café came through, though I’m not sure I’d trust those chairs.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The coordinated warm colors and dark green outlines make the café and its street furniture clear and cohesive.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 93,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13170,
+      "output_tokens": 36,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

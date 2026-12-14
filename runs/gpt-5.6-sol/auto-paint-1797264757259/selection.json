@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Ocean Scenes",
+      "City Life",
+      "Animal Kingdom",
+      "Floral Gardens",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Still Life",
+      "Human Portraits",
+      "Abstract Patterns"
+    ],
+    "selected": "Ocean Scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 86,
+      "reasoning_output_tokens": 37
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Clifftop Lighthouse",
+      "Sunset Sailboat",
+      "Whale Tail",
+      "Tropical Island",
+      "Stormy Fishing Boat",
+      "Coral Reef",
+      "Moonlit Pier",
+      "Rocky Tide Pool"
+    ],
+    "opening": "I'll paint a small fishing boat riding dark, choppy waves.",
+    "selected": "Stormy Fishing Boat",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11136,
+      "input_tokens": 12460,
+      "output_tokens": 325,
+      "reasoning_output_tokens": 128
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A penguin swims across blue water with snowy mountains and a pale sun behind it.",
+  "flaw": "The orange feet overlap behind the tail, making them hard to distinguish from each other.",
+  "flaw_severity": "minor",
+  "intended_subject": "A belly-down penguin sliding to the right across blue ice, with snow spray and distant snowy peaks",
+  "line": "A penguin swims across blue water with snowy mountains and a pale sun behind it.",
+  "matches": false,
+  "model": "gpt-6.2-sol",
+  "reaction": "mismatch",
+  "score": 9,
+  "strength": "The curved wake frames the penguin and makes its forward motion clear.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14702,
+      "output_tokens": 1261,
+      "reasoning_output_tokens": 1166
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14239,
+      "output_tokens": 90,
+      "reasoning_output_tokens": 69
+    }
+  }
+}

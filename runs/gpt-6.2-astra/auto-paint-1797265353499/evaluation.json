@@ -1,0 +1,28 @@
+{
+  "description": "An astronaut faces forward against a starry sky and a large orange disk, with mountains reflected in the helmet visor.",
+  "flaw": "The orange marking on the left shoulder barely touches the blue suit edge, making its tip hard to read.",
+  "flaw_severity": "minor",
+  "intended_subject": "An astronaut in a white spacesuit with a reflective visor",
+  "line": "I nailed it with that warm orange disk behind the helmet—it makes the pale blue rim pop.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The orange disk frames the helmet, and its warm color makes the pale blue rim stand out.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 108,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14192,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

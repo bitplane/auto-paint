@@ -1,0 +1,28 @@
+{
+  "description": "A white lighthouse stands by blue water under an orange sky, with a yellow sun and black foreground.",
+  "flaw": "The large black foreground with a jagged edge and a few stray blue lines looks unfinished and dominates the lower picture.",
+  "flaw_severity": "major",
+  "intended_subject": "A bold coastal lighthouse on a rocky headland above deep blue waves, with a warm sunset sky",
+  "line": "I meant to paint a lighthouse at sunset, but that huge jagged black foreground really took over.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The lighthouse’s simple shapes and bold colors make it easy to recognize.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 195,
+      "reasoning_output_tokens": 107
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12544,
+      "output_tokens": 38,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Urban scenes",
+      "Animals",
+      "Plants and flowers",
+      "People",
+      "Food and drink",
+      "Vehicles",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract patterns"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 428,
+      "reasoning_output_tokens": 383
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fox beneath a pine tree",
+      "Penguins on an ice floe",
+      "Goldfish in a bowl",
+      "Cat on a windowsill",
+      "Elephant at a watering hole",
+      "Frog on a lily pad",
+      "Owl on a moonlit branch",
+      "Snail beside a mushroom"
+    ],
+    "opening": "I'll make it an elephant drinking at a watering hole.",
+    "selected": "Elephant at a watering hole",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13061,
+      "output_tokens": 1099,
+      "reasoning_output_tokens": 822
+    }
+  },
+  "model": "gpt-6-astra"
+}

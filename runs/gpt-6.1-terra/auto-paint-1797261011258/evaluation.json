@@ -1,0 +1,28 @@
+{
+  "description": "A green cactus with small spines grows in a brown flowerpot.",
+  "flaw": "Some edges around the cactus arms are slightly uneven.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold green cactus in a terracotta pot",
+  "line": "I think the cactus came out all right, though the edges of the arms are a bit uneven.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The centered composition and bold, consistent colors make the cactus immediately recognizable.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 67,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13142,
+      "output_tokens": 38,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

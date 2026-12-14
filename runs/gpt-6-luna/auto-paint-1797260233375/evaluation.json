@@ -1,0 +1,28 @@
+{
+  "description": "A red-and-gray rocket launches beneath a starry night sky beside a large yellow moon, above a jagged purple landscape.",
+  "flaw": "The overlapping purple terrain forms awkward jagged polygons that distract from the launch.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold rocket lifting off through a violet dusk sky above dark mountains, with a glowing sun and flame",
+  "line": "I think the launch reads, though those jagged bits of purple ground may be doing a little too much.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered rocket and bright flame stand out clearly against the contrasting sky and ground colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 291,
+      "reasoning_output_tokens": 203
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12544,
+      "output_tokens": 205,
+      "reasoning_output_tokens": 163
+    }
+  }
+}

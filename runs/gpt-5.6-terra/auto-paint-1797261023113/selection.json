@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "People",
+      "Vehicles",
+      "Food",
+      "Cityscapes",
+      "Ocean life",
+      "Outer space",
+      "Fantasy worlds",
+      "Plants and flowers"
+    ],
+    "selected": "Outer space",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 126,
+      "reasoning_output_tokens": 81
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "Earthrise over the Moon",
+      "Moon lander",
+      "Astronaut planting a flag",
+      "Mars rover",
+      "Orbital space station",
+      "Comet passing a planet",
+      "Flying saucer over an alien world"
+    ],
+    "opening": "Let’s show a glowing comet sweeping past a blue planet.",
+    "selected": "Comet passing a planet",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12460,
+      "output_tokens": 689,
+      "reasoning_output_tokens": 494
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

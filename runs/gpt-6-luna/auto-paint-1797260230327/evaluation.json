@@ -1,0 +1,28 @@
+{
+  "description": "A red house with a dark roof, black windows and door stands on green grass beneath a yellow sun and white cloud.",
+  "flaw": "The angular dark marks across the foreground grass look rough and distract from the house.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold red barn in a green field beneath a blue sky",
+  "line": "A red house with a dark roof, black windows and door stands on green grass beneath a yellow sun and white cloud.",
+  "matches": false,
+  "model": "gpt-6-luna",
+  "reaction": "mismatch",
+  "score": 6,
+  "strength": "The bright, simple colors make the house and sky easy to distinguish.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 308,
+      "reasoning_output_tokens": 223
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12534,
+      "output_tokens": 141,
+      "reasoning_output_tokens": 120
+    }
+  }
+}

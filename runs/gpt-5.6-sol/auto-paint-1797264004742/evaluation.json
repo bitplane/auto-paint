@@ -1,0 +1,28 @@
+{
+  "description": "Two glowing oval portals flank a heart-marked stone among hills, flowers, mushrooms, and a crescent moon.",
+  "flaw": "The portal outlines are slightly uneven and wobbly, especially around the inner edges.",
+  "flaw_severity": "minor",
+  "intended_subject": "two glowing Portal portals in an enchanted twilight garden",
+  "line": "I drew two glowing portals in an enchanted twilight garden, though the inner outlines came out a bit wobblier than I meant.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The balanced portal composition and vivid warm-versus-cool colors create a clear, appealing focal scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 245,
+      "reasoning_output_tokens": 154
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12558,
+      "output_tokens": 44,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

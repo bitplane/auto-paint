@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Animal Life",
+      "Plant Life",
+      "Human Portraits",
+      "Still Life",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Patterns",
+      "Vehicles and Machines"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "Moon landing",
+      "Rocket launch",
+      "Spacewalking astronaut",
+      "Alien desert",
+      "Spiral galaxy",
+      "Comet over Earth",
+      "Space station"
+    ],
+    "opening": "Let's paint a lunar lander beside a flag on the Moon.",
+    "selected": "Moon landing",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13062,
+      "output_tokens": 206,
+      "reasoning_output_tokens": 36
+    }
+  },
+  "model": "gpt-6-astra"
+}

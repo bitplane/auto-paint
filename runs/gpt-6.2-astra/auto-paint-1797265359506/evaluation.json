@@ -1,0 +1,28 @@
+{
+  "description": "A framed display shows a large pink scallop shell on the left, with a whelk above a spotted cowrie on the right.",
+  "flaw": "The cowrie’s tiny teeth crowd together near its right tip, making that part of the opening hard to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "Three seashells in a specimen tray",
+  "line": "I brought those coral and peach bands to a point, and my scallop really pops against the dark teal.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The scallop’s alternating bands of coral and peach taper to a single point, giving its fan shape depth against the dark teal background.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 178,
+      "reasoning_output_tokens": 53
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14207,
+      "output_tokens": 40,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

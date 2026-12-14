@@ -1,0 +1,28 @@
+{
+  "description": "A mint green angular shape sits on a brown strip against a dark blue background, with thin outlined shapes and small colored marks around it.",
+  "flaw": "The overlapping thin outlines and angular shapes make the central subject hard to read.",
+  "flaw_severity": "major",
+  "intended_subject": "A winter ice festival at night, with a glowing ice castle, colorful aurora, skaters, and snow-covered hills",
+  "line": "A mint green angular shape sits on a brown strip against a dark blue background, with thin outlined shapes and small colored marks around it.",
+  "matches": false,
+  "model": "gpt-6-luna",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "The mint green shape stands out clearly against the dark blue background.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 84,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12548,
+      "output_tokens": 19,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

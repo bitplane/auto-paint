@@ -1,0 +1,28 @@
+{
+  "description": "A steam train with a small ghost in its window crosses a bridge under a full moon.",
+  "flaw": "The far-right bridge brace narrows to a thin line beside the thick braces.",
+  "flaw_severity": "minor",
+  "intended_subject": "Ghost Train Crossing, a spectral steam locomotive crossing a high bridge beneath a full moon",
+  "line": "I knew making the moon, smoke, and wheel rims cyan would pull the whole scene together against that deep purple sky.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The cyan moon, smoke, and wheel rims tie the scene together against the deep purple sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14702,
+      "output_tokens": 98,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14239,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

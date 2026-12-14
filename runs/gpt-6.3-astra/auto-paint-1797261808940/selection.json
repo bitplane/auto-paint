@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Wildlife",
+      "Flowers and Plants",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles",
+      "Underwater Worlds",
+      "Outer Space",
+      "Fantasy Realms"
+    ],
+    "selected": "Natural Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 339,
+      "reasoning_output_tokens": 286
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A mountain lake",
+      "A desert arch",
+      "A jungle waterfall",
+      "A savanna sunset",
+      "A curling ocean wave",
+      "The northern lights",
+      "A winding marsh creek",
+      "An erupting volcano"
+    ],
+    "opening": "Let’s paint glowing lava running down a black volcano.",
+    "selected": "An erupting volcano",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12203,
+      "output_tokens": 574,
+      "reasoning_output_tokens": 383
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

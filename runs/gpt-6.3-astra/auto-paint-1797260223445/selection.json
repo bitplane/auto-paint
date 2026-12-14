@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Wildlife",
+      "Plants and Flowers",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 159,
+      "reasoning_output_tokens": 106
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon on a castle tower",
+      "Floating island",
+      "Giant mushroom village",
+      "Mermaid lagoon",
+      "Witch over the rooftops",
+      "Enchanted forest doorway",
+      "Giant turtle city",
+      "Ice palace"
+    ],
+    "opening": "Let's paint a floating island with a waterfall spilling off the edge.",
+    "selected": "Floating island",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12202,
+      "output_tokens": 359,
+      "reasoning_output_tokens": 160
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Plants and Flowers",
+      "Still Lifes",
+      "Vehicles",
+      "Architecture",
+      "Fantasy Scenes"
+    ],
+    "selected": "Animals",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11392,
+      "input_tokens": 12542,
+      "output_tokens": 46,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Penguins on an iceberg",
+      "Fox in a snowy field",
+      "Elephant at a watering hole",
+      "Owl in a tree",
+      "Turtle on the beach",
+      "Goldfish in a bowl",
+      "Giraffe under an acacia tree",
+      "Butterflies in a garden"
+    ],
+    "opening": "An owl sits on a branch against the evening sky.",
+    "selected": "Owl in a tree",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12613,
+      "output_tokens": 196,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-sol"
+}

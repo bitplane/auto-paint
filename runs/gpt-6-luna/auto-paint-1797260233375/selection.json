@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Fantasy worlds",
+      "City scenes",
+      "Food and drink",
+      "Space scenes",
+      "Flowers and plants",
+      "Vehicles and machines",
+      "People and portraits",
+      "Underwater life"
+    ],
+    "selected": "Space scenes",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12363,
+      "output_tokens": 140,
+      "reasoning_output_tokens": 89
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Solar system parade",
+      "Rocket launch at dusk",
+      "Astronaut on an alien shore",
+      "Saturn above purple mountains",
+      "Comet over a city",
+      "Lunar rover",
+      "Space station orbiting Earth",
+      "Black hole star spiral"
+    ],
+    "opening": "Let's send a little rocket past a crescent moon.",
+    "selected": "Rocket launch at dusk",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12435,
+      "output_tokens": 470,
+      "reasoning_output_tokens": 288
+    }
+  },
+  "model": "gpt-6-luna"
+}

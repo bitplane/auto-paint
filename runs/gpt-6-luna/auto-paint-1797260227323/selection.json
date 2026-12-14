@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Wildlife",
+      "Flowers and gardens",
+      "People and portraits",
+      "Food and drink",
+      "Buildings and cities",
+      "Space and planets",
+      "Fantasy creatures",
+      "Still life"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12363,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Alpine lake",
+      "Desert highway",
+      "Coastal lighthouse",
+      "Rice terraces",
+      "Autumn forest",
+      "Windmill meadow",
+      "Volcanic island",
+      "Arctic tundra"
+    ],
+    "opening": "I’ll paint a white lighthouse above deep blue waves.",
+    "selected": "Coastal lighthouse",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12436,
+      "output_tokens": 181,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-luna"
+}

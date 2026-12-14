@@ -1,0 +1,28 @@
+{
+  "description": "Two pink water lilies bloom among green lily pads as raindrops make rings on a dark pond.",
+  "flaw": "At the lower left, the pointed edge of a small pad meets the rim of the large pad, making their outlines hard to separate.",
+  "flaw_severity": "minor",
+  "intended_subject": "Rain on a lily pond with pink water lilies and spreading ripples",
+  "line": "I got you to look at the big bloom first just by fading the petals from deep rose at the edges to pale pink around the golden center.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The petals shift from deep rose at the edges to pale pink around the golden center, drawing the eye to the larger bloom.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 779,
+      "reasoning_output_tokens": 660
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14206,
+      "output_tokens": 118,
+      "reasoning_output_tokens": 69
+    }
+  }
+}

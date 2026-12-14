@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Animal Life",
+      "Botanical Studies",
+      "Portraits",
+      "Still Lifes",
+      "Celebrations",
+      "Space Scenes",
+      "Mythical Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Celebrations",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 75,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Birthday wish",
+      "Graduation cap toss",
+      "Wedding getaway",
+      "Lunar New Year parade",
+      "Championship win",
+      "Diwali doorstep",
+      "New Year’s Eve fireworks",
+      "Backyard piñata party"
+    ],
+    "opening": "Five little clay lamps glow around a yellow chalk flower.",
+    "selected": "Diwali doorstep",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14112,
+      "output_tokens": 217,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

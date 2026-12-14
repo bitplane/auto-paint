@@ -1,0 +1,28 @@
+{
+  "description": "Red flowers and green leaves fill a terracotta window box beneath a blue window on a cream wall.",
+  "flaw": "Several overlapping red flower heads merge together, making individual blooms harder to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "Geranium window box with red blossoms against a blue window",
+  "line": "I think the window box came through, though I may have let the red blooms run into each other.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The dark blue window frame neatly anchors the composition and contrasts strongly with the warm planter and red flowers.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 181,
+      "reasoning_output_tokens": 95
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13160,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

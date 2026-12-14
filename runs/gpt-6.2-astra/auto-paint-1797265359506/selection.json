@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Life",
+      "Wildlife",
+      "Plant Life",
+      "Portraits",
+      "Still Lifes",
+      "Vehicles",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Still Lifes",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 121,
+      "reasoning_output_tokens": 49
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A half-peeled orange",
+      "Boots on a doormat",
+      "A domino game",
+      "Tulips in a jam jar",
+      "A tape measure and pencil",
+      "A record player",
+      "A candle and matchbox",
+      "Shells in a tray"
+    ],
+    "opening": "A pink scallop shell rests between two grey pebbles in a shallow tray.",
+    "selected": "Shells in a tray",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14113,
+      "output_tokens": 353,
+      "reasoning_output_tokens": 47
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

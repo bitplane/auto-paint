@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Wildlife",
+      "Flowers",
+      "Portraits",
+      "Architecture",
+      "Vehicles",
+      "Food",
+      "Outer Space",
+      "Fantasy Creatures",
+      "Abstract Patterns"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 104,
+      "reasoning_output_tokens": 60
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet",
+      "Rocket launch",
+      "Astronaut on the Moon",
+      "Space station",
+      "Flying saucer",
+      "Comet",
+      "Alien sunrise",
+      "Black hole"
+    ],
+    "opening": "A ringed planet above a tiny moon.",
+    "selected": "Ringed planet",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13066,
+      "output_tokens": 176,
+      "reasoning_output_tokens": 17
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

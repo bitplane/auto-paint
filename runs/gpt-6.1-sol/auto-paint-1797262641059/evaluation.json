@@ -1,0 +1,28 @@
+{
+  "description": "A swimmer wearing a yellow cap and purple goggles smiles above turquoise water, with bubbles floating nearby.",
+  "flaw": "The thick outlines bunch together awkwardly where the goggles meet the ears.",
+  "flaw_severity": "minor",
+  "intended_subject": "A swimmer wearing oversized blue goggles and a yellow swim cap in a turquoise pool",
+  "line": "I think the swimmer reads, though I may have crowded the goggles and ears a bit.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The centered swimmer and bold, contrasting colors make the picture immediately readable.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 208,
+      "reasoning_output_tokens": 130
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13220,
+      "output_tokens": 36,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

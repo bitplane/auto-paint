@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Wildlife Portraits",
+      "Botanical Studies",
+      "Still Life",
+      "Human Figures",
+      "Seascapes",
+      "Fantasy Worlds",
+      "Abstract Compositions",
+      "Space Scenes"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 50,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse at sunset",
+      "Stormy fishing boat",
+      "Tropical island cove",
+      "Moonlit sea cliffs",
+      "Rock pools at low tide",
+      "Arctic iceberg passage",
+      "Harbour with sailboats",
+      "Sea arch and seabirds"
+    ],
+    "opening": "I'll show a small boat riding three dark, rolling waves.",
+    "selected": "Stormy fishing boat",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12461,
+      "output_tokens": 231,
+      "reasoning_output_tokens": 37
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Plants and Flowers",
+      "People and Portraits",
+      "Buildings and Architecture",
+      "Vehicles and Transport",
+      "Food and Drink",
+      "Space and Planets",
+      "Music and Instruments",
+      "Abstract Shapes and Patterns"
+    ],
+    "selected": "Space and Planets",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 326,
+      "reasoning_output_tokens": 269
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn over purple dunes",
+      "Rocket and crescent moon",
+      "Earthrise from the moon",
+      "Astronaut on Mars",
+      "Comet over mountains",
+      "Solar system lineup",
+      "UFO over an alien hill",
+      "Black hole and stars"
+    ],
+    "opening": "A black hole with a bright orange ring and a few stars.",
+    "selected": "Black hole and stars",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13068,
+      "output_tokens": 1114,
+      "reasoning_output_tokens": 855
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

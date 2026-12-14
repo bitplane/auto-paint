@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Wildlife",
+      "People and Portraits",
+      "Plants and Flowers",
+      "Food and Drink",
+      "Vehicles and Machines",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 237,
+      "reasoning_output_tokens": 160
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A floating castle",
+      "A witch’s washing line",
+      "An ice dragon’s nest",
+      "A mermaid queen",
+      "A magic carpet ride",
+      "A stone giant bridge",
+      "A toadstool village",
+      "A moon rabbit"
+    ],
+    "opening": "Inside a blue ice cave, a white dragon curls around one golden egg.",
+    "selected": "An ice dragon’s nest",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 12928,
+      "input_tokens": 14112,
+      "output_tokens": 776,
+      "reasoning_output_tokens": 477
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A lemonade stand with a red and yellow striped awning displays a pitcher, two cups with straws, and a bowl of lemons.",
+  "flaw": "The pitcher’s white handle blends into its white rim at the top, making the join hard to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "A striped summer lemonade stand with a pitcher and fresh lemons",
+  "line": "I nailed the way the awning and sign frame the counter, and you can read my bold lettering at a glance.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The awning and sign frame the counter, and the bold lettering is easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 111,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14196,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

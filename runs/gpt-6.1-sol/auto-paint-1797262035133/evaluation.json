@@ -1,0 +1,28 @@
+{
+  "description": "A twin-towered stone church with a round window stands beneath a crescent moon and stars in a deep blue night sky.",
+  "flaw": "A small stray dark line extends from the base of the right tower.",
+  "flaw_severity": "minor",
+  "intended_subject": "Gothic cathedral with twin spires and a luminous rose window at dusk",
+  "line": "I think it reads as a Gothic cathedral, though that stray line by the right tower probably isn't helping.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Balanced towers and warm stone colors create a clear, striking silhouette against the night sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 235,
+      "reasoning_output_tokens": 148
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13227,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

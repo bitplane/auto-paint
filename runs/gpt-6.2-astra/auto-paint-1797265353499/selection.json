@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animal Life",
+      "Plant Life",
+      "Still Lifes",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Machines and Vehicles",
+      "Abstract Patterns"
+    ],
+    "selected": "Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 73,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A beekeeper",
+      "A subway rider",
+      "A birthday kid",
+      "A jazz trumpeter",
+      "An astronaut",
+      "A silent film star",
+      "A swimmer",
+      "A grandmother at tea"
+    ],
+    "opening": "A little blue Earth peeks over the astronaut’s round helmet.",
+    "selected": "An astronaut",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14112,
+      "output_tokens": 278,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

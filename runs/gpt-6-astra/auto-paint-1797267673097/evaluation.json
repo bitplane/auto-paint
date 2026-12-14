@@ -1,0 +1,28 @@
+{
+  "description": "Three orange, yellow, and teal spiral seashells rest on sand scattered with tiny pebbles.",
+  "flaw": "The teal shell’s opening has an awkward angular join along its bottom rim.",
+  "flaw_severity": "minor",
+  "intended_subject": "Three bold spiral seashells on golden sand",
+  "line": "I nailed the balance by arranging my three shells of different sizes in a triangle.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The differently sized shells form a balanced triangular composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 965,
+      "reasoning_output_tokens": 888
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13141,
+      "output_tokens": 214,
+      "reasoning_output_tokens": 178
+    }
+  }
+}

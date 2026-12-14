@@ -1,0 +1,28 @@
+{
+  "description": "A lighthouse casts yellow beams over a rocky shore and blue sea, with a sun and birds in the sky.",
+  "flaw": "The left light beam ends abruptly in the middle of the sky.",
+  "flaw_severity": "minor",
+  "intended_subject": "A red and white lighthouse on a rugged seaside cliff at sunset",
+  "line": "I think the lighthouse on the rocky coast comes across, though the left beam stops a bit abruptly.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bold colors and clear shapes make the lighthouse a strong focal point.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11392,
+      "input_tokens": 13157,
+      "output_tokens": 596,
+      "reasoning_output_tokens": 516
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11392,
+      "input_tokens": 12707,
+      "output_tokens": 234,
+      "reasoning_output_tokens": 194
+    }
+  }
+}

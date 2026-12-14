@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals and wildlife",
+      "People and portraits",
+      "Plants and flowers",
+      "Buildings and cities",
+      "Vehicles and machines",
+      "Food and drink",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract patterns"
+    ],
+    "selected": "Animals and wildlife",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13058,
+      "output_tokens": 280,
+      "reasoning_output_tokens": 228
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fox beside a snowy pine",
+      "Sea turtle over a reef",
+      "Elephant at a waterhole",
+      "Owl on a moonlit branch",
+      "Frog on a lily pad",
+      "Penguins on an ice floe",
+      "Butterfly on a sunflower",
+      "Mountain goat on a rocky ledge"
+    ],
+    "opening": "A white mountain goat stands on a rocky ledge above the clouds.",
+    "selected": "Mountain goat on a rocky ledge",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13131,
+      "output_tokens": 466,
+      "reasoning_output_tokens": 252
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

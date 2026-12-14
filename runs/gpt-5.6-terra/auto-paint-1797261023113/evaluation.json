@@ -1,0 +1,28 @@
+{
+  "description": "A colorful ringed planet in space with stars and a glowing comet streaking toward it.",
+  "flaw": "The comet trail has slightly uneven, angular edges that make it less polished than the planet.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bright comet passing a ringed planet in deep space",
+  "line": "I think the comet and planet came through, though I could have made the trail edges a bit smoother.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Strong color contrast and a clear, balanced space-scene composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 317,
+      "reasoning_output_tokens": 237
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12549,
+      "output_tokens": 153,
+      "reasoning_output_tokens": 112
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Plants and Flowers",
+      "People",
+      "Food and Drink",
+      "Vehicles",
+      "Buildings",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Patterns"
+    ],
+    "selected": "Plants and Flowers",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 146,
+      "reasoning_output_tokens": 101
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower field",
+      "Potted cactus",
+      "Cherry blossom branch",
+      "Water lily pond",
+      "Tulip garden",
+      "Autumn oak tree",
+      "Hanging ivy",
+      "Dandelion clock"
+    ],
+    "opening": "Green ivy trailing from a hanging basket.",
+    "selected": "Hanging ivy",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13067,
+      "output_tokens": 185,
+      "reasoning_output_tokens": 16
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Portraits",
+      "Cityscapes",
+      "Still lifes",
+      "Fantasy scenes",
+      "Space scenes",
+      "Underwater scenes",
+      "Food and drink",
+      "Vehicles"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12363,
+      "output_tokens": 107,
+      "reasoning_output_tokens": 59
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lemons in a blue bowl",
+      "Teapot and teacup",
+      "Vase of sunflowers",
+      "Apples on a windowsill",
+      "Bread and cheese",
+      "Shells in a glass jar",
+      "Candle and pears",
+      "Paintbrushes in a mug"
+    ],
+    "opening": "A few colorful brushes lean out of a plain mug.",
+    "selected": "Paintbrushes in a mug",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12435,
+      "output_tokens": 263,
+      "reasoning_output_tokens": 70
+    }
+  },
+  "model": "gpt-6-luna"
+}

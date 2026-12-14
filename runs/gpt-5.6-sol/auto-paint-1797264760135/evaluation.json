@@ -1,0 +1,28 @@
+{
+  "description": "A person carrying a bag walks down a colorful market street toward a purple doorway beneath hanging lanterns.",
+  "flaw": "The uneven black lantern wires intersect the scene awkwardly and make some lanterns look loosely attached.",
+  "flaw_severity": "minor",
+  "intended_subject": "Lantern market alley at night",
+  "line": "I think the lantern market alley reads, though the uneven wires make a few lanterns look a bit loosely attached.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Strong central perspective and balanced stalls clearly guide the eye toward the doorway.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 322,
+      "reasoning_output_tokens": 238
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12546,
+      "output_tokens": 41,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "Cities and Architecture",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 218,
+      "reasoning_output_tokens": 164
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Terraced hills",
+      "A peacock's fan",
+      "City windows at night",
+      "A koi pond",
+      "Beach umbrellas",
+      "A snowy pine forest",
+      "A spiral staircase",
+      "Bees on a honeycomb"
+    ],
+    "opening": "I'm going to paint a forest of overlapping green triangles.",
+    "selected": "A snowy pine forest",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12202,
+      "output_tokens": 591,
+      "reasoning_output_tokens": 399
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

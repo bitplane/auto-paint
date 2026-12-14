@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "People and Portraits",
+      "Still Life",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Underwater Scenes",
+      "Abstract Patterns"
+    ],
+    "selected": "Flowers and Plants",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 274,
+      "reasoning_output_tokens": 222
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower field",
+      "Tulips in a jug",
+      "Water lily pond",
+      "Ivy-covered doorway",
+      "Desert cacti",
+      "Cherry blossom tree",
+      "Pumpkin patch",
+      "Palm-lined beach"
+    ],
+    "opening": "Let's paint tulips in a jug.",
+    "selected": "Tulips in a jug",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13063,
+      "output_tokens": 759,
+      "reasoning_output_tokens": 516
+    }
+  },
+  "model": "gpt-6-astra"
+}

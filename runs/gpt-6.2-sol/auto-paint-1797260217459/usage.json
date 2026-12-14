@@ -1,0 +1,11 @@
+{
+  "backend": "codex",
+  "model": "gpt-6.2-sol",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 930252,
+    "input_tokens": 941369,
+    "output_tokens": 3115,
+    "reasoning_output_tokens": 215
+  }
+}

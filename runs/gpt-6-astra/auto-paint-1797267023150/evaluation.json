@@ -1,0 +1,28 @@
+{
+  "description": "Round blue glasses rest on a closed teal book with a red ribbon bookmark against a pale yellow background.",
+  "flaw": "The page edges near the right corner meet unevenly, slightly weakening the book’s perspective.",
+  "flaw_severity": "minor",
+  "intended_subject": "Bold navy glasses resting on a teal hardcover book",
+  "line": "I think the glasses and book came through, though I may have let the page edges get a bit crooked at the right corner.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The angled book, bold colors, and cast shadow create a clear, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 84,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13159,
+      "output_tokens": 44,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

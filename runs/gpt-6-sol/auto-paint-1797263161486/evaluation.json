@@ -1,0 +1,28 @@
+{
+  "description": "A violinist in a red dress plays under a yellow spotlight between purple curtains.",
+  "flaw": "The hands and violin overlap awkwardly, making the playing pose less clear.",
+  "flaw_severity": "minor",
+  "intended_subject": "Violinist under a spotlight",
+  "line": "I think the violinist under the spotlight comes through, though I may have muddled the hands and violin a bit.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The spotlight and curtains frame the performer clearly.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 587,
+      "reasoning_output_tokens": 516
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12694,
+      "output_tokens": 114,
+      "reasoning_output_tokens": 70
+    }
+  }
+}

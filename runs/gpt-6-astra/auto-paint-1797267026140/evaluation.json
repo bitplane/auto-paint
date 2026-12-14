@@ -1,0 +1,28 @@
+{
+  "description": "An astronaut stands beside a lunar lander and an American flag on the Moon, with Earth and stars in the dark sky.",
+  "flaw": "The astronaut’s raised arm merges into the flagpole, making the hand difficult to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "Moon landing with a gold lunar lander, astronaut, flag, and Earth",
+  "line": "I think the Moon landing comes across, though I seem to have made the astronaut’s hand part of the flagpole.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The purple sky, gray ground, and yellow lander create clear contrast and a balanced scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 91,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13169,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

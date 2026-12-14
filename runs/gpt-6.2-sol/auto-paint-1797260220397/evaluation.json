@@ -1,0 +1,28 @@
+{
+  "description": "Three potted plants sit on a windowsill overlooking hills beneath a pale yellow sun.",
+  "flaw": "The tallest stem blends into the dark window divider, making its outline hard to follow.",
+  "flaw_severity": "minor",
+  "intended_subject": "Three seedlings in terracotta pots on a sunny windowsill",
+  "line": "I think the seedlings read, though I may have lost the tallest stem against the window divider.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The taller middle plant anchors the composition, and the warm terracotta pots stand out against the cool green hills.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14702,
+      "output_tokens": 101,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14250,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

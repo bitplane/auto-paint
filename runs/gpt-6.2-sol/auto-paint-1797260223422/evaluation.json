@@ -1,0 +1,28 @@
+{
+  "description": "Pale cliffs rise above a blue sea, with the sun and three birds in the sky.",
+  "flaw": "A few dark shapes at the base of the cliffs blend into the cliff shadows.",
+  "flaw_severity": "minor",
+  "intended_subject": "White Chalk Cliffs above a deep teal sea",
+  "line": "I gave those cliffs real depth with just a few angled bands of cream and gray, and I’m pretty pleased with that.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The angled bands of cream and gray give the cliff faces depth with just a few colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14702,
+      "output_tokens": 416,
+      "reasoning_output_tokens": 316
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14233,
+      "output_tokens": 43,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals",
+      "Botanical Scenes",
+      "Mythical Worlds",
+      "Abstract Art",
+      "Festivals and Parades"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11085,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Alpine lake",
+      "Desert mesa",
+      "Coastal lighthouse",
+      "Rice terraces",
+      "Pine forest",
+      "Savannah acacia",
+      "Volcanic island",
+      "Autumn river valley"
+    ],
+    "opening": "Show a red mesa glowing under a wide turquoise sky.",
+    "selected": "Desert mesa",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11158,
+      "output_tokens": 345,
+      "reasoning_output_tokens": 167
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

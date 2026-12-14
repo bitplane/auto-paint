@@ -1,0 +1,28 @@
+{
+  "description": "A cartoon green turtle swims above a sandy seabed with bubbles and sea plants.",
+  "flaw": "The flippers attach unevenly to the shell, making the turtle's outline look a little awkward.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sea turtle on a reef",
+  "line": "I think the turtle reads okay, though the flippers do attach a bit unevenly.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bright yellow shell and green flippers stand out clearly against the turquoise background.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 485,
+      "reasoning_output_tokens": 402
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12525,
+      "output_tokens": 139,
+      "reasoning_output_tokens": 101
+    }
+  }
+}

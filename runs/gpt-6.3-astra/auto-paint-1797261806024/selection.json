@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Wild Animals",
+      "Flowers and Plants",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 157,
+      "reasoning_output_tokens": 105
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A sleeping dragon",
+      "A witch on a broomstick",
+      "A floating castle",
+      "A mushroom village",
+      "A bridge troll",
+      "A mermaid in a lagoon",
+      "A genie in a lamp",
+      "A giant forest turtle"
+    ],
+    "opening": "I’ll paint a little village of red mushroom houses.",
+    "selected": "A mushroom village",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12202,
+      "output_tokens": 614,
+      "reasoning_output_tokens": 412
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

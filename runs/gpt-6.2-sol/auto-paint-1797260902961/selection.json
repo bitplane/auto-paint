@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animal Paintings",
+      "Botanical Art",
+      "Still Lifes",
+      "Everyday Scenes",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Art"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 138,
+      "reasoning_output_tokens": 61
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Earthrise from the Moon",
+      "Space station spacewalk",
+      "Mars rover",
+      "Saturn and its rings",
+      "Passing comet",
+      "Total solar eclipse",
+      "Spiral galaxy",
+      "Rocket launch"
+    ],
+    "opening": "I'll curl two lavender arms around a bright white center.",
+    "selected": "Spiral galaxy",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 14160,
+      "input_tokens": 14418,
+      "output_tokens": 274,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

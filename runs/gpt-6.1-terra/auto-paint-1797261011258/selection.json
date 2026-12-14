@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Animals and Wildlife",
+      "Plants and Flowers",
+      "Landscapes and Nature",
+      "People and Portraits",
+      "Buildings and Places",
+      "Vehicles and Transport",
+      "Food and Drink",
+      "Fantasy and Mythology",
+      "Space and Astronomy",
+      "Patterns and Abstract Art"
+    ],
+    "selected": "Plants and Flowers",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 59,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower field",
+      "Cactus in a pot",
+      "Cherry blossom branch",
+      "Water lilies",
+      "Autumn oak tree",
+      "Tulip garden",
+      "Hanging fern",
+      "Mushrooms and moss"
+    ],
+    "opening": "A tall green cactus in a red clay pot.",
+    "selected": "Cactus in a pot",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13067,
+      "output_tokens": 172,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

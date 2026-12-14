@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Wildlife",
+      "Portraits",
+      "Cityscapes",
+      "Still Lifes",
+      "Seascapes",
+      "Fantasy Scenes",
+      "Abstract Art",
+      "Botanical Studies",
+      "Space Scenes"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11085,
+      "output_tokens": 49,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Mountain lake",
+      "Desert sunset",
+      "Coastal lighthouse",
+      "Autumn forest",
+      "Tropical beach",
+      "Rice terraces",
+      "River valley",
+      "Snowy village"
+    ],
+    "opening": "Paint a broad river curving between grassy hills.",
+    "selected": "River valley",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11158,
+      "output_tokens": 185,
+      "reasoning_output_tokens": 22
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

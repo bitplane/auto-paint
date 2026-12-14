@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animals and Wildlife",
+      "Cities and Architecture",
+      "Outer Space",
+      "Underwater Worlds",
+      "Fantasy Realms",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Abstract Patterns"
+    ],
+    "selected": "Animals and Wildlife",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Elephants at a watering hole",
+      "A fox in the snow",
+      "Sea turtles over a reef",
+      "An owl on a moonlit branch",
+      "Penguins on an iceberg",
+      "A frog on a lily pad",
+      "Camels crossing the dunes",
+      "A butterfly on a sunflower"
+    ],
+    "opening": "I'll paint three penguins standing on a flat iceberg.",
+    "selected": "Penguins on an iceberg",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12203,
+      "output_tokens": 199,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

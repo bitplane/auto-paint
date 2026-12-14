@@ -1,0 +1,28 @@
+{
+  "description": "A geometric sunset landscape with three mountains, a sun, and reflections on dark water.",
+  "flaw": "The central mountain’s reflection is noticeably offset to the left.",
+  "flaw_severity": "minor",
+  "intended_subject": "Mountain lake at dawn",
+  "line": "I think the mountain lake comes across, though the middle mountain’s reflection seems to have drifted left.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bold color blocks make the mountains and sunset easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 212,
+      "reasoning_output_tokens": 139
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12692,
+      "output_tokens": 67,
+      "reasoning_output_tokens": 26
+    }
+  }
+}

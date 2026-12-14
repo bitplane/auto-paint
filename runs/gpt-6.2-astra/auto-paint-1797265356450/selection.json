@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animal life",
+      "Botanical subjects",
+      "Portraits",
+      "Architecture",
+      "Food and drink",
+      "Sports and games",
+      "Vehicles",
+      "Outer space",
+      "Abstract patterns"
+    ],
+    "selected": "Food and drink",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 71,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Pancake stack",
+      "Tea for two",
+      "Beachside ice cream",
+      "Open pizza box",
+      "Market day melons",
+      "Campfire marshmallows",
+      "Sushi lunch",
+      "Lemonade stand"
+    ],
+    "opening": "I'll set a jug of lemonade and three cups under a striped awning.",
+    "selected": "Lemonade stand",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14113,
+      "output_tokens": 226,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

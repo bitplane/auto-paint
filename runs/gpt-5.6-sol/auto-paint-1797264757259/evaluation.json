@@ -1,0 +1,28 @@
+{
+  "description": "A red fishing boat rides through rough blue waves beneath dark clouds, rain, and a yellow lightning bolt.",
+  "flaw": "The boat’s black rigging and rail lines are uneven and overlap awkwardly.",
+  "flaw_severity": "minor",
+  "intended_subject": "a red fishing boat battling towering waves in a lightning storm",
+  "line": "I think the stormy fishing boat comes across, though the rigging and rail lines got a bit tangled.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright red boat and yellow lightning create a strong focal point against the dark storm colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 174,
+      "reasoning_output_tokens": 88
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12554,
+      "output_tokens": 40,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Plants and Flowers",
+      "Still Lifes",
+      "Architecture",
+      "Fantasy Scenes",
+      "Abstract Art"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Mountain lake at dawn",
+      "Desert road",
+      "Rolling farmland",
+      "Rocky coastline",
+      "Snowy pine forest",
+      "Tropical waterfall",
+      "Autumn river valley",
+      "Moonlit meadow"
+    ],
+    "opening": "I'll paint pale peaks reflected in a still blue lake.",
+    "selected": "Mountain lake at dawn",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12615,
+      "output_tokens": 188,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-sol"
+}

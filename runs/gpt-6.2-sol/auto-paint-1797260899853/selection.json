@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "People",
+      "Animals",
+      "Plants and Flowers",
+      "Landscapes",
+      "Buildings and Streets",
+      "Vehicles",
+      "Food and Drink",
+      "Everyday Objects",
+      "Outer Space",
+      "Abstract Patterns"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 71,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "Earthrise over the Moon",
+      "Rocket liftoff",
+      "Floating astronaut",
+      "Comet over red cliffs",
+      "Solar eclipse",
+      "Space station at sunrise",
+      "Spiral galaxy"
+    ],
+    "opening": "Gold sunlight catches the blue panels of a space station above Earth.",
+    "selected": "Space station at sunrise",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14163,
+      "output_tokens": 283,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

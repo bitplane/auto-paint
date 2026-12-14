@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Nature and landscapes",
+      "People and portraits",
+      "Animals and wildlife",
+      "Cities and architecture",
+      "Objects and still life",
+      "Transport and machinery",
+      "Space and astronomy",
+      "Fantasy and folklore",
+      "History and culture",
+      "Abstract compositions"
+    ],
+    "selected": "Nature and landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 348,
+      "reasoning_output_tokens": 292
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Mountain lake",
+      "Desert dunes",
+      "Forest waterfall",
+      "Rocky coastline",
+      "Lavender field",
+      "Autumn river",
+      "Tropical island",
+      "Snowy valley"
+    ],
+    "opening": "Golden dunes roll beneath a low orange sun.",
+    "selected": "Desert dunes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11392,
+      "input_tokens": 12615,
+      "output_tokens": 225,
+      "reasoning_output_tokens": 59
+    }
+  },
+  "model": "gpt-6-sol"
+}

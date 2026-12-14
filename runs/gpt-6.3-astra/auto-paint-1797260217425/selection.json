@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animal Kingdom",
+      "Outer Space",
+      "Underwater Worlds",
+      "City Life",
+      "Fantasy Realms",
+      "Flowers and Gardens",
+      "People and Portraits",
+      "Vehicles and Transport",
+      "Abstract Patterns"
+    ],
+    "selected": "Animal Kingdom",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Elephants at a watering hole",
+      "A fox in the snow",
+      "Sea turtles on a coral reef",
+      "An owl in the moonlight",
+      "Penguins on an iceberg",
+      "A frog on a lily pad",
+      "Giraffes at sunset",
+      "A butterfly in a meadow"
+    ],
+    "opening": "Let's paint three penguins standing on a floating slab of ice.",
+    "selected": "Penguins on an iceberg",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12202,
+      "output_tokens": 204,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

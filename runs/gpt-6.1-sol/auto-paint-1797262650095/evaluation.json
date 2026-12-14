@@ -1,0 +1,28 @@
+{
+  "description": "A stack of golden pancakes topped with dripping syrup and butter sits on a blue plate, with steam and sparkles above.",
+  "flaw": "Thick outlines merge around the syrup drips, slightly obscuring the pancake layers.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold stack of golden pancakes with flowing maple syrup and a pat of butter on a blue plate",
+  "line": "I nailed the warm shading and smooth curves—my pancakes practically pop off the plate.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Balanced composition, warm shading, and controlled curves give the pancakes a polished, dimensional look.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 1124,
+      "reasoning_output_tokens": 1034
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13226,
+      "output_tokens": 255,
+      "reasoning_output_tokens": 218
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Wildlife",
+      "Flowers and foliage",
+      "Portraits",
+      "Architecture",
+      "Vehicles",
+      "Food and drink",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract patterns"
+    ],
+    "selected": "Vehicles",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 699,
+      "reasoning_output_tokens": 628
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Double-decker at a bus stop",
+      "Submarine in a kelp forest",
+      "Hot air balloon over farmland",
+      "Tractor in a hayfield",
+      "Steam train on a bridge",
+      "Cable car above snowy pines",
+      "Bicycle by a garden gate",
+      "Moon buggy on a crater rim"
+    ],
+    "opening": "Let's paint an orange cable car hanging above the snowy pines.",
+    "selected": "Cable car above snowy pines",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14111,
+      "output_tokens": 2193,
+      "reasoning_output_tokens": 1902
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Wildlife",
+      "Portraits",
+      "Still lifes",
+      "Flowers",
+      "Architecture",
+      "Space scenes",
+      "Fantasy creatures",
+      "Food"
+    ],
+    "selected": "Space scenes",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12363,
+      "output_tokens": 43,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rocket at liftoff",
+      "Moonlit space station",
+      "Saturn’s rings",
+      "Alien desert",
+      "Astronaut’s spacewalk",
+      "Comet over Earth",
+      "Lunar rover",
+      "Black hole"
+    ],
+    "opening": "I’ll paint a rocket climbing past soft clouds.",
+    "selected": "Rocket at liftoff",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12435,
+      "output_tokens": 176,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-luna"
+}

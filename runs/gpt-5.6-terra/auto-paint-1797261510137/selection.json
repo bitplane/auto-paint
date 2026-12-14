@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "City scenes",
+      "Portrait studies",
+      "Animal life",
+      "Still life arrangements",
+      "Fantasy worlds",
+      "Space exploration",
+      "Underwater scenes",
+      "Historical moments",
+      "Abstract compositions"
+    ],
+    "selected": "Abstract compositions",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 73,
+      "reasoning_output_tokens": 25
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Geometric sunset over hills",
+      "Abstract sailboat on water",
+      "Rainy city crossroads",
+      "Desert cactus at night",
+      "Underwater coral garden",
+      "Mountain cabin in snow",
+      "Hot-air balloons at dawn",
+      "Fruit bowl on a table"
+    ],
+    "opening": "I’ll paint bright balloon ovals rising through pastel clouds.",
+    "selected": "Hot-air balloons at dawn",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12460,
+      "output_tokens": 337,
+      "reasoning_output_tokens": 129
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

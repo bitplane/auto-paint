@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 291.852,
+  "options": {
+    "effort": "low",
+    "harness": "codex",
+    "model": "gpt-6.2-sol"
+  },
+  "paintrs_version": "0.1.4"
+}

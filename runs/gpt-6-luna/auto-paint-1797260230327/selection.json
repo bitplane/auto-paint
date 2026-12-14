@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "People",
+      "Food",
+      "Buildings",
+      "Vehicles",
+      "Plants",
+      "Seascapes",
+      "Fantasy",
+      "Still lifes"
+    ],
+    "selected": "Buildings",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12363,
+      "output_tokens": 63,
+      "reasoning_output_tokens": 22
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red barn in a field",
+      "Lighthouse on a rocky shore",
+      "Japanese pagoda",
+      "Snowy mountain cabin",
+      "City row houses",
+      "Desert adobe mission",
+      "Glass skyscraper",
+      "Windmill by a canal"
+    ],
+    "opening": "I’ll paint a red barn against green fields and a blue sky.",
+    "selected": "Red barn in a field",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12434,
+      "output_tokens": 272,
+      "reasoning_output_tokens": 74
+    }
+  },
+  "model": "gpt-6-luna"
+}

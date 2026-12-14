@@ -1,0 +1,28 @@
+{
+  "description": "A woman in a pink dress blows a dandelion, sending white seeds across a blue sky above dark hills and small flowers.",
+  "flaw": "The hand, stem, and flower overlap awkwardly, making the grip difficult to read.",
+  "flaw_severity": "minor",
+  "intended_subject": "a dandelion dreamer—an imaginative child on a hill blowing dandelion seeds into the sky",
+  "line": "I think the dreamy dandelion scene comes through, though I may have tangled the hand, stem, and flower more than intended.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The curved trail of white seeds creates clear movement and leads the eye smoothly across the balanced scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 406,
+      "reasoning_output_tokens": 312
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12573,
+      "output_tokens": 222,
+      "reasoning_output_tokens": 175
+    }
+  }
+}

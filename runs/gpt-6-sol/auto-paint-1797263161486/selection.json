@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Urban scenes",
+      "People and portraits",
+      "Animals and wildlife",
+      "Plants and flowers",
+      "Still lifes",
+      "Vehicles and machines",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract designs"
+    ],
+    "selected": "People and portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 445,
+      "reasoning_output_tokens": 395
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Grandmother knitting by a window",
+      "Child flying a red kite",
+      "Violinist under a spotlight",
+      "Barber trimming a customer's hair",
+      "Astronaut waving on the moon",
+      "Chef tossing pizza dough",
+      "Two friends at a café",
+      "Goalkeeper diving for a ball"
+    ],
+    "opening": "I'll show a violinist playing in one circle of light.",
+    "selected": "Violinist under a spotlight",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12615,
+      "output_tokens": 712,
+      "reasoning_output_tokens": 515
+    }
+  },
+  "model": "gpt-6-sol"
+}

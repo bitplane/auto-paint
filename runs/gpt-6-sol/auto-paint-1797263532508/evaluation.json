@@ -1,0 +1,28 @@
+{
+  "description": "A sun hangs over layered desert hills, with a cactus on the right.",
+  "flaw": "The pale line along the left ridge ends abruptly.",
+  "flaw_severity": "minor",
+  "intended_subject": "Layered desert dunes under a low sun",
+  "line": "I think the dunes read okay, though the pale line on the left ridge ends a bit suddenly.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The warm color layers create clear depth and a balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 234,
+      "reasoning_output_tokens": 166
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12689,
+      "output_tokens": 92,
+      "reasoning_output_tokens": 52
+    }
+  }
+}

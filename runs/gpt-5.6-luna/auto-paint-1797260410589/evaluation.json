@@ -1,0 +1,28 @@
+{
+  "description": "A simple lighthouse with a red roof and flag stands beside blue water, with a yellow sun, two birds, green bushes, and a sandy shore.",
+  "flaw": "The broad untextured sand band leaves the lower part of the picture feeling somewhat unfinished.",
+  "flaw_severity": "minor",
+  "intended_subject": "Coastal lighthouse",
+  "line": "I think the coastal lighthouse reads clearly, though the wide, plain sand band makes the bottom feel a bit unfinished.",
+  "matches": true,
+  "model": "gpt-5.6-luna",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold flat colors and a centered lighthouse create a clear, balanced seaside composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11696,
+      "output_tokens": 816,
+      "reasoning_output_tokens": 722
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11249,
+      "output_tokens": 143,
+      "reasoning_output_tokens": 100
+    }
+  }
+}

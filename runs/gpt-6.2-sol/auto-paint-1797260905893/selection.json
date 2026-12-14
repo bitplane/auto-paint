@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "People and Portraits",
+      "Animals",
+      "Plants and Flowers",
+      "Natural Landscapes",
+      "Buildings and Cityscapes",
+      "Food and Drink",
+      "Vehicles",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Art"
+    ],
+    "selected": "Animals",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 232,
+      "reasoning_output_tokens": 155
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A fox in the snow",
+      "A parrot in the rain",
+      "An octopus on the seabed",
+      "A cat in a laundry basket",
+      "A giraffe at sunset",
+      "A snail on a mushroom",
+      "A spider between fence posts",
+      "A gecko by a porch light"
+    ],
+    "opening": "I’ll give an orange octopus eight wavy arms and a blue backdrop.",
+    "selected": "An octopus on the seabed",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14162,
+      "output_tokens": 791,
+      "reasoning_output_tokens": 491
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

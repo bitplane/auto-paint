@@ -1,0 +1,28 @@
+{
+  "description": "A brown bear stands beside a blue mountain stream with a fish, pine trees, snowy peaks, and a yellow sun.",
+  "flaw": "The bear’s body and limbs merge into a bulky silhouette, making its pose look awkward and less finished.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bold brown bear beside a winding mountain river with snowcapped peaks and pine trees",
+  "line": "I got the bear and mountain river in, though the bear came out a bit too bulky and the pose looks awkward.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The strong color contrast and centered stream create a clear, readable woodland composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 178,
+      "reasoning_output_tokens": 87
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12566,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

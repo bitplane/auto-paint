@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Life",
+      "Animals and Wildlife",
+      "People and Portraits",
+      "Space and Astronomy",
+      "Fantasy Worlds",
+      "Still Life",
+      "Underwater Scenes",
+      "Vehicles and Machines",
+      "Patterns and Abstraction"
+    ],
+    "selected": "Patterns and Abstraction",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Patchwork Hills",
+      "Spiral Tide Pools",
+      "Geometric City Rain",
+      "Kaleidoscope Garden",
+      "Zigzag Desert Road",
+      "Floating Moon Arches",
+      "Rippled Mountain Lake",
+      "Checkerboard Orchard"
+    ],
+    "opening": "I'll make a rocky shore filled with bright concentric pools.",
+    "selected": "Spiral Tide Pools",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12462,
+      "output_tokens": 222,
+      "reasoning_output_tokens": 36
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Wildlife",
+      "Flowers and Plants",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12130,
+      "output_tokens": 159,
+      "reasoning_output_tokens": 107
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Patchwork farmland",
+      "Striped fish",
+      "Raindrop ripples",
+      "Checkerboard hallway",
+      "Domino spiral",
+      "Desert sunburst",
+      "Honeycomb and bees",
+      "Umbrella crowd"
+    ],
+    "opening": "I'm painting a golden honeycomb dotted with bees.",
+    "selected": "Honeycomb and bees",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12202,
+      "output_tokens": 496,
+      "reasoning_output_tokens": 322
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

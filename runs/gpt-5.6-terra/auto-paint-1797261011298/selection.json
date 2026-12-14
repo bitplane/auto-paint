@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Underwater worlds",
+      "Outer space",
+      "Fantasy castles",
+      "Jungle animals",
+      "Cityscapes",
+      "Flower gardens",
+      "Dinosaur scenes",
+      "Farm life",
+      "Weather scenes",
+      "Sports day"
+    ],
+    "selected": "Weather scenes",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 64,
+      "reasoning_output_tokens": 14
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lightning Over a City",
+      "Snowy Cabin at Dusk",
+      "Rainbow After Rain",
+      "Desert Sandstorm",
+      "Foggy Lighthouse",
+      "Autumn Windy Street",
+      "Hurricane Coastline",
+      "Sunny Beach Shower"
+    ],
+    "opening": "I’ll paint a dark skyline lit by one sharp bolt of lightning.",
+    "selected": "Lightning Over a City",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12460,
+      "output_tokens": 192,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

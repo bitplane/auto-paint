@@ -1,0 +1,28 @@
+{
+  "description": "A fishing boat with a dangling hook sails on choppy water beneath rain clouds and a lightning bolt.",
+  "flaw": "The lightning bolt’s lower section turns brown and blends into the boat, weakening its otherwise clear shape.",
+  "flaw_severity": "minor",
+  "intended_subject": "a stormy fishing boat riding rough ocean waves beneath lightning",
+  "line": "I think the stormy fishing boat reads, though the lightning going brown near the boat makes it a bit less clear.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright boat and lightning stand out clearly against the dark stormy sky, creating a strong, balanced focal scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 163,
+      "reasoning_output_tokens": 69
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12562,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

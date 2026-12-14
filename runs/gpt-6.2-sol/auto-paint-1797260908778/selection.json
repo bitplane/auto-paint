@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Plants and Gardens",
+      "Animal Life",
+      "People and Portraits",
+      "Cities and Architecture",
+      "Food and Drink",
+      "Vehicles and Machines",
+      "Outer Space",
+      "Myths and Fantasy",
+      "Shapes and Patterns"
+    ],
+    "selected": "Cities and Architecture",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 796,
+      "reasoning_output_tokens": 715
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Amsterdam canal houses",
+      "Golden Gate Bridge in fog",
+      "An adobe courtyard",
+      "A corner cinema at night",
+      "A five-tier pagoda",
+      "A fountain plaza from above",
+      "A rooftop water tower",
+      "An old brick factory"
+    ],
+    "opening": "I want to paint a bird’s-eye view of a plaza with a round fountain.",
+    "selected": "A fountain plaza from above",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 12928,
+      "input_tokens": 14164,
+      "output_tokens": 3745,
+      "reasoning_output_tokens": 3458
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

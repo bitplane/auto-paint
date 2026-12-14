@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Animal Life",
+      "Botanical Worlds",
+      "Outer Space",
+      "Underwater Worlds",
+      "Fantasy Realms",
+      "Everyday Objects",
+      "People and Portraits",
+      "Abstract Patterns"
+    ],
+    "selected": "City Scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy tram stop",
+      "Rooftop water tanks",
+      "Canal bridge",
+      "Night market",
+      "City park fountain",
+      "Harbour skyline",
+      "Corner café",
+      "Elevated railway"
+    ],
+    "opening": "Let's draw a corner café with a green awning and two pavement tables.",
+    "selected": "Corner café",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13062,
+      "output_tokens": 228,
+      "reasoning_output_tokens": 34
+    }
+  },
+  "model": "gpt-6-astra"
+}

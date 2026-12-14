@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 427.782,
+  "options": {
+    "effort": "max",
+    "harness": "codex",
+    "model": "gpt-5.6-terra"
+  },
+  "paintrs_version": "0.1.4"
+}

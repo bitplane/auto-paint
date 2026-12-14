@@ -1,0 +1,28 @@
+{
+  "description": "Five colorful fish made of triangular shapes swim through dark blue water dotted with diamond-shaped bubbles.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "A mosaic fish shoal in a deep blue sea, with angular coral, gold, and turquoise fish",
+  "line": "I nailed this fish shoal with crisp geometric shapes and just the right balance of warm and cool colors.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp geometric shapes and balanced warm and cool colors create a clear, polished composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 583,
+      "reasoning_output_tokens": 516
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11776,
+      "input_tokens": 13140,
+      "output_tokens": 190,
+      "reasoning_output_tokens": 149
+    }
+  }
+}

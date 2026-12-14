@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "City life",
+      "Human portraits",
+      "Wildlife",
+      "Plants and flowers",
+      "Food and drink",
+      "Vehicles",
+      "Outer space",
+      "Sports scenes",
+      "Mythical creatures"
+    ],
+    "selected": "Mythical creatures",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 339,
+      "reasoning_output_tokens": 290
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon on a castle tower",
+      "Unicorn in a meadow",
+      "Mermaid on a rock",
+      "Phoenix above a mountain",
+      "Griffin guarding a nest",
+      "Kraken beneath a ship",
+      "Centaur in a forest",
+      "Yeti in the snow"
+    ],
+    "opening": "I'll show a griffin beside its nest on a cliff.",
+    "selected": "Griffin guarding a nest",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12616,
+      "output_tokens": 292,
+      "reasoning_output_tokens": 96
+    }
+  },
+  "model": "gpt-6-sol"
+}

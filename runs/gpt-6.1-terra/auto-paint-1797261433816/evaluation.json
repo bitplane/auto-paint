@@ -1,0 +1,28 @@
+{
+  "description": "An astronaut stands on the moon holding a red flag, with Earth and stars in the sky.",
+  "flaw": "The astronaut’s grip on the flagpole is slightly unclear.",
+  "flaw_severity": "minor",
+  "intended_subject": "An astronaut planting a flag on the Moon",
+  "line": "I nailed those crisp shapes and colors—my astronaut really pops against the night sky.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp shapes and a cohesive palette make the astronaut stand out against the night sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 734,
+      "reasoning_output_tokens": 654
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13142,
+      "output_tokens": 145,
+      "reasoning_output_tokens": 108
+    }
+  }
+}

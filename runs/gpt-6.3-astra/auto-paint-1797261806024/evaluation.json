@@ -1,0 +1,28 @@
+{
+  "description": "A winding path leads to three colorful mushroom cottages with glowing windows beneath a crescent moon and stars.",
+  "flaw": "The dark outlines of the orange and red roofs merge slightly where they meet.",
+  "flaw_severity": "minor",
+  "intended_subject": "A twilight village of spotted mushroom cottages with glowing windows, a winding footpath and a crescent moon",
+  "line": "I nailed the way that winding golden path draws your eye straight to the middle cottage against the deep blue night sky.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The winding golden path draws the eye straight to the central cottage against the deep blue night sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 413,
+      "reasoning_output_tokens": 328
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12293,
+      "output_tokens": 104,
+      "reasoning_output_tokens": 61
+    }
+  }
+}

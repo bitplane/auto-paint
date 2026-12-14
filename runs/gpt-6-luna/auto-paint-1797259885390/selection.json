@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Nature scenes",
+      "Animals",
+      "People",
+      "City scenes",
+      "Ocean life",
+      "Plants and flowers",
+      "Food and drink",
+      "Vehicles",
+      "Space scenes",
+      "Fantasy worlds"
+    ],
+    "selected": "Animals",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12363,
+      "output_tokens": 434,
+      "reasoning_output_tokens": 389
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fox in a snowy forest",
+      "Flamingo in a pond",
+      "Sea turtle on a reef",
+      "Elephant at sunset",
+      "Owl on a branch",
+      "Penguins on an iceberg",
+      "Koi in a garden pond",
+      "Rooster in a farmyard"
+    ],
+    "opening": "I’ll show a green turtle gliding past bright coral.",
+    "selected": "Sea turtle on a reef",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12434,
+      "output_tokens": 425,
+      "reasoning_output_tokens": 224
+    }
+  },
+  "model": "gpt-6-luna"
+}

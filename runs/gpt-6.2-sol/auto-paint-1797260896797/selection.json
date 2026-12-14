@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Plants and Flowers",
+      "Animals and Wildlife",
+      "People and Portraits",
+      "Food and Drink",
+      "Everyday Objects",
+      "Space and Planets",
+      "Fantasy Worlds",
+      "Abstract Designs"
+    ],
+    "selected": "Urban Scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14079,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy bus stop",
+      "Rooftop water tower",
+      "Corner fruit stand",
+      "Subway entrance",
+      "Bridge over a canal",
+      "Street basketball court",
+      "Cinema at dusk",
+      "Alley laundry lines"
+    ],
+    "opening": "I’ll light up the cinema marquee against a purple evening sky.",
+    "selected": "Cinema at dusk",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14163,
+      "output_tokens": 246,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

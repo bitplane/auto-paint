@@ -1,0 +1,28 @@
+{
+  "description": "A stylized turquoise car beneath a yellow sun, framed by rows of bright green trees.",
+  "flaw": "The tree shapes are abruptly cropped at the edges, making the framing feel slightly unfinished.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bold fern grotto with a glowing pool framed by layered leaves",
+  "line": "A stylized turquoise car beneath a yellow sun, framed by rows of bright green trees.",
+  "matches": false,
+  "model": "gpt-5.6-terra",
+  "reaction": "mismatch",
+  "score": 7,
+  "strength": "Strong symmetry and vivid, well-separated colors make the scene easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 230,
+      "reasoning_output_tokens": 149
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12550,
+      "output_tokens": 19,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

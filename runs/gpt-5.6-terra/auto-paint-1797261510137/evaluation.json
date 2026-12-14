@@ -1,0 +1,28 @@
+{
+  "description": "Three hot-air balloons float over purple mountains beside a bright sun and a turquoise road.",
+  "flaw": "The large dark-blue foreground area feels heavy and leaves the lower left visually empty.",
+  "flaw_severity": "major",
+  "intended_subject": "Hot-air balloons at dawn over layered mountains",
+  "line": "I did get the dawn balloons in, though I rather overcommitted to that dark-blue corner and stranded the lower left.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "The bold, clean color blocks make the balloons and sun immediately readable.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 266,
+      "reasoning_output_tokens": 188
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12547,
+      "output_tokens": 83,
+      "reasoning_output_tokens": 38
+    }
+  }
+}

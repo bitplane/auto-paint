@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 343.719,
+  "options": {
+    "effort": "high",
+    "harness": "codex",
+    "model": "gpt-5.6-luna"
+  },
+  "paintrs_version": "0.1.4"
+}

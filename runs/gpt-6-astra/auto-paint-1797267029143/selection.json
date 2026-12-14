@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Animal Life",
+      "Human Portraits",
+      "Flowers and Plants",
+      "Underwater Worlds",
+      "Outer Space",
+      "Fantasy Realms",
+      "Still Life",
+      "Abstract Patterns"
+    ],
+    "selected": "Flowers and Plants",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 189,
+      "reasoning_output_tokens": 138
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower field",
+      "Water lily pond",
+      "Desert cacti",
+      "Geranium window box",
+      "Woodland ferns",
+      "Cherry blossom branch",
+      "Lavender rows",
+      "Daisies in a jar"
+    ],
+    "opening": "Let's paint red geraniums in a box below a blue shuttered window.",
+    "selected": "Geranium window box",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13063,
+      "output_tokens": 376,
+      "reasoning_output_tokens": 174
+    }
+  },
+  "model": "gpt-6-astra"
+}

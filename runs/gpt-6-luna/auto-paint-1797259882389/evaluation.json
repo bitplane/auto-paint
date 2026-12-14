@@ -1,0 +1,28 @@
+{
+  "description": "A bright pink and turquoise jellyfish floats among small stars and circles against a dark blue background.",
+  "flaw": "The tentacle strokes are uneven and wobbly.",
+  "flaw_severity": "minor",
+  "intended_subject": "A luminous jellyfish floating in deep water",
+  "line": "I think the jellyfish reads well, though those wobbly tentacles may need another pass.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The centered jellyfish stands out clearly against the dark background, with a vivid, coordinated color palette.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 480,
+      "reasoning_output_tokens": 399
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12526,
+      "output_tokens": 100,
+      "reasoning_output_tokens": 60
+    }
+  }
+}

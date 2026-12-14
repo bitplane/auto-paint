@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Architecture",
+      "Wildlife",
+      "Plant life",
+      "Portraits",
+      "Food and drink",
+      "Vehicles",
+      "Outer space",
+      "Myths and legends",
+      "Abstract patterns"
+    ],
+    "selected": "Portraits",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14028,
+      "output_tokens": 676,
+      "reasoning_output_tokens": 604
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Swimmer in a red cap",
+      "Twins on picture day",
+      "Trumpeter in profile",
+      "Black cat at a window",
+      "Grandpa mid-shave",
+      "Astronaut at a porthole",
+      "Potter with a blue bowl",
+      "Baby asleep on Dad's shoulder"
+    ],
+    "opening": "A black cat staring out from between yellow curtains.",
+    "selected": "Black cat at a window",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14112,
+      "output_tokens": 2776,
+      "reasoning_output_tokens": 2478
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

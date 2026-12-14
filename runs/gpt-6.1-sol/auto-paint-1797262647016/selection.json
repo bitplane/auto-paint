@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Animal Life",
+      "Plants and Flowers",
+      "People and Portraits",
+      "Vehicles and Machines",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Still Life",
+      "Abstract Patterns"
+    ],
+    "selected": "People and Portraits",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13058,
+      "output_tokens": 348,
+      "reasoning_output_tokens": 297
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A child with a red balloon",
+      "A chef holding a birthday cake",
+      "A grandmother knitting in an armchair",
+      "Two dancers under a spotlight",
+      "A swimmer sitting at the pool's edge",
+      "A farmer holding a pitchfork",
+      "A woman in profile with a yellow scarf",
+      "A guitarist on a stool"
+    ],
+    "opening": "My subject is a guitarist on a stool.",
+    "selected": "A guitarist on a stool",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13132,
+      "output_tokens": 1173,
+      "reasoning_output_tokens": 895
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

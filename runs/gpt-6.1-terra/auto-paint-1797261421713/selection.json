@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "Landscapes and Nature",
+      "People and Portraits",
+      "Cities and Buildings",
+      "Food and Drinks",
+      "Vehicles and Transport",
+      "Space and Astronomy",
+      "Fantasy and Mythology",
+      "Abstract Art"
+    ],
+    "selected": "Fantasy and Mythology",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 57,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon over a castle",
+      "Mermaid on a rock",
+      "Unicorn in a meadow",
+      "Wizard and a moon",
+      "Phoenix rising",
+      "Troll under a bridge",
+      "Pegasus in the clouds",
+      "Kraken and a ship"
+    ],
+    "opening": "A wizard raises a staff beneath a yellow moon.",
+    "selected": "Wizard and a moon",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13068,
+      "output_tokens": 179,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

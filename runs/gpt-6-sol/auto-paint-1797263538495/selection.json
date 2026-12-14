@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Architecture",
+      "Portraits",
+      "Animals",
+      "Plants",
+      "Food and drink",
+      "Vehicles",
+      "Space scenes",
+      "Fantasy scenes",
+      "Abstract designs"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12542,
+      "output_tokens": 402,
+      "reasoning_output_tokens": 358
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy mountain lake",
+      "Red desert mesa",
+      "Lighthouse on a cliff",
+      "Wheat field and barn",
+      "Forest waterfall",
+      "Tropical beach",
+      "Volcano at sunset",
+      "Misty marsh"
+    ],
+    "opening": "A white lighthouse will stand above dark rocks and blue waves.",
+    "selected": "Lighthouse on a cliff",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12615,
+      "output_tokens": 947,
+      "reasoning_output_tokens": 733
+    }
+  },
+  "model": "gpt-6-sol"
+}

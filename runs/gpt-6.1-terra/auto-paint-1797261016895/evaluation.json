@@ -1,0 +1,28 @@
+{
+  "description": "An orange ringed planet floats among stars against a dark blue sky.",
+  "flaw": "The planet’s dark bands have slightly uneven, angular edges.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold ringed planet in deep space",
+  "line": "I think the planet came out all right, though the bands are a bit uneven.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright ring frames the planet clearly and balances the composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 67,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13139,
+      "output_tokens": 55,
+      "reasoning_output_tokens": 18
+    }
+  }
+}

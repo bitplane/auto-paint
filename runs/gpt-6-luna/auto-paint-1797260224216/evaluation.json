@@ -1,0 +1,28 @@
+{
+  "description": "A purple hippo stands in a blue pond beneath a pale moon against a dark red sky.",
+  "flaw": "Thin stray lines across the pond and sky make the picture look unfinished.",
+  "flaw_severity": "minor",
+  "intended_subject": "Elephant at a watering hole",
+  "line": "A purple hippo stands in a blue pond beneath a pale moon against a dark red sky.",
+  "matches": false,
+  "model": "gpt-6-luna",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "The rounded shapes and contrasting colors make the hippo easy to recognize.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12978,
+      "output_tokens": 76,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12524,
+      "output_tokens": 19,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

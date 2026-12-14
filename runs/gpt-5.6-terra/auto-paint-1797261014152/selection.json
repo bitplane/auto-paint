@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Animals and Wildlife",
+      "Landscapes and Nature",
+      "People and Portraits",
+      "Buildings and Cities",
+      "Space and Planets",
+      "Underwater Worlds",
+      "Food and Treats",
+      "Vehicles and Machines",
+      "Fantasy and Magic",
+      "Patterns and Abstract Art"
+    ],
+    "selected": "Fantasy and Magic",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 77,
+      "reasoning_output_tokens": 15
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon over a castle",
+      "Wizard’s potion table",
+      "Fairy mushroom village",
+      "Unicorn by a moonlit lake",
+      "Crystal cave portal",
+      "Flying magic carpet",
+      "Mermaid treasure chest",
+      "Enchanted forest doorway"
+    ],
+    "opening": "An old tree opens to reveal a glowing secret doorway.",
+    "selected": "Enchanted forest doorway",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12461,
+      "output_tokens": 234,
+      "reasoning_output_tokens": 39
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

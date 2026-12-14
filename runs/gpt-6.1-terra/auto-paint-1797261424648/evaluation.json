@@ -1,0 +1,28 @@
+{
+  "description": "A yellow moon and stars shine over green mountains and black pine trees at night.",
+  "flaw": "The overlapping tree shapes merge into a large black mass along the bottom.",
+  "flaw_severity": "minor",
+  "intended_subject": "A moonlit forest at night with layered pine trees and stars",
+  "line": "I think the night scene came through, though the trees may have blended together a bit.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bold silhouettes and limited colors create a clear nighttime scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 71,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13147,
+      "output_tokens": 36,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

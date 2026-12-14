@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Animal portraits",
+      "Landscape scenes",
+      "Cityscapes",
+      "Underwater worlds",
+      "Outer space",
+      "Fantasy realms",
+      "Still life arrangements",
+      "Botanical gardens",
+      "Abstract compositions",
+      "Sports scenes"
+    ],
+    "selected": "Botanical gardens",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12388,
+      "output_tokens": 59,
+      "reasoning_output_tokens": 9
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Glasshouse pond",
+      "Rose arch walkway",
+      "Cactus house",
+      "Japanese garden gate",
+      "Palm avenue",
+      "Orchid display",
+      "Fern grotto",
+      "Bee hotel border"
+    ],
+    "opening": "A shady fern grotto with a small waterfall.",
+    "selected": "Fern grotto",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12461,
+      "output_tokens": 210,
+      "reasoning_output_tokens": 41
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

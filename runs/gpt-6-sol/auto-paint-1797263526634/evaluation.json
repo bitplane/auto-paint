@@ -1,0 +1,28 @@
+{
+  "description": "A brown owl sits on a tree branch beneath a yellow sun against a blue sky.",
+  "flaw": "The owl’s thin feet are hard to distinguish from the branch.",
+  "flaw_severity": "minor",
+  "intended_subject": "A wide-eyed owl perched on a sturdy tree branch under a leafy canopy",
+  "line": "I think the owl in the tree comes across, though I can see its thin feet get lost against the branch.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The owl’s bright eyes and warm colors make it a clear focal point.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 133,
+      "reasoning_output_tokens": 57
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12705,
+      "output_tokens": 41,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

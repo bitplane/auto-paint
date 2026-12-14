@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Still Lifes",
+      "Portraits",
+      "Wildlife",
+      "Botanical Scenes",
+      "Abstract Patterns",
+      "Fantasy Worlds",
+      "Cultural Celebrations"
+    ],
+    "selected": "Cultural Celebrations",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11085,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Diwali diyas",
+      "Lunar New Year parade",
+      "Day of the Dead altar",
+      "Hanukkah menorah",
+      "Holi powder toss",
+      "Eid lantern evening",
+      "Midsummer maypole dance",
+      "Oktoberfest toast"
+    ],
+    "opening": "I’ll paint friends tossing bright clouds of colored powder.",
+    "selected": "Holi powder toss",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11159,
+      "output_tokens": 711,
+      "reasoning_output_tokens": 516
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "Plants",
+      "People",
+      "Food",
+      "Vehicles",
+      "Buildings",
+      "Space",
+      "Fantasy",
+      "Abstract Art"
+    ],
+    "selected": "Abstract Art",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 8
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunset over the sea",
+      "Rainy city street",
+      "Mountain village",
+      "Flowers in a vase",
+      "Sailboats on a lake",
+      "Forest at night",
+      "Desert dunes",
+      "Bird on a branch"
+    ],
+    "opening": "Dark tree shapes stand under a yellow moon.",
+    "selected": "Forest at night",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11904,
+      "input_tokens": 13066,
+      "output_tokens": 258,
+      "reasoning_output_tokens": 13
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

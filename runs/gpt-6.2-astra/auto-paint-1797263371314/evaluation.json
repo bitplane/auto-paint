@@ -1,0 +1,28 @@
+{
+  "description": "A smiling green frog sits on a lily pad in rippling water while a dragonfly hovers beside it.",
+  "flaw": "The lower edge of the smile looks slightly ragged near its right corner.",
+  "flaw_severity": "minor",
+  "intended_subject": "A smiling green frog perched on a lily pad in a blue pond",
+  "line": "I framed my frog with that wide lily pad and rings of ripples, then gave it a dragonfly to look up at—pretty clever of me.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The wide lily pad and concentric ripples frame the frog, and the small dragonfly draws the eye toward its upturned gaze.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14651,
+      "output_tokens": 217,
+      "reasoning_output_tokens": 106
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14198,
+      "output_tokens": 49,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

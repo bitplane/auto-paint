@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Cities and architecture",
+      "Animals and wildlife",
+      "People and portraits",
+      "Plants and flowers",
+      "Food and drink",
+      "Vehicles and transport",
+      "Space and astronomy",
+      "Fantasy worlds",
+      "Abstract patterns"
+    ],
+    "selected": "Abstract patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12990,
+      "output_tokens": 740,
+      "reasoning_output_tokens": 687
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Patchwork farmland",
+      "Zigzag mountain range",
+      "Concentric pond ripples",
+      "Striped beach umbrellas",
+      "Spiral seashells on sand",
+      "Mosaic city skyline",
+      "Geometric flower garden",
+      "Triangular sailboats on waves"
+    ],
+    "opening": "I'm painting spiral seashells on sand.",
+    "selected": "Spiral seashells on sand",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13062,
+      "output_tokens": 1083,
+      "reasoning_output_tokens": 913
+    }
+  },
+  "model": "gpt-6-astra"
+}

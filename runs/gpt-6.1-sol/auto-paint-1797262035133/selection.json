@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Wildlife",
+      "Botanical Art",
+      "Still Life",
+      "Architecture",
+      "Vehicles",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Art"
+    ],
+    "selected": "Architecture",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13058,
+      "output_tokens": 158,
+      "reasoning_output_tokens": 112
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert adobe village",
+      "Gothic cathedral",
+      "Japanese pagoda",
+      "Canal houses",
+      "Coastal lighthouse",
+      "Modern glass tower",
+      "Medieval castle",
+      "Greek island chapel"
+    ],
+    "opening": "A pointed cathedral rises above a quiet stone square.",
+    "selected": "Gothic cathedral",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13129,
+      "output_tokens": 225,
+      "reasoning_output_tokens": 37
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

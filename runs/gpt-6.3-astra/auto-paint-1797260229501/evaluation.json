@@ -1,0 +1,28 @@
+{
+  "description": "A rocky arch frames the low sun and its golden reflection on the sea.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "A sunlit rocky sea arch framing a low sun over turquoise surf",
+  "line": "I nailed the depth of that arch with sunlit orange rock against deep purple shadows.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 10,
+  "strength": "The contrast between sunlit orange rock and deep purple shadows gives the arch striking depth.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 254,
+      "reasoning_output_tokens": 191
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12264,
+      "output_tokens": 230,
+      "reasoning_output_tokens": 193
+    }
+  }
+}

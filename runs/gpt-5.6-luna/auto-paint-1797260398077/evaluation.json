@@ -1,0 +1,28 @@
+{
+  "description": "A stylized landscape shows purple mountains under a yellow sun, with a blue kite-like shape and curved blue line in the dark green foreground.",
+  "flaw": "The blue foreground object is ambiguous, awkwardly cropped, and appears disconnected from its curved line.",
+  "flaw_severity": "major",
+  "intended_subject": "A bold river valley landscape with mountains, a winding blue river, green banks, and a warm sun",
+  "line": "I was aiming for a bold river valley, but my river turned into a cropped blue kite with a line it clearly doesn’t belong to.",
+  "matches": true,
+  "model": "gpt-5.6-luna",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The bold, limited color palette and repeating mountain shapes create a clear graphic composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11696,
+      "output_tokens": 251,
+      "reasoning_output_tokens": 157
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11269,
+      "output_tokens": 120,
+      "reasoning_output_tokens": 72
+    }
+  }
+}

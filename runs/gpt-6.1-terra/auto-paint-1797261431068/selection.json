@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers and Plants",
+      "People",
+      "Buildings",
+      "Vehicles",
+      "Food and Drink",
+      "Outer Space",
+      "Mythical Creatures",
+      "Abstract Patterns"
+    ],
+    "selected": "Animals",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12994,
+      "output_tokens": 178,
+      "reasoning_output_tokens": 130
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A fox in a snowy forest",
+      "A whale beneath a sailboat",
+      "A frog on a lily pad",
+      "A camel crossing desert dunes",
+      "A cat on a windowsill",
+      "A penguin on an ice floe",
+      "A butterfly over a meadow",
+      "An owl on a moonlit branch"
+    ],
+    "opening": "Let's try a penguin on an ice floe.",
+    "selected": "A penguin on an ice floe",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13065,
+      "output_tokens": 258,
+      "reasoning_output_tokens": 66
+    }
+  },
+  "model": "gpt-6.1-terra"
+}
