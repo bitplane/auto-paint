@@ -6,6 +6,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-11-22",
+      "released": "2026-10-26",
+      "family": "GPT Terra",
       "tier": 3,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -152,6 +154,8 @@
       "maker": "Anthropic",
       "harness": "claude",
       "date": "2026-11-23",
+      "released": "2026-11-09",
+      "family": "Claude Fable",
       "tier": 1,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -298,6 +302,8 @@
       "maker": "Anthropic",
       "harness": "claude",
       "date": "2026-11-23",
+      "released": "2026-10-07",
+      "family": "Claude Haiku",
       "tier": 4,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -446,6 +452,8 @@
       "maker": "Anthropic",
       "harness": "claude",
       "date": "2026-11-23",
+      "released": "2026-09-22",
+      "family": "Claude Opus",
       "tier": 2,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -592,6 +600,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-11-23",
+      "released": "2026-09-22",
+      "family": "GPT Luna",
       "tier": 4,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -738,6 +748,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-11-23",
+      "released": "2026-11-17",
+      "family": "GPT Astra",
       "tier": 1,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -884,6 +896,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-11-23",
+      "released": "2026-11-17",
+      "family": "GPT Sol",
       "tier": 2,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1030,6 +1044,8 @@
       "maker": "xAI",
       "harness": "grok",
       "date": "2026-11-23",
+      "released": "2026-09-21",
+      "family": "Grok",
       "tier": 1,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1154,6 +1170,8 @@
       "maker": "Meta",
       "harness": "muse",
       "date": "2026-11-23",
+      "released": "2026-11-09",
+      "family": "Muse Ember",
       "tier": 3,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1302,6 +1320,8 @@
       "maker": "Meta",
       "harness": "muse",
       "date": "2026-11-23",
+      "released": "2026-09-02",
+      "family": "Muse Spark",
       "tier": 2,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1449,6 +1469,8 @@
       "maker": "Meta",
       "harness": "muse",
       "date": "2026-11-23",
+      "released": "2026-10-12",
+      "family": "Muse Wonder",
       "tier": 1,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1590,6 +1612,8 @@
       "maker": "Google",
       "harness": "agy",
       "date": "2026-11-24",
+      "released": "2026-10-13",
+      "family": "Gemini Argon",
       "tier": 1,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1682,6 +1706,8 @@
       "maker": "Google",
       "harness": "agy",
       "date": "2026-11-24",
+      "released": "2026-11-10",
+      "family": "Gemini Carbon",
       "tier": 1,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1774,6 +1800,8 @@
       "maker": "Google",
       "harness": "agy",
       "date": "2026-11-24",
+      "released": "2026-11-12",
+      "family": "Gemini Hydrogen",
       "tier": 3,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -1893,6 +1921,8 @@
       "maker": "Google",
       "harness": "agy",
       "date": "2026-11-24",
+      "released": "2026-11-18",
+      "family": "Gemini Neon",
       "tier": 2,
       "paintrs_version": "0.1.3",
       "runs": [
@@ -2012,6 +2042,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-12-11",
+      "released": "2026-12-11",
+      "family": "GPT Astra",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2158,6 +2190,8 @@
       "maker": "Anthropic",
       "harness": "claude",
       "date": "2026-12-12",
+      "released": "2026-09-28",
+      "family": "Claude Sonnet",
       "tier": 3,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2304,6 +2338,8 @@
       "maker": "DeepSeek",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-09-10",
+      "family": "DeepSeek Flash",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2401,6 +2437,8 @@
       "maker": "DeepSeek",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-10-17",
+      "family": "DeepSeek Flash",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2497,6 +2535,8 @@
       "maker": "Z.ai",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-08-26",
+      "family": "GLM Flash",
       "tier": 3,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2594,6 +2634,8 @@
       "maker": "Z.ai",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-12-02",
+      "family": "GLM",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2689,6 +2731,8 @@
       "maker": "Z.ai",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-04-01",
+      "family": "GLM-V",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2728,6 +2772,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-12-12",
+      "released": "2026-07-09",
+      "family": "GPT Luna",
       "tier": 4,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -2875,6 +2921,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-12-12",
+      "released": "2026-09-04",
+      "family": "GPT Astra",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3021,6 +3069,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-12-12",
+      "released": "2026-09-22",
+      "family": "GPT Sol",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3167,6 +3217,8 @@
       "maker": "OpenAI",
       "harness": "codex",
       "date": "2026-12-12",
+      "released": "2026-09-29",
+      "family": "GPT Sol",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3313,6 +3365,8 @@
       "maker": "Google",
       "harness": "agy",
       "date": "2026-12-12",
+      "released": "2026-09-02",
+      "family": "Gemini Flash",
       "tier": 4,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3405,6 +3459,8 @@
       "maker": "xAI",
       "harness": "grok",
       "date": "2026-12-12",
+      "released": "2026-08-12",
+      "family": "Grok",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3472,6 +3528,8 @@
       "maker": "Tencent",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-11-04",
+      "family": "Hy",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3540,6 +3598,8 @@
       "maker": "Thinking Machines",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-11-09",
+      "family": "Inkling Small",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3663,6 +3723,8 @@
       "maker": "Moonshot",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-10-23",
+      "family": "Kimi Pro",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3758,6 +3820,8 @@
       "maker": "Xiaomi",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-09-21",
+      "family": "MiMo Pro",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3853,6 +3917,8 @@
       "maker": "MiniMax",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-12-03",
+      "family": "MiniMax M",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -3949,6 +4015,8 @@
       "maker": "Alibaba",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-09-03",
+      "family": "Qwen Max",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -4073,6 +4141,8 @@
       "maker": "Alibaba",
       "harness": "opencode",
       "date": "2026-12-12",
+      "released": "2026-11-16",
+      "family": "Qwen Max",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -4168,6 +4238,8 @@
       "maker": "Anthropic",
       "harness": "claude",
       "date": "2026-12-13",
+      "released": "2026-09-01",
+      "family": "Claude Fable",
       "tier": 1,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -4314,6 +4386,8 @@
       "maker": "Anthropic",
       "harness": "claude",
       "date": "2026-12-13",
+      "released": "2026-07-24",
+      "family": "Claude Opus",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -4461,6 +4535,8 @@
       "maker": "Tencent",
       "harness": "opencode",
       "date": "2026-12-13",
+      "released": "2026-11-16",
+      "family": "Hy Flash",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -4556,6 +4632,8 @@
       "maker": "Meta",
       "harness": "muse",
       "date": "2026-12-13",
+      "released": "2026-12-08",
+      "family": "Muse Ember",
       "tier": 3,
       "paintrs_version": "0.1.4",
       "runs": [
@@ -4702,6 +4780,8 @@
       "maker": "Alibaba",
       "harness": "opencode",
       "date": "2026-12-13",
+      "released": "2026-12-04",
+      "family": "Qwen 35B-A3B",
       "tier": 2,
       "paintrs_version": "0.1.4",
       "runs": [

@@ -54,6 +54,10 @@ function month(iso) {
   return new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
 }
 
+function day(iso) {
+  return iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "—";
+}
+
 // Each picture links to the video it's in, at the second its run starts. Many pictures share a video.
 function videoAt(run) {
   if (!run.video) return null;
@@ -108,6 +112,7 @@ const SORTS = {
   place: (model) => model.summary.place ?? Infinity,
   time: (model) => model.summary.time ?? Infinity,
   cost: (model) => model.summary.cost ?? Infinity,
+  released: (model) => model.released ?? "",
   date: (model) => model.date,
 };
 
@@ -159,6 +164,7 @@ function render() {
     el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
     el("td", { class: "num" }, duration(model.summary.time)),
     el("td", { class: "num" }, money(model.summary.cost)),
+    el("td", { class: "num" }, day(model.released)),
     el("td", { class: "num" }, month(model.date)),
   )));
 
@@ -240,7 +246,9 @@ function modelWindow(model) {
   return el("section", { class: "window model", id: model.id, "aria-labelledby": `${model.id}-title` },
     el("h2", { class: "titlebar" },
       el("span", { id: `${model.id}-title` }, model.name),
-      el("span", { class: "meta" }, `${model.maker} · ${month(model.date)}`)),
+      el("span", { class: "meta" }, model.released
+        ? `${model.maker} · released ${day(model.released)} · tested ${month(model.date)}`
+        : `${model.maker} · tested ${month(model.date)}`)),
     el("div", { class: "pane" },
       el("p", { class: "summary-line" },
         "Total time ", el("strong", {}, duration(time)),

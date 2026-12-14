@@ -36,6 +36,8 @@ def check(results):
     """Every image the JSON names exists, and every image in site/images is named."""
     named = set()
     for model in results["models"]:
+        if "released" in model and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", model["released"]):
+            raise ValueError(f"{model['id']}: released must be YYYY-MM-DD")
         for run in model["runs"]:
             if run.get("video") and not run["video"].startswith("https://"):
                 raise ValueError(f"{model['id']}: video must be an https:// URL")
@@ -133,6 +135,10 @@ def add(options):
         "maker": maker,
         "harness": harness,
         "date": min(started(run.video.parent) for run in runs),
+        # When the model came out, for the release order; the date above is when it was tested.
+        "released": options.released or settings.get("released") or previous.get("released"),
+        # The line it belongs to, such as "GPT Sol": its versions in release order show the line's progress.
+        "family": options.family or settings.get("family") or previous.get("family"),
         "tier": options.tier if options.tier is not None else settings.get("tier", previous.get("tier")),
         "paintrs_version": runs[0].paintrs_version,
         "runs": entries,
@@ -295,6 +301,8 @@ def main():
     adding.add_argument("--timing", type=Path, help="the .timing.json written beside the model's video")
     adding.add_argument("--id", help="site id; defaults to the run title as a slug")
     adding.add_argument("--maker", help="who makes the model; defaults from the harness")
+    adding.add_argument("--family", help='the line the model belongs to, such as "GPT Sol"; kept from the site when left out')
+    adding.add_argument("--released", help="the model's release date, YYYY-MM-DD; kept from the site when left out")
     adding.add_argument("--tier", type=int,
                         help="1 for the maker's flagship line, then 2, 3... for cheaper lines; the page lists low tiers first")
     linking = commands.add_parser("link", help="set or clear the video of a model that has one to itself")
