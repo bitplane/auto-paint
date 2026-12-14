@@ -7,24 +7,28 @@ names, paths or URLs reach the judge. It answers with its picks, best first,
 and any it bins, and the answer goes in ranking/judges/<judge>.jsonl with the
 settings that produced it, so later runs with other settings can be told apart.
 
-By default the judge carries on from its own answers: like a person, it is
-shown the grid its own ranking so far is least sure about. --replay PERSON
-gives it the grids a person answered instead, which `rank.py compare` can
-then set side by side.
+The judge carries on from its own answers: like a person, it is shown the
+grid its own ranking so far is least sure about, so new pictures come first.
+That is the way to run a judge, new or old.
 
     judge.py claude-opus-5.5 --model claude-opus-5-5 --grids 50
-    judge.py claude-opus-5.5 --model claude-opus-5-5 --replay gaz
+
+--replay PERSON gives it the grids a person answered instead, for `rank.py
+compare` to set side by side. That check of AI judges against people is
+done: don't replay for a new judge or a new batch, only for a new question.
 
 Name a judge for its model and version, as the site names models where it can (claude-opus-5.5,
 gpt-6.1-terra), so answers can be filtered by maker and family later; --model is the id the
 harness wants, if that differs.
 
-Two harnesses so far: claude (Claude Code's `claude -p`, stripped of its own
-prompt, tools and MCP servers) and codex (`codex exec`, read-only, no user
-config). Codex reports tokens but no cost: --price gives the per-million rates
-to estimate one from.
+Three harnesses so far: claude (Claude Code's `claude -p`, stripped of its own
+prompt, tools and MCP servers), codex (`codex exec`, read-only, no user
+config) and gemini (the Gemini API, with the key in ~/.gemini-api-key). Codex
+and Gemini report tokens but no cost: --price gives the per-million rates to
+estimate one from.
 
-    judge.py gpt-6.1-terra --harness codex --price 0.75,0.075,4.5 --replay gaz
+    judge.py gpt-6.1-terra --harness codex --price 0.75,0.075,4.5 --grids 30
+    judge.py gemini-4-hydrogen --harness gemini --price 1.5,0.075,7.5 --grids 50
 """
 
 import argparse
@@ -38,6 +42,8 @@ import random
 import subprocess
 import tempfile
 import threading
+import urllib.error
+import urllib.request
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -126,7 +132,36 @@ def ask_codex(picture, prompt, settings, workdir):
     return text, cost
 
 
-HARNESSES = {"claude": ask_claude, "codex": ask_codex}
+def ask_gemini(picture, prompt, settings, workdir):
+    """One Gemini API call with the picture inline; the key is read from ~/.gemini-api-key.
+    Returns (reply text, estimated cost or None): thinking tokens are billed as output."""
+    key = (Path.home() / ".gemini-api-key").read_text().strip()
+    config = {"responseMimeType": "application/json"}
+    if settings.get("effort"):
+        config["thinkingConfig"] = {"thinkingLevel": settings["effort"]}
+    body = {"systemInstruction": {"parts": [{"text": SYSTEM}]}, "generationConfig": config,
+            "contents": [{"role": "user", "parts": [
+                {"inline_data": {"mime_type": "image/png", "data": base64.b64encode(picture).decode()}},
+                {"text": prompt}]}]}
+    request = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{settings['model']}:generateContent",
+        data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
+    try:
+        reply = json.load(urllib.request.urlopen(request, timeout=300))
+    except urllib.error.HTTPError as error:
+        raise RuntimeError(f"gemini HTTP {error.code}: {error.read().decode()[:400]}") from None
+    parts = reply["candidates"][0]["content"]["parts"]
+    text = "".join(part.get("text", "") for part in parts if not part.get("thought"))
+    usage, cost = reply.get("usageMetadata", {}), None
+    if settings.get("price"):
+        fresh, cached, out = settings["price"]
+        hits = usage.get("cachedContentTokenCount", 0)
+        cost = ((usage.get("promptTokenCount", 0) - hits) * fresh + hits * cached
+                + (usage.get("candidatesTokenCount", 0) + usage.get("thoughtsTokenCount", 0)) * out) / 1e6
+    return text, cost
+
+
+HARNESSES = {"claude": ask_claude, "codex": ask_codex, "gemini": ask_gemini}
 
 
 def judge_grid(grid, subjects, settings, workdir):
@@ -153,7 +188,7 @@ def main():
     parser.add_argument("--price", help="dollars per million fresh input, cached input and output tokens, "
                         "such as 0.75,0.075,4.5, to estimate costs a harness doesn't report")
     parser.add_argument("--grids", type=int, help="how many grids to judge (default 20, or all of a replay)")
-    parser.add_argument("--replay", metavar="PERSON", help="judge the grids this person answered instead")
+    parser.add_argument("--replay", metavar="PERSON", help="judge the grids this person answered instead, to compare the two; not for new judges")
     parser.add_argument("--jobs", type=int, default=4, help="grids at once when replaying (default 4)")
     options = parser.parse_args()
 

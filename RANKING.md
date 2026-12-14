@@ -61,15 +61,20 @@ They never mix with people's: their answers go in `ranking/judges/`, and `rank.p
 
 ```sh
 python3 scripts/judge.py claude-opus-5.5 --model claude-opus-5-5 --grids 50
-python3 scripts/judge.py claude-opus-5.5 --model claude-opus-5-5 --replay gaz
+python3 scripts/judge.py gemini-4-hydrogen --harness gemini --price 1.5,0.075,7.5 --grids 50
 ```
 
 A judge sees one image laid out like the ranking page: nine pictures, each captioned with its number and
 what it was meant to be. It never sees which model drew them, nor any file name or address. It runs with no
 tools from an empty folder, and answers with its picks, best first, and anything it bins.
 
-Like a person, it carries on from its own answers, and is shown the grid they are least sure about.
-`--replay PERSON` gives it the grids that person answered instead, so the two can be set side by side:
+Like a person, it carries on from its own answers, and is shown the grid they are least sure about, so
+new pictures come up first. That is all a judge needs, new or old.
+
+`--replay PERSON` gives it the grids a person answered instead. It was for checking that AI judges rank
+anything like people do, and that check is done, so don't replay for a new judge or a new batch: a person's
+grids are old pictures by the time a judge gets them. Replay only to answer a new question about a judge
+against a person, then set the two side by side:
 
 ```sh
 python3 scripts/rank.py compare gaz claude-opus-5.5 --models
