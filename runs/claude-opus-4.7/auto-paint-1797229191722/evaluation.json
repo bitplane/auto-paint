@@ -1,0 +1,120 @@
+{
+  "description": "A purple-lidded light blue jar or container filled with scattered colorful dots in red, yellow, green, blue, and pink.",
+  "flaw": "A stray white oval sits on the left edge, breaking the jar outline and looking like an unintended smudge.",
+  "flaw_severity": "minor",
+  "intended_subject": "A jar of jelly beans with a lid and colorful oval beans inside",
+  "line": "I think the jar of jelly beans came through, though that stray oval on the edge wasn't meant to escape. Bit of a smudge, sorry.",
+  "matches": true,
+  "model": "claude-opus-4-7",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Cheerful variety of dot colors spread across the container reads clearly as candy or gumballs.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2356,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2356,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.030165,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 6,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2356,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2356,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 6,
+          "output_tokens": 263,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 2356,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2356,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.030165,
+          "inputTokens": 6,
+          "maxOutputTokens": 64000,
+          "outputTokens": 263,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 263,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.013985,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1887,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1887,
+          "output_tokens": 182,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.013985,
+          "inputTokens": 1887,
+          "maxOutputTokens": 64000,
+          "outputTokens": 182,
+          "provider": "firstParty",
+          "thinkingTokens": 45,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 182,
+      "output_tokens_details": {
+        "thinking_tokens": 45
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

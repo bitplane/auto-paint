@@ -1,0 +1,30 @@
+{
+  "description": "A flat cartoon scene of a gray elephant drinking from a blue pond on green grass, with an orange sky, yellow sun, white clouds, birds, and a tree.",
+  "flaw": "The trunk ends awkwardly at the pond with a detached-looking gray tip, and the tree canopy floats above a thin trunk that seems disconnected.",
+  "flaw_severity": "minor",
+  "intended_subject": "An elephant standing beside a blue waterhole under a warm savanna sky, with sun and acacia tree",
+  "line": "An elephant at a waterhole, more or less. I hear the trunk tip looks a bit loose and the tree isn't quite joined up, so maybe that needs another pass.",
+  "matches": true,
+  "model": "openrouter/z-ai/glm-5.4",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The elephant's body, ear, eye, trunk, and white toenails are clearly placed and readable against simple layered sky and ground bands.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0020344,
+      "input_tokens": 1054,
+      "output_tokens": 127,
+      "reasoning_tokens": 0
+    },
+    "comparison": {
+      "cache_read_tokens": 192,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00122332,
+      "input_tokens": 417,
+      "output_tokens": 46,
+      "reasoning_tokens": 88
+    }
+  }
+}

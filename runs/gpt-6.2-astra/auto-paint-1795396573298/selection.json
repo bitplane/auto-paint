@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals",
+      "Plant life",
+      "People",
+      "Architecture",
+      "Vehicles",
+      "Food and drink",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract patterns"
+    ],
+    "selected": "Outer space",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16702,
+      "output_tokens": 699,
+      "reasoning_output_tokens": 631
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "Lunar bootprints",
+      "Rocket launch",
+      "Comet above the pines",
+      "Mars rover",
+      "Spiral galaxy",
+      "Twin sunset",
+      "Flying saucer over a farm"
+    ],
+    "opening": "Let's paint two suns sinking behind the dunes.",
+    "selected": "Twin sunset",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16786,
+      "output_tokens": 2205,
+      "reasoning_output_tokens": 1939
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

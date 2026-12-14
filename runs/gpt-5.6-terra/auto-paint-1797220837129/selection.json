@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Portraits",
+      "Vehicles",
+      "Buildings",
+      "Plants and flowers",
+      "Food",
+      "Outer space",
+      "Underwater scenes",
+      "Fantasy worlds"
+    ],
+    "selected": "Vehicles",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 43,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Yellow taxi at a city corner",
+      "Red tractor in a field",
+      "Sailboat on blue water",
+      "Steam train at a station",
+      "Space rocket lifting off",
+      "Ice-cream van by the beach",
+      "Hot-air balloon over hills",
+      "Fire engine outside a house"
+    ],
+    "opening": "I'll paint a colourful balloon floating above soft green hills.",
+    "selected": "Hot-air balloon over hills",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12455,
+      "output_tokens": 217,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

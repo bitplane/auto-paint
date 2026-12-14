@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Wild animals",
+      "Flowers and plants",
+      "Food and drinks",
+      "Cityscapes and architecture",
+      "Vehicles and transport",
+      "Outer space",
+      "Fantasy and folklore",
+      "Everyday objects",
+      "Abstract patterns"
+    ],
+    "selected": "Flowers and plants",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 1151,
+      "thinking_tokens": 1101,
+      "total_tokens": 1680
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflowers by a wooden fence",
+      "Water lilies on a blue pond",
+      "Saguaro cacti at sunset",
+      "A potted monstera on a windowsill",
+      "A row of red and yellow tulips",
+      "A cherry blossom branch",
+      "A green bamboo grove",
+      "A blue vase of daisies"
+    ],
+    "opening": "Today I'll paint a row of red and yellow tulips.",
+    "selected": "A row of red and yellow tulips",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 2073,
+      "thinking_tokens": 1889,
+      "total_tokens": 2727
+    }
+  },
+  "model": "gemini-4-neon-high"
+}

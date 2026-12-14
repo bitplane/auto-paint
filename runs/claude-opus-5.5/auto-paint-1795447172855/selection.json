@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes and scenery",
+      "Animals and wildlife",
+      "Flowers and plants",
+      "Food and drink",
+      "Vehicles and transport",
+      "Buildings and architecture",
+      "Space and astronomy",
+      "Underwater ocean life",
+      "Fantasy creatures",
+      "Abstract patterns"
+    ],
+    "selected": "Animals and wildlife",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 355,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 355,
+      "cache_read_input_tokens": 804,
+      "estimated_cost_usd": 0.0059288,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 355,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 355,
+          "cache_read_input_tokens": 804,
+          "input_tokens": 2,
+          "output_tokens": 146,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 355,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 355,
+          "cacheReadInputTokens": 804,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0059288,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 146,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 146,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A fox in a snowy field",
+      "Elephants at a watering hole",
+      "An owl on a moonlit branch",
+      "A whale breaching the ocean",
+      "Flamingos in a shallow lagoon",
+      "A giraffe beside an acacia tree",
+      "A sea turtle over a coral reef",
+      "Penguins on an ice floe"
+    ],
+    "opening": "I think I'll paint a giraffe next to an acacia tree.",
+    "selected": "A giraffe beside an acacia tree",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 751,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 751,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.0140864,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 751,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 751,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 398,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 751,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 751,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0140864,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 398,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 398,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "opus"
+}

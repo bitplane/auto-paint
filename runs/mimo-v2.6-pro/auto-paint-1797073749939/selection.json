@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "landscapes",
+      "animals",
+      "cityscapes",
+      "outer space",
+      "flowers",
+      "vehicles",
+      "seascapes",
+      "portraits",
+      "abstract patterns",
+      "still life fruit"
+    ],
+    "selected": "abstract patterns",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000235335,
+      "input_tokens": 315,
+      "output_tokens": 46,
+      "reasoning_tokens": 67
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ripple rings",
+      "Zigzag chevrons",
+      "Polka dot field",
+      "Mosaic tile grid",
+      "Curling spiral",
+      "Overlapping triangles",
+      "Wavy stripes",
+      "Checkerboard fade"
+    ],
+    "opening": "Sharp V-shaped bands stacking up in orange, navy and plain white.",
+    "selected": "Zigzag chevrons",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000623355,
+      "input_tokens": 429,
+      "output_tokens": 228,
+      "reasoning_tokens": 274
+    }
+  },
+  "model": "openrouter/xiaomi/mimo-v2.6-pro"
+}

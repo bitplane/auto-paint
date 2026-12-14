@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Mountain landscapes",
+      "Ocean seascapes",
+      "Human portraits",
+      "Wild animals",
+      "Flower bouquets",
+      "City skylines",
+      "Space scenes",
+      "Fantasy castles",
+      "Fruit still lifes",
+      "Sunset skies"
+    ],
+    "selected": "Fantasy castles",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fa-9393-74a2-a58e-e7b1d62321cb",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19520,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 255,
+          "reasoning_tokens": 194
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fa-9393-74a2-a58e-e7b1d62321cb",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sky castle",
+      "Moonlit fortress",
+      "Sunny hill castle",
+      "Ocean rock castle",
+      "Snowy mountain keep",
+      "Forest tower",
+      "Desert sandcastle palace",
+      "Ice crystal castle"
+    ],
+    "opening": "Picture a floating castle above the clouds.",
+    "selected": "Sky castle",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fa-a48f-7e63-a668-94443eaacc91",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19604,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 303,
+          "reasoning_tokens": 126
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fa-a48f-7e63-a668-94443eaacc91",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

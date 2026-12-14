@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 312.476,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/z-ai/glm-5.4",
+    "effort": "high"
+  },
+  "paintrs_version": "0.1.4"
+}

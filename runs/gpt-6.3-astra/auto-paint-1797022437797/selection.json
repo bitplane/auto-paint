@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Animal Kingdom",
+      "Underwater Worlds",
+      "Outer Space",
+      "Fantasy Realms",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Abstract Designs"
+    ],
+    "selected": "People and Portraits",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12126,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A fisherman on a pier",
+      "A woman in a sunhat",
+      "Two children on a seesaw",
+      "A jazz trumpeter",
+      "A baker at work",
+      "A couple dancing",
+      "A sleeping baby",
+      "A cyclist in the rain"
+    ],
+    "opening": "I'll draw a cyclist in a red raincoat riding past a streetlamp.",
+    "selected": "A cyclist in the rain",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12200,
+      "output_tokens": 199,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

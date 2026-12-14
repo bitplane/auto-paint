@@ -1,0 +1,28 @@
+{
+  "description": "Two hands reach toward a chessboard on a round wooden table, with a chess clock above the board and a cup of coffee to its left.",
+  "flaw": "The pale knight near the center-left blends into its cream square, making its silhouette harder to read.",
+  "flaw_severity": "minor",
+  "intended_subject": "An overhead park chess game with two players reaching across a round wooden table",
+  "line": "I had those hands reach in from opposite corners, and now your eye follows the action right across the board.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The hands reach in from opposite corners, drawing the eye across the board and giving the game a sense of motion.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 17353,
+      "output_tokens": 146,
+      "reasoning_output_tokens": 27
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16907,
+      "output_tokens": 40,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

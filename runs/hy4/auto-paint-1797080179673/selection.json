@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes & Nature",
+      "Animals & Wildlife",
+      "People & Portraits",
+      "Cities & Architecture",
+      "Space & Planets",
+      "Oceans & Sea Life",
+      "Fantasy & Fairytales",
+      "Plants & Flowers",
+      "Vehicles & Transport",
+      "Food & Still Life"
+    ],
+    "selected": "Vehicles & Transport",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001104243,
+      "input_tokens": 309,
+      "output_tokens": 63,
+      "reasoning_tokens": 717
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red double-decker bus in the rain",
+      "Steam train on a country bridge",
+      "White sailboat on blue waves",
+      "Biplane over green fields",
+      "Pink bicycle by a corner cafe",
+      "Yellow cable car over snowy hills",
+      "Silver rocket on a launch pad",
+      "Orange submarine under blue water"
+    ],
+    "opening": "Right, I'm doing a silver rocket on a launch pad.",
+    "selected": "Silver rocket on a launch pad",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.013735563,
+      "input_tokens": 426,
+      "output_tokens": 296,
+      "reasoning_tokens": 10546
+    }
+  },
+  "model": "openrouter/tencent/hy4"
+}

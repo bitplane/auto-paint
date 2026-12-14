@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Life",
+      "Animal Life",
+      "Flowers and Foliage",
+      "Human Portraits",
+      "Still Lifes",
+      "Space Scenes",
+      "Fantasy Worlds",
+      "Vehicles and Machines",
+      "Abstract Patterns"
+    ],
+    "selected": "Vehicles and Machines",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16702,
+      "output_tokens": 76,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Harbour tug",
+      "Hilltop cable car",
+      "Orchard tractor",
+      "Lunar rover",
+      "Fairground Ferris wheel",
+      "Canal drawbridge",
+      "Snowplough at dawn",
+      "Runway biplane"
+    ],
+    "opening": "Red seats dot a big white wheel above a striped ticket booth.",
+    "selected": "Fairground Ferris wheel",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16787,
+      "output_tokens": 281,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

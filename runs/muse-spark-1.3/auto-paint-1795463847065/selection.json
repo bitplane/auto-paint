@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Food",
+      "Buildings",
+      "Vehicles",
+      "Fantasy Scenes",
+      "Abstract Patterns"
+    ],
+    "selected": "Animals",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fc-1e6a-7651-a750-e216f431d289",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19520,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 750,
+          "reasoning_tokens": 662
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fc-1e6a-7651-a750-e216f431d289",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "sleepy orange cat",
+      "happy brown dog",
+      "blue bird on a branch",
+      "goldfish in a bowl",
+      "gray elephant",
+      "penguin on ice",
+      "cute green frog",
+      "monarch butterfly"
+    ],
+    "opening": "Let's do a blue bird on a branch",
+    "selected": "blue bird on a branch",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fc-4719-7ec2-9cf6-ab3233cc258a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19601,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 2366,
+          "reasoning_tokens": 2126
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fc-4719-7ec2-9cf6-ab3233cc258a",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

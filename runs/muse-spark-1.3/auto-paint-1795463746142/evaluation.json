@@ -1,0 +1,62 @@
+{
+  "description": "A white castle with red roofs sits on a floating brown platform under a yellow sun and white clouds.",
+  "flaw": "The castle is disconnected and floats above its platform and gray base.",
+  "flaw_severity": "major",
+  "intended_subject": "Sky castle floating island with towers and red roofs",
+  "line": "My sky castle turned out a bit wobbly — I left the whole thing hovering above its base.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat red, white, and turquoise colors with a clear symmetrical castle shape.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fd-3f02-72e3-a8b8-84b5180cae6e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20228,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 534,
+          "reasoning_tokens": 427
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fd-3f02-72e3-a8b8-84b5180cae6e",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fd-5168-7712-ab8b-135a9b1a406a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19733,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 444,
+          "reasoning_tokens": 387
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fd-5168-7712-ab8b-135a9b1a406a",
+        "kind": "run"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Floral gardens",
+      "Seascapes",
+      "Wildlife",
+      "City scenes",
+      "Still lifes",
+      "Portraits",
+      "Fantasy worlds",
+      "Space scenes",
+      "Abstract patterns"
+    ],
+    "selected": "Space scenes",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11081,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Moonlit crater",
+      "Rocket launch",
+      "Saturn and rings",
+      "Earth from orbit",
+      "Comet over a planet",
+      "Astronaut on Mars",
+      "Space station",
+      "Solar eclipse"
+    ],
+    "opening": "I’ll paint a blue Earth glowing against deep black space.",
+    "selected": "Earth from orbit",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11153,
+      "output_tokens": 267,
+      "reasoning_output_tokens": 77
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

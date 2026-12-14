@@ -1,0 +1,28 @@
+{
+  "description": "Colorful hillside houses overlook a turquoise sea with a sailboat, a palm tree, distant mountains, and a bright sun.",
+  "flaw": "The rightmost palm fronds are abruptly clipped by the frame.",
+  "flaw_severity": "minor",
+  "intended_subject": "A colourful Rio hillside with stacked bright houses, tropical mountains, and a blue bay",
+  "line": "I nailed those crisp, colourful houses stepping down the hill, with the open sea balancing the whole scene.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp, colorful buildings step down the hillside, balancing the open sea in a polished composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 778,
+      "reasoning_output_tokens": 673
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13222,
+      "output_tokens": 161,
+      "reasoning_output_tokens": 120
+    }
+  }
+}

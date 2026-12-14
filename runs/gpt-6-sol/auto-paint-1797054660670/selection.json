@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Wildlife",
+      "People",
+      "Cityscapes",
+      "Still lifes",
+      "Space scenes",
+      "Fantasy worlds",
+      "Vehicles",
+      "Abstract patterns"
+    ],
+    "selected": "Vehicles",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12538,
+      "output_tokens": 221,
+      "reasoning_output_tokens": 174
+    }
+  },
+  "idea": {
+    "candidates": [
+      "School bus at a crossing",
+      "Sailboat on a lake",
+      "Tractor in a field",
+      "Helicopter over rooftops",
+      "Bicycle by a fence",
+      "Train entering a tunnel",
+      "Rocket on a launchpad",
+      "Canoe on a river"
+    ],
+    "opening": "A green tractor sits among golden rows.",
+    "selected": "Tractor in a field",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12609,
+      "output_tokens": 312,
+      "reasoning_output_tokens": 131
+    }
+  },
+  "model": "gpt-6-sol"
+}

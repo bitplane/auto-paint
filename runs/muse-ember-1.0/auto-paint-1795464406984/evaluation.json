@@ -1,0 +1,62 @@
+{
+  "description": "A colorful geometric bird with spread wings flies under a yellow sun and white clouds on a blue sky.",
+  "flaw": "Tangled overlapping tail feathers at the bird's base look messy and distract from the otherwise clean geometric shapes.",
+  "flaw_severity": "minor",
+  "intended_subject": "a fiery phoenix with spread wings flying in a blue sky",
+  "line": "A colorful geometric bird with spread wings flies under a yellow sun and white clouds on a blue sky.",
+  "matches": false,
+  "model": "muse-ember-1.0",
+  "reaction": "mismatch",
+  "score": 7,
+  "strength": "Symmetrical, centered bird with bold flat-color wings gives a clear focal point and lively contrast against the sky-blue background.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a06-c5d4-7b42-a3ec-bafb41ac14e1",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20239,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1243,
+          "reasoning_tokens": 1091
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a06-c5d4-7b42-a3ec-bafb41ac14e1",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a06-d88d-75d2-9c31-c25d938e0e40",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19764,
+          "model": "muse-ember-1.0",
+          "output_tokens": 2544,
+          "reasoning_tokens": 2455
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a06-d88d-75d2-9c31-c25d938e0e40",
+        "kind": "run"
+      }
+    }
+  }
+}

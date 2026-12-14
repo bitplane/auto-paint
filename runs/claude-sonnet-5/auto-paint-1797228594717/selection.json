@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers",
+      "Space Scenes",
+      "Underwater Scenes",
+      "Abstract Patterns",
+      "Fantasy Creatures",
+      "Vehicles",
+      "Portraits",
+      "Weather Scenes"
+    ],
+    "selected": "Portraits",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1236,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1236,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.011418,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1236,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1236,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 647,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1236,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1236,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.011418,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 647,
+          "provider": "firstParty",
+          "thinkingTokens": 515,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 647,
+      "output_tokens_details": {
+        "thinking_tokens": 515
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Old fisherman's weathered face",
+      "Sleeping cat on a windowsill",
+      "Freckled kid with a gap-toothed grin",
+      "Robot head with a glowing eye",
+      "Owl face with round eyes",
+      "Woman in profile wearing a wide-brimmed hat",
+      "Grumpy bulldog with wrinkled jowls",
+      "Astronaut helmet reflecting starry skies"
+    ],
+    "opening": "Here's a woman in profile under a wide-brimmed hat.",
+    "selected": "Woman in profile wearing a wide-brimmed hat",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1376,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1376,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.061468,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1376,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1376,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 5596,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1376,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1376,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.061468,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 5596,
+          "provider": "firstParty",
+          "thinkingTokens": 5156,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 5596,
+      "output_tokens_details": {
+        "thinking_tokens": 5156
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5"
+}

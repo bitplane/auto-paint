@@ -1,0 +1,30 @@
+{
+  "description": "Three stepped pyramids made of stacked rectangles in decreasing size with a geometric sun in the upper right corner.",
+  "flaw": "Heavy random stippling on the largest pyramid clashes with the clean line style used elsewhere and obscures the structure.",
+  "flaw_severity": "major",
+  "intended_subject": "Snow-Capped Mountains",
+  "line": "Three stepped pyramids made of stacked rectangles in decreasing size with a geometric sun in the upper right corner.",
+  "matches": false,
+  "model": "openrouter/z-ai/glm-5v-turbo",
+  "reaction": "mismatch",
+  "score": 4,
+  "strength": "The varying sizes of the three pyramids create a basic sense of depth and landscape arrangement.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0027428,
+      "input_tokens": 969,
+      "output_tokens": 91,
+      "reasoning_tokens": 304
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0025644,
+      "input_tokens": 527,
+      "output_tokens": 10,
+      "reasoning_tokens": 473
+    }
+  }
+}

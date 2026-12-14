@@ -1,0 +1,27 @@
+{
+  "model": "gemini-4-neon-high",
+  "intended_subject": null,
+  "description": "Five alternating red and yellow tulips stand in a row in brown soil with green hills and two white clouds under a light blue sky.",
+  "score": 8,
+  "strength": "Clean multi-tone shading and highlights give the tulip petals, stems, and layered background clear depth and polish.",
+  "flaw": "Neighboring leaf tips meet and slightly cross in awkward tangents, and the bright green leaf highlights appear on inconsistent sides.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "insecure",
+  "line": "I guess it holds together, though I definitely let the leaf tips crowd each other and lost track of which side the light hits.",
+  "usage": {
+    "blind": {
+      "input_tokens": 1603,
+      "output_tokens": 126,
+      "thinking_tokens": 987,
+      "total_tokens": 2716
+    },
+    "comparison": {
+      "input_tokens": 473,
+      "output_tokens": 48,
+      "thinking_tokens": 797,
+      "total_tokens": 1318
+    }
+  },
+  "note": "Reviewed afterwards through the Gemini API with Auto Paint's review prompts, because the review didn't run when this was drawn."
+}

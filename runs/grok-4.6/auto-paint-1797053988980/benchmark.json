@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 271.395,
+  "options": {
+    "harness": "grok",
+    "model": "grok-4.6",
+    "effort": "low"
+  },
+  "paintrs_version": "0.1.4"
+}

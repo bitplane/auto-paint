@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Birds",
+      "Ocean Life",
+      "Flower Gardens",
+      "City Skylines",
+      "Outer Space",
+      "Mountain Landscapes",
+      "Fruit Still Life",
+      "Carnival Scenes",
+      "Abstract Patterns",
+      "Hot Air Balloons"
+    ],
+    "selected": "Ocean Life",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1195,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1195,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03107,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1195,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1195,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 143,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1195,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1195,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03107,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 143,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 143,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Clownfish in an anemone",
+      "Breaching humpback whale",
+      "Sea turtle over coral reef",
+      "Octopus on the seabed",
+      "Jellyfish in deep water",
+      "Shark silhouette at sunset",
+      "Seahorse in seagrass",
+      "Crab on a sandy beach"
+    ],
+    "opening": "How about a sea turtle gliding over a coral reef?",
+    "selected": "Sea turtle over coral reef",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1337,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1337,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04581,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1337,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1337,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 381,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1337,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1337,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04581,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 381,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 381,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-fable-5"
+}

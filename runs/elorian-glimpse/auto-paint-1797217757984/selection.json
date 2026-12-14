@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Flowers",
+      "Landscapes",
+      "Seascapes",
+      "Mountains",
+      "Sunsets",
+      "Birds",
+      "Butterflies",
+      "Fish",
+      "Forests",
+      "Abstract patterns"
+    ],
+    "selected": "Sunsets",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0051138,
+      "input_tokens": 473,
+      "output_tokens": 78,
+      "reasoning_tokens": 1532
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Beach palm sunset",
+      "City skyline sunset",
+      "Mountain lake sunset",
+      "Desert cactus sunset",
+      "Sailboat at sunset",
+      "Barn in a sunset field",
+      "Bridge over a sunset river",
+      "Hillside house sunset"
+    ],
+    "opening": "I'm painting a barn in a field at sunset.",
+    "selected": "Barn in a sunset field",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0026562,
+      "input_tokens": 597,
+      "output_tokens": 297,
+      "reasoning_tokens": 469
+    }
+  },
+  "model": "openrouter/elorian/glimpse"
+}

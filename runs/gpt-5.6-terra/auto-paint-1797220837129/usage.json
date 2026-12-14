@@ -1,0 +1,11 @@
+{
+  "backend": "codex",
+  "model": "gpt-5.6-terra",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 170496,
+    "input_tokens": 190840,
+    "output_tokens": 2622,
+    "reasoning_output_tokens": 1305
+  }
+}

@@ -3,3 +3,9 @@
 __pycache__/
 site/ranking.json
 site/ranking-models.json
+# Built from runs/ by scripts/site.py build
+site/results.json
+site/images/*
+!site/images/dropped/
+# Run recordings are too big for git
+runs/**/*.mp4

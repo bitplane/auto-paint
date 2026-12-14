@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still life",
+      "Wildlife",
+      "Flower gardens",
+      "Abstract patterns",
+      "Outer space",
+      "Fantasy worlds"
+    ],
+    "selected": "Outer space",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002409675,
+      "input_tokens": 332,
+      "output_tokens": 50,
+      "reasoning_tokens": 403
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet",
+      "Rocket launch",
+      "Astronaut on the Moon",
+      "Earth from orbit",
+      "Flying saucer over a farm",
+      "Spiral galaxy",
+      "Mars rover",
+      "Solar eclipse"
+    ],
+    "opening": "Picture a suited figure planting a flag beside grey craters, Earth above.",
+    "selected": "Astronaut on the Moon",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0210501,
+      "input_tokens": 456,
+      "output_tokens": 317,
+      "reasoning_tokens": 4455
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

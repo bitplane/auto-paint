@@ -63,13 +63,16 @@ PRIOR_SD = 2.0
 # The percentiles that bound a picture's range of places.
 RANGE = (5, 95)
 JUDGE = re.compile(r"^[a-z0-9][a-z0-9.-]{0,47}$")  # an AI judge is named for its model and version, dots and all
-IMAGE = re.compile(r"^images/[a-z0-9.-]+/[a-z0-9]+\.png$")
+IMAGE = re.compile(r"^images/[a-z0-9.-]+/[a-z0-9][a-z0-9.-]*\.png$")
 
 
 def pictures():
     """Every picture on the site, keyed by its image path."""
     found = {}
-    for model in json.loads((SITE / "results.json").read_text(encoding="utf-8"))["models"]:
+    results = SITE / "results.json"
+    if not results.is_file():
+        sys.exit("No site/results.json: run python scripts/site.py build first")
+    for model in json.loads(results.read_text(encoding="utf-8"))["models"]:
         for run in model["runs"]:
             found[run["image"]] = {"image": run["image"], "subject": run["subject"],
                                    "model": model["name"], "maker": model["maker"], "effort": run.get("effort")}

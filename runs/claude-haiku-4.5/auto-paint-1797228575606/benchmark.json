@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 192.659,
+  "options": {
+    "harness": "claude",
+    "model": "claude-haiku-4-5"
+  },
+  "paintrs_version": "0.1.4"
+}

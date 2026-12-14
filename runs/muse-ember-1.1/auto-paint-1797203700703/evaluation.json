@@ -1,0 +1,62 @@
+{
+  "description": "A desert scene with a large green cactus with a small pink flower under a yellow sun, above layered dunes with rocks and a smaller cactus.",
+  "flaw": "The large cactus is blunt and boxy, especially its rectangular arms.",
+  "flaw_severity": "minor",
+  "intended_subject": "Desert dunes and cactus — bold layered dunes under a blue sky with a large green saguaro cactus in the foreground",
+  "line": "I think the dunes and cactus read all right, though the big cactus did come out a bit boxy.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold flat colors and simple layered shapes make the desert, sun, and both cacti instantly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271b3-1d96-7f02-9e67-b097a4a86d66",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-ember-1.1",
+          "output_tokens": 863,
+          "reasoning_tokens": 717
+        }
+      ],
+      "run_stream": {
+        "id": "01a271b3-1d96-7f02-9e67-b097a4a86d66",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271b3-3c4b-7153-9ef0-6b1b731ed3a2",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19325,
+          "model": "muse-ember-1.1",
+          "output_tokens": 423,
+          "reasoning_tokens": 365
+        }
+      ],
+      "run_stream": {
+        "id": "01a271b3-3c4b-7153-9ef0-6b1b731ed3a2",
+        "kind": "run"
+      }
+    }
+  }
+}

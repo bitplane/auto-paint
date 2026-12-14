@@ -1,0 +1,62 @@
+{
+  "description": "A sailboat with red and white sails floats on blue water beside a small green island with trees under a sunny sky.",
+  "flaw": "The boat and island sit flatly on the water with no wake, shadow, or reflection connecting them to it.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sailboat and jungle island with bold shapes",
+  "line": "I think I got the boat and island in there, but yeah, they do just sort of sit on the water.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Balanced composition and clean, flat shapes make the boat, island, sun, and sky instantly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0c-da53-72a0-b98b-ba5697fe57a6",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20151,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1218,
+          "reasoning_tokens": 1064
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0c-da53-72a0-b98b-ba5697fe57a6",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0c-f88c-71f2-be4d-3f8ba216a4a3",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19715,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 426,
+          "reasoning_tokens": 383
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0c-f88c-71f2-be4d-3f8ba216a4a3",
+        "kind": "run"
+      }
+    }
+  }
+}

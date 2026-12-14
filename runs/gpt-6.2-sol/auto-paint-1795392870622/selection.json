@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Wildlife",
+      "Still Lifes",
+      "Everyday Scenes",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Vehicles",
+      "Abstract Designs"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16753,
+      "output_tokens": 218,
+      "reasoning_output_tokens": 144
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn’s Rings",
+      "Moon Landing",
+      "Spiral Galaxy",
+      "Solar Eclipse",
+      "Comet Over Mars",
+      "Asteroid Field",
+      "Spacewalk",
+      "Flying Saucer"
+    ],
+    "opening": "A silver saucer shines a wide green beam onto a purple moon.",
+    "selected": "Flying Saucer",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16837,
+      "output_tokens": 665,
+      "reasoning_output_tokens": 396
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

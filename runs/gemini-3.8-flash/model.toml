@@ -1,0 +1,11 @@
+name = "Gemini 3.8 Flash"
+maker = "Google"
+family = "Gemini Flash"
+released = "2026-09-02"
+tier = 4
+cost_label = "Estimated API cost (December 2026 list price)"
+
+[pricing]
+input_per_million = 0.75
+cached_input_per_million = 0.075
+output_per_million = 3.75

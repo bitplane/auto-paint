@@ -1,0 +1,120 @@
+{
+  "description": "An orange-and-white striped clownfish swimming among tall pink sea anemone tentacles on a brown sea floor against a blue ocean background.",
+  "flaw": "The clownfish body is very rectangular and blocky, with rigid straight-edged white stripes that look like bars rather than natural markings, making the focal subject appear stiff.",
+  "flaw_severity": "minor",
+  "intended_subject": "Clownfish in an Anemone",
+  "line": "Yeah, the stripes came out looking a bit like jail bars—turns out bold shapes and natural fish anatomy don't always get along.",
+  "matches": true,
+  "model": "claude-opus-4-6",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The vibrant color palette with strong contrast between blue water, pink anemone, and orange fish creates an immediately readable underwater scene with appealing composition.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02779,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1873,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1873,
+          "output_tokens": 737,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.02779,
+          "inputTokens": 1873,
+          "maxOutputTokens": 64000,
+          "outputTokens": 737,
+          "provider": "firstParty",
+          "thinkingTokens": 511,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 737,
+      "output_tokens_details": {
+        "thinking_tokens": 511
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01773,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1416,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1416,
+          "output_tokens": 426,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.01773,
+          "inputTokens": 1416,
+          "maxOutputTokens": 64000,
+          "outputTokens": 426,
+          "provider": "firstParty",
+          "thinkingTokens": 325,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 426,
+      "output_tokens_details": {
+        "thinking_tokens": 325
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "description": "Three cartoon penguins stand on a white ice floe under a lavender sky with a yellow sun, a dark blue sea band, and a small iceberg in the distance.",
+  "flaw": "The white ice shape has a jagged, uneven top edge and bleeds off the right and left sides inconsistently, and the middle penguin's head overlaps the sea horizon, muddying the depth.",
+  "flaw_severity": "minor",
+  "intended_subject": "Three penguins standing on an ice floe with blue sky and dark water",
+  "line": "The penguins came out alright, I think, though that ice edge got a bit ragged and the middle one's head is sitting right on the horizon, which wasn't the plan.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The penguins are built from clean, consistent ellipses with matching eyes, beaks, and feet, giving a cohesive family grouping with the larger one centered.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1427,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1427,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0441545,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1427,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1427,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 309,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1427,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1427,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0441545,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 309,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 309,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1590,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1590,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03927,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1590,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1590,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 149,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1590,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1590,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03927,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 149,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 149,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

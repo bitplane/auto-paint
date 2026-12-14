@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Painting",
+      "Portrait Painting",
+      "Still Life Painting",
+      "Seascape Painting",
+      "Cityscape Painting",
+      "Animal Painting",
+      "Botanical Painting",
+      "Abstract Painting",
+      "Historical Painting",
+      "Fantasy Painting"
+    ],
+    "selected": "Abstract Painting",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0a-59c3-7620-a42a-ff250bb047c3",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19485,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 199,
+          "reasoning_tokens": 139
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0a-59c3-7620-a42a-ff250bb047c3",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Mountain sunrise",
+      "Ocean waves",
+      "City skyline",
+      "Autumn forest",
+      "Desert dunes",
+      "Rainy street",
+      "Flower meadow",
+      "Snowy peaks"
+    ],
+    "opening": "3. City skyline — Let's stack black rectangles with tiny yellow windows.",
+    "selected": "City skyline",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0a-649d-7172-9ebb-c0a9aa462492",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19541,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 927,
+          "reasoning_tokens": 677
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0a-649d-7172-9ebb-c0a9aa462492",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

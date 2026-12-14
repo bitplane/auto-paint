@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "City scenes",
+      "Wild animals",
+      "Underwater worlds",
+      "Outer space",
+      "Fantasy realms",
+      "Flower gardens",
+      "Vehicles and machines",
+      "People and portraits",
+      "Food and still lifes"
+    ],
+    "selected": "People and portraits",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 120,
+      "reasoning_output_tokens": 69
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bus-stop reader",
+      "Chef at a stove",
+      "Sunset skateboarder",
+      "Grandmother with plants",
+      "Child astronaut",
+      "Jazz singer",
+      "Fisher in a raincoat",
+      "Woman at a mirror"
+    ],
+    "opening": "We’ll paint a grandmother watering pots on a blue balcony.",
+    "selected": "Grandmother with plants",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12457,
+      "output_tokens": 621,
+      "reasoning_output_tokens": 425
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

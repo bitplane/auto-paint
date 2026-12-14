@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 216.246,
+  "options": {
+    "harness": "claude",
+    "model": "claude-opus-4-8",
+    "effort": "low"
+  },
+  "paintrs_version": "0.1.4"
+}

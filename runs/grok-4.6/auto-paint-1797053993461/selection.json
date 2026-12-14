@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Tropical landscapes",
+      "Ocean wildlife",
+      "Garden flowers",
+      "City nights",
+      "Mountain sunsets",
+      "Festival markets",
+      "Coral reefs",
+      "Autumn forests",
+      "Hot-air balloons",
+      "Carnival parades"
+    ],
+    "selected": "Coral reefs",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00307156,
+      "input_tokens": 3950,
+      "output_tokens": 93,
+      "reasoning_tokens": 55,
+      "total_tokens": 5195
+    }
+  },
+  "idea": {
+    "candidates": [
+      "clownfish in an anemone",
+      "sea turtle over the reef",
+      "school of yellow tangs",
+      "staghorn coral garden",
+      "reef shark along a wall",
+      "octopus on the seafloor",
+      "coral-covered shipwreck",
+      "seahorse on fan coral"
+    ],
+    "opening": "Let's do a sunken hull with coral growing all over it.",
+    "selected": "coral-covered shipwreck",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00624172,
+      "input_tokens": 4064,
+      "output_tokens": 1609,
+      "reasoning_tokens": 1395,
+      "total_tokens": 6825
+    }
+  },
+  "model": "grok-4.6"
+}

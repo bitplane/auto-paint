@@ -1,0 +1,28 @@
+{
+  "description": "A red and orange dragon sleeps curled up beneath a crescent moon and stars.",
+  "flaw": "The smallest Z above the snout is difficult to read against the pale pink sky.",
+  "flaw_severity": "minor",
+  "intended_subject": "A sleeping red dragon curled around its tail beneath a crescent moon",
+  "line": "I nailed that sweeping tail curve—it frames the dragon and draws your eye right back to its sleepy face.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The sweeping curve of the tail frames the dragon and draws attention back to its sleeping face.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 507,
+      "reasoning_output_tokens": 425
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12283,
+      "output_tokens": 161,
+      "reasoning_output_tokens": 120
+    }
+  }
+}

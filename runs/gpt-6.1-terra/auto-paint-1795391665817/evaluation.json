@@ -1,0 +1,28 @@
+{
+  "description": "A windmill and a house stand beside a river with a small sailboat, trees, and a sun.",
+  "flaw": "The windmill blades meet in a crowded, uneven dark shape.",
+  "flaw_severity": "minor",
+  "intended_subject": "Canal-side windmill",
+  "line": "I think the windmill reads, though the blades got a bit crowded in the middle.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The balanced composition and consistent palette make the landscape clear and cohesive.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15898,
+      "output_tokens": 126,
+      "reasoning_output_tokens": 47
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15440,
+      "output_tokens": 77,
+      "reasoning_output_tokens": 39
+    }
+  }
+}

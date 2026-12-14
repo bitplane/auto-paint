@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Beaches",
+      "Mountain Landscapes",
+      "Underwater Reefs",
+      "Sunset Skies",
+      "Flower Gardens",
+      "City Skylines",
+      "Wild Animals",
+      "Outer Space",
+      "Fantasy Castles",
+      "Autumn Forests"
+    ],
+    "selected": "Fantasy Castles",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 377,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 377,
+      "cache_read_input_tokens": 804,
+      "estimated_cost_usd": 0.0029224000000000003,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 377,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 377,
+          "cache_read_input_tokens": 804,
+          "input_tokens": 2,
+          "output_tokens": 133,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 377,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 377,
+          "cacheReadInputTokens": 804,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0029224000000000003,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 133,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 133,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Castle on a misty mountain peak",
+      "Floating sky castle",
+      "Castle reflected in a moonlit lake",
+      "Dragon circling a castle tower",
+      "Castle at sunset with a winding road",
+      "Ice castle in a frozen valley",
+      "Castle on a cliff above the sea",
+      "Castle in an enchanted forest"
+    ],
+    "opening": "I'll paint a tall grey castle perched on a snowy peak at dawn.",
+    "selected": "Castle on a misty mountain peak",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 773,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 773,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.0074512,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 773,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 773,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 430,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 773,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 773,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0074512,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 430,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 430,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "sonnet"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A yellow submarine with three portholes and a periscope travels underwater past bubbles, two small fish, and seaweed above a brown seabed.",
+  "flaw": "The thin, angular zigzag lines used for the seaweed look slightly spindly next to the smooth, rounded forms of the submarine and fish.",
+  "flaw_severity": "minor",
+  "intended_subject": "Yellow submarine under the sea",
+  "line": "I knew those crisp geometric shapes and that bold yellow-and-red palette would make my submarine pop right off the layered blue water.",
+  "matches": true,
+  "model": "gemini-4-neon-low",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp geometric shapes and a vibrant yellow-and-red palette make the submarine stand out cleanly against the layered blue water.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 5546,
+      "output_tokens": 776,
+      "thinking_tokens": 563,
+      "total_tokens": 6322
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 765,
+      "output_tokens": 392,
+      "thinking_tokens": 355,
+      "total_tokens": 1157
+    }
+  }
+}

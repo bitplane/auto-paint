@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/moonshotai/kimi-k3.1-pro",
+  "usage": {
+    "cache_read_tokens": 1289600,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.5456138880000001,
+    "input_tokens": 67296,
+    "output_tokens": 17512,
+    "reasoning_tokens": 19088
+  }
+}

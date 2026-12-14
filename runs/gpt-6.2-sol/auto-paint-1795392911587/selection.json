@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Plant Life",
+      "Animals",
+      "People",
+      "Architecture",
+      "Vehicles",
+      "Food and Drink",
+      "Outer Space",
+      "Fantasy Scenes",
+      "Abstract Designs"
+    ],
+    "selected": "Vehicles",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16753,
+      "output_tokens": 772,
+      "reasoning_output_tokens": 703
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red double-decker bus",
+      "Tractor in a field",
+      "Sailboat on a lake",
+      "Steam train on a bridge",
+      "Rooftop helicopter landing",
+      "Submarine by a reef",
+      "Bicycle by a fence",
+      "Rocket at liftoff"
+    ],
+    "opening": "I'll paint a red double-decker pulling up to a bus stop.",
+    "selected": "Red double-decker bus",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16836,
+      "output_tokens": 2003,
+      "reasoning_output_tokens": 1719
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

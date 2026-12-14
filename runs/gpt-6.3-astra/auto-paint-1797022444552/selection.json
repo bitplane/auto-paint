@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Natural Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12126,
+      "output_tokens": 228,
+      "reasoning_output_tokens": 174
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert rock arch",
+      "Forest waterfall",
+      "Alpine lake",
+      "Tropical island",
+      "Rolling meadows",
+      "Northern lights",
+      "Volcanic eruption",
+      "Chalk cliffs"
+    ],
+    "opening": "I'll paint white cliffs overlooking a deep blue sea.",
+    "selected": "Chalk cliffs",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12199,
+      "output_tokens": 376,
+      "reasoning_output_tokens": 195
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

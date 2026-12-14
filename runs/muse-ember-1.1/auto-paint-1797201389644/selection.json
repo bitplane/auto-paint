@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape paintings",
+      "Portrait paintings",
+      "Still life paintings",
+      "Abstract paintings",
+      "Animal paintings",
+      "Architectural paintings",
+      "Seascape paintings",
+      "Botanical paintings",
+      "Urban scene paintings",
+      "Fantasy paintings"
+    ],
+    "selected": "Fantasy paintings",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2718c-e926-71c1-b78d-50e7958cd939",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 278,
+          "reasoning_tokens": 227
+        }
+      ],
+      "run_stream": {
+        "id": "01a2718c-e926-71c1-b78d-50e7958cd939",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A red dragon guarding a cave of gold",
+      "A wizard tower under twin moons",
+      "A glowing mushroom forest at night",
+      "A unicorn by a rainbow waterfall",
+      "A floating castle above the clouds",
+      "A mermaid on a moonlit rock",
+      "A phoenix rising from orange flames",
+      "A fairy village inside giant flowers"
+    ],
+    "opening": "I'll paint tiny fairy houses tucked inside giant pink flowers.",
+    "selected": "A fairy village inside giant flowers",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2718d-0141-7c23-a1f2-d895831a191c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1053,
+          "reasoning_tokens": 780
+        }
+      ],
+      "run_stream": {
+        "id": "01a2718d-0141-7c23-a1f2-d895831a191c",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

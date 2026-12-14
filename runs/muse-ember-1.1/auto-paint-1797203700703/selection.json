@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Plants and flowers",
+      "Buildings and cities",
+      "Vehicles",
+      "Food and drink",
+      "Household objects",
+      "Abstract patterns",
+      "Space scenes"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271b0-2d46-71e3-bb62-7095bcda619e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 748,
+          "reasoning_tokens": 667
+        }
+      ],
+      "run_stream": {
+        "id": "01a271b0-2d46-71e3-bb62-7095bcda619e",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Mountain lake at sunset",
+      "Desert dunes and cactus",
+      "Snowy pine forest cabin",
+      "Green hills with red barn",
+      "Tropical beach with palms",
+      "Jungle waterfall pool",
+      "Autumn valley river",
+      "Lavender field at dusk"
+    ],
+    "opening": "How about desert dunes under a huge sun with a green cactus?",
+    "selected": "Desert dunes and cactus",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271b0-45c6-70e2-8588-9734e0c94528",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 868,
+          "reasoning_tokens": 598
+        }
+      ],
+      "run_stream": {
+        "id": "01a271b0-45c6-70e2-8588-9734e0c94528",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

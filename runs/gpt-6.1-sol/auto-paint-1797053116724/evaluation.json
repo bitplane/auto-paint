@@ -1,0 +1,28 @@
+{
+  "description": "A red farmhouse sits beyond a patchwork of green and yellow fields, with hills, clouds, and a sun in the sky.",
+  "flaw": "The farmhouse meets the fields abruptly, with little visual separation or grounding.",
+  "flaw_severity": "minor",
+  "intended_subject": "Checkerboard farmland with alternating gold and green fields, a red barn and winding lane",
+  "line": "I think the checkerboard fields came through, though the barn seems to meet them a bit abruptly.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean geometric shapes and alternating field colors create a clear, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 83,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13227,
+      "output_tokens": 38,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

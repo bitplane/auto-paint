@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Wildlife",
+      "Portraits",
+      "Still Lifes",
+      "Floral Scenes",
+      "Cityscapes",
+      "Space Scenes",
+      "Fantasy Worlds",
+      "Abstract Art"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11081,
+      "output_tokens": 49,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse at sunset",
+      "Rocky beach at low tide",
+      "Sailboat on open water",
+      "Stormy ocean cliffs",
+      "Tropical cove",
+      "Moonlit fishing boats",
+      "Seashells on the shoreline",
+      "Waterfall meeting the sea"
+    ],
+    "opening": "Depict a green cliff where a waterfall pours into the ocean.",
+    "selected": "Waterfall meeting the sea",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11154,
+      "output_tokens": 247,
+      "reasoning_output_tokens": 40
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

@@ -1,0 +1,62 @@
+{
+  "description": "The image shows small pixel flowers and tiny characters on a green patch in the top right corner against a large purple background.",
+  "flaw": "Most of the canvas is empty purple space, leaving the small flower cluster crowded into the top right corner.",
+  "flaw_severity": "major",
+  "intended_subject": "A fairy village inside giant flowers, with three giant colorful flowers holding tiny houses with glowing windows among green stems and leaves",
+  "line": "I did mean to show tiny fairy houses in giant flowers, but I left most of the canvas empty purple and crammed the cluster into the top right.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bright contrasting pixel colors make the three tall flowers and green stems clearly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271af-ace6-7b83-889f-a16111a47223",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 731,
+          "reasoning_tokens": 616
+        }
+      ],
+      "run_stream": {
+        "id": "01a271af-ace6-7b83-889f-a16111a47223",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271af-c76b-7220-8a8a-08b92b37a50d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19319,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1472,
+          "reasoning_tokens": 1369
+        }
+      ],
+      "run_stream": {
+        "id": "01a271af-c76b-7220-8a8a-08b92b37a50d",
+        "kind": "run"
+      }
+    }
+  }
+}

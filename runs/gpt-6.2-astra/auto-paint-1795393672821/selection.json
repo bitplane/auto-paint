@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "People and Portraits",
+      "Animal Life",
+      "Plants and Flowers",
+      "Natural Landscapes",
+      "Buildings and Architecture",
+      "Vehicles and Machines",
+      "Food and Drink",
+      "Outer Space",
+      "Myths and Legends",
+      "Abstract Patterns"
+    ],
+    "selected": "Vehicles and Machines",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16702,
+      "output_tokens": 78,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Harbour tugboat",
+      "Orchard tractor",
+      "Night train",
+      "Striped hot-air balloon",
+      "Toy claw machine",
+      "Lunar rover",
+      "Snowplough",
+      "Tower crane"
+    ],
+    "opening": "Three yellow windows glow as a train crosses a dark bridge.",
+    "selected": "Night train",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16787,
+      "output_tokens": 211,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

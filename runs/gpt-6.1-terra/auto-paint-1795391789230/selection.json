@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Plants and Flowers",
+      "People",
+      "Buildings",
+      "Vehicles",
+      "Food and Drink",
+      "Outer Space",
+      "Fantasy",
+      "Abstract Art"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15259,
+      "output_tokens": 352,
+      "reasoning_output_tokens": 308
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rocket launch",
+      "Moon landing",
+      "Ringed planet",
+      "Alien visitor",
+      "Space station",
+      "Passing comet",
+      "Black hole",
+      "Spiral galaxy"
+    ],
+    "opening": "A bright comet streaking past the stars.",
+    "selected": "Passing comet",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15331,
+      "output_tokens": 727,
+      "reasoning_output_tokens": 496
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

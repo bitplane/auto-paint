@@ -1,0 +1,6 @@
+name = "Muse Glimmer 30B"
+maker = "Meta"
+family = "Muse Glimmer"
+released = "2026-08-09"
+tier = 3
+cost_label = "OpenRouter cost"

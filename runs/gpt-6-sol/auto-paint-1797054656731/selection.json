@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Wildlife",
+      "Flowers and plants",
+      "Still lifes",
+      "Vehicles",
+      "Sports scenes",
+      "Space scenes",
+      "Fantasy scenes"
+    ],
+    "selected": "Wildlife",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12538,
+      "output_tokens": 264,
+      "reasoning_output_tokens": 216
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fox in a snowy field",
+      "Penguins on an ice floe",
+      "Owl in a moonlit tree",
+      "Elephant at a watering hole",
+      "Sea turtle over coral",
+      "Deer in a pine forest",
+      "Flamingos in a shallow lake",
+      "Bear catching a fish"
+    ],
+    "opening": "A deer stands among dark pines in a green clearing.",
+    "selected": "Deer in a pine forest",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12610,
+      "output_tokens": 272,
+      "reasoning_output_tokens": 64
+    }
+  },
+  "model": "gpt-6-sol"
+}

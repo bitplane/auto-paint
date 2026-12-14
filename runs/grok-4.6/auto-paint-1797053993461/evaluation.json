@@ -1,0 +1,32 @@
+{
+  "description": "A maroon submarine with a black chimney, gray cabin, and many colorful circles sits underwater with a yellow fish, green seaweed, and a brown seabed.",
+  "flaw": "Dense overlapping circles of mixed sizes bury the hull so the submarine reads as a cluttered blob rather than a vehicle.",
+  "flaw_severity": "major",
+  "intended_subject": "coral-covered shipwreck on the ocean floor",
+  "line": "I went a bit heavy on the coral. Those overlapping circles swallowed the hull and now it's just a cluttered blob.",
+  "matches": true,
+  "model": "grok-4.6",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "Clean tool-drawn circles and a simple oval-and-triangle yellow fish sit in a complete underwater scene with dark blue water and a brown seabed.",
+  "usage": {
+    "blind": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00960704,
+      "input_tokens": 4705,
+      "output_tokens": 3045,
+      "reasoning_tokens": 2936,
+      "total_tokens": 8902
+    },
+    "comparison": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00939556,
+      "input_tokens": 4205,
+      "output_tokens": 3108,
+      "reasoning_tokens": 3075,
+      "total_tokens": 8465
+    }
+  }
+}

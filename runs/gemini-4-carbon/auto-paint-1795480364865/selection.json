@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animal Kingdom",
+      "Plants and Flowers",
+      "Architecture and Cities",
+      "Food and Drink",
+      "Vehicles and Machines",
+      "Outer Space",
+      "Myth and Fantasy",
+      "Portraits and Figures",
+      "Abstract Designs"
+    ],
+    "selected": "Architecture and Cities",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 4532,
+      "thinking_tokens": 4488,
+      "total_tokens": 5058
+    }
+  },
+  "idea": {
+    "candidates": [
+      "City skyline at night",
+      "Red suspension bridge in fog",
+      "Blue-domed houses on a cliff",
+      "Gabled houses along a canal",
+      "Hilltop pagoda at sunset",
+      "Ancient pyramids in the desert",
+      "Stone castle with a moat",
+      "Corner cafe with a striped awning"
+    ],
+    "opening": "Here I'll paint ancient pyramids in the desert.",
+    "selected": "Ancient pyramids in the desert",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 651,
+      "output_tokens": 11133,
+      "thinking_tokens": 10823,
+      "total_tokens": 11784
+    }
+  },
+  "model": "gemini-4-carbon-high"
+}

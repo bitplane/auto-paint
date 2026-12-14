@@ -1,0 +1,28 @@
+{
+  "description": "A woman rises from dark water holding a sword upright, with a large blue moon and mountains behind her.",
+  "flaw": "The hand gripping the sword reads as a yellow block, making the grip hard to see.",
+  "flaw_severity": "minor",
+  "intended_subject": "The Lady of the Lake raising Excalibur beneath a full moon",
+  "line": "I think she reads as the Lady of the Lake, though I made the hand a bit too blocky to see how she’s holding the sword.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright moon frames the woman’s profile, and the pale blade stands out against the dark sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 17404,
+      "output_tokens": 104,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16022,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

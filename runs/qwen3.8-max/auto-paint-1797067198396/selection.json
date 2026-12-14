@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape",
+      "Portrait",
+      "Still life",
+      "Abstract art",
+      "Seascape",
+      "Wildlife",
+      "Cityscape",
+      "Floral arrangement",
+      "Fantasy scene",
+      "Night sky"
+    ],
+    "selected": "Floral arrangement",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002414,
+      "input_tokens": 334,
+      "output_tokens": 38,
+      "reasoning_tokens": 253
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflowers in a blue vase",
+      "Red rose bouquet",
+      "Wildflowers in a mason jar",
+      "Tulips in a glass vase",
+      "Cherry blossom branch",
+      "Lavender bundle",
+      "Daisies in a basket",
+      "Lotus in a bowl"
+    ],
+    "opening": "Let's fill a woven basket with simple white daisies on a sunny sill.",
+    "selected": "Daisies in a basket",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.006708,
+      "input_tokens": 459,
+      "output_tokens": 335,
+      "reasoning_tokens": 630
+    }
+  },
+  "model": "openrouter/qwen/qwen3.8-max-0902"
+}

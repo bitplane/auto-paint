@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Plants",
+      "Still lifes",
+      "Abstract compositions",
+      "Architecture",
+      "Space scenes"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27187-e049-7833-a20a-95bb3afaaca7",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 278,
+          "reasoning_tokens": 226
+        }
+      ],
+      "run_stream": {
+        "id": "01a27187-e049-7833-a20a-95bb3afaaca7",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a bowl of apples and oranges",
+      "a vase with three tulips",
+      "a teapot, cup, and saucer",
+      "a stack of three books",
+      "a small potted plant",
+      "a bottle and a drinking glass",
+      "a loaf of bread on a plate",
+      "a lit candle and an open book"
+    ],
+    "opening": "I'll paint a leafy green plant in a terracotta pot.",
+    "selected": "a small potted plant",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27187-fe8e-7c80-8710-da1fbe2bf62e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-ember-1.1",
+          "output_tokens": 787,
+          "reasoning_tokens": 519
+        }
+      ],
+      "run_stream": {
+        "id": "01a27187-fe8e-7c80-8710-da1fbe2bf62e",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers",
+      "Underwater scenes",
+      "Cityscapes",
+      "Outer space",
+      "Abstract patterns",
+      "Vehicles",
+      "Portraits",
+      "Food"
+    ],
+    "selected": "Animals",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1201,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1201,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02377,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1201,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1201,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 470,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1201,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1201,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02377,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 470,
+          "provider": "firstParty",
+          "thinkingTokens": 351,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 470,
+      "output_tokens_details": {
+        "thinking_tokens": 351
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Cat on a windowsill",
+      "Elephant at a waterhole",
+      "Goldfish in a bowl",
+      "Owl on a branch",
+      "Penguin on ice",
+      "Butterfly on a flower",
+      "Snail on a leaf",
+      "Red fox in snow"
+    ],
+    "opening": "I'll draw a bright butterfly resting on a single flower.",
+    "selected": "Butterfly on a flower",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1340,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1340,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04971,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1340,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1340,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 1452,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1340,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1340,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04971,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1452,
+          "provider": "firstParty",
+          "thinkingTokens": 1064,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1452,
+      "output_tokens_details": {
+        "thinking_tokens": 1064
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

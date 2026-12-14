@@ -1,0 +1,11 @@
+name = "Gemini 4 Carbon"
+maker = "Google"
+family = "Gemini Carbon"
+released = "2026-11-10"
+tier = 1
+cost_label = "Estimated API cost (November 2026 list price)"
+
+[pricing]
+input_per_million = 2
+cached_input_per_million = 0.1
+output_per_million = 10

@@ -1,0 +1,28 @@
+{
+  "description": "Three colorful houses stand on a sandy shore beneath a sun and two birds.",
+  "flaw": "The thin bird outlines look faint against the sky.",
+  "flaw_severity": "minor",
+  "intended_subject": "Colorful seaside beach huts under a sunny sky",
+  "line": "I think the huts came out all right, though the birds are a bit faint.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bold colors and clean geometric shapes create a balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15898,
+      "output_tokens": 66,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15433,
+      "output_tokens": 35,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

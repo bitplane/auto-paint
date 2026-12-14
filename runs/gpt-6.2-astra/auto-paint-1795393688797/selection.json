@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Architecture",
+      "People",
+      "Wildlife",
+      "Plant Life",
+      "Vehicles",
+      "Food and Drink",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Architecture",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16702,
+      "output_tokens": 248,
+      "reasoning_output_tokens": 178
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Striped lighthouse",
+      "Roman aqueduct",
+      "Art Deco cinema",
+      "Lakeside torii gate",
+      "Maya pyramid",
+      "Dutch windmill",
+      "Cliffside cave homes",
+      "Glass palm house"
+    ],
+    "opening": "I’ll paint a red-and-white lighthouse on a low shelf of rock.",
+    "selected": "Striped lighthouse",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16785,
+      "output_tokens": 680,
+      "reasoning_output_tokens": 398
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

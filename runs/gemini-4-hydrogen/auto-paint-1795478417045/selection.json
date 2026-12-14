@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Underwater Worlds",
+      "Cosmic Scenes",
+      "Botanical Gardens",
+      "Vibrant Cityscapes",
+      "Abstract Patterns",
+      "Wildlife Portraits",
+      "Festive Celebrations",
+      "Retro Vehicles",
+      "Fantasy Castles"
+    ],
+    "selected": "Tropical Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 182,
+      "thinking_tokens": 140,
+      "total_tokens": 708
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a palm-lined sandy beach at sunset",
+      "a jungle waterfall plunging into a lagoon",
+      "a volcanic island in turquoise water",
+      "a wooden stilt hut over a coral bay",
+      "a winding river through dense mangroves",
+      "a misty rainforest canopy at dawn",
+      "a red sailboat near a tropical atoll",
+      "a terraced rice paddy in tropical hills"
+    ],
+    "opening": "I'll sketch a winding river through dense mangroves.",
+    "selected": "a winding river through dense mangroves",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 650,
+      "output_tokens": 712,
+      "thinking_tokens": 390,
+      "total_tokens": 1362
+    }
+  },
+  "model": "gemini-4-hydrogen-low"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Vivid Landscapes",
+      "Colorful Seascapes",
+      "Lively Cityscapes",
+      "Bright Still Lifes",
+      "Expressive Portraits",
+      "Vibrant Wildlife",
+      "Fantastic Worlds",
+      "Cosmic Scenes",
+      "Festive Celebrations",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantastic Worlds",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 154,
+      "reasoning_output_tokens": 91
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating Sunset Castle",
+      "Underwater Crystal City",
+      "Giant Mushroom Village",
+      "Dragon Volcano",
+      "Moonlit Forest Portal",
+      "Cloud Whale Harbor",
+      "Clockwork Desert Oasis",
+      "Aurora Ice Palace"
+    ],
+    "opening": "I’ll paint a gold castle drifting above pink clouds.",
+    "selected": "Floating Sunset Castle",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12456,
+      "output_tokens": 360,
+      "reasoning_output_tokens": 173
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

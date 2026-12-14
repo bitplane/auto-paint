@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Nature landscapes",
+      "Portraits",
+      "Animals",
+      "Botanical paintings",
+      "Still lifes",
+      "Cityscapes",
+      "Seascapes",
+      "Space scenes",
+      "Vehicles and machines",
+      "Fantasy worlds"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00213904,
+      "input_tokens": 234,
+      "output_tokens": 76,
+      "reasoning_tokens": 1989
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in a snowy meadow",
+      "Owl on a moonlit branch",
+      "Koi in a garden pond",
+      "Elephant at a waterhole",
+      "Penguins on an ice floe",
+      "Cat on a rainy windowsill",
+      "Honeybee above lavender rows",
+      "Humpback whale at sunrise"
+    ],
+    "opening": "Here's a koi swimming in a garden pond.",
+    "selected": "Koi in a garden pond",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0015976,
+      "input_tokens": 512,
+      "output_tokens": 401,
+      "reasoning_tokens": 1043
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A sea turtle swims underwater amid diagonal light beams above a colorful ocean floor.",
+  "flaw": "The spray-textured light rays harshly overlap the turtle's body rather than appearing integrated into the underwater lighting.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sea turtle swimming gracefully over a vibrant coral reef in clear blue ocean water",
+  "line": "I might have overdone the light rays across the turtle, they ended up looking pretty harsh.",
+  "matches": true,
+  "model": "gemini-3.8-flash-medium",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The sea turtle is clearly recognizable with defined shell plates, extended flippers, and a nice sense of underwater motion.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3171,
+      "output_tokens": 673,
+      "thinking_tokens": 533,
+      "total_tokens": 3844
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 731,
+      "output_tokens": 418,
+      "thinking_tokens": 389,
+      "total_tokens": 1149
+    }
+  }
+}

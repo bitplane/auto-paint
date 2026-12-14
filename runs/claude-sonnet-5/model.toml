@@ -1,0 +1,5 @@
+name = "Claude Sonnet 5"
+maker = "Anthropic"
+family = "Claude Sonnet"
+released = "2026-06-30"
+tier = 3

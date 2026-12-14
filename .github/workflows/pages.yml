@@ -3,7 +3,7 @@ name: Pages
 on:
   push:
     branches: [master]
-    paths: [site/**, ranking/**, scripts/rank.py, .github/workflows/pages.yml]
+    paths: [site/**, runs/**, ranking/**, scripts/site.py, scripts/rank.py, scripts/demo/runs.py, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
+      # Make site/results.json and site/images/ from the runs in runs/.
+      - run: python scripts/site.py build
       # Fit everyone's answers in ranking/answers into site/ranking.json, which the page reads.
       - run: pip install numpy
       - run: python scripts/rank.py check

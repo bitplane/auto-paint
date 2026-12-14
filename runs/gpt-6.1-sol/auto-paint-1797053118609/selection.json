@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "People",
+      "Animals",
+      "Plants",
+      "Food",
+      "Buildings",
+      "Vehicles",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13054,
+      "output_tokens": 193,
+      "reasoning_output_tokens": 152
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert dunes at sunset",
+      "Snowy mountain lake",
+      "Coastal lighthouse",
+      "Rolling farmland",
+      "Forest waterfall",
+      "Tropical island",
+      "Autumn river valley",
+      "Wildflower meadow"
+    ],
+    "opening": "I'll paint golden dunes beneath a big orange sun.",
+    "selected": "Desert dunes at sunset",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13127,
+      "output_tokens": 213,
+      "reasoning_output_tokens": 29
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

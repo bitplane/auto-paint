@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and countryside",
+      "Seascapes and coastal scenes",
+      "Portraits and figures",
+      "Animal portraits",
+      "Floral and botanical compositions",
+      "Food and table still lifes",
+      "Architecture and cityscapes",
+      "Fantasy and mythological scenes",
+      "Underwater and marine scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Floral and botanical compositions",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00018606,
+      "input_tokens": 364,
+      "output_tokens": 58,
+      "reasoning_tokens": 468
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Stone birdbath in a rose garden",
+      "Windowsill of potted herbs",
+      "Woodland ferns and mushrooms",
+      "Poppies in a summer meadow",
+      "Sunflower in a blue vase",
+      "Branch of cherry blossom",
+      "Monstera plant in a terracotta pot",
+      "Autumn leaves and acorns"
+    ],
+    "opening": "I'm filling the scene with pots of basil, mint, and rosemary.",
+    "selected": "Windowsill of potted herbs",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000336825,
+      "input_tokens": 591,
+      "output_tokens": 214,
+      "reasoning_tokens": 761
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 1437.217,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/xiaomi/mimo-v2.6-pro",
+    "effort": "high"
+  },
+  "paintrs_version": "0.1.4"
+}

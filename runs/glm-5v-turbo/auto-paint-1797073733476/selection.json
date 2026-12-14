@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "Abstract Art",
+      "Architecture",
+      "Fantasy Scenes",
+      "Food and Drink",
+      "Flowers and Plants",
+      "Vehicles and Machines"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0012752,
+      "input_tokens": 306,
+      "output_tokens": 51,
+      "reasoning_tokens": 176
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert Sunset with Saguaro",
+      "Snow-Capped Mountains",
+      "Tropical Beach Scene",
+      "Dutch Windmill Hills",
+      "Aurora Over Frozen Lake",
+      "Smoking Volcano Island",
+      "Cherry Blossom Hillside",
+      "Lighthouse on Rocky Cliffs"
+    ],
+    "opening": "A jagged mountain range with white peaks against a pale blue morning sky",
+    "selected": "Snow-Capped Mountains",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0030724,
+      "input_tokens": 417,
+      "output_tokens": 199,
+      "reasoning_tokens": 444
+    }
+  },
+  "model": "openrouter/z-ai/glm-5v-turbo"
+}

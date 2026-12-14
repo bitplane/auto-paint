@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Wildlife",
+      "Still Lifes",
+      "Botanical Scenes",
+      "Urban Scenes",
+      "Space Scenes",
+      "Fantasy Scenes",
+      "Abstract Art"
+    ],
+    "selected": "Botanical Scenes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000160864,
+      "input_tokens": 315,
+      "output_tokens": 48,
+      "reasoning_tokens": 446
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower in a terracotta pot",
+      "Cactus on a desert ridge",
+      "Water lilies on a pond",
+      "Cherry blossom branch over a stream",
+      "Lavender rows at sunset",
+      "Herb pots on a kitchen windowsill",
+      "Ferns beside a forest path",
+      "Rice terraces on a hillside"
+    ],
+    "opening": "I'll do ferns beside a forest path.",
+    "selected": "Ferns beside a forest path",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000875137,
+      "input_tokens": 431,
+      "output_tokens": 226,
+      "reasoning_tokens": 2781
+    }
+  },
+  "model": "openrouter/tencent/hy4-flash"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers and plants",
+      "Still lifes",
+      "Cityscapes",
+      "Underwater scenes",
+      "Mythological scenes",
+      "Everyday life scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000103425,
+      "input_tokens": 479,
+      "output_tokens": 43,
+      "reasoning_tokens": 182
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of fruit",
+      "Teapot and teacup",
+      "Potted houseplant",
+      "Stack of books",
+      "Violin and bow",
+      "Pair of old shoes",
+      "Table lamp and clock",
+      "Vintage camera"
+    ],
+    "opening": "A round teapot sits beside a steaming cup on a plain table.",
+    "selected": "Teapot and teacup",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00021426,
+      "input_tokens": 460,
+      "output_tokens": 199,
+      "reasoning_tokens": 397
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Ocean Scenes",
+      "Urban Skylines",
+      "Animal Portraits",
+      "Human Portraits",
+      "Still Life Arrangements",
+      "Fantasy Worlds",
+      "Space Adventures",
+      "Abstract Patterns",
+      "Festive Celebrations"
+    ],
+    "selected": "Festive Celebrations",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11081,
+      "output_tokens": 193,
+      "reasoning_output_tokens": 139
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lantern festival parade",
+      "Christmas tree lighting",
+      "Diwali rangoli night",
+      "New Year fireworks",
+      "Easter egg hunt",
+      "Hanukkah candle lighting",
+      "Lunar New Year lion dance",
+      "Carnival street party"
+    ],
+    "opening": "I’ll paint a menorah shining on a cosy table by the window.",
+    "selected": "Hanukkah candle lighting",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11155,
+      "output_tokens": 683,
+      "reasoning_output_tokens": 477
+    }
+  },
+  "model": "gpt-5.6-luna"
+}

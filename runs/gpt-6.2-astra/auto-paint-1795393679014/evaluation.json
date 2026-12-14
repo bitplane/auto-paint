@@ -1,0 +1,28 @@
+{
+  "description": "A Ferris wheel stands between two striped carnival booths beneath stars and a crescent moon.",
+  "flaw": "The turquoise gondola near the bottom of the wheel blends into the right support, making its outline harder to see.",
+  "flaw_severity": "minor",
+  "intended_subject": "A fairground Ferris wheel at night",
+  "line": "I framed my Ferris wheel with two booths and matched their red and turquoise stripes to the alternating gondolas—pretty slick, huh?",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The two booths frame the wheel, and their red and turquoise stripes echo its alternating gondolas.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 17353,
+      "output_tokens": 105,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16891,
+      "output_tokens": 45,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

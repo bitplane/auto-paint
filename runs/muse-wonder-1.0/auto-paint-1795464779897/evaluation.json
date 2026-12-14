@@ -1,0 +1,62 @@
+{
+  "description": "A city skyline of black and gray buildings with lit windows stands under a blue sky with white clouds, a yellow sun, and a road in front.",
+  "flaw": "Jagged pixel edges on the sun and clouds contrast with the cleaner building shapes.",
+  "flaw_severity": "minor",
+  "intended_subject": "Bold city skyline with tall buildings, sun, and lit windows",
+  "line": "I think it mostly worked, though the sun and clouds came out a bit jagged next to the buildings.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Balanced skyline composition with strong black, gray, and yellow contrast.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0c-2e44-72f1-ab39-b2c9f19951bf",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20151,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 740,
+          "reasoning_tokens": 603
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0c-2e44-72f1-ab39-b2c9f19951bf",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0c-44d3-7973-a8d1-3fa1ecf478f8",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19711,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 378,
+          "reasoning_tokens": 338
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0c-44d3-7973-a8d1-3fa1ecf478f8",
+        "kind": "run"
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife scenes",
+      "Cityscapes",
+      "Floral studies",
+      "Abstract compositions",
+      "Architectural views",
+      "Celestial scenes"
+    ],
+    "selected": "Celestial scenes",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.0036788,
+      "input_tokens": 3832,
+      "output_tokens": 430,
+      "reasoning_tokens": 393,
+      "total_tokens": 5414
+    }
+  },
+  "idea": {
+    "candidates": [
+      "crescent moon over a lake",
+      "ringed planet in space",
+      "total solar eclipse",
+      "aurora over snowy pines",
+      "comet with a long tail",
+      "meteor shower over hills",
+      "spiral galaxy",
+      "earthrise from the moon"
+    ],
+    "opening": "A ringed planet hanging in black space.",
+    "selected": "ringed planet in space",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.0093874,
+      "input_tokens": 3947,
+      "output_tokens": 3190,
+      "reasoning_tokens": 2925,
+      "total_tokens": 8289
+    }
+  },
+  "model": "grok-4.7"
+}

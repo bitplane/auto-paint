@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Urban scenes",
+      "Wildlife scenes",
+      "Human portraits",
+      "Still life arrangements",
+      "Fantasy worlds",
+      "Outer space",
+      "Underwater worlds",
+      "Historical scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Urban scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13054,
+      "output_tokens": 249,
+      "reasoning_output_tokens": 200
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Corner café",
+      "Rooftop water tower",
+      "Tram at a junction",
+      "Canal footbridge",
+      "Street market",
+      "Subway entrance",
+      "Courtyard basketball court",
+      "Nighttime laundromat"
+    ],
+    "opening": "I'll paint a corner café with tables on the pavement.",
+    "selected": "Corner café",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13126,
+      "output_tokens": 332,
+      "reasoning_output_tokens": 144
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

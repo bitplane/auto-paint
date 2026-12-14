@@ -1,0 +1,28 @@
+{
+  "description": "A stack of steaming pancakes with butter sits on a plate with a strawberry and dark berries.",
+  "flaw": "The dark berries blend into the plate’s purple rim.",
+  "flaw_severity": "minor",
+  "intended_subject": "A tall stack of golden pancakes with syrup and butter on a blue plate",
+  "line": "I think the pancake stack comes through, though I may have lost the dark berries against the purple rim.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean, evenly layered shapes give the pancake stack depth.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 906,
+      "reasoning_output_tokens": 835
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12699,
+      "output_tokens": 208,
+      "reasoning_output_tokens": 167
+    }
+  }
+}

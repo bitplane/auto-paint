@@ -1,0 +1,28 @@
+{
+  "description": "A red-and-white lighthouse stands on a rocky cliff above the sea, with three birds flying near a low yellow sun.",
+  "flaw": "The largest bird’s left wingtip just touches the sun’s rim, creating a slightly awkward meeting of outlines.",
+  "flaw_severity": "minor",
+  "intended_subject": "Red-and-cream striped lighthouse on a rocky headland at sunset",
+  "line": "I put that big yellow sun on the right to balance my tall striped lighthouse on the left, and I nailed it.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The broad yellow sun on the right balances the tall striped lighthouse on the left.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 17353,
+      "output_tokens": 828,
+      "reasoning_output_tokens": 719
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16896,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Exotic Wildlife",
+      "Underwater Worlds",
+      "Outer Space & Sci-Fi",
+      "Fantasy Realms",
+      "Bustling Cityscapes",
+      "Still Life & Food",
+      "Vehicles & Machines",
+      "Abstract & Geometric Art",
+      "Botanical Gardens & Flora"
+    ],
+    "selected": "Outer Space & Sci-Fi",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 190,
+      "thinking_tokens": 137,
+      "total_tokens": 716
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn with its glowing rings",
+      "A retro rocket blasting off from a launchpad",
+      "A Mars rover rolling across red dunes",
+      "A flying saucer beaming up a cow at night",
+      "An astronaut floating on a spacewalk above Earth",
+      "A domed moon base under a starry sky",
+      "A binary sunset over an alien desert",
+      "A friendly boxy robot holding a glowing crystal"
+    ],
+    "opening": "Watch me paint a binary sunset over an alien desert.",
+    "selected": "A binary sunset over an alien desert",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 954,
+      "thinking_tokens": 726,
+      "total_tokens": 1608
+    }
+  },
+  "model": "gemini-4-argon-high"
+}

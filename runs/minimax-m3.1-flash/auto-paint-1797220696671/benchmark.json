@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 191.596,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/minimax/minimax-m3.1-flash",
+    "effort": "medium"
+  },
+  "paintrs_version": "0.1.4"
+}

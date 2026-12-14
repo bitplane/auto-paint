@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Still Life",
+      "Portraits",
+      "Wildlife",
+      "Outer Space",
+      "Underwater Worlds",
+      "Fantasy Realms",
+      "Abstract Patterns",
+      "Everyday Life"
+    ],
+    "selected": "Portraits",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11982,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy bus-stop commuter",
+      "Astronaut helmet reflection",
+      "Sunlit kitchen baker",
+      "Neon-lit saxophonist",
+      "Grandmother in her garden",
+      "Child in a cardboard crown",
+      "Fisherman at dawn",
+      "Masked carnival dancer"
+    ],
+    "opening": "I'll show an astronaut's face framed by a round visor and stars.",
+    "selected": "Astronaut helmet reflection",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12456,
+      "output_tokens": 245,
+      "reasoning_output_tokens": 37
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

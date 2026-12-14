@@ -1,0 +1,30 @@
+{
+  "description": "A minimalist geometric figure drawn in Paint: a person with a yellow brimmed hat, a small peach face, a red square torso, and two yellow rectangle legs on a plain white background.",
+  "flaw": "A small red semicircle pokes above the hat, reading as a misplaced or disconnected element.",
+  "flaw_severity": "minor",
+  "intended_subject": "Firefighter wearing a helmet",
+  "line": "There's a little red bit poking out above the helmet that I didn't quite mean to include—might look a bit odd.",
+  "matches": true,
+  "model": "openrouter/elorian/glimpse",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Clean, centered composition built from crisp geometric shapes and bold flat colors that clearly reads as a person.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002829,
+      "input_tokens": 1120,
+      "output_tokens": 123,
+      "reasoning_tokens": 596
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0019044,
+      "input_tokens": 744,
+      "output_tokens": 39,
+      "reasoning_tokens": 447
+    }
+  }
+}

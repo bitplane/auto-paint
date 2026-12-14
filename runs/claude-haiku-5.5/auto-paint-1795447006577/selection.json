@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Wildlife and animals",
+      "Portraits and figures",
+      "Still life arrangements",
+      "Abstract colour fields",
+      "Fantasy and mythical realms",
+      "Outer space and cosmos",
+      "Festivals and celebrations",
+      "Vehicles and machines"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 380,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 380,
+      "cache_read_input_tokens": 804,
+      "estimated_cost_usd": 0.00133324,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 380,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 380,
+          "cache_read_input_tokens": 804,
+          "input_tokens": 2,
+          "output_tokens": 2498,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 380,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 380,
+          "cacheReadInputTokens": 804,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00133324,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 2498,
+          "provider": "firstParty",
+          "thinkingTokens": 2348,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2498,
+      "output_tokens_details": {
+        "thinking_tokens": 2348
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "lighthouse on a rocky coast",
+      "saguaro cacti in the desert",
+      "snowy peak above a still lake",
+      "lavender fields by a stone farmhouse",
+      "birch grove beside a pond",
+      "waterfall in a jungle gorge",
+      "northern lights over a snowy plain",
+      "volcano erupting at dusk"
+    ],
+    "opening": "Something wild, like a waterfall in a jungle gorge.",
+    "selected": "waterfall in a jungle gorge",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 773,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 773,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.00490432,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 773,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 773,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 9488,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 773,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 773,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00490432,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 9488,
+          "provider": "firstParty",
+          "thinkingTokens": 9096,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 9488,
+      "output_tokens_details": {
+        "thinking_tokens": 9096
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "haiku"
+}

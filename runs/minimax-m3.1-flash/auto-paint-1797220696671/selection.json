@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Still Life",
+      "Portraits",
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "Cityscapes and Architecture",
+      "Abstract Patterns",
+      "Figures and Mythology",
+      "Seascapes",
+      "Interiors"
+    ],
+    "selected": "Flowers and Plants",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00004176,
+      "input_tokens": 364,
+      "output_tokens": 45,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Wildflower meadow",
+      "Potted sunflower",
+      "Apple tree in blossom",
+      "Garden watering can",
+      "Tropical palm leaves",
+      "Climbing ivy",
+      "Window box herbs",
+      "Lotus pond"
+    ],
+    "opening": "We'll see a rounded apple tree covered in pink blossom and a few fallen petals.",
+    "selected": "Apple tree in blossom",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00010575,
+      "input_tokens": 590,
+      "output_tokens": 205,
+      "reasoning_tokens": 0
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

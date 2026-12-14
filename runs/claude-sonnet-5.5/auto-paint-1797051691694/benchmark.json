@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 90.579,
+  "options": {
+    "harness": "claude",
+    "model": "sonnet",
+    "effort": "low"
+  },
+  "paintrs_version": "0.1.4"
+}

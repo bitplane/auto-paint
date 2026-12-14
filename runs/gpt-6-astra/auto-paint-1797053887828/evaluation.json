@@ -1,0 +1,28 @@
+{
+  "description": "A golden-domed underwater palace stands among coral, fish, bubbles, shells, and starfish.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "An underwater palace with a golden central dome, turquoise towers, and coral gardens",
+  "line": "I nailed the underwater palace: balanced coral and slanting light frame it, and my gold details pop against the deep blue.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Balanced coral and diagonal light rays frame the palace, whose gold details stand clearly against the deep blue water.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 928,
+      "reasoning_output_tokens": 856
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13139,
+      "output_tokens": 452,
+      "reasoning_output_tokens": 406
+    }
+  }
+}

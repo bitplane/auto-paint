@@ -1,0 +1,28 @@
+{
+  "description": "A green cactus with a pink flower sits in a decorated terracotta pot against a pale yellow circle.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "A bold green potted cactus in a terracotta planter",
+  "line": "I nailed that circular backdrop—it frames my cactus just right and makes the whole piece feel balanced and polished.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The circular backdrop neatly frames the cactus, creating a balanced, polished composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 1225,
+      "reasoning_output_tokens": 1159
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13193,
+      "output_tokens": 395,
+      "reasoning_output_tokens": 354
+    }
+  }
+}

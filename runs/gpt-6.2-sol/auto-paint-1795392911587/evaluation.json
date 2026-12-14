@@ -1,0 +1,28 @@
+{
+  "description": "A red London double-decker bus sits on a road with a clock tower and a golden sun behind it.",
+  "flaw": "The cramped lettering on the front destination sign is hard to read at a glance.",
+  "flaw_severity": "minor",
+  "intended_subject": "A red London double-decker bus in three-quarter view",
+  "line": "I nailed that crisp outline and those rich reds, and my bus really pops against the pale skyline.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The bus’s crisp outline and rich reds make it stand out against the pale skyline.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 17404,
+      "output_tokens": 1430,
+      "reasoning_output_tokens": 1328
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16006,
+      "output_tokens": 328,
+      "reasoning_output_tokens": 288
+    }
+  }
+}

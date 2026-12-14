@@ -1,0 +1,27 @@
+{
+  "model": "gemini-4-carbon-low",
+  "intended_subject": null,
+  "description": "A geometric red dragon breathes fire atop an erupting volcano against a starry night sky.",
+  "score": 8,
+  "strength": "Bold geometric styling with an effective, glowing color palette for the fire and lava.",
+  "flaw": "Stray construction lines and unfilled pixel gaps are visible inside the dragon's foreground wing.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "insecure",
+  "line": "I thought the overall shape turned out alright, though I definitely forgot to clean up the stray lines and gaps in that front wing.",
+  "usage": {
+    "blind": {
+      "input_tokens": 1603,
+      "output_tokens": 83,
+      "thinking_tokens": null,
+      "total_tokens": 1686
+    },
+    "comparison": {
+      "input_tokens": 450,
+      "output_tokens": 48,
+      "thinking_tokens": null,
+      "total_tokens": 498
+    }
+  },
+  "note": "Reviewed afterwards through the Gemini API with Auto Paint's review prompts, because the review didn't run when this was drawn."
+}

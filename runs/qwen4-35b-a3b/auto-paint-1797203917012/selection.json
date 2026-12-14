@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Animals",
+      "People",
+      "Plants and Flowers",
+      "Cities and Buildings",
+      "Fantasy Worlds",
+      "Food and Drink",
+      "Vehicles and Machines",
+      "Abstract Patterns"
+    ],
+    "selected": "People",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000039816,
+      "input_tokens": 351,
+      "output_tokens": 43,
+      "reasoning_tokens": 175
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fisherman mending nets on a pier",
+      "Bride walking down the church aisle",
+      "Street violinist under a lamp post",
+      "Old man feeding ducks in the park",
+      "Firefighter carrying a child through smoke",
+      "Child blowing bubbles on the doorstep",
+      "Two dancers spinning on the ballroom floor",
+      "Cyclist leaning into a downhill turn"
+    ],
+    "opening": "Let's try a bride walking down the church aisle.",
+    "selected": "Bride walking down the church aisle",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00018432,
+      "input_tokens": 474,
+      "output_tokens": 320,
+      "reasoning_tokens": 881
+    }
+  },
+  "model": "openrouter/qwen/qwen4-35b-a3b"
+}

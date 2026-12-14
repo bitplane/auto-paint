@@ -1,0 +1,62 @@
+{
+  "description": "A white windmill with black blades stands in a green field dotted with red, yellow and pink ovals under a blue sky with clouds and sun.",
+  "flaw": "The windmill blades are thick and blocky where they meet the tower top, making the center look crude and pixelated.",
+  "flaw_severity": "minor",
+  "intended_subject": "Windmill in a tulip field with bold shapes",
+  "line": "I think it's close enough, though I'm not sure those thick blades at the top look right.",
+  "matches": true,
+  "model": "muse-ember-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The three evenly spaced rows of colored dots make the green field look ordered and intentional.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a08-283d-71f2-b390-10b77cf3e96c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20237,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1452,
+          "reasoning_tokens": 1287
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a08-283d-71f2-b390-10b77cf3e96c",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a08-3cee-7543-a19f-39aa42d6eb67",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19770,
+          "model": "muse-ember-1.0",
+          "output_tokens": 524,
+          "reasoning_tokens": 487
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a08-3cee-7543-a19f-39aa42d6eb67",
+        "kind": "run"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A crowned queen in blue and red stands centered between two yellow stars.",
+  "flaw": "The queen’s body and sleeves are abruptly cropped at the bottom and sides, making the portrait feel slightly unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "a bold, centered portrait of the Queen wearing a vivid red crown",
+  "line": "I did draw the Queen in her red crown, though I rather efficiently chopped off her body and sleeves at the edges.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "The bold, high-contrast colors and balanced symmetry make the queen immediately readable.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 251,
+      "reasoning_output_tokens": 168
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12557,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

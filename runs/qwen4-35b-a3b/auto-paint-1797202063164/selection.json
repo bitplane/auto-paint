@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Seascapes",
+      "Mountain landscapes",
+      "Woodland scenes",
+      "Desert vistas",
+      "City skylines",
+      "Rural farmland",
+      "Floral arrangements",
+      "Wildlife portraits",
+      "People and figures",
+      "Abstract compositions"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000069312,
+      "input_tokens": 350,
+      "output_tokens": 44,
+      "reasoning_tokens": 379
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A lighthouse on a cliff",
+      "A sailboat on calm water",
+      "A wooden pier at the shore",
+      "A tropical beach with palm trees",
+      "Waves crashing on rocks",
+      "A sunset over the ocean",
+      "A small island with a boat",
+      "A harbour with moored boats"
+    ],
+    "opening": "I'll paint a harbour with boats tied up by the docks.",
+    "selected": "A harbour with moored boats",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000262104,
+      "input_tokens": 475,
+      "output_tokens": 315,
+      "reasoning_tokens": 1426
+    }
+  },
+  "model": "openrouter/qwen/qwen4-35b-a3b"
+}

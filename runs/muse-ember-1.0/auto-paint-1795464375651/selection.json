@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Wild Animals",
+      "Flowers",
+      "Still Lifes",
+      "Cityscapes",
+      "Fantasy Scenes",
+      "Space Scenes",
+      "Abstract Compositions"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a04-2f4b-7013-b3e5-cd1f7a999877",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19531,
+          "model": "muse-ember-1.0",
+          "output_tokens": 934,
+          "reasoning_tokens": 863
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a04-2f4b-7013-b3e5-cd1f7a999877",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky cliff",
+      "Windmill in a tulip field",
+      "Mountain lake at sunset",
+      "Desert dunes under the moon",
+      "Waterfall in a pine forest",
+      "Harbor with sailboats",
+      "Snowy village in winter",
+      "River bridge in autumn"
+    ],
+    "opening": "A windmill standing in a field of red and yellow tulips",
+    "selected": "Windmill in a tulip field",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a04-3f09-7cb2-830a-dba1a7bbcfbf",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19613,
+          "model": "muse-ember-1.0",
+          "output_tokens": 843,
+          "reasoning_tokens": 608
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a04-3f09-7cb2-830a-dba1a7bbcfbf",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Paintings",
+      "Portrait Paintings",
+      "Still Life Paintings",
+      "Animal Paintings",
+      "Flower Paintings",
+      "Cityscape Paintings",
+      "Seascape Paintings",
+      "Abstract Paintings",
+      "Fantasy Paintings",
+      "Food Paintings"
+    ],
+    "selected": "Food Paintings",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a09-c1d0-7dd2-bd59-fa894ad3a438",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19485,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 233,
+          "reasoning_tokens": 165
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a09-c1d0-7dd2-bd59-fa894ad3a438",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Cheeseburger and fries",
+      "Bowl of noodle soup",
+      "Pepperoni pizza slice",
+      "Three-scoop ice cream cone",
+      "Fruit market stall",
+      "Birthday cake with candles",
+      "Breakfast eggs and toast",
+      "Sushi platter"
+    ],
+    "opening": "2. I'm gonna paint a steaming bowl of noodle soup.",
+    "selected": "Bowl of noodle soup",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a09-d68e-7271-8909-4df6eb2534a4",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19542,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 588,
+          "reasoning_tokens": 372
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a09-d68e-7271-8909-4df6eb2534a4",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

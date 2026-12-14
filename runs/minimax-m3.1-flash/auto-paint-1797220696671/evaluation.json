@@ -1,0 +1,30 @@
+{
+  "description": "A simple flat-color drawing of a tree with a teal canopy, bright pink fruit-like circles, a brown trunk, green grass, and a yellow sun.",
+  "flaw": "The canopy's overlapping lobes and unevenly sized pink circles make the treetop look lumpy.",
+  "flaw_severity": "minor",
+  "intended_subject": "An apple tree in full pink blossom, with a sturdy brown trunk, green foliage, pink blossom clusters, and a simple grassy ground",
+  "line": "I think it reads as a blossoming apple tree, though I know the pink blobs came out uneven and the treetop looks lumpy in places.",
+  "matches": true,
+  "model": "openrouter/minimax/minimax-m3.1-flash",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The strong color contrast and clear tree-and-sun composition make the picture immediately readable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000138885,
+      "input_tokens": 1099,
+      "output_tokens": 90,
+      "reasoning_tokens": 95
+    },
+    "comparison": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00008406,
+      "input_tokens": 608,
+      "output_tokens": 41,
+      "reasoning_tokens": 84
+    }
+  }
+}

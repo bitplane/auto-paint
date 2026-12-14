@@ -1,0 +1,30 @@
+{
+  "description": "Abstract black-and-white composition of white rectangular blocks, including a tall tower-like column on the right and a wide slab with three dark notches like table legs.",
+  "flaw": "The blocks never combine into a readable subject; floating shapes and a large empty black area leave the picture incoherent.",
+  "flaw_severity": "major",
+  "intended_subject": "A harbour scene with a wooden pier and two moored sailboats under a sunny blue sky",
+  "line": "Abstract black-and-white composition of white rectangular blocks, including a tall tower-like column on the right and a wide slab with three dark notches like table legs.",
+  "matches": false,
+  "model": "openrouter/qwen/qwen4-35b-a3b",
+  "reaction": "mismatch",
+  "score": 3,
+  "strength": "Rectangles are filled with clean flat edges and the stark black-and-white contrast is bold and graphic.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000478488,
+      "input_tokens": 971,
+      "output_tokens": 119,
+      "reasoning_tokens": 3042
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00002472,
+      "input_tokens": 610,
+      "output_tokens": 12,
+      "reasoning_tokens": 58
+    }
+  }
+}

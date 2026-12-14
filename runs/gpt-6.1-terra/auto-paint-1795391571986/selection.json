@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Plants and Flowers",
+      "Landscapes",
+      "People",
+      "Buildings and Places",
+      "Food and Drinks",
+      "Vehicles",
+      "Fantasy Worlds",
+      "Space and Astronomy",
+      "Patterns and Shapes"
+    ],
+    "selected": "Buildings and Places",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 15259,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a cliff",
+      "Desert gas station",
+      "Canal houses",
+      "Mountain cabin",
+      "City rooftop",
+      "Village windmill",
+      "Japanese temple gate",
+      "Seaside beach huts"
+    ],
+    "opening": "A row of bright beach huts facing the sand.",
+    "selected": "Seaside beach huts",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 11648,
+      "input_tokens": 14398,
+      "output_tokens": 168,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

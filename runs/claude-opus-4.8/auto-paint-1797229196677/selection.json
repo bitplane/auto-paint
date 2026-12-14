@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Animals",
+      "Flowers and Plants",
+      "People and Portraits",
+      "Cities and Buildings",
+      "Food and Drink",
+      "Vehicles and Machines",
+      "Outer Space",
+      "Abstract Patterns"
+    ],
+    "selected": "Food and Drink",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1201,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1201,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01722,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1201,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1201,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 208,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1201,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1201,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01722,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 208,
+          "provider": "firstParty",
+          "thinkingTokens": 73,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 208,
+      "output_tokens_details": {
+        "thinking_tokens": 73
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Slice of watermelon",
+      "Steaming cup of coffee",
+      "Double ice cream cone",
+      "Fried egg in a pan",
+      "Stack of pancakes",
+      "Pint of beer",
+      "Birthday cake",
+      "Bunch of grapes"
+    ],
+    "opening": "How about a tall glass of amber beer with a frothy white head.",
+    "selected": "Pint of beer",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1343,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1343,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04184,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1343,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1343,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 1136,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1343,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1343,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04184,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1136,
+          "provider": "firstParty",
+          "thinkingTokens": 706,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1136,
+      "output_tokens_details": {
+        "thinking_tokens": 706
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

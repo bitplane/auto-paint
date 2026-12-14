@@ -1,0 +1,30 @@
+{
+  "description": "A bright Paint-style meadow scene with a big yellow sun, teal sky, green grass, oval clouds, three yellow-headed flowers and a white dandelion-like bloom.",
+  "flaw": "The right cloud's stray white dash marks look scattered and disconnected.",
+  "flaw_severity": "minor",
+  "intended_subject": "A windy lawn with dandelions: yellow blooms, white seed heads, drifting seeds, blue sky and green grass.",
+  "line": "I think the dandelions read okay, but those stray dashes by the right cloud do look a bit scattered, so maybe it isn't quite hanging together.",
+  "matches": true,
+  "model": "openrouter/thinkingmachines/inkling-2-small",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold flat colors and a clear, balanced layout with well-controlled basic shapes.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006381,
+      "input_tokens": 917,
+      "output_tokens": 118,
+      "reasoning_tokens": 245
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0005106,
+      "input_tokens": 652,
+      "output_tokens": 58,
+      "reasoning_tokens": 257
+    }
+  }
+}

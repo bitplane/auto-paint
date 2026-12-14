@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Mountain Landscapes",
+      "Ocean Seascapes",
+      "Forest Woodlands",
+      "Desert Dunes",
+      "Wild Animals",
+      "Garden Flowers",
+      "Fruit Bowls",
+      "City Skylines",
+      "Starry Skies",
+      "Tropical Islands"
+    ],
+    "selected": "Tropical Islands",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0b-3648-7952-bca8-1f265fa4ec64",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19485,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 456,
+          "reasoning_tokens": 376
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0b-3648-7952-bca8-1f265fa4ec64",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lone palm island at sunset",
+      "Volcano island",
+      "Stilt hut lagoon",
+      "Hammock beach",
+      "Sailboat and jungle island",
+      "Waterfall cove",
+      "Sea turtle by coral island",
+      "Beach umbrella and starfish"
+    ],
+    "opening": "Picture a sailboat anchored by a green jungle island.",
+    "selected": "Sailboat and jungle island",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0b-490a-7d63-acf1-e1b61ab0d9f7",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19542,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 922,
+          "reasoning_tokens": 692
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0b-490a-7d63-acf1-e1b61ab0d9f7",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

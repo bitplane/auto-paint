@@ -1,0 +1,28 @@
+{
+  "description": "Three mushroom houses sit on a grassy island beneath stars and a crescent moon, with a winding path leading to the largest house.",
+  "flaw": "The path meets the central doorway off-center, making the entrance connection look awkward.",
+  "flaw_severity": "minor",
+  "intended_subject": "A giant mushroom village with coral mushroom roofs, glowing windows, and a winding golden path",
+  "line": "I think the mushroom village came through, though I seem to have aimed the path slightly beside the door.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Warm coral roofs and cream walls stand out clearly against the dark teal sky in a balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 90,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13171,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

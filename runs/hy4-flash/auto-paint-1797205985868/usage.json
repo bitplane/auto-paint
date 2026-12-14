@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/tencent/hy4-flash",
+  "usage": {
+    "cache_read_tokens": 614323,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.011818133,
+    "input_tokens": 44056,
+    "output_tokens": 4422,
+    "reasoning_tokens": 20102
+  }
+}

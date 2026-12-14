@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wildlife and Animals",
+      "Underwater Worlds",
+      "Outer Space",
+      "Cityscapes and Architecture",
+      "Fantasy and Mythology",
+      "Still Life Objects",
+      "Abstract Patterns",
+      "Vehicles and Machines",
+      "Festivals and Celebrations"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 411,
+      "thinking_tokens": 365,
+      "total_tokens": 937
+    }
+  },
+  "idea": {
+    "candidates": [
+      "overlapping warm geometric triangles",
+      "swirling blue and white concentric circles",
+      "primary colour blocks with black grid lines",
+      "wavy mint and coral checkerboard",
+      "retro mustard and rust arches",
+      "jewel-toned stained glass polygons",
+      "gold and navy radial starburst",
+      "Bauhaus circles and diagonal bars"
+    ],
+    "opening": "How about painting retro mustard and rust arches?",
+    "selected": "retro mustard and rust arches",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 650,
+      "output_tokens": 1066,
+      "thinking_tokens": 874,
+      "total_tokens": 1716
+    }
+  },
+  "model": "gemini-4-hydrogen-medium"
+}

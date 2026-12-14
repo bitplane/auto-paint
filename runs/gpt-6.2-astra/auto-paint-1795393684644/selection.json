@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "City scenes",
+      "Animal life",
+      "Botanical studies",
+      "People and portraits",
+      "Still lifes",
+      "Space scenes",
+      "Fantasy worlds",
+      "Vehicles and machines",
+      "Abstract patterns"
+    ],
+    "selected": "City scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16702,
+      "output_tokens": 72,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Night bus",
+      "Canal bridge",
+      "City rooftops",
+      "Street market",
+      "Subway entrance",
+      "Park chess game",
+      "Harbour cranes",
+      "Corner cinema"
+    ],
+    "opening": "I’ll paint two players leaning over a chequered stone table.",
+    "selected": "Park chess game",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16786,
+      "output_tokens": 230,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-astra"
+}

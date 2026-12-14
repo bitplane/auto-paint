@@ -1,0 +1,62 @@
+{
+  "description": "A brown volcano on a small green island erupts gray smoke with yellow lava running down beneath a yellow sun.",
+  "flaw": "The red crater top is blocky and stepped, breaking the cone's clean triangular shape.",
+  "flaw_severity": "major",
+  "intended_subject": "Volcanic island with erupting peak, lava flows, sea and sky",
+  "line": "Yeah, that's my volcano island — I know the red crater came out all blocky and ruined the cone's triangle shape.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat colors clearly separate the sky, sea, island, and volcano.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209ff-563b-7df3-a25c-4722a7c42720",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20228,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1246,
+          "reasoning_tokens": 1097
+        }
+      ],
+      "run_stream": {
+        "id": "01a209ff-563b-7df3-a25c-4722a7c42720",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209ff-7fd7-7212-abb2-4dd62a2a423a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19746,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 967,
+          "reasoning_tokens": 893
+        }
+      ],
+      "run_stream": {
+        "id": "01a209ff-7fd7-7212-abb2-4dd62a2a423a",
+        "kind": "run"
+      }
+    }
+  }
+}

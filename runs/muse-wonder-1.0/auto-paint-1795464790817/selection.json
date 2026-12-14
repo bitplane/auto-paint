@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Ocean Seascapes",
+      "Human Portraits",
+      "Still Life Objects",
+      "Wild Animals",
+      "Historic Architecture",
+      "Trains and Vehicles",
+      "Flower Gardens",
+      "Food and Markets",
+      "Fantasy Scenes"
+    ],
+    "selected": "Flower Gardens",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0a-848c-7880-b41d-eb5ae8088854",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19485,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 318,
+          "reasoning_tokens": 255
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0a-848c-7880-b41d-eb5ae8088854",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower Patch in Sunshine",
+      "Rose-Covered Cottage Gate",
+      "Colourful Tulip Rows",
+      "Lavender Garden Path",
+      "Rose Arch and Bench",
+      "Water Lily Pond",
+      "Wild Poppy Meadow",
+      "Glasshouse Flower Beds"
+    ],
+    "opening": "I'm painting a garden pond dotted with water lilies.",
+    "selected": "Water Lily Pond",
+    "selected_index": 5,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0a-9409-7b90-a9f1-49675f9a0dd9",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19541,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1057,
+          "reasoning_tokens": 838
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0a-9409-7b90-a9f1-49675f9a0dd9",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

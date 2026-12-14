@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Mountain landscapes",
+      "Ocean seascapes",
+      "City skylines",
+      "Flower still lifes",
+      "Wildlife scenes",
+      "Human portraits",
+      "Abstract colour patterns",
+      "Starry night skies",
+      "Coral reef underwater",
+      "Fantasy dreamscapes"
+    ],
+    "selected": "Abstract colour patterns",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002258625,
+      "input_tokens": 331,
+      "output_tokens": 59,
+      "reasoning_tokens": 359
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Stained glass window",
+      "Patchwork quilt",
+      "Rainbow arcs",
+      "Tartan plaid",
+      "Bullseye rings",
+      "Confetti scatter",
+      "Mondrian blocks",
+      "Wavy ripple stripes"
+    ],
+    "opening": "Painting fat nested arches over a plain cream sky.",
+    "selected": "Rainbow arcs",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0044118,
+      "input_tokens": 456,
+      "output_tokens": 192,
+      "reasoning_tokens": 688
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

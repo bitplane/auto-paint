@@ -1,0 +1,6 @@
+name = "Qwen4 35B-A3B"
+maker = "Alibaba"
+family = "Qwen 35B-A3B"
+released = "2026-12-04"
+tier = 2
+cost_label = "OpenRouter cost"

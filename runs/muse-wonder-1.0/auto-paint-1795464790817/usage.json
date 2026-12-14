@@ -1,0 +1,28 @@
+{
+  "backend": "muse",
+  "model": "muse-wonder-1.0",
+  "usage": {
+    "allowance": null,
+    "calls": 20,
+    "cancelled_calls": 0,
+    "children_included": false,
+    "command_id": "01a20a0a-b868-7cd3-bed9-d094a73af6f7",
+    "completed_calls": 20,
+    "failed_calls": 0,
+    "kind": "run_usage",
+    "models": [
+      {
+        "cached_tokens": 565800,
+        "calls": 20,
+        "input_tokens": 666685,
+        "model": "muse-wonder-1.0",
+        "output_tokens": 7375,
+        "reasoning_tokens": 2482
+      }
+    ],
+    "run_stream": {
+      "id": "01a20a0a-b868-7cd3-bed9-d094a73af6f7",
+      "kind": "run"
+    }
+  }
+}

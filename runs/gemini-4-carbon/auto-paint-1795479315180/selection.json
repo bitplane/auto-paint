@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wildlife and Pets",
+      "Cityscapes and Architecture",
+      "Fantasy Realms",
+      "Space and Sci-Fi",
+      "Still Life Arrangements",
+      "Underwater Worlds",
+      "Vehicles and Machines",
+      "Festivals and Carnivals",
+      "Abstract Geometry"
+    ],
+    "selected": "Festivals and Carnivals",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 169,
+      "thinking_tokens": 120,
+      "total_tokens": 695
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a glowing Ferris wheel at night",
+      "a red and white circus tent",
+      "a hot air balloon fiesta",
+      "a feathered carnival mask",
+      "a Chinese dragon parade",
+      "floating sky lanterns over water",
+      "a bright fairground carousel",
+      "fireworks bursting over a music stage"
+    ],
+    "opening": "Let me paint floating sky lanterns over water.",
+    "selected": "floating sky lanterns over water",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 527,
+      "thinking_tokens": 345,
+      "total_tokens": 1180
+    }
+  },
+  "model": "gemini-4-carbon-medium"
+}

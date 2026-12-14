@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Vibrant Landscapes",
+      "Wildlife and Animals",
+      "Underwater Worlds",
+      "Outer Space",
+      "Bustling Cityscapes",
+      "Fantasy Realms",
+      "Still Life and Food",
+      "Abstract Patterns",
+      "Vehicles and Transport",
+      "Botanical Gardens"
+    ],
+    "selected": "Vehicles and Transport",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 232,
+      "thinking_tokens": 190,
+      "total_tokens": 761
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red double-decker bus on a city street",
+      "Yellow submarine under the sea",
+      "Colourful hot air balloon over hills",
+      "Steam train crossing a bridge",
+      "White sailboat on a calm ocean",
+      "Green tractor in a sunny field",
+      "Silver rocket lifting off at night",
+      "Vintage bicycle leaning against a brick wall"
+    ],
+    "opening": "Let's try a yellow submarine under the sea.",
+    "selected": "Yellow submarine under the sea",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 982,
+      "thinking_tokens": 664,
+      "total_tokens": 1636
+    }
+  },
+  "model": "gemini-4-neon-low"
+}

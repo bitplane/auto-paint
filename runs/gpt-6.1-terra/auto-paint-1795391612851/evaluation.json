@@ -1,0 +1,28 @@
+{
+  "description": "Four pink water lilies float on green lily pads in teal water.",
+  "flaw": "The overlapping petals on the lower right flower look crowded and uneven.",
+  "flaw_severity": "minor",
+  "intended_subject": "A lily pond with pink water lilies and green lily pads",
+  "line": "I think the pond came through, though the lower right petals may be a bit crowded.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The contrasting colors and spaced flowers create a clear, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15898,
+      "output_tokens": 93,
+      "reasoning_output_tokens": 23
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15435,
+      "output_tokens": 36,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

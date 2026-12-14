@@ -1,0 +1,62 @@
+{
+  "description": "A small symmetrical structure with green posts and brown beams around a central brown triangle on pale yellow.",
+  "flaw": "The main subject is tiny and centered, leaving most of the canvas as empty background.",
+  "flaw_severity": "major",
+  "intended_subject": "bamboo forest walk with tall stalks and a winding path",
+  "line": "A small symmetrical structure with green posts and brown beams around a central brown triangle on pale yellow.",
+  "matches": false,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "mismatch",
+  "score": 3,
+  "strength": "Evenly spaced posts and beams give the structure clear symmetry.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a00-b869-72f1-b8d2-8bcb1a936b82",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20228,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 858,
+          "reasoning_tokens": 732
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a00-b869-72f1-b8d2-8bcb1a936b82",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a00-d9ae-72d2-a2f5-39a9fcf0b4db",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19735,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 591,
+          "reasoning_tokens": 553
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a00-d9ae-72d2-a2f5-39a9fcf0b4db",
+        "kind": "run"
+      }
+    }
+  }
+}

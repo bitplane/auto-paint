@@ -1,0 +1,28 @@
+{
+  "description": "A colorful sky scene shows floating islands, trees, a small house, clouds, a rainbow bridge, a waterfall, and the sun.",
+  "flaw": "The waterfall is an uneven blue stripe with stray marks, making that area look unfinished.",
+  "flaw_severity": "minor",
+  "intended_subject": "Rainbow Bridge to Sky Islands",
+  "line": "I think the sky islands and rainbow bridge came through, though the waterfall does look a bit like an unfinished blue stripe.",
+  "matches": true,
+  "model": "gpt-5.6-sol",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bright, distinct colors and balanced floating islands make the scene immediately readable and cheerful.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 216,
+      "reasoning_output_tokens": 124
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12555,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

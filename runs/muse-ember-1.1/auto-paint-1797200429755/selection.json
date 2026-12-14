@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "landscape paintings",
+      "portrait paintings",
+      "animal paintings",
+      "plant paintings",
+      "cityscape paintings",
+      "seascape paintings",
+      "abstract paintings",
+      "still life paintings",
+      "architecture paintings",
+      "fantasy paintings"
+    ],
+    "selected": "architecture paintings",
+    "selected_index": 8,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2717e-4391-7133-aad3-f2c457bdb662",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 258,
+          "reasoning_tokens": 208
+        }
+      ],
+      "run_stream": {
+        "id": "01a2717e-4391-7133-aad3-f2c457bdb662",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "lighthouse on rocky coast",
+      "cottage with thatched roof",
+      "castle on a green hill",
+      "bridge over a river",
+      "windmill in a field",
+      "city skyline at dusk",
+      "old train station",
+      "pagoda by a pond"
+    ],
+    "opening": "I'm painting a stone castle sitting on a grassy hill.",
+    "selected": "castle on a green hill",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2717e-64b0-7501-9d8a-048625d5d20e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.1",
+          "output_tokens": 861,
+          "reasoning_tokens": 605
+        }
+      ],
+      "run_stream": {
+        "id": "01a2717e-64b0-7501-9d8a-048625d5d20e",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

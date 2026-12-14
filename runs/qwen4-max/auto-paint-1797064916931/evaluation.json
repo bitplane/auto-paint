@@ -1,0 +1,30 @@
+{
+  "description": "A red-and-white striped lighthouse on a gray rocky islet sends yellow light beams over a blue sea, with a yellow sun, white clouds and two birds in the sky.",
+  "flaw": "White oval blobs peek out from behind the rock at the lower left and right, reading as stray unfinished ellipses rather than surf, and the rock is cut flat by the bottom edge.",
+  "flaw_severity": "minor",
+  "intended_subject": "Lighthouse on a rocky point: red-banded white tower, black lantern, yellow light beams, gray rocks, blue sea and sky",
+  "line": "The lighthouse seems to read fine, but those white blobs beside the rock were meant as surf and I'm not sure they land.",
+  "matches": true,
+  "model": "openrouter/qwen/qwen4-max",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The symmetric yellow beam triangles and crisply banded, tapering tower make the lighthouse a clear, well-centered focal point against the flat blue sea and sky.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0035796,
+      "input_tokens": 952,
+      "output_tokens": 128,
+      "reasoning_tokens": 392
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0014307,
+      "input_tokens": 629,
+      "output_tokens": 39,
+      "reasoning_tokens": 86
+    }
+  }
+}

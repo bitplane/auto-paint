@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals",
+      "Cityscapes",
+      "Abstract Shapes",
+      "Flowers",
+      "People",
+      "Fantasy Worlds"
+    ],
+    "selected": "Animals",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a02-de81-7ca0-9160-2fac2c19655d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19531,
+          "model": "muse-ember-1.0",
+          "output_tokens": 259,
+          "reasoning_tokens": 206
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a02-de81-7ca0-9160-2fac2c19655d",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Elephant at a watering hole",
+      "Owl on a branch",
+      "Penguin on ice",
+      "Butterfly on a flower",
+      "Shark in blue water",
+      "Snail on a leaf",
+      "Horse in a field",
+      "Cat on a windowsill"
+    ],
+    "opening": "Let's paint a big owl perched on a tree branch.",
+    "selected": "Owl on a branch",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a02-e680-7d33-91a1-5b817fcdc84c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19612,
+          "model": "muse-ember-1.0",
+          "output_tokens": 684,
+          "reasoning_tokens": 506
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a02-e680-7d33-91a1-5b817fcdc84c",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

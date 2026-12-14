@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical birds",
+      "Underwater reefs",
+      "City skylines",
+      "Desert landscapes",
+      "Flower gardens",
+      "Hot air balloons",
+      "Fruit still life",
+      "Carnival rides",
+      "Outer space scenes",
+      "Abstract geometry"
+    ],
+    "selected": "Desert landscapes",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1191,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1191,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01527,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1191,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1191,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 134,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1191,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1191,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01527,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 134,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 134,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saguaro cactus at sunset",
+      "Rolling sand dunes",
+      "Desert mesa and butte",
+      "Oasis with palm trees",
+      "Camel caravan silhouette",
+      "Starry desert night",
+      "Cow skull on cracked earth",
+      "Slot canyon walls"
+    ],
+    "opening": "Narrow orange canyon walls with a sliver of sky above.",
+    "selected": "Slot canyon walls",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1334,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1334,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0228,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1334,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1334,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 378,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1334,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1334,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0228,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 378,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-5"
+}

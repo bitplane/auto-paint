@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Underwater Marine Life",
+      "Outer Space and Galaxies",
+      "Urban Cityscapes",
+      "Still Life and Botanicals",
+      "Wild Animals and Birds",
+      "Mythology and Fantasy",
+      "Abstract Shapes and Patterns",
+      "People and Portraits",
+      "Vehicles and Machines"
+    ],
+    "selected": "Underwater Marine Life",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 495,
+      "output_tokens": 453,
+      "thinking_tokens": 404,
+      "total_tokens": 948
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Clownfish in an anemone",
+      "Sea turtle over coral",
+      "Glowing jellyfish in deep water",
+      "Hammerhead shark in open ocean",
+      "Octopus in a rocky den",
+      "Manta ray near the surface",
+      "Seahorse on a kelp stalk",
+      "Blue whale in sunlit water"
+    ],
+    "opening": "Let's draw a gentle sea turtle gliding across a coral reef.",
+    "selected": "Sea turtle over coral",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 620,
+      "output_tokens": 877,
+      "thinking_tokens": 552,
+      "total_tokens": 1497
+    }
+  },
+  "model": "gemini-3.8-flash-medium"
+}

@@ -1,0 +1,62 @@
+{
+  "description": "A steaming bowl of noodle soup topped with a fried egg and colorful pieces, with chopsticks lifting noodles from the right.",
+  "flaw": "The lifted noodles do not clearly connect to the chopstick tips, making that interaction slightly hard to read.",
+  "flaw_severity": "minor",
+  "intended_subject": "Bowl of noodle soup with chopsticks, noodles and steam",
+  "line": "I think it's mostly alright, though I guess the noodles don't quite meet the chopsticks properly.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered bowl, bold blue-and-orange contrast, and clear toppings make the subject instantly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0b-2072-7b41-a187-dcabebff0b2e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20151,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 495,
+          "reasoning_tokens": 364
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0b-2072-7b41-a187-dcabebff0b2e",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0b-349b-7471-be48-24d08aa81dab",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19717,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 309,
+          "reasoning_tokens": 272
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0b-349b-7471-be48-24d08aa81dab",
+        "kind": "run"
+      }
+    }
+  }
+}

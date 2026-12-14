@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Still lifes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Seascapes",
+      "Cityscapes",
+      "Abstract compositions",
+      "Mythological scenes",
+      "Sports scenes"
+    ],
+    "selected": "Flowers",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000038685,
+      "input_tokens": 351,
+      "output_tokens": 38,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunny daisy in a grass patch",
+      "Tulip in a clay pot",
+      "Wildflower meadow",
+      "Pink rose close-up",
+      "Hanging basket of geraniums",
+      "Lotus on a pond",
+      "Dandelion in the wind",
+      "Poppy by a garden fence"
+    ],
+    "opening": "A bright red poppy with a dark centre next to a white wooden fence.",
+    "selected": "Poppy by a garden fence",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000183735,
+      "input_tokens": 473,
+      "output_tokens": 223,
+      "reasoning_tokens": 268
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife",
+      "Portraits",
+      "Still Life",
+      "Vehicles",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Art"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13054,
+      "output_tokens": 649,
+      "reasoning_output_tokens": 601
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Manhattan skyline at sunset",
+      "Amsterdam canal houses",
+      "Tokyo neon alley",
+      "San Francisco cable car hill",
+      "Paris café corner",
+      "Istanbul waterfront",
+      "Snowy clock tower square",
+      "Colourful Rio hillside"
+    ],
+    "opening": "I'm painting a Rio hillside packed with colourful houses.",
+    "selected": "Colourful Rio hillside",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13127,
+      "output_tokens": 1172,
+      "reasoning_output_tokens": 987
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

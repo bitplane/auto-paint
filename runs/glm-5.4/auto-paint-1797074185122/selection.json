@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and Scenery",
+      "Animals and Wildlife",
+      "Flowers and Gardens",
+      "Seascapes and Boats",
+      "People and Portraits",
+      "Buildings and Cityscapes",
+      "Still Life and Food",
+      "Fantasy and Mythical Creatures",
+      "Abstract Patterns and Shapes",
+      "Seasons and Weather"
+    ],
+    "selected": "Animals and Wildlife",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0009378,
+      "input_tokens": 343,
+      "output_tokens": 63,
+      "reasoning_tokens": 41
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Elephant at a waterhole",
+      "Owl on a branch at night",
+      "Penguin colony on ice",
+      "Fox in snowy woods",
+      "Whale breaching the ocean",
+      "Lion resting on the savanna",
+      "Frog on a lily pad",
+      "Butterfly on a flower"
+    ],
+    "opening": "I'll paint a grey elephant standing by a blue waterhole under a hot orange sky.",
+    "selected": "Elephant at a waterhole",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0020054,
+      "input_tokens": 455,
+      "output_tokens": 245,
+      "reasoning_tokens": 66
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.4"
+}

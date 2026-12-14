@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Animals",
+      "Portraits",
+      "Gardens",
+      "Still Life",
+      "Food",
+      "Architecture",
+      "Fantasy"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000035472,
+      "input_tokens": 350,
+      "output_tokens": 47,
+      "reasoning_tokens": 141
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Downtown skyline at dusk",
+      "Rainy street with taxi lights",
+      "Suspension bridge in fog",
+      "Tram crossing old town square",
+      "Rooftops at sunrise",
+      "Harbour cranes at the docks",
+      "Narrow alley with laundry lines",
+      "Snow-covered avenues at night"
+    ],
+    "opening": "Two tall pylons, one drooping cable, plenty of grey.",
+    "selected": "Suspension bridge in fog",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000113352,
+      "input_tokens": 475,
+      "output_tokens": 201,
+      "reasoning_tokens": 507
+    }
+  },
+  "model": "openrouter/qwen/qwen4-35b-a3b"
+}

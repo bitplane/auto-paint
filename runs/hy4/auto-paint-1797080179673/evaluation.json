@@ -1,0 +1,30 @@
+{
+  "description": "A cartoon rocket with red fins and a blue window stands beside a dark launch tower on a gray pad under a blue sky with a sun and clouds.",
+  "flaw": "The yellow exhaust passes in front of the launch pad and into the ground, making the depth and rocket's placement ambiguous.",
+  "flaw_severity": "minor",
+  "intended_subject": "a silver rocket on a launch pad",
+  "line": "I think it probably still reads as the rocket on the pad, though the yellow exhaust in front of the pad and into the ground makes the depth and where it sits a bit hard to tell.",
+  "matches": true,
+  "model": "openrouter/tencent/hy4",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Crisp outlines, symmetrical fins, and a coordinated red-blue-gray palette make the rocket clean and easy to read.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 512,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0063721175,
+      "input_tokens": 432,
+      "output_tokens": 120,
+      "reasoning_tokens": 4823
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0191648385,
+      "input_tokens": 554,
+      "output_tokens": 56,
+      "reasoning_tokens": 15085
+    }
+  }
+}

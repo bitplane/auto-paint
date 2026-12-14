@@ -1,0 +1,28 @@
+{
+  "description": "A cottage and pine trees sit on a floating island, with a waterfall spilling into the clouds beneath a glowing sunset.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "A floating pine-covered island with a red-roofed cottage and a waterfall spilling into sunset clouds",
+  "line": "I nailed it with that turquoise waterfall against the warm pastel sky—it pulls your eye right through the scene.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 10,
+  "strength": "The turquoise waterfall draws the eye through the composition, contrasting beautifully with the warm pastel sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 134,
+      "reasoning_output_tokens": 62
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12279,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

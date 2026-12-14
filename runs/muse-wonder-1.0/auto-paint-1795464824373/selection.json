@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Scenery",
+      "Portrait Painting",
+      "Still Life Compositions",
+      "Animal Wildlife",
+      "Fantasy Worlds",
+      "Space Scenes",
+      "Underwater Life",
+      "City Architecture",
+      "Flower Gardens",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0b-081c-7773-a353-c9d943d701fb",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19485,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 521,
+          "reasoning_tokens": 444
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0b-081c-7773-a353-c9d943d701fb",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating islands",
+      "Dragon's cave",
+      "Underwater castle",
+      "Wizard's tower",
+      "Enchanted forest",
+      "Crystal kingdom",
+      "Sky pirate ship",
+      "Unicorn meadow"
+    ],
+    "opening": "8. Unicorn meadow — Let's paint a white unicorn by a sparkling pond.",
+    "selected": "Unicorn meadow",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0b-1ca4-7c81-92f0-0fd1324b9738",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19542,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 839,
+          "reasoning_tokens": 587
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0b-1ca4-7c81-92f0-0fd1324b9738",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

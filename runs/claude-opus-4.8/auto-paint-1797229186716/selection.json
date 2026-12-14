@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Animals and Wildlife",
+      "Flowers and Botanicals",
+      "Cityscapes and Architecture",
+      "Underwater and Marine Life",
+      "Space and Cosmos",
+      "Food and Drink",
+      "People and Portraits",
+      "Fantasy and Mythology",
+      "Abstract Patterns and Shapes"
+    ],
+    "selected": "People and Portraits",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1201,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1201,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016395,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1201,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1201,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 175,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1201,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1201,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.016395,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 175,
+          "provider": "firstParty",
+          "thinkingTokens": 11,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 175,
+      "output_tokens_details": {
+        "thinking_tokens": 11
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a chef in a white hat",
+      "a ballerina mid-spin",
+      "an astronaut's helmet portrait",
+      "a grandmother knitting",
+      "a street musician with a guitar",
+      "a child blowing bubbles",
+      "a firefighter in uniform",
+      "a bride in a veil"
+    ],
+    "opening": "I'm going for a close-up of an astronaut behind the visor.",
+    "selected": "an astronaut's helmet portrait",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1343,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1343,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02389,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1343,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1343,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 418,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-8": {
+          "cacheCreationEphemeral1hInputTokens": 1343,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1343,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-8",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02389,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 418,
+          "provider": "firstParty",
+          "thinkingTokens": 20,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 418,
+      "output_tokens_details": {
+        "thinking_tokens": 20
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-8"
+}

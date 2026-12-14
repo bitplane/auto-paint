@@ -1,0 +1,28 @@
+{
+  "description": "An astronaut stands beside a lunar lander and a U.S. flag on a cratered moon beneath stars and a blue-green planet.",
+  "flaw": "The lander’s gray feet blend into the gray ground.",
+  "flaw_severity": "minor",
+  "intended_subject": "Moon landing with a lunar module, astronaut, flag, and Earth",
+  "line": "I think the moon landing reads, though the lander’s gray feet may get lost against the ground.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The astronaut, lander, and flag form a clear, balanced composition with strong color contrast.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 568,
+      "reasoning_output_tokens": 479
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12715,
+      "output_tokens": 90,
+      "reasoning_output_tokens": 49
+    }
+  }
+}

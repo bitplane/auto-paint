@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Beaches",
+      "Mountain Landscapes",
+      "Underwater Reefs",
+      "City Skylines",
+      "Flower Gardens",
+      "Wild Animals",
+      "Outer Space",
+      "Autumn Forests",
+      "Fairground Rides",
+      "Sailing Boats"
+    ],
+    "selected": "Flower Gardens",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1181,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1181,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.006048,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1181,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1181,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 132,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1181,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1181,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.006048,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 132,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 132,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower field at noon",
+      "Tulip rows in spring",
+      "Lavender hillside",
+      "Cottage garden with a picket fence",
+      "Lily pond with water lilies",
+      "Rose arbor archway",
+      "Poppy meadow at sunset",
+      "Daisy patch with a butterfly"
+    ],
+    "opening": "Here comes a purple lavender field rolling over a gentle hill.",
+    "selected": "Lavender hillside",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1324,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1324,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.00939,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1324,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1324,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 409,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1324,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1324,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00939,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 409,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 409,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "sonnet"
+}

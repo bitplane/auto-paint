@@ -1,0 +1,30 @@
+{
+  "description": "Two overlapping rectangles with a diagonal line below two circles connected by a short line.",
+  "flaw": "The two groups of shapes are widely separated with large empty space, making the composition feel disconnected and unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "Old books and glasses",
+  "line": "Two overlapping rectangles with a diagonal line below two circles connected by a short line.",
+  "matches": false,
+  "model": "openrouter/meta/muse-glimmer-30b",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "Clean consistent brown outlines make the simple geometric shapes clearly recognizable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00064396,
+      "input_tokens": 1042,
+      "output_tokens": 88,
+      "reasoning_tokens": 477
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00028271,
+      "input_tokens": 527,
+      "output_tokens": 0,
+      "reasoning_tokens": 238
+    }
+  }
+}

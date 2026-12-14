@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals and wildlife",
+      "Plants and flowers",
+      "Food and treats",
+      "Vehicles and machines",
+      "Buildings and cityscapes",
+      "Outer space and cosmos",
+      "Fantasy and mythology",
+      "Everyday objects",
+      "Abstract and geometric art"
+    ],
+    "selected": "Outer space and cosmos",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 608,
+      "thinking_tokens": 563,
+      "total_tokens": 1137
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn with its golden rings",
+      "A retro rocket passing a crescent moon",
+      "An astronaut on a red Martian hill",
+      "A total solar eclipse",
+      "A bright comet streaking through space",
+      "A satellite orbiting above a blue Earth",
+      "A flying saucer over a cratered moon",
+      "A glowing spiral galaxy"
+    ],
+    "opening": "I think I'll go with a total solar eclipse.",
+    "selected": "A total solar eclipse",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 1712,
+      "thinking_tokens": 1404,
+      "total_tokens": 2367
+    }
+  },
+  "model": "gemini-4-neon-medium"
+}

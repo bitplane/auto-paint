@@ -1,0 +1,28 @@
+{
+  "description": "A hot-air balloon floats over green mountains beneath a yellow sun in a turquoise sky.",
+  "flaw": "The mountain and foreground shapes overlap awkwardly, making the ground plane look uneven.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bold hot-air balloon over layered hills",
+  "line": "I think the balloon over the hills reads, though I could have made the ground shapes less awkward.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The bold, high-contrast colors make the balloon and landscape immediately recognizable.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 133,
+      "reasoning_output_tokens": 54
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12545,
+      "output_tokens": 38,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

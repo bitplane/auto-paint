@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Animals and wildlife",
+      "Landscapes and nature",
+      "Food and drink",
+      "Vehicles and transport",
+      "Buildings and cityscapes",
+      "Space and astronomy",
+      "Fantasy and mythology",
+      "Sports and games",
+      "Underwater scenes",
+      "Flowers and gardens"
+    ],
+    "selected": "Underwater scenes",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 355,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 355,
+      "cache_read_input_tokens": 804,
+      "estimated_cost_usd": 0.0116968,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 355,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 355,
+          "cache_read_input_tokens": 804,
+          "input_tokens": 2,
+          "output_tokens": 146,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 355,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 355,
+          "cacheReadInputTokens": 804,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0116968,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 146,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 146,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A sunken pirate ship on the seabed",
+      "A jellyfish drifting in dark water",
+      "A clownfish in a sea anemone",
+      "A yellow submarine passing a reef",
+      "A sea turtle swimming under sunbeams",
+      "An octopus guarding a treasure chest",
+      "A deep-sea anglerfish with its glowing lure",
+      "A kelp forest with a diver"
+    ],
+    "opening": "This one will be a clownfish peeking out of a sea anemone.",
+    "selected": "A clownfish in a sea anemone",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 750,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 750,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.0297664,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 750,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 750,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 441,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 750,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 750,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0297664,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 441,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 441,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "fable"
+}

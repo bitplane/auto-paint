@@ -1,0 +1,30 @@
+{
+  "description": "A night landscape: white moon and stars over layered teal and cyan zigzag mountain or aurora bands, with a floating gray triangle and dark navy foreground.",
+  "flaw": "The gray triangular object floats unexplained and overlaps the cyan band, leaving the focal subject ambiguous.",
+  "flaw_severity": "major",
+  "intended_subject": "Aurora over a fjord: bold aurora ribbons over dark mountains and reflective water",
+  "line": "It's the aurora over the fjord, sure—though that gray triangle just floats there on top of the cyan band like it pays rent.",
+  "matches": true,
+  "model": "openrouter/thinkingmachines/inkling-2-small",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "Crisp polygon edges and layered chevron bands create clear depth against the starry black sky.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0013091,
+      "input_tokens": 917,
+      "output_tokens": 130,
+      "reasoning_tokens": 904
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0009355,
+      "input_tokens": 645,
+      "output_tokens": 53,
+      "reasoning_tokens": 689
+    }
+  }
+}

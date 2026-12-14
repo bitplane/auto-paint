@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Animals and Wildlife",
+      "People and Portraits",
+      "Cityscapes and Buildings",
+      "Fantasy and Sci-Fi Scenes",
+      "Still Life and Everyday Objects",
+      "Abstract Shapes and Patterns",
+      "Seascapes and Underwater Life",
+      "Vehicles and Machines",
+      "Seasons and Celebrations"
+    ],
+    "selected": "Still Life and Everyday Objects",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0018026,
+      "input_tokens": 307,
+      "output_tokens": 64,
+      "reasoning_tokens": 248
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of lemons on a wooden table",
+      "Steaming coffee mug on a saucer",
+      "Old boots by the front door",
+      "Green watering can beside a potted plant",
+      "Stack of books with reading glasses on top",
+      "Goldfish in a round bowl",
+      "Red alarm clock on a bedside table",
+      "Toothbrush and toothpaste in a cup"
+    ],
+    "opening": "I'm painting a bowl of lemons sitting on a wooden table.",
+    "selected": "Bowl of lemons on a wooden table",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.008662,
+      "input_tokens": 420,
+      "output_tokens": 227,
+      "reasoning_tokens": 1608
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.4"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife",
+      "Portraits",
+      "Still lifes",
+      "Flowers and gardens",
+      "Fantasy scenes",
+      "Space scenes",
+      "Festivals and celebrations"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14632,
+      "output_tokens": 50,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lemons in a blue bowl",
+      "A teacup and biscuits",
+      "Red apples on a windowsill",
+      "A vase of wildflowers",
+      "Bread and a butter knife",
+      "Shells on a striped towel",
+      "A candle and an orange",
+      "A stack of books and a pear"
+    ],
+    "opening": "One warm flame beside a cut orange.",
+    "selected": "A candle and an orange",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14704,
+      "output_tokens": 183,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-luna"
+}

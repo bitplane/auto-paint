@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 314.62,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/deepseek/deepseek-v4.1-flash",
+    "effort": "low"
+  },
+  "paintrs_version": "0.1.4"
+}

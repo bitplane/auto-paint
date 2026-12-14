@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Wild Animals",
+      "Flowers and Gardens",
+      "Seascapes",
+      "Still Lifes",
+      "Cityscapes",
+      "Fantasy Creatures",
+      "Space Scenes",
+      "Abstract Shapes"
+    ],
+    "selected": "Abstract Shapes",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a02-57af-7f32-90f0-6a45b300ca6b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19531,
+          "model": "muse-ember-1.0",
+          "output_tokens": 192,
+          "reasoning_tokens": 133
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a02-57af-7f32-90f0-6a45b300ca6b",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunset over mountains",
+      "Lighthouse by the sea",
+      "City skyline at night",
+      "Fish swimming underwater",
+      "Hot air balloon in sky",
+      "House on a green hill",
+      "Rocket flying to space",
+      "Tree with apples"
+    ],
+    "opening": "How about some orange fish swimming through blue wavy water.",
+    "selected": "Fish swimming underwater",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a02-6409-7243-9fc1-ff58d10543ff",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19613,
+          "model": "muse-ember-1.0",
+          "output_tokens": 743,
+          "reasoning_tokens": 527
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a02-6409-7243-9fc1-ff58d10543ff",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

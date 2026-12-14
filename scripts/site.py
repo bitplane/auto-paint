@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Add benchmark results to the GitHub Pages site in site/."""
+"""Build the GitHub Pages site in site/ from the runs in runs/.
+
+Each model is a folder, runs/<model id>/, holding a model.toml and one folder
+per run, as Auto Paint wrote it: drawing.png, benchmark.json,
+evaluation.json, selection.json and usage.json. A run can add a run.toml
+for its video and anything its files get wrong. `build` turns all of that
+into site/results.json and site/images/, which are never committed.
+"""
 
 import argparse
 from datetime import UTC, datetime
@@ -9,50 +16,232 @@ import re
 import shutil
 import subprocess
 import sys
+import tomllib
 
-from demo.runs import load_manifest, read_json
+from demo.runs import load_manifest, read_json, read_run
 
-SITE = Path(__file__).resolve().parents[1] / "site"
+ROOT = Path(__file__).resolve().parents[1]
+RUNS = ROOT / "runs"
+MAKER_LOGOS = RUNS / "makers.toml"
+SITE = ROOT / "site"
 RESULTS = SITE / "results.json"
+IMAGES = SITE / "images"
+DROPPED = "dropped"  # site/images/dropped/ is committed: dropped.json lists it
 MAKERS = {"codex": "OpenAI", "claude": "Anthropic", "agy": "Google", "grok": "xAI", "muse": "Meta"}
 DEFAULT_COST_LABEL = "Estimated API cost"
+EFFORTS = ("low", "medium", "high", "xhigh", "max")
+NAME = re.compile(r"[a-z0-9][a-z0-9.-]*")  # model ids and run folder names
+DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
+RUN_FILES = ("drawing.png", "benchmark.json", "evaluation.json", "selection.json", "usage.json")
+
+# What run.toml may say. The video and its second come from whoever uploaded it; the rest
+# overrides what the run's own files say, for runs recorded before those files had it.
+VIDEO_FIELDS = {"video": str, "seconds": int, "clip_seconds": int}
+RUN_FIELDS = VIDEO_FIELDS | {
+    "review": bool,  # false drops a self-review that failed for a reason outside the model's control
+    "effort": str, "harness": str, "model_arg": str, "command": str, "paintrs_version": str,
+    "elapsed_seconds": (int, float), "cost_usd": (int, float), "cost_label": str,
+    "pricing": dict, "tokens": dict,
+}
+# What model.toml may say. Pricing, cost_label and paintrs_version are defaults for its runs.
+MODEL_FIELDS = {
+    "name": str, "maker": str, "family": str, "released": str, "tier": int,
+    "pricing": dict, "cost_label": str, "paintrs_version": str,
+}
 
 
 def slug(text):
     return re.sub(r"[^a-z0-9.]+", "-", text.lower()).strip("-")
 
 
-def load():
-    return json.loads(RESULTS.read_text(encoding="utf-8")) if RESULTS.exists() else {"models": []}
+def image_name(run_folder):
+    return run_folder.removeprefix("auto-paint-") + ".png"
 
 
-def save(results):
-    results["models"].sort(key=lambda model: (model["date"], model["name"]))
-    check(results)
-    RESULTS.write_text(json.dumps(results, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+def read_toml(path, fields, problems):
+    if not path.is_file():
+        return {}
+    try:
+        data = tomllib.loads(path.read_text(encoding="utf-8"))
+    except tomllib.TOMLDecodeError as error:
+        problems.append(f"{path.relative_to(ROOT)}: {error}")
+        return {}
+    for key, value in data.items():
+        if key not in fields:
+            problems.append(f"{path.relative_to(ROOT)}: unknown setting {key!r}; known: {', '.join(fields)}")
+        elif not isinstance(value, fields[key]) or isinstance(value, bool) and fields[key] is not bool:
+            problems.append(f"{path.relative_to(ROOT)}: {key} has the wrong type")
+    return data
 
 
-def check(results):
-    """Every image the JSON names exists, and every image in site/images is named."""
-    named = set()
-    makers = results.get("makers", {})
-    for maker, info in makers.items():
+def toml_value(value):
+    if isinstance(value, bool):
+        return "true" if value else "false"
+    if isinstance(value, (int, float)):
+        return repr(value)
+    return json.dumps(value, ensure_ascii=False)  # JSON's string escapes are TOML's too
+
+
+def write_toml(path, data):
+    lines = [f"{key} = {toml_value(value)}" for key, value in data.items() if not isinstance(value, dict)]
+    for key, table in data.items():
+        if isinstance(table, dict):
+            lines += ["", f"[{key}]"] + [f"{name} = {toml_value(value)}" for name, value in table.items()]
+    path.write_text("\n".join(lines).lstrip("\n") + "\n", encoding="utf-8")
+
+
+def started(directory):
+    """Run folders are named auto-paint-<epoch milliseconds>; fall back to the drawing's mtime."""
+    match = re.fullmatch(r"auto-paint-(\d{13})", directory.name)
+    stamp = int(match[1]) / 1000 if match else (directory / "drawing.png").stat().st_mtime
+    return datetime.fromtimestamp(stamp, UTC).date().isoformat()
+
+
+def effort_order(entry):
+    return EFFORTS.index(entry["effort"]) if entry.get("effort") in EFFORTS else len(EFFORTS)
+
+
+def read_entry(model_id, model, folder, problems):
+    """One run's entry in results.json, or None if it has problems."""
+    where = folder.relative_to(ROOT)
+    if not NAME.fullmatch(folder.name):
+        problems.append(f"{where}: name run folders with lower-case letters, digits, dots and dashes")
+        return None
+    if not (folder / "drawing.png").is_file():
+        problems.append(f"{where}: no drawing.png")
+        return None
+    extra = read_toml(folder / "run.toml", RUN_FIELDS, problems)
+    if extra.get("video") and not extra["video"].startswith("https://"):
+        problems.append(f"{where}/run.toml: video must be an https:// URL")
+    if extra.get("video") and "seconds" not in extra:
+        problems.append(f"{where}/run.toml: a video needs the second the run starts at, as seconds")
+    row = {key: model[key] for key in ("pricing", "cost_label") if key in model}
+    row |= {key: value for key, value in extra.items() if key not in VIDEO_FIELDS}
+    row |= {"directory": folder.name, "title": model["name"]}
+    try:
+        run = read_run(row, folder.parent, model.get("paintrs_version"), need_video=False)
+    except (ValueError, KeyError, TypeError) as error:
+        problems.append(f"{where}: {error}")
+        return None
+    if run.effort is not None and run.effort not in EFFORTS:
+        problems.append(f"{where}: effort {run.effort!r} is not one of {', '.join(EFFORTS)}")
+    evaluation = read_json(folder / "evaluation.json") if row.get("review", True) else {}
+    selection = read_json(folder / "selection.json")
+    entry = {
+        "effort": run.effort,
+        "subject": selection.get("idea", {}).get("selected") or evaluation.get("intended_subject"),
+        "category": selection.get("category", {}).get("selected"),
+        "image": f"images/{model_id}/{image_name(folder.name)}",
+        "score": evaluation.get("score"),
+        "judge": {key: evaluation[key] for key in ("description", "strength", "flaw", "flaw_severity")
+                  if key in evaluation},
+        "comment": evaluation.get("line"),
+        "elapsed_seconds": None if run.elapsed is None else round(run.elapsed, 1),
+        "cost_usd": None if run.cost is None else round(run.cost, 4),
+        "tokens": run.tokens,
+        "command": run.command,
+        "clip_seconds": extra.get("clip_seconds"),  # where the run starts in its model's own video file
+        "video": extra.get("video"),
+        "video_seconds": extra.get("seconds"),
+    }
+    if evaluation.get("reaction") == "mismatch":
+        entry["mismatch"] = True  # the closing line is what the reviewer saw instead
+    if run.cost_label != DEFAULT_COST_LABEL:
+        entry["cost_label"] = run.cost_label
+    return {key: value for key, value in entry.items() if value not in (None, {})}, run
+
+
+def collect():
+    """Read runs/ into results.json's shape. Returns (results, {image: run folder}); raises on any problem."""
+    problems, models, folders = [], [], {}
+    try:
+        makers = tomllib.loads(MAKER_LOGOS.read_text(encoding="utf-8")) if MAKER_LOGOS.is_file() else {}
+    except tomllib.TOMLDecodeError as error:
+        problems.append(f"{MAKER_LOGOS.relative_to(ROOT)}: {error}")
+        makers = {}
+    for directory in sorted(path for path in RUNS.iterdir() if path.is_dir()) if RUNS.is_dir() else []:
+        where = directory.relative_to(ROOT)
+        if not NAME.fullmatch(directory.name) or ".." in directory.name:
+            problems.append(f"{where}: name model folders with lower-case letters, digits, dots and dashes")
+            continue
+        if not (directory / "model.toml").is_file():
+            problems.append(f"{where}: no model.toml")
+            continue
+        model = read_toml(directory / "model.toml", MODEL_FIELDS, problems)
+        if not model.get("name"):
+            problems.append(f"{where}/model.toml: needs a name")
+            continue
+        if "released" in model and not DAY.fullmatch(model["released"]):
+            problems.append(f"{where}/model.toml: released must be YYYY-MM-DD")
+        entries = []
+        for folder in sorted(path for path in directory.iterdir() if path.is_dir()):
+            if found := read_entry(directory.name, model, folder, problems):
+                entries.append((*found, folder))
+        if not entries:
+            problems.append(f"{where}: no runs")
+            continue
+        entries.sort(key=lambda found: (effort_order(found[0]), found[2].name))
+        images = [entry["image"] for entry, _, _ in entries]
+        if len(set(images)) != len(images):
+            problems.append(f"{where}: two run folders make the same picture name")
+        first = entries[0][1]
+        maker = model.get("maker") or MAKERS.get(first.harness)
+        if not maker:
+            problems.append(f"{where}/model.toml: needs a maker; there is no default for the {first.harness} harness")
+            continue
+        models.append({key: value for key, value in {
+            "id": directory.name,
+            "name": model["name"],
+            "maker": maker,
+            "harness": first.harness,
+            "date": min(started(folder) for _, _, folder in entries),  # when it was tested
+            "released": model.get("released"),  # when it came out, for the release order
+            "family": model.get("family"),  # its line, such as "GPT Sol": versions in release order
+            "tier": model.get("tier"),  # 1 for the maker's flagship line, then 2, 3... for cheaper lines
+            "paintrs_version": first.paintrs_version,
+            "runs": [entry for entry, _, _ in entries],
+        }.items() if value is not None})
+        folders |= {entry["image"]: folder for entry, _, folder in entries}
+    if problems:
+        raise ValueError("\n".join(problems))
+    models.sort(key=lambda model: (model["date"], model["name"]))
+    used = {model["maker"] for model in models}
+    return {"makers": {maker: makers.get(maker, {}) for maker in sorted(used | set(makers))}, "models": models}, folders
+
+
+def build(quiet=False):
+    """Write site/results.json and copy the drawings to site/images/, removing pictures no run makes any more."""
+    results, folders = collect()
+    for maker, info in results["makers"].items():
         if info.get("logo") and not (SITE / info["logo"]).is_file():
-            raise ValueError(f"{maker}: missing logo {info['logo']}")
-    for model in results["models"]:
-        if model["maker"] not in makers:
-            raise ValueError(f"{model['id']}: maker {model['maker']!r} is not under makers in results.json")
-        if "released" in model and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", model["released"]):
-            raise ValueError(f"{model['id']}: released must be YYYY-MM-DD")
-        for run in model["runs"]:
-            if run.get("video") and not run["video"].startswith("https://"):
-                raise ValueError(f"{model['id']}: video must be an https:// URL")
-            if run.get("video") and "video_seconds" not in run:
-                raise ValueError(f"{model['id']}: {run['image']} has a video but no time in it")
-            named.add(run["image"])
-            if not (SITE / run["image"]).is_file():
-                raise ValueError(f"{model['id']}: missing {run['image']}")
-    # Dropped models' pictures are listed in dropped.json instead.
+            raise ValueError(f"{MAKER_LOGOS.relative_to(ROOT)}: {maker}'s logo {info['logo']} is not in site/")
+    for image, folder in folders.items():
+        target = SITE / image
+        source = (folder / "drawing.png").read_bytes()
+        if not target.is_file() or target.read_bytes() != source:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(source)
+    if IMAGES.is_dir():
+        for directory in IMAGES.iterdir():
+            if directory.is_dir() and directory.name != DROPPED:
+                for path in directory.iterdir():
+                    if path.relative_to(SITE).as_posix() not in folders:
+                        path.unlink()
+                if not any(directory.iterdir()):
+                    directory.rmdir()
+    text = json.dumps(results, indent=2, ensure_ascii=False) + "\n"
+    if not RESULTS.is_file() or RESULTS.read_text(encoding="utf-8") != text:
+        RESULTS.write_text(text, encoding="utf-8")
+    check_dropped()
+    if not quiet:
+        runs = sum(len(model["runs"]) for model in results["models"])
+        print(f"Built {len(results['models'])} models, {runs} runs into {RESULTS.relative_to(ROOT)}")
+    return results, folders
+
+
+def check_dropped():
+    """Every picture dropped.json names is in site/images/dropped/, and nothing else is."""
+    named = set()
     dropped = SITE / "dropped.json"
     if dropped.is_file():
         for model in json.loads(dropped.read_text(encoding="utf-8"))["models"]:
@@ -61,17 +250,9 @@ def check(results):
                     named.add(run["image"])
                     if not (SITE / run["image"]).is_file():
                         raise ValueError(f"dropped {model['id']}: missing {run['image']}")
-    for path in (SITE / "images").rglob("*"):
+    for path in (IMAGES / DROPPED).rglob("*"):
         if path.is_file() and path.relative_to(SITE).as_posix() not in named:
-            listed = "dropped.json" if path.relative_to(SITE / "images").parts[0] == "dropped" else "results.json"
-            raise ValueError(f"{path.relative_to(SITE)} is not in {listed}; delete it")
-
-
-def started(directory):
-    """Run folders are named auto-paint-<epoch milliseconds>; fall back to the drawing's mtime."""
-    match = re.fullmatch(r"auto-paint-(\d{13})", directory.name)
-    stamp = int(match[1]) / 1000 if match else (directory / "drawing.png").stat().st_mtime
-    return datetime.fromtimestamp(stamp, UTC).date().isoformat()
+            raise ValueError(f"{path.relative_to(SITE)} is not in dropped.json; delete it")
 
 
 def video_offsets(timing, runs):
@@ -84,105 +265,100 @@ def video_offsets(timing, runs):
     return [max(0, int(entry["drawing_start_seconds"] - data["card_seconds"])) for entry in entries]
 
 
+def store_runs(directory, model, rows, runs, offsets):
+    """Write model.toml, and copy each manifest run's files into a folder of its own with what
+    the manifest row says that the files don't."""
+    problems = []
+    # Prices shared by every run, and not contradicting the model's, go in model.toml.
+    for key in ("pricing", "cost_label"):
+        values = [row.get(key) for row in rows]
+        if values[0] is not None and values.count(values[0]) == len(values) and model.get(key, values[0]) == values[0]:
+            model[key] = values[0]
+    directory.mkdir(parents=True, exist_ok=True)
+    write_toml(directory / "model.toml", model)
+
+    for row, run, offset in zip(rows, runs, offsets, strict=True):
+        source = run.video.parent
+        target = directory / source.name
+        target.mkdir(exist_ok=True)
+        for file in RUN_FILES:
+            if (source / file).is_file():
+                shutil.copyfile(source / file, target / file)
+        metadata, report = read_json(source / "benchmark.json"), read_json(source / "usage.json")
+        options = metadata.get("options", {})
+        recorded = {  # what read_run finds in the run's own files
+            "effort": options.get("effort"), "harness": report.get("backend") or options.get("harness"),
+            "model_arg": options.get("model") or report.get("model"), "elapsed_seconds": metadata.get("elapsed_seconds"),
+        }
+        extra = {key: value for key, value in row.items()
+                 if key not in ("directory", "title") and model.get(key) != value and recorded.get(key) != value}
+        if "paintrs_version" not in metadata and "paintrs_version" not in extra:
+            extra["paintrs_version"] = run.paintrs_version  # from the manifest's default
+        # A run already on YouTube keeps its link, even if its own video has been rebuilt.
+        old = read_toml(target / "run.toml", RUN_FIELDS, problems)
+        extra |= {key: old[key] for key in VIDEO_FIELDS if key in old}
+        if offset is not None:
+            extra["clip_seconds"] = offset
+        if extra:
+            write_toml(target / "run.toml", extra)
+        else:
+            (target / "run.toml").unlink(missing_ok=True)
+    if problems:
+        raise ValueError("\n".join(problems))
+
+
 def add(options):
+    """Copy a manifest's runs into runs/<id>/ and write the model's model.toml, then build."""
     settings, runs = load_manifest(options.manifest)
     names = {run.model for run in runs}
     if len(names) != 1:
         raise ValueError(f"A site entry is one model; the manifest has {sorted(names)}. Give the runs one title.")
     name = names.pop()
     model_id = options.id or settings.get("id") or slug(name)
-    if not re.fullmatch(r"[a-z0-9][a-z0-9.-]*", model_id) or ".." in model_id:
+    if not NAME.fullmatch(model_id) or ".." in model_id:
         raise ValueError(f"Bad site id {model_id!r}: use lower-case letters, digits, dots and dashes")
+    directory = RUNS / model_id
+    problems = []
+    model = read_toml(directory / "model.toml", MODEL_FIELDS, problems)
+    if problems:
+        raise ValueError("\n".join(problems))
     harness = runs[0].harness
-    maker = options.maker or settings.get("maker") or MAKERS.get(harness)
+    maker = options.maker or settings.get("maker") or model.get("maker") or MAKERS.get(harness)
     if not maker:
         raise ValueError(f"Pass --maker; there is no default for the {harness} harness")
-    efforts = [run.effort or str(index) for index, run in enumerate(runs, 1)]
-    if len(set(efforts)) != len(efforts):
-        raise ValueError("Each run needs a different effort")
-
-    results = load()
-    previous = next((model for model in results["models"] if model["id"] == model_id), {})
-    # A run already on the site keeps its video link; the effort and wall-clock time pick out the same run.
-    same_run = {(run.get("effort"), run.get("elapsed_seconds")): run for run in previous.get("runs", [])}
-    for run in previous.get("runs", []):
-        (SITE / run["image"]).unlink(missing_ok=True)
-    images = SITE / "images" / model_id
-    images.mkdir(parents=True, exist_ok=True)
-
-    entries = []
-    rows = settings["runs"]
-    for row, run, effort, offset in zip(rows, runs, efforts, video_offsets(options.timing, runs), strict=True):
-        directory = run.video.parent
-        # review = false drops a self-review that failed for a reason outside the model's control.
-        evaluation = read_json(directory / "evaluation.json") if row.get("review", True) else {}
-        selection = read_json(directory / "selection.json")
-        image = images / f"{effort}.png"
-        shutil.copyfile(directory / "drawing.png", image)
-        entry = {
-            "effort": run.effort,
-            "subject": selection.get("idea", {}).get("selected") or evaluation.get("intended_subject"),
-            "category": selection.get("category", {}).get("selected"),
-            "image": image.relative_to(SITE).as_posix(),
-            "score": evaluation.get("score"),
-            "judge": {key: evaluation[key] for key in ("description", "strength", "flaw", "flaw_severity")
-                      if key in evaluation},
-            "comment": evaluation.get("line"),
-            "elapsed_seconds": None if run.elapsed is None else round(run.elapsed, 1),
-            "cost_usd": None if run.cost is None else round(run.cost, 4),
-            "tokens": run.tokens,
-            "command": run.command,
-        }
-        if evaluation.get("reaction") == "mismatch":
-            entry["mismatch"] = True  # the closing line is what the reviewer saw instead
-        if run.cost_label != DEFAULT_COST_LABEL:
-            entry["cost_label"] = run.cost_label
-        old = same_run.get((entry["effort"], entry["elapsed_seconds"]), {})
-        if offset is None:
-            offset = old.get("clip_seconds")
-        entry["clip_seconds"] = offset  # where the run starts in the model's own video file
-        if old.get("video"):  # the upload still shows this run, even if its own video has been rebuilt
-            entry["video"], entry["video_seconds"] = old["video"], old["video_seconds"]
-        entries.append({key: value for key, value in entry.items() if value not in (None, {})})
-
-    model = {
-        "id": model_id,
+    model |= {key: value for key, value in {
         "name": name,
         "maker": maker,
-        "harness": harness,
-        "date": min(started(run.video.parent) for run in runs),
-        # When the model came out, for the release order; the date above is when it was tested.
-        "released": options.released or settings.get("released") or previous.get("released"),
-        # The line it belongs to, such as "GPT Sol": its versions in release order show the line's progress.
-        "family": options.family or settings.get("family") or previous.get("family"),
-        "tier": options.tier if options.tier is not None else settings.get("tier", previous.get("tier")),
-        "paintrs_version": runs[0].paintrs_version,
-        "runs": entries,
-    }
-    results.setdefault("makers", {}).setdefault(maker, {})  # its logo, if any, is added by hand
-    results["models"] = [m for m in results["models"] if m["id"] != model_id] + [
-        {key: value for key, value in model.items() if value is not None}]
-    save(results)
-    print(f"{'Updated' if previous else 'Added'} {model_id}: {len(entries)} runs")
+        "family": options.family or settings.get("family"),
+        "released": options.released or settings.get("released"),
+        "tier": options.tier if options.tier is not None else settings.get("tier"),
+    }.items() if value is not None}
+
+    store_runs(directory, model, settings["runs"], runs, video_offsets(options.timing, runs))
+    build(quiet=True)
+    print(f"Added {len(runs)} runs to {directory.relative_to(ROOT)}")
 
 
-def remove(options):
-    results = load()
-    model = next((model for model in results["models"] if model["id"] == options.id), None)
-    if model is None:
-        raise ValueError(f"No model {options.id}; known: {', '.join(m['id'] for m in results['models'])}")
-    for run in model["runs"]:
-        (SITE / run["image"]).unlink(missing_ok=True)
-    folder = SITE / "images" / options.id
-    if folder.is_dir() and not any(folder.iterdir()):
-        folder.rmdir()
-    results["models"].remove(model)
-    save(results)
-    print(f"Removed {options.id}")
+def set_video(folder, **values):
+    """Change a run's video settings in its run.toml; a value of None removes the setting."""
+    path = folder / "run.toml"
+    problems = []
+    extra = read_toml(path, RUN_FIELDS, problems)
+    if problems:
+        raise ValueError("\n".join(problems))
+    for key, value in values.items():
+        if value is None:
+            extra.pop(key, None)
+        else:
+            extra[key] = value
+    if extra:
+        write_toml(path, extra)
+    else:
+        path.unlink(missing_ok=True)
 
 
 def link(options):
-    results = load()
+    results, folders = collect()
     model = next((model for model in results["models"] if model["id"] == options.id), None)
     if model is None:
         raise ValueError(f"No model {options.id}; known: {', '.join(m['id'] for m in results['models'])}")
@@ -190,11 +366,10 @@ def link(options):
         if options.url:
             if "clip_seconds" not in run:
                 raise ValueError(f"{options.id}: re-add it with --timing so each run's start is known")
-            run["video"], run["video_seconds"] = options.url, run["clip_seconds"]
+            set_video(folders[run["image"]], video=options.url, seconds=run["clip_seconds"])
         else:
-            run.pop("video", None)
-            run.pop("video_seconds", None)
-    save(results)
+            set_video(folders[run["image"]], video=None, seconds=None)
+    build(quiet=True)
     print(f"{options.id}: {options.url or 'video link removed'}")
 
 
@@ -229,7 +404,7 @@ def compile_videos(options):
     description = output.with_suffix(".txt")
     if output.suffix.lower() != ".mp4" or output.exists() or description.exists():
         raise ValueError(f"Choose an unused .mp4 output filename ({output})")
-    results = load()
+    results, folders = collect()
     order = [model for model in page_order(results["models"]) if any(not run.get("video") for run in model["runs"])]
     if not order:
         raise ValueError("Every picture already has a video")
@@ -277,8 +452,8 @@ def compile_videos(options):
     for model, start in zip(order, starts, strict=True):
         for run in model["runs"]:
             if not run.get("video"):
-                run["video_seconds"] = start // FPS + run["clip_seconds"]
-    save(results)
+                set_video(folders[run["image"]], seconds=start // FPS + run["clip_seconds"])
+    build(quiet=True)
 
     lines = [f"{stamp(start / FPS)} {model['name']}" for model, start in zip(order, starts, strict=True)]
     description.write_text(f"""Title: {len(order)} AI {"model draws" if len(order) == 1 else "models draw"} in a Windows 98 paint program | Auto Paint
@@ -299,27 +474,29 @@ Paintrs: https://github.com/bitplane/paintrs
 
 def link_compilation(options):
     """Give the joined video's URL to the pictures compile put in it."""
-    results = load()
+    results, folders = collect()
     joined = [run for model in results["models"] for run in model["runs"]
               if "video_seconds" in run and not run.get("video")]
     if not joined:
         raise ValueError("No pictures are waiting for a joined video; run compile first")
     for run in joined:
-        run["video"] = options.url
-    save(results)
+        set_video(folders[run["image"]], video=options.url)
+    build(quiet=True)
     print(f"{options.url}: {len(joined)} pictures")
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
-    adding = commands.add_parser("add", help="add or replace one model from its demo manifest")
+    commands.add_parser("build", help="write site/results.json and site/images/ from runs/")
+    commands.add_parser("check", help="check runs/ without writing anything")
+    adding = commands.add_parser("add", help="copy a demo manifest's runs into runs/<id>/")
     adding.add_argument("manifest", type=Path)
     adding.add_argument("--timing", type=Path, help="the .timing.json written beside the model's video")
     adding.add_argument("--id", help="site id; defaults to the run title as a slug")
     adding.add_argument("--maker", help="who makes the model; defaults from the harness")
-    adding.add_argument("--family", help='the line the model belongs to, such as "GPT Sol"; kept from the site when left out')
-    adding.add_argument("--released", help="the model's release date, YYYY-MM-DD; kept from the site when left out")
+    adding.add_argument("--family", help='the line the model belongs to, such as "GPT Sol"; kept from model.toml when left out')
+    adding.add_argument("--released", help="the model's release date, YYYY-MM-DD; kept from model.toml when left out")
     adding.add_argument("--tier", type=int,
                         help="1 for the maker's flagship line, then 2, 3... for cheaper lines; the page lists low tiers first")
     linking = commands.add_parser("link", help="set or clear the video of a model that has one to itself")
@@ -330,24 +507,22 @@ def main():
     compiling.add_argument("output", type=Path, help="the joined .mp4; a YouTube description is written beside it")
     compilation = commands.add_parser("link-compilation", help="set the joined video's URL on the pictures compile put in it")
     compilation.add_argument("url")
-    removing = commands.add_parser("remove", help="delete a model and its drawings from the site")
-    removing.add_argument("id")
-    commands.add_parser("check", help="check results.json against site/images")
     options = parser.parse_args()
     try:
-        if options.command == "add":
+        if options.command == "build":
+            build()
+        elif options.command == "check":
+            results, _ = collect()
+            check_dropped()
+            print(f"ok: {len(results['models'])} models, {sum(len(model['runs']) for model in results['models'])} runs")
+        elif options.command == "add":
             add(options)
         elif options.command == "link":
             link(options)
-        elif options.command == "remove":
-            remove(options)
         elif options.command == "compile":
             compile_videos(options)
-        elif options.command == "link-compilation":
-            link_compilation(options)
         else:
-            check(load())
-            print("ok")
+            link_compilation(options)
     except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"site: {error}\n")
     return 0

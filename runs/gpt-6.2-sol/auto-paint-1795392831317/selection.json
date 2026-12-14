@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "People and Portraits",
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "Food and Drink",
+      "Everyday Objects",
+      "Space and Astronomy",
+      "Myth and Fantasy",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16753,
+      "output_tokens": 80,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A hillside of tulips",
+      "A laundrette at dusk",
+      "A koi pond",
+      "A city rooftop",
+      "A desert caravan",
+      "A harbour at sunrise",
+      "A bakery window",
+      "A snowy pine forest"
+    ],
+    "opening": "I'll stagger green triangles over white slopes and blue shadows.",
+    "selected": "A snowy pine forest",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16837,
+      "output_tokens": 224,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

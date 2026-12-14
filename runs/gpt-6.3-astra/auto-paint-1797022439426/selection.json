@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Animal Kingdom",
+      "Underwater Worlds",
+      "Outer Space",
+      "Fantasy Realms",
+      "Flowers and Gardens",
+      "People and Portraits",
+      "Food and Drink",
+      "Abstract Patterns"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12126,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Saturn and its rings",
+      "A moon landing",
+      "A rocket launch",
+      "A spiral galaxy",
+      "A passing comet",
+      "Earth from orbit",
+      "An alien landscape",
+      "A space station"
+    ],
+    "opening": "I'll paint a space station with big blue solar panels.",
+    "selected": "A space station",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12198,
+      "output_tokens": 176,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

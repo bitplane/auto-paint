@@ -1,0 +1,28 @@
+{
+  "description": "A moon and stars shine above a dark city skyline, with red and orange ornaments hanging in the sky.",
+  "flaw": "A large cyan rectangle with short lines is cut off by the bottom edge, making the picture look unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "A lantern festival at night with a glowing moon, colorful hanging lanterns, and a river of light",
+  "line": "I was going for a lantern festival, though those lanterns came out more like ornaments—and that cyan rectangle really does make the bottom look unfinished.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The warm ornaments and yellow moon stand out clearly against the deep blue sky.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14337,
+      "output_tokens": 371,
+      "reasoning_output_tokens": 283
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14838,
+      "output_tokens": 187,
+      "reasoning_output_tokens": 138
+    }
+  }
+}

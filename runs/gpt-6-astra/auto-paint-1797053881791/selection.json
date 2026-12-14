@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "City Scenes",
+      "Animal Life",
+      "Plant Life",
+      "People and Portraits",
+      "Still Life",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Underwater Scenes",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12986,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating island castle",
+      "Giant mushroom village",
+      "Sleeping dragon",
+      "Underwater mermaid palace",
+      "Moonlit fairy pond",
+      "Desert crystal portal",
+      "Wizard's snowy tower",
+      "Sky pirate ship"
+    ],
+    "opening": "Let's paint red mushroom houses beside a winding woodland path.",
+    "selected": "Giant mushroom village",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 12928,
+      "input_tokens": 13088,
+      "output_tokens": 195,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-astra"
+}

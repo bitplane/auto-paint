@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Wildlife",
+      "Botanical scenes",
+      "Still lifes",
+      "Vehicles",
+      "Space scenes",
+      "Abstract designs"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0012855655,
+      "input_tokens": 309,
+      "output_tokens": 54,
+      "reasoning_tokens": 871
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A bowl of oranges",
+      "A vase of sunflowers",
+      "A stack of books and a candle",
+      "A teapot with two cups",
+      "A guitar leaning on a chair",
+      "A jar of paintbrushes",
+      "A pair of boots and an umbrella",
+      "Seashells and a glass bottle"
+    ],
+    "opening": "I'll have a go at a jar of paintbrushes.",
+    "selected": "A jar of paintbrushes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.018549154,
+      "input_tokens": 424,
+      "output_tokens": 296,
+      "reasoning_tokens": 14396
+    }
+  },
+  "model": "openrouter/tencent/hy4"
+}

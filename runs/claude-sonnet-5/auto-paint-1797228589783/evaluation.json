@@ -1,0 +1,120 @@
+{
+  "description": "A red-haired figure with a shell-shaped purple top emerges from blue water under a sun and cloud, with green and brown shapes forming a tail.",
+  "flaw": "The lower body/tail area is a confusing jumble of disconnected brown and green shapes that doesn't clearly read as a mermaid tail.",
+  "flaw_severity": "major",
+  "intended_subject": "Mermaid sitting on a sea rock",
+  "line": "Yeah, the sky turned out nice, but I'll admit the tail's just a mess of brown and green blobs down there.",
+  "matches": true,
+  "model": "claude-sonnet-5",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The sky scene is clean and well-composed, with a bright sun and a simple cloud nicely balancing the figure below.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2043,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2043,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.016306,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2043,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2043,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 813,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 2043,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2043,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.016306,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 813,
+          "provider": "firstParty",
+          "thinkingTokens": 539,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 813,
+      "output_tokens_details": {
+        "thinking_tokens": 539
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1597,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1597,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.010651999999999998,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1597,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1597,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 426,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1597,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1597,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.010651999999999998,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 426,
+          "provider": "firstParty",
+          "thinkingTokens": 313,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 426,
+      "output_tokens_details": {
+        "thinking_tokens": 313
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

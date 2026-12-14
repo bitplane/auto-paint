@@ -1,0 +1,6 @@
+name = "Grok 4.7"
+maker = "xAI"
+family = "Grok"
+released = "2026-09-21"
+tier = 1
+cost_label = "Estimated API cost (short context)"

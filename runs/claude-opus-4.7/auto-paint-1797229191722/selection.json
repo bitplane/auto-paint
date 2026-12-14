@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Birds",
+      "Underwater Scenes",
+      "Hot Air Balloons",
+      "Flower Gardens",
+      "Candy and Sweets",
+      "Carnival Rides",
+      "Stained Glass Windows",
+      "Fruit Still Life",
+      "Northern Lights",
+      "Butterfly Collections"
+    ],
+    "selected": "Candy and Sweets",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.011875,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1555,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1555,
+          "output_tokens": 164,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.011875,
+          "inputTokens": 1555,
+          "maxOutputTokens": 64000,
+          "outputTokens": 164,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 164,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a striped candy cane",
+      "a melting ice cream cone",
+      "a lollipop on a stick",
+      "a chocolate bar with a bite taken",
+      "a jar of jelly beans",
+      "a frosted doughnut with sprinkles",
+      "a slice of birthday cake",
+      "a gingerbread man"
+    ],
+    "opening": "I'm gonna paint a glass jar packed with colourful jelly beans.",
+    "selected": "a jar of jelly beans",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.020845,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1699,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1699,
+          "output_tokens": 494,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.020845,
+          "inputTokens": 1699,
+          "maxOutputTokens": 64000,
+          "outputTokens": 494,
+          "provider": "firstParty",
+          "thinkingTokens": 64,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 494,
+      "output_tokens_details": {
+        "thinking_tokens": 64
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

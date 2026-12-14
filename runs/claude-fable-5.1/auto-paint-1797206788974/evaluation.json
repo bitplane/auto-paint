@@ -1,0 +1,120 @@
+{
+  "description": "A stylized sunset over a lavender field, with purple rows converging toward a glowing sun on the horizon, a silhouetted tree, and three birds in a banded sky.",
+  "flaw": "The tree is a crude lollipop silhouette with a stubby trunk, reading more clumsy than the otherwise deliberate flat style.",
+  "flaw_severity": "minor",
+  "intended_subject": "Lavender field rows converging toward a setting sun under a purple-orange dusk sky, with dark hills and a tree silhouette",
+  "line": "The rows came out alright, I think, but the tree does look a bit like a lollipop. I kept meaning to fix that trunk and never got round to it.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The field rows converge cleanly to a single vanishing point on the horizon, giving the flat shapes convincing depth and leading the eye straight to the sun.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1427,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1427,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0565545,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1427,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1427,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 557,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1427,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1427,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0565545,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 557,
+          "provider": "firstParty",
+          "thinkingTokens": 265,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 557,
+      "output_tokens_details": {
+        "thinking_tokens": 265
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1594,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1594,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.04115,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1594,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1594,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 185,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1594,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1594,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.04115,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 185,
+          "provider": "firstParty",
+          "thinkingTokens": 65,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 185,
+      "output_tokens_details": {
+        "thinking_tokens": 65
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

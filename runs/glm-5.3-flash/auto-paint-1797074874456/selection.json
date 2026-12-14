@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still Lifes",
+      "Abstract Patterns",
+      "Wildlife",
+      "Floral Scenes",
+      "Fantasy Worlds",
+      "Outer Space"
+    ],
+    "selected": "Still Lifes",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00007286,
+      "input_tokens": 310,
+      "output_tokens": 51,
+      "reasoning_tokens": 157
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fruit bowl with apples and grapes",
+      "Sunflowers in a glass vase",
+      "Coffee and croissant on a café table",
+      "Stack of old books with a candle",
+      "Wine bottle with a glass and grapes",
+      "Fish and lemon on a plate",
+      "Paintbrushes in a jam jar",
+      "Teapot and teacup with steam"
+    ],
+    "opening": "For this one, I'll pour a glass of wine beside some grapes.",
+    "selected": "Wine bottle with a glass and grapes",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000288194,
+      "input_tokens": 421,
+      "output_tokens": 297,
+      "reasoning_tokens": 774
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.3-flash"
+}

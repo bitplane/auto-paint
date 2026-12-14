@@ -1,6 +1,6 @@
 # Benchmarking a model
 
-The results site lives in `site/`. It is a static page that reads `site/results.json` and the PNGs in `site/images/`. Pushing a change under `site/` to master deploys it through `.github/workflows/pages.yml`. Run folders and videos stay out of git. `/auto-paint*` is ignored, so keep them under `auto-paint/` in the checkout.
+The results site lives in `site/`. It is a static page that reads `site/results.json` and the PNGs in `site/images/`. `python scripts/site.py build` makes both from the runs in `runs/`, and they are never committed. Pushing a change under `runs/` or `site/` to master builds and deploys it through `.github/workflows/pages.yml`. Recordings stay out of git. `/auto-paint*` is ignored, so keep your working run folders under `auto-paint/` in the checkout.
 
 Each model gets one run per effort it offers, up to five: low, medium, high, xhigh, max. Leave out `--prompt`, `--reference` and `--output` so the model picks its own subject.
 
@@ -65,11 +65,11 @@ python scripts/site.py add auto-paint/gpt/astra-6.3/demo.toml --tier 1 \
 python -m http.server -d site    # look at http://localhost:8000
 ```
 
-`add` copies the drawings into `site/images/<id>/` and replaces any older entry with the same id. The id is the title as a slug, such as `gpt-6.3-astra`. The maker comes from the harness. For `opencode` runs, put `maker = "..."` in the manifest or pass `--maker`.
+`add` copies each run's drawing and JSON files into `runs/<id>/<run folder>/`, writes `runs/<id>/model.toml`, and builds the site. Anything the manifest says about a run that its files don't, such as `pricing` or `review = false`, goes in a `run.toml` beside them, or in `model.toml` when every run shares it. Runs already in `runs/<id>/` stay. The id is the title as a slug, such as `gpt-6.3-astra`. The maker comes from the harness. For `opencode` runs, put `maker = "..."` in the manifest or pass `--maker`.
 
 `--tier` places the model within its maker. Use 1 for the flagship line and higher numbers for cheaper lines. The page lists tiers in order, newest version first within a tier. The current tiers are: Astra 1, Sol 2, Terra 3, Luna 4; Fable 1, Opus 2, Sonnet 3, Haiku 4; Grok 1; Wonder 1, Spark 2, Ember 3; Gemini Argon and Carbon 1, Neon 2, Hydrogen 3; Qwen Max 1; Kimi 1; MiniMax 1. Re-adding a model keeps its tier.
 
-A run that fails, or finishes without drawing anything, gets no result. Leave it out of the manifest, and don't change a harness to rescue a model that can't follow the instructions. `python scripts/site.py remove <id>` takes a model off the site.
+A run that fails, or finishes without drawing anything, gets no result. Leave it out of the manifest, and don't change a harness to rescue a model that can't follow the instructions. Deleting `runs/<id>/` takes a model off the site, and deleting one run folder takes off that picture.
 
 Don't rank or describe models by their score. Each model rates its own picture, and the rating only sets the tone of its closing line.
 
@@ -87,4 +87,4 @@ python scripts/site.py link-compilation https://youtu.be/VIDEO_ID
 
 Pictures already on YouTube keep their links, even when their model is re-added. A model with a video to itself takes `python scripts/site.py link <id> <url>` instead. Until a picture has a URL, the page shows no video link for it. Uploads longer than 15 minutes need a phone-verified YouTube account.
 
-Commit `site/results.json` and `site/images/<id>/` and nothing else from the run. `python scripts/site.py check` fails if the JSON and the images disagree.
+Commit `runs/<id>/` and nothing else from the run. `python scripts/site.py check` lists anything in `runs/` that the build can't read.

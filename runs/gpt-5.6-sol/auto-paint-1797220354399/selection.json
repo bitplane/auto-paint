@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Animal Life",
+      "Human Portraits",
+      "Still Life",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Underwater Scenes",
+      "Abstract Patterns",
+      "Vehicles and Machines"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 75,
+      "reasoning_output_tokens": 25
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating Castle Above the Clouds",
+      "Dragon’s Volcano Lair",
+      "Moonlit Fairy Village",
+      "Crystal Desert Caravan",
+      "Underwater Mermaid Palace",
+      "Enchanted Forest Portal",
+      "Giant’s Mountain Cottage",
+      "Rainbow Bridge to Sky Islands"
+    ],
+    "opening": "A bright rainbow bridge links three small islands in the sky.",
+    "selected": "Rainbow Bridge to Sky Islands",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12456,
+      "output_tokens": 267,
+      "reasoning_output_tokens": 72
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

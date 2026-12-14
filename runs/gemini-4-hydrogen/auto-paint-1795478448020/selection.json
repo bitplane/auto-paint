@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Underwater Worlds",
+      "Outer Space",
+      "Urban Cityscapes",
+      "Wild Animals",
+      "Botanical Scenes",
+      "Fantasy Realms",
+      "Abstract Patterns",
+      "Vintage Vehicles",
+      "Culinary Still Life"
+    ],
+    "selected": "Vintage Vehicles",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 840,
+      "thinking_tokens": 799,
+      "total_tokens": 1366
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a vintage red double-decker bus",
+      "a steam locomotive on a stone bridge",
+      "a yellow biplane over green hills",
+      "a turquoise camper van by the sea",
+      "an old green tractor in a wheat field",
+      "a classic blue motor scooter",
+      "a vintage yellow streetcar on rails",
+      "a white paddle steamer on a calm river"
+    ],
+    "opening": "This time I'll paint a classic blue motor scooter.",
+    "selected": "a classic blue motor scooter",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 650,
+      "output_tokens": 1917,
+      "thinking_tokens": 1707,
+      "total_tokens": 2567
+    }
+  },
+  "model": "gemini-4-hydrogen-high"
+}

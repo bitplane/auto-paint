@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wild Animals",
+      "Flowers and Plants",
+      "Outer Space Scenes",
+      "Underwater Worlds",
+      "Bustling Cityscapes",
+      "Mythical Creatures",
+      "Food and Drinks",
+      "Vehicles and Machines",
+      "Weather Phenomena"
+    ],
+    "selected": "Flowers and Plants",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02195,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1555,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1555,
+          "output_tokens": 567,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02195,
+          "inputTokens": 1555,
+          "maxOutputTokens": 64000,
+          "outputTokens": 567,
+          "provider": "firstParty",
+          "thinkingTokens": 397,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 567,
+      "output_tokens_details": {
+        "thinking_tokens": 397
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A single sunflower against blue sky",
+      "A potted cactus on a windowsill",
+      "Red tulips in a glass vase",
+      "A cherry blossom branch",
+      "A water lily on a pond",
+      "A lavender field at sunset",
+      "A bonsai tree on a shelf",
+      "Mushrooms in the grass"
+    ],
+    "opening": "Let's do red tulips in a glass vase.",
+    "selected": "Red tulips in a glass vase",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.05337,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1699,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1699,
+          "output_tokens": 1795,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.05337,
+          "inputTokens": 1699,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1795,
+          "provider": "firstParty",
+          "thinkingTokens": 1408,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1795,
+      "output_tokens_details": {
+        "thinking_tokens": 1408
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

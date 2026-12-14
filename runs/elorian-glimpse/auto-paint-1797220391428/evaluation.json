@@ -1,0 +1,30 @@
+{
+  "description": "A pixel-style scene shows a yellow sun in a blue sky above black-and-white checkerboard hillsides that slope down to meet in a symmetrical V-shaped valley.",
+  "flaw": "Thin stray dark and magenta lines along the top and bottom canvas edges reveal selection artifacts.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold black-and-white checkerboard wave ribbon crossing the canvas, over a deep blue sky with a yellow sun disc.",
+  "line": "I think the checkerboard wave reads, though I'm not sure about those stray magenta lines along the top and bottom edges — likely a selection slip.",
+  "matches": true,
+  "model": "openrouter/elorian/glimpse",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Precise, symmetrical checkerboard slopes create a balanced composition with clean, flat colors and deliberate geometric control.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0056322,
+      "input_tokens": 1132,
+      "output_tokens": 117,
+      "reasoning_tokens": 1534
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0024348,
+      "input_tokens": 768,
+      "output_tokens": 51,
+      "reasoning_tokens": 607
+    }
+  }
+}

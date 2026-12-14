@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Still life fruit",
+      "Garden flowers",
+      "Sunset landscapes",
+      "Ocean waves",
+      "Wildlife animals",
+      "City nightscapes",
+      "Fantasy castles",
+      "Seasonal trees",
+      "Portraits of people",
+      "Abstract patterns"
+    ],
+    "selected": "Still life fruit",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.00363052,
+      "input_tokens": 5102,
+      "output_tokens": 79,
+      "reasoning_tokens": 30,
+      "total_tokens": 5181
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of red apples",
+      "Sliced lemon on a plate",
+      "Bunch of grapes on linen",
+      "Single pear and knife",
+      "Watermelon wedge on a board",
+      "Cherries in a glass jar",
+      "Banana bunch on a windowsill",
+      "Orange halves and leaves"
+    ],
+    "opening": "I'll put a pink watermelon slice on a dark cutting board.",
+    "selected": "Watermelon wedge on a board",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00350064,
+      "input_tokens": 4065,
+      "output_tokens": 265,
+      "reasoning_tokens": 55,
+      "total_tokens": 5482
+    }
+  },
+  "model": "grok-4.6"
+}

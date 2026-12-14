@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Mountain landscapes",
+      "Ocean sunsets",
+      "Forest wildlife",
+      "Floral still lifes",
+      "City skylines",
+      "Human portraits",
+      "Fantasy castles",
+      "Outer space",
+      "Underwater reefs",
+      "Countryside farms"
+    ],
+    "selected": "Ocean sunsets",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fb-4196-7d80-870f-3121ba19a48a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19520,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 454,
+          "reasoning_tokens": 374
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fb-4196-7d80-870f-3121ba19a48a",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse silhouette",
+      "Lone sailboat",
+      "Palm beach",
+      "Rocky cliffs",
+      "Leaping dolphins",
+      "Wooden pier",
+      "Volcanic island",
+      "Seagull flock"
+    ],
+    "opening": "Here's a volcanic island rimmed in sunset light",
+    "selected": "Volcanic island",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fb-51ff-74f1-988b-85e06afb5953",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19603,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1879,
+          "reasoning_tokens": 1630
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fb-51ff-74f1-988b-85e06afb5953",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

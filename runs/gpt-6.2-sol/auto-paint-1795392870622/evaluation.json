@@ -1,0 +1,28 @@
+{
+  "description": "A flying saucer shines a blue beam onto rocky ground beneath a starry sky with a ringed planet.",
+  "flaw": "A small break in the outline at the base of the beam interrupts its curve.",
+  "flaw_severity": "minor",
+  "intended_subject": "A retro flying saucer casting a turquoise tractor beam over a rocky alien landscape",
+  "line": "I nailed the saucer’s 3D look with those curved highlights and layers of teal shading.",
+  "matches": true,
+  "model": "gpt-6.2-sol",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Curved highlights and layered teal shading give the saucer a clear sense of volume.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 17404,
+      "output_tokens": 339,
+      "reasoning_output_tokens": 237
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16942,
+      "output_tokens": 120,
+      "reasoning_output_tokens": 80
+    }
+  }
+}

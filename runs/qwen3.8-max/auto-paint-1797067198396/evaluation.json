@@ -1,0 +1,30 @@
+{
+  "description": "Five white daisies with yellow centers on green stems rise from a striped brown flowerpot sitting on green grass under a plain blue sky.",
+  "flaw": "Several small leaf ovals float beside the stems without touching them, leaving disconnected green blobs near the pot.",
+  "flaw_severity": "minor",
+  "intended_subject": "Daisies in a woven basket: white-petal yellow-center flowers with green stems and leaves in a tan basket",
+  "line": "I suppose those floating green ovals were meant to be leaves on the stems. They sort of... didn't connect. Bit unsure about that.",
+  "matches": true,
+  "model": "openrouter/qwen/qwen3.8-max-0902",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Uniform oval petals arranged radially around clean yellow centers make each daisy crisp and instantly readable against the flat blue sky.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.014852,
+      "input_tokens": 955,
+      "output_tokens": 118,
+      "reasoning_tokens": 2039
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.006042,
+      "input_tokens": 594,
+      "output_tokens": 40,
+      "reasoning_tokens": 769
+    }
+  }
+}

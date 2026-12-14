@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 482.424,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/meta/muse-glimmer-30b",
+    "effort": "medium"
+  },
+  "paintrs_version": "0.1.4"
+}

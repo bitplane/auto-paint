@@ -1,0 +1,62 @@
+{
+  "description": "Two small boats with flags float on turquoise water near a red lighthouse and dock under a sun and clouds.",
+  "flaw": "Brown dock is cut off at the left edge of the image",
+  "flaw_severity": "minor",
+  "intended_subject": "fishing harbor with boats, water, lighthouse and sun",
+  "line": "I think it reads as a harbor, though I did crop the dock a bit on the left.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Clean flat colors and simple shapes clearly separate sky, water, boats and lighthouse",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a01-00af-7033-aa36-7457f12243cd",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20228,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 3198,
+          "reasoning_tokens": 3013
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a01-00af-7033-aa36-7457f12243cd",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a01-7215-7721-be82-684cc87813d2",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19734,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1269,
+          "reasoning_tokens": 1190
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a01-7215-7721-be82-684cc87813d2",
+        "kind": "run"
+      }
+    }
+  }
+}

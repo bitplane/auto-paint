@@ -1,0 +1,28 @@
+{
+  "description": "An orange fish swims in a round bowl of turquoise water with bubbles, pebbles, and a small plant.",
+  "flaw": "The upper-left bowl rim meets the side with a slightly awkward bump.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bright orange goldfish in a round turquoise glass bowl",
+  "line": "I think the goldfish came through, though I may have put a small bump in the upper-left rim.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright orange fish stands out clearly against the turquoise water in a balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 246,
+      "reasoning_output_tokens": 162
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13160,
+      "output_tokens": 40,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

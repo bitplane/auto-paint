@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Underwater Scenes",
+      "Outer Space",
+      "Flowers and Plants",
+      "Abstract Patterns",
+      "Weather and Sky",
+      "Fantasy Creatures",
+      "Food and Drink",
+      "Vehicles and Machines"
+    ],
+    "selected": "Flowers and Plants",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1236,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1236,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.006248,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1236,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1236,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 130,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1236,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1236,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.006248,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 130,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 130,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "sunflower in a pot",
+      "cactus on a windowsill",
+      "field of tulips",
+      "potted succulent trio",
+      "cherry blossom branch",
+      "vase of daisies",
+      "climbing ivy on a fence",
+      "bunch of wild grass and weeds"
+    ],
+    "opening": "Let's paint a simple glass vase full of white daisies.",
+    "selected": "vase of daisies",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1380,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1380,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.009304,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1380,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1380,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 378,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5": {
+          "cacheCreationEphemeral1hInputTokens": 1380,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1380,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.009304,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 378,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 378,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5"
+}

@@ -1,0 +1,120 @@
+{
+  "description": "A simple landscape with a yellow sun in a light blue sky above purple hills and a green grassy foreground.",
+  "flaw": "The purple hill shapes are blocky and awkward, with odd notches and stray slivers near the base, and the pink bands look unexplained, so the landscape reads as rough.",
+  "flaw_severity": "minor",
+  "intended_subject": "Lavender hillside",
+  "line": "I meant a lavender hillside, but the purple hills came out blocky, with weird notches at the bottom and pink stripes I can't explain.",
+  "matches": true,
+  "model": "sonnet",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The flat, limited palette of blue, purple, pink, green and yellow is harmonious, and the sun is a clean, well-placed circle that balances the hills.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1408,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1408,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0085138,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1408,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1408,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 282,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1408,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1408,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0085138,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 282,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 282,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1535,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1535,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.007844,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1535,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1535,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 170,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1535,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1535,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.007844,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 170,
+          "provider": "firstParty",
+          "thinkingTokens": 52,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 170,
+      "output_tokens_details": {
+        "thinking_tokens": 52
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

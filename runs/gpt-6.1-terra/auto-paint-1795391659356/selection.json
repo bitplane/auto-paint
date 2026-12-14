@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Animals",
+      "Plants and Flowers",
+      "People and Portraits",
+      "Cities and Buildings",
+      "Vehicles",
+      "Food and Drink",
+      "Fantasy Scenes",
+      "Abstract Designs"
+    ],
+    "selected": "Abstract Designs",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 14080,
+      "input_tokens": 15259,
+      "output_tokens": 98,
+      "reasoning_output_tokens": 47
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Geometric sunset",
+      "Rainy city",
+      "Mountain lake",
+      "Desert dunes",
+      "Ocean waves",
+      "Autumn forest",
+      "Night sky",
+      "Flower garden"
+    ],
+    "opening": "Layered triangles rising above a still blue lake.",
+    "selected": "Mountain lake",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 14080,
+      "input_tokens": 15331,
+      "output_tokens": 186,
+      "reasoning_output_tokens": 24
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

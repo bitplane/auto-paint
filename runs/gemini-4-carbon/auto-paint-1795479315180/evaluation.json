@@ -1,0 +1,27 @@
+{
+  "model": "gemini-4-carbon-medium",
+  "intended_subject": null,
+  "description": "Glowing paper lanterns float into a night sky above calm water and dark hills, casting warm reflections below.",
+  "score": 9,
+  "strength": "Strong sense of depth and luminosity achieved through scaled faceted lanterns, warm-to-cool color contrast, and layered water reflections.",
+  "flaw": "The lighter blue sky band tapers to sharp points on both sides, ending in midair rather than extending cleanly behind the hills.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "boastful",
+  "line": "I knew scaling those faceted lanterns and layering the warm reflections against the cool night colors would nail that glowing depth!",
+  "usage": {
+    "blind": {
+      "input_tokens": 1603,
+      "output_tokens": 102,
+      "thinking_tokens": 888,
+      "total_tokens": 2593
+    },
+    "comparison": {
+      "input_tokens": 458,
+      "output_tokens": 45,
+      "thinking_tokens": 108,
+      "total_tokens": 611
+    }
+  },
+  "note": "Reviewed afterwards through the Gemini API with Auto Paint's review prompts, because the review didn't run when this was drawn."
+}

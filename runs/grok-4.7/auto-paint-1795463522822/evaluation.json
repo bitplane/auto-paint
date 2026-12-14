@@ -1,0 +1,32 @@
+{
+  "description": "A pixel-style bar counter sits under a window looking out on a night city of black buildings, yellow windows, and a bright moon.",
+  "flaw": "The large yellow circle overlaps the buildings without a clean edge, and the items on the counter stay blocky and hard to identify.",
+  "flaw_severity": "minor",
+  "intended_subject": "late-night diner booth",
+  "line": "A pixel-style bar counter sits under a window looking out on a night city of black buildings, yellow windows, and a bright moon.",
+  "matches": false,
+  "model": "grok-4.7",
+  "reaction": "mismatch",
+  "score": 7,
+  "strength": "Bold flat colors and a clear two-level layout make the night city and counter read at a glance.",
+  "usage": {
+    "blind": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00533528,
+      "input_tokens": 4594,
+      "output_tokens": 988,
+      "reasoning_tokens": 889,
+      "total_tokens": 6734
+    },
+    "comparison": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.003621,
+      "input_tokens": 4071,
+      "output_tokens": 322,
+      "reasoning_tokens": 313,
+      "total_tokens": 5545
+    }
+  }
+}

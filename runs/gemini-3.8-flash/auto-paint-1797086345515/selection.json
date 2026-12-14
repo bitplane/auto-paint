@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Tropical Coral Reefs",
+      "Neon Cityscapes",
+      "Vibrant Botanicals",
+      "Deep Space Nebulae",
+      "Fantasy Landscapes",
+      "Whimsical Animal Portraits",
+      "Geometric Abstract Patterns",
+      "Carnival and Festival Scenes",
+      "Retro Sunset Vistas",
+      "Fruit and Dessert Still Lifes"
+    ],
+    "selected": "Whimsical Animal Portraits",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 495,
+      "output_tokens": 53,
+      "thinking_tokens": 0,
+      "total_tokens": 548
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Frog wearing a tiny crown",
+      "Cat in a knitted sweater",
+      "Owl wearing round spectacles",
+      "Fox balancing a teacup",
+      "Bear holding a party balloon",
+      "Penguin wearing a red bowtie",
+      "Rabbit holding a yellow dandelion",
+      "Otter wrapped in a beach towel"
+    ],
+    "opening": "I'm going to draw a studious owl peering through oversized glasses.",
+    "selected": "Owl wearing round spectacles",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 622,
+      "output_tokens": 327,
+      "thinking_tokens": 0,
+      "total_tokens": 949
+    }
+  },
+  "model": "gemini-3.8-flash-low"
+}

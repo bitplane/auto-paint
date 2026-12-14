@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals",
+      "Cityscapes",
+      "Seascapes",
+      "Space Scenes",
+      "Fantasy Worlds",
+      "Abstract Patterns",
+      "Celebrations"
+    ],
+    "selected": "Portraits",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 120,
+      "reasoning_output_tokens": 71
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Astronaut in a helmet",
+      "Chef with a mixing bowl",
+      "Queen with a red crown",
+      "Old sailor by the sea",
+      "Girl holding a sunflower",
+      "Robot school portrait",
+      "Violinist under a spotlight",
+      "Superhero on a rooftop"
+    ],
+    "opening": "I'll show a proud queen against a simple blue backdrop.",
+    "selected": "Queen with a red crown",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12456,
+      "output_tokens": 272,
+      "reasoning_output_tokens": 78
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

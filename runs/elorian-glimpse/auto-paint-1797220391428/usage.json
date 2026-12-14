@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/elorian/glimpse",
+  "usage": {
+    "cache_read_tokens": 1153600,
+    "cache_write_tokens": 0,
+    "cost_usd": 1.0228422000000001,
+    "input_tokens": 96302,
+    "output_tokens": 24792,
+    "reasoning_tokens": 273823
+  }
+}

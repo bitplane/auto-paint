@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife",
+      "Flowers and gardens",
+      "City scenes",
+      "Fantasy worlds",
+      "Space scenes",
+      "Celebrations"
+    ],
+    "selected": "Celebrations",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13698,
+      "output_tokens": 72,
+      "reasoning_output_tokens": 23
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Birthday cake and candles",
+      "New Year fireworks",
+      "Wedding toast",
+      "Graduation toss",
+      "Street parade",
+      "Lantern festival",
+      "Harvest feast",
+      "Football victory"
+    ],
+    "opening": "Glowing paper lanterns drift above a quiet river.",
+    "selected": "Lantern festival",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14704,
+      "output_tokens": 259,
+      "reasoning_output_tokens": 81
+    }
+  },
+  "model": "gpt-6-luna"
+}

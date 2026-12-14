@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Scenic Landscapes",
+      "Ocean and Sea Life",
+      "Outer Space",
+      "Flora and Flowers",
+      "Cityscapes and Architecture",
+      "Animals and Wildlife",
+      "Fantasy and Mythology",
+      "Carnivals and Celebrations",
+      "Food and Still Life",
+      "Abstract Patterns"
+    ],
+    "selected": "Scenic Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 495,
+      "output_tokens": 1327,
+      "thinking_tokens": 1243,
+      "total_tokens": 1822
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert sand dunes",
+      "Snowy mountain lake",
+      "Coastal lighthouse on a cliff",
+      "Tropical beach with palm trees",
+      "Misty pine forest",
+      "Autumn river valley",
+      "Rolling lavender fields",
+      "Canyon arch at sunrise"
+    ],
+    "opening": "Let's make an autumn river valley.",
+    "selected": "Autumn river valley",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 619,
+      "output_tokens": 2669,
+      "thinking_tokens": 2396,
+      "total_tokens": 3288
+    }
+  },
+  "model": "gemini-3.8-flash-high"
+}

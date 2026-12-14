@@ -1,0 +1,30 @@
+{
+  "description": "A simple red umbrella with black ribs and a curved hook handle.",
+  "flaw": "The black rib lines and scalloped lower edge are uneven and extend past the canopy in places.",
+  "flaw_severity": "minor",
+  "intended_subject": "an open red umbrella",
+  "line": "I think it reads as an open red umbrella, though the ribs poking past the canopy look a bit off.",
+  "matches": true,
+  "model": "openrouter/tencent/hy4-flash",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clear, centered silhouette with a bright, solid red canopy.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000423089,
+      "input_tokens": 950,
+      "output_tokens": 74,
+      "reasoning_tokens": 1195
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000146622,
+      "input_tokens": 521,
+      "output_tokens": 35,
+      "reasoning_tokens": 357
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Animals",
+      "Flowers and plants",
+      "Cityscapes",
+      "Space and planets",
+      "Food and drink",
+      "Vehicles",
+      "Fantasy creatures",
+      "Abstract patterns"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 355,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 355,
+      "cache_read_input_tokens": 804,
+      "estimated_cost_usd": 0.0055488,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 355,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 355,
+          "cache_read_input_tokens": 804,
+          "input_tokens": 2,
+          "output_tokens": 127,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 355,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 355,
+          "cacheReadInputTokens": 804,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0055488,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 127,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 127,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert dunes at sunset",
+      "Snowy mountain range",
+      "Tropical beach with palm tree",
+      "Rolling green farmland",
+      "Lake with pine forest",
+      "Volcano erupting at night",
+      "Lavender field rows",
+      "Canyon with winding river"
+    ],
+    "opening": "Next up, a row of snow-capped mountains.",
+    "selected": "Snowy mountain range",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 355,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 355,
+      "cache_read_input_tokens": 945,
+      "estimated_cost_usd": 0.010277,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 355,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 355,
+          "cache_read_input_tokens": 945,
+          "input_tokens": 2,
+          "output_tokens": 362,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 355,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 355,
+          "cacheReadInputTokens": 945,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.010277,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 362,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 362,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "opus"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Tropical Wildlife",
+      "Cosmic Space",
+      "Underwater Coral Reefs",
+      "Fantasy Kingdoms",
+      "Vibrant Landscapes",
+      "Retro Arcade Worlds",
+      "Exotic Botanical Gardens",
+      "Whimsical Desserts",
+      "Neon Cityscapes",
+      "Prehistoric Dinosaurs"
+    ],
+    "selected": "Exotic Botanical Gardens",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 47,
+      "thinking_tokens": 0,
+      "total_tokens": 573
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Victorian Glasshouse Dome",
+      "Giant Water Lily Pond",
+      "Red Bridge Over Koi Pond",
+      "Desert Cactus Rockery",
+      "Bamboo Grove Stone Path",
+      "Bonsai Tree Courtyard",
+      "Carnivorous Pitcher Plant Bog",
+      "Tropical Orchid Waterfall"
+    ],
+    "opening": "For this canvas, I'll draw a bonsai tree courtyard.",
+    "selected": "Bonsai Tree Courtyard",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 652,
+      "output_tokens": 186,
+      "thinking_tokens": 0,
+      "total_tokens": 838
+    }
+  },
+  "model": "gemini-4-argon-low"
+}

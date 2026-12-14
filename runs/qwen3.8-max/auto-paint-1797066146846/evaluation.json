@@ -1,0 +1,30 @@
+{
+  "description": "A cable-stayed bridge with two dark towers and fanning white cables crosses a night scene under a full moon and starry sky, with faint reflections in the dark water below.",
+  "flaw": "The thin cable lines are slightly jagged and uneven, and the moon's water reflection is rendered as a few stray horizontal strokes that read as disconnected marks rather than a smooth reflection.",
+  "flaw_severity": "minor",
+  "intended_subject": "A night bridge: bold cable-stayed bridge silhouette over dark water, with moon, stars, deck lights and reflections",
+  "line": "I suppose the moon's reflection is a bit rough—those strokes feel disconnected rather than like actual water. The bridge itself seems fine though.",
+  "matches": true,
+  "model": "openrouter/qwen/qwen3.8-max-0902",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Intentional, balanced night composition: twin towers, symmetric fanning cables, a placed moon, and matching water reflections give the scene clear structure and mood.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.006606,
+      "input_tokens": 981,
+      "output_tokens": 149,
+      "reasoning_tokens": 625
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.003646,
+      "input_tokens": 647,
+      "output_tokens": 39,
+      "reasoning_tokens": 353
+    }
+  }
+}

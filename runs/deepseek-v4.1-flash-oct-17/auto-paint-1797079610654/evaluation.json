@@ -1,0 +1,30 @@
+{
+  "description": "A simple flat-colored drawing of a giraffe stretching its neck to eat green leaves from a tree under a sunny sky, with birds and grass tufts.",
+  "flaw": "The straight, identical rectangular legs and the dark neck edge merging into the front leg make the stance stiff and slightly confusing.",
+  "flaw_severity": "minor",
+  "intended_subject": "A giraffe nibbling an acacia branch on a savanna",
+  "line": "I was aiming for a giraffe nibbling acacia, but those straight, identical legs make it look stiff, and I'm not sure that dark neck edge reads right where it meets the front leg.",
+  "matches": true,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The giraffe's spots, ossicones and long neck make it instantly readable, and the flat palette is coherent across the whole scene.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00060075,
+      "input_tokens": 861,
+      "output_tokens": 0,
+      "reasoning_tokens": 786
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00055125,
+      "input_tokens": 603,
+      "output_tokens": 0,
+      "reasoning_tokens": 768
+    }
+  }
+}

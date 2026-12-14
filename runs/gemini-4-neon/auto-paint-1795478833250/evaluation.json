@@ -1,0 +1,27 @@
+{
+  "model": "gemini-4-neon-xhigh",
+  "intended_subject": null,
+  "description": "A row of six colorful Dutch canal houses lines a stone quay above teal water with a small moored boat and matching reflections under a cloudy blue sky.",
+  "score": 9,
+  "strength": "The six house facades feature crisp, varied architectural details and balanced colors that are cleanly mirrored in the stylized horizontal water reflections below.",
+  "flaw": "The two slender trees framing the left and right edges are slightly clipped by the borders and have rougher dark outlines than the clean flat shapes of the buildings.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "boastful",
+  "line": "Not to brag, but I totally nailed the crisp details and balanced colors on those six houses, plus the way they mirror so cleanly in the water.",
+  "usage": {
+    "blind": {
+      "input_tokens": 1603,
+      "output_tokens": 125,
+      "thinking_tokens": 10383,
+      "total_tokens": 12111
+    },
+    "comparison": {
+      "input_tokens": 473,
+      "output_tokens": 51,
+      "thinking_tokens": 1451,
+      "total_tokens": 1975
+    }
+  },
+  "note": "Reviewed afterwards through the Gemini API with Auto Paint's review prompts, because the review didn't run when this was drawn."
+}

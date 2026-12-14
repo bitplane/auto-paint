@@ -1,0 +1,30 @@
+{
+  "description": "Three yellow sunflowers with dark centers stand on green stems above a grassy field with small white flowers, clouds, and a sun under a blue sky.",
+  "flaw": "The rows of oval leaf clumps at the horizon overlap untidily and sit awkwardly against the grass edge.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold sunflower garden with a blue sky, sun, green grass, and three large sunflowers",
+  "line": "I think the sunflowers read okay, but those leaf clumps along the horizon look pretty messy against the grass—not sure that worked.",
+  "matches": true,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clean, flat shapes and a cheerful, consistent palette make the scene immediately readable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00018615,
+      "input_tokens": 861,
+      "output_tokens": 95,
+      "reasoning_tokens": 0
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00021675,
+      "input_tokens": 589,
+      "output_tokens": 0,
+      "reasoning_tokens": 214
+    }
+  }
+}

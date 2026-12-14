@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Plants and flowers",
+      "People",
+      "Buildings",
+      "Vehicles",
+      "Food and drink",
+      "Outer space",
+      "Fantasy worlds",
+      "Everyday objects"
+    ],
+    "selected": "Buildings",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15259,
+      "output_tokens": 130,
+      "reasoning_output_tokens": 84
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a cliff",
+      "City fire station",
+      "Mountain cabin",
+      "Desert adobe house",
+      "Canal-side windmill",
+      "Japanese pagoda",
+      "Glass city skyscraper",
+      "Seaside beach huts"
+    ],
+    "opening": "Picture a windmill beside a quiet canal.",
+    "selected": "Canal-side windmill",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15330,
+      "output_tokens": 246,
+      "reasoning_output_tokens": 72
+    }
+  },
+  "model": "gpt-6.1-terra"
+}

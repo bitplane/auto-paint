@@ -1,0 +1,62 @@
+{
+  "description": "A blue cartoon bird with a yellow beak perched on a brown branch.",
+  "flaw": "The brown branch is split with a gap under the bird, leaving it looking detached.",
+  "flaw_severity": "major",
+  "intended_subject": "blue bird on a branch",
+  "line": "Yeah, I'm a bit embarrassed I left that gap in the branch so it looks like it's floating.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "Clean, solid-filled shapes make the bird instantly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a07-8e81-77e2-b7ca-0ed2641e91b4",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20228,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 2152,
+          "reasoning_tokens": 1994
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a07-8e81-77e2-b7ca-0ed2641e91b4",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a07-ebbf-7472-ae75-8a99981066b6",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19726,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1056,
+          "reasoning_tokens": 978
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a07-ebbf-7472-ae75-8a99981066b6",
+        "kind": "run"
+      }
+    }
+  }
+}

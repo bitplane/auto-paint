@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Paintings",
+      "Seascape Paintings",
+      "Portrait Paintings",
+      "Still Life Paintings",
+      "Cityscape Paintings",
+      "Abstract Paintings",
+      "Animal Paintings",
+      "Floral Paintings",
+      "Fantasy Paintings",
+      "Historical Paintings"
+    ],
+    "selected": "Fantasy Paintings",
+    "selected_index": 8,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a04-1e42-7d02-bc0e-d4207ab63031",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19531,
+          "model": "muse-ember-1.0",
+          "output_tokens": 283,
+          "reasoning_tokens": 224
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a04-1e42-7d02-bc0e-d4207ab63031",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon on a mountain peak",
+      "Unicorn in an enchanted forest",
+      "Wizard's tower at night",
+      "Castle floating in the clouds",
+      "Mermaid resting in a sea cave",
+      "Phoenix rising from a volcano",
+      "Fairy perched on a mushroom",
+      "Troll guarding a stone bridge"
+    ],
+    "opening": "I'll draw a mermaid sitting on a rock by turquoise water.",
+    "selected": "Mermaid resting in a sea cave",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a04-3640-7e50-ac1a-9e9e3b0a0af3",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19615,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1515,
+          "reasoning_tokens": 1241
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a04-3640-7e50-ac1a-9e9e3b0a0af3",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

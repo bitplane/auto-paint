@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Flower gardens",
+      "Ocean reefs",
+      "Mountain landscapes",
+      "Wildlife portraits",
+      "City skylines",
+      "Fruit still lifes",
+      "Festival parades",
+      "Autumn forests",
+      "Desert sunsets",
+      "Starry nebulae"
+    ],
+    "selected": "City skylines",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00330956,
+      "input_tokens": 3832,
+      "output_tokens": 249,
+      "reasoning_tokens": 207,
+      "total_tokens": 5233
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Night skyline with glowing windows",
+      "Harbor skyline at dusk",
+      "Rainy downtown canyon",
+      "Hill town above the city",
+      "Snowy skyline at dawn",
+      "Bridge spanning a river city",
+      "Foggy industrial skyline",
+      "Rooftop view at sunset"
+    ],
+    "opening": "A steel bridge crosses dark water between two banks of towers.",
+    "selected": "Bridge spanning a river city",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.004743,
+      "input_tokens": 3948,
+      "output_tokens": 913,
+      "reasoning_tokens": 688,
+      "total_tokens": 6013
+    }
+  },
+  "model": "grok-4.7"
+}

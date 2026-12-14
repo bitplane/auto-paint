@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Wildlife",
+      "Flowers and Plants",
+      "Still Life",
+      "Cityscapes and Architecture",
+      "Outer Space",
+      "Fantasy and Mythology",
+      "Abstract Art"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001649704,
+      "input_tokens": 328,
+      "output_tokens": 52,
+      "reasoning_tokens": 140
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed Planet and Tiny Moon",
+      "Astronaut Above the Moon",
+      "Rocket Leaving Earth",
+      "Comet Crossing the Stars",
+      "Lunar Rover Beside a Crater",
+      "Space Station in Orbit",
+      "Alien Desert with Two Suns",
+      "Black Hole with Glowing Rings"
+    ],
+    "opening": "Two suns will glow above purple hills and a strange little green plant.",
+    "selected": "Alien Desert with Two Suns",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.005360112,
+      "input_tokens": 504,
+      "output_tokens": 236,
+      "reasoning_tokens": 410
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.1-pro"
+}

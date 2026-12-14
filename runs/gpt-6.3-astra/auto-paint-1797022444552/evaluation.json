@@ -1,0 +1,28 @@
+{
+  "description": "A red and white sailboat crosses turquoise water beside grassy white cliffs, with wildflowers in the foreground and birds overhead.",
+  "flaw": "A few thin blue lines on the nearest cliff look like unfinished sketch marks.",
+  "flaw_severity": "minor",
+  "intended_subject": "The white chalk cliffs of the Seven Sisters, with rolling green tops and surf curling into a turquoise bay",
+  "line": "I nailed the depth with that curving shore and those cliffs fading into the distance, and I even matched the red flowers to the sailboat.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The curving shoreline and receding cliffs create striking depth, while the red flowers echo the sailboat's colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 362,
+      "reasoning_output_tokens": 269
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12300,
+      "output_tokens": 136,
+      "reasoning_output_tokens": 87
+    }
+  }
+}

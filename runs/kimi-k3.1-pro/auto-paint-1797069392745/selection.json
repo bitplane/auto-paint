@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Wildlife",
+      "People and Portraits",
+      "Flowers and Plants",
+      "Still Life",
+      "Cityscapes and Architecture",
+      "Abstract Art",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Vehicles and Transport"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001532876,
+      "input_tokens": 392,
+      "output_tokens": 53,
+      "reasoning_tokens": 124
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating Castle Island",
+      "Dragon Over Crystal Lake",
+      "Mushroom Village at Dusk",
+      "Unicorn in Moonlit Forest",
+      "Mermaid Coral Palace",
+      "Desert Star Portal",
+      "Sky Whale and Airships",
+      "Ice Phoenix Mountain"
+    ],
+    "opening": "I’ll paint a mermaid approaching a shell palace under turquoise water.",
+    "selected": "Mermaid Coral Palace",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002759506,
+      "input_tokens": 502,
+      "output_tokens": 203,
+      "reasoning_tokens": 122
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.1-pro"
+}

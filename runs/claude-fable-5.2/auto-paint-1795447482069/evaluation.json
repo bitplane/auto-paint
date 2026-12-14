@@ -1,0 +1,120 @@
+{
+  "description": "A total solar eclipse with a spiky white corona and red flares in a starry night sky above a striped sunset and black hills with pine trees.",
+  "flaw": "The sunset is flat, hard-edged horizontal stripes that meet the navy sky abruptly, so the lower sky looks banded and less finished than the eclipse; the corona spikes are also slightly uneven.",
+  "flaw_severity": "minor",
+  "intended_subject": "Total solar eclipse: a black moon disc ringed by a white spiky corona in a deep navy sky, with stars and a glowing horizon over black silhouetted hills",
+  "line": "I think the eclipse reads okay, though the sunset came out more like a stack of stripes than a sky.",
+  "matches": true,
+  "model": "fable",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The eclipse is a bold, centered focal point: a clean black disc against a crisp white corona and soft blue halo, framed evenly by silhouetted pines on both sides.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1404,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1404,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.053555599999999995,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1404,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1404,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 774,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1404,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1404,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.053555599999999995,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 774,
+          "provider": "firstParty",
+          "thinkingTokens": 463,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 774,
+      "output_tokens_details": {
+        "thinking_tokens": 463
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1601,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1601,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.035752,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1601,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1601,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 253,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-2": {
+          "cacheCreationEphemeral1hInputTokens": 1601,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1601,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-2",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.035752,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 253,
+          "provider": "firstParty",
+          "thinkingTokens": 147,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 253,
+      "output_tokens_details": {
+        "thinking_tokens": 147
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

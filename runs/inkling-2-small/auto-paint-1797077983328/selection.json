@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Still lifes",
+      "Abstract designs",
+      "Fantasy scenes",
+      "Space scenes"
+    ],
+    "selected": "Flowers",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006216,
+      "input_tokens": 362,
+      "output_tokens": 71,
+      "reasoning_tokens": 442
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Poppies in a sunny meadow",
+      "Cherry blossom branch at dusk",
+      "Sunflowers in a rustic vase",
+      "Lotus flowers on a quiet pond",
+      "Tulip rows stretching to hills",
+      "Dandelions on a windy lawn",
+      "A florist window bouquet",
+      "Desert cactus in bloom"
+    ],
+    "opening": "I'll do windblown dandelions across a green lawn.",
+    "selected": "Dandelions on a windy lawn",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0008276,
+      "input_tokens": 512,
+      "output_tokens": 317,
+      "reasoning_tokens": 357
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

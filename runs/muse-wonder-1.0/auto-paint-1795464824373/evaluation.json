@@ -1,0 +1,62 @@
+{
+  "description": "A white unicorn with a yellow horn and rainbow mane and tail stands on green grass under a blue sky with sun, clouds, and a tree.",
+  "flaw": "major",
+  "flaw_severity": "major",
+  "intended_subject": "a white unicorn with rainbow mane in a sunny flower meadow",
+  "line": "Sorry, I know it's got a major flaw — it all came out a bit wonky, honestly.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat colors and a clear sky-grass horizon make the unicorn and scene instantly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0e-4b0a-7bd1-aea4-4c58d23657e8",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20151,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 996,
+          "reasoning_tokens": 862
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0e-4b0a-7bd1-aea4-4c58d23657e8",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0e-67c8-7c73-9c85-b0a4b8e4d64f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19703,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1121,
+          "reasoning_tokens": 1042
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0e-67c8-7c73-9c85-b0a4b8e4d64f",
+        "kind": "run"
+      }
+    }
+  }
+}

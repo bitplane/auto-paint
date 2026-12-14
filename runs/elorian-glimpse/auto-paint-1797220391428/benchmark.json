@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 1966.148,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/elorian/glimpse"
+  },
+  "paintrs_version": "0.1.4"
+}

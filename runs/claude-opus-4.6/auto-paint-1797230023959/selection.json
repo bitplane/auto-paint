@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Flowers",
+      "Space Scenes",
+      "Underwater Life",
+      "City Skylines",
+      "Food & Drinks",
+      "Fantasy Creatures",
+      "Vehicles",
+      "Abstract Patterns"
+    ],
+    "selected": "Underwater Life",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01245,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1150,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1150,
+          "output_tokens": 268,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.01245,
+          "inputTokens": 1150,
+          "maxOutputTokens": 64000,
+          "outputTokens": 268,
+          "provider": "firstParty",
+          "thinkingTokens": 164,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 268,
+      "output_tokens_details": {
+        "thinking_tokens": 164
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Jellyfish in Deep Water",
+      "Coral Reef with Tropical Fish",
+      "Sea Turtle Swimming",
+      "Octopus on the Ocean Floor",
+      "School of Fish",
+      "Whale Shark",
+      "Seahorse Among Seaweed",
+      "Clownfish in an Anemone"
+    ],
+    "opening": "Picture a bright clownfish nestled inside a pink anemone.",
+    "selected": "Clownfish in an Anemone",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0315,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1250,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1250,
+          "output_tokens": 1010,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.0315,
+          "inputTokens": 1250,
+          "maxOutputTokens": 64000,
+          "outputTokens": 1010,
+          "provider": "firstParty",
+          "thinkingTokens": 686,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1010,
+      "output_tokens_details": {
+        "thinking_tokens": 686
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-6"
+}

@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 1650.323,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/tencent/hy4",
+    "effort": "low"
+  },
+  "paintrs_version": "0.1.4"
+}

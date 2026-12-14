@@ -1,0 +1,57 @@
+{
+  "backend": "claude",
+  "model": "fable",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 37535,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 37535,
+    "cache_read_input_tokens": 195822,
+    "estimated_cost_usd": 1.7130363999999998,
+    "fallback_credit": null,
+    "inference_geo": "global",
+    "input_tokens": 24,
+    "iterations": [
+      {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 1323,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 1323,
+        "cache_read_input_tokens": 37382,
+        "input_tokens": 2,
+        "output_tokens": 384,
+        "type": "message"
+      }
+    ],
+    "model_usage": {
+      "claude-fable-5-2": {
+        "cacheCreationEphemeral1hInputTokens": 37535,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 37535,
+        "cacheReadInputTokens": 195822,
+        "canonicalModel": "claude-fable-5-2",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 1.7130363999999998,
+        "inputTokens": 24,
+        "maxOutputTokens": 128000,
+        "outputTokens": 26828,
+        "provider": "firstParty",
+        "thinkingTokens": 19658,
+        "webSearchRequests": 0
+      }
+    },
+    "output_tokens": 26828,
+    "output_tokens_details": {
+      "thinking_tokens": 19658
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 0
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

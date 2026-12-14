@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Plants and flowers",
+      "Space scenes",
+      "Underwater worlds",
+      "Fantasy scenes",
+      "Vehicles"
+    ],
+    "selected": "Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 81,
+      "reasoning_output_tokens": 33
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A girl with a red umbrella",
+      "An old fisherman",
+      "A jazz singer",
+      "A child astronaut",
+      "A baker with bread",
+      "A queen in profile",
+      "A cyclist at sunset",
+      "A masked carnival dancer"
+    ],
+    "opening": "I’ll paint a singer in a blue spotlight holding a microphone.",
+    "selected": "A jazz singer",
+    "selected_index": 2,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12456,
+      "output_tokens": 271,
+      "reasoning_output_tokens": 58
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

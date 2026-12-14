@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Wildlife",
+      "Flowers and plants",
+      "City scenes",
+      "Seascapes",
+      "People and portraits",
+      "Fantasy worlds",
+      "Food and still lifes",
+      "Vehicles and machines",
+      "Festivals and celebrations"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 4,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14632,
+      "output_tokens": 213,
+      "reasoning_output_tokens": 158
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse at dusk",
+      "Sailboat in a quiet harbor",
+      "Rock arch and crashing surf",
+      "Tropical island lagoon",
+      "Fishing pier at sunrise",
+      "Tide pools on a rocky shore",
+      "Stormy sea and lone ship",
+      "Seaside village on a cliff"
+    ],
+    "opening": "A little sailboat rests beside colorful docks.",
+    "selected": "Sailboat in a quiet harbor",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13771,
+      "output_tokens": 396,
+      "reasoning_output_tokens": 210
+    }
+  },
+  "model": "gpt-6-luna"
+}

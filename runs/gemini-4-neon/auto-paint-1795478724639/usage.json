@@ -1,0 +1,11 @@
+{
+  "backend": "agy",
+  "model": "gemini-4-neon-medium",
+  "usage": {
+    "cache_read_tokens": 176884,
+    "input_tokens": 44186,
+    "output_tokens": 14795,
+    "thinking_tokens": 8408,
+    "total_tokens": 58981
+  }
+}

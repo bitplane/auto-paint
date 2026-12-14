@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still Life",
+      "Flowers & Gardens",
+      "Wildlife",
+      "Abstract Patterns",
+      "Fantasy & Space",
+      "Sunsets & Skies"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00078375,
+      "input_tokens": 331,
+      "output_tokens": 55,
+      "reasoning_tokens": 18
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky point",
+      "Sailboat at sunset",
+      "Storm waves hitting a pier",
+      "Tropical beach with palm trees",
+      "Fishing boats in a harbour",
+      "Sea cliffs with gulls",
+      "Moonlit calm ocean",
+      "Tide pools at low tide"
+    ],
+    "opening": "I'll paint a red-striped lighthouse standing on dark rocks above grey waves.",
+    "selected": "Lighthouse on a rocky point",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00171,
+      "input_tokens": 456,
+      "output_tokens": 219,
+      "reasoning_tokens": 29
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

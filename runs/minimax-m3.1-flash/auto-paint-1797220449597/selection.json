@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "People",
+      "Still Life",
+      "Flowers",
+      "Abstract Art",
+      "Seascapes",
+      "Cityscapes",
+      "Mythological Scenes",
+      "Sports and Action"
+    ],
+    "selected": "Abstract Art",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000047325,
+      "input_tokens": 479,
+      "output_tokens": 38,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunset over a lake",
+      "Dancing ribbons",
+      "Autumn tree",
+      "Rolling hills",
+      "Moonlit mountains",
+      "Colourful beach umbrellas",
+      "Birds in flight",
+      "Abstract vase of flowers"
+    ],
+    "opening": "I'll paint a simple round tree with a brown trunk and a crown of orange and gold leaves.",
+    "selected": "Autumn tree",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000104835,
+      "input_tokens": 473,
+      "output_tokens": 228,
+      "reasoning_tokens": 0
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

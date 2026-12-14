@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animal life",
+      "Flowers and plants",
+      "Cityscapes",
+      "Everyday objects",
+      "Vehicles and machines",
+      "Space scenes",
+      "Fantasy creatures",
+      "Abstract patterns"
+    ],
+    "selected": "Everyday objects",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000118714,
+      "input_tokens": 315,
+      "output_tokens": 48,
+      "reasoning_tokens": 296
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Blue coffee mug",
+      "Open red umbrella",
+      "Desk lamp and book",
+      "Pop-up toaster",
+      "Laundry basket",
+      "Alarm clock",
+      "Grocery bag",
+      "Green bicycle"
+    ],
+    "opening": "An open red umbrella covers yellow boots and a puddle.",
+    "selected": "Open red umbrella",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00064268,
+      "input_tokens": 430,
+      "output_tokens": 223,
+      "reasoning_tokens": 1957
+    }
+  },
+  "model": "openrouter/tencent/hy4-flash"
+}

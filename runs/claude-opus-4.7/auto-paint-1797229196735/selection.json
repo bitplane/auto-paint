@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Underwater Scenes",
+      "Space and Galaxies",
+      "Animals and Wildlife",
+      "Flowers and Gardens",
+      "Cityscapes at Night",
+      "Fantasy Creatures",
+      "Abstract Patterns",
+      "Fruits and Food",
+      "Weather Phenomena"
+    ],
+    "selected": "Fruits and Food",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.013325,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1555,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1555,
+          "output_tokens": 222,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.013325,
+          "inputTokens": 1555,
+          "maxOutputTokens": 64000,
+          "outputTokens": 222,
+          "provider": "firstParty",
+          "thinkingTokens": 49,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 222,
+      "output_tokens_details": {
+        "thinking_tokens": 49
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a sliced watermelon on a plate",
+      "a stack of pancakes with syrup",
+      "a bowl of cherries",
+      "a cheeseburger with fries",
+      "a bunch of bananas",
+      "a slice of pizza",
+      "a strawberry ice cream cone",
+      "a pineapple on a beach towel"
+    ],
+    "opening": "Time for a pink strawberry scoop balanced on a waffle cone.",
+    "selected": "a strawberry ice cream cone",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.02164,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 1698,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1698,
+          "output_tokens": 526,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-4-7": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-4-7",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.02164,
+          "inputTokens": 1698,
+          "maxOutputTokens": 64000,
+          "outputTokens": 526,
+          "provider": "firstParty",
+          "thinkingTokens": 79,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 526,
+      "output_tokens_details": {
+        "thinking_tokens": 79
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-4-7"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Ocean Scenes",
+      "Forest Landscapes",
+      "City Skylines",
+      "Tropical Wildlife",
+      "Space & Galaxies",
+      "Floral Gardens",
+      "Mountain Ranges",
+      "Fantasy Castles",
+      "Underwater Life",
+      "Desert Sunsets"
+    ],
+    "selected": "Mountain Ranges",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1150,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1150,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.008829,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1150,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1150,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 128,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1150,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1150,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.008829,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 128,
+          "provider": "firstParty",
+          "thinkingTokens": 16,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 128,
+      "output_tokens_details": {
+        "thinking_tokens": 16
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snow-Capped Alpine Peaks",
+      "Desert Mesa at Sunset",
+      "Mountain Lake Reflection",
+      "Rolling Highland Hills",
+      "Rocky Mountain Storm",
+      "Volcano at Dawn",
+      "Autumn Valley Pass",
+      "Moonlit Himalayan Ridge"
+    ],
+    "opening": "A winding road cutting through mountains blazing with fall colour.",
+    "selected": "Autumn Valley Pass",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1250,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1250,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.013284,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 3,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1250,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1250,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 3,
+          "output_tokens": 385,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-4-6": {
+          "cacheCreationEphemeral1hInputTokens": 1250,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1250,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-4-6",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.013284,
+          "inputTokens": 3,
+          "maxOutputTokens": 32000,
+          "outputTokens": 385,
+          "provider": "firstParty",
+          "thinkingTokens": 28,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 385,
+      "output_tokens_details": {
+        "thinking_tokens": 28
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-4-6"
+}

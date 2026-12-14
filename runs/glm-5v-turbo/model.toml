@@ -1,0 +1,6 @@
+name = "GLM-5V-Turbo"
+maker = "Z.ai"
+family = "GLM-V"
+released = "2026-04-01"
+tier = 2
+cost_label = "OpenRouter cost"

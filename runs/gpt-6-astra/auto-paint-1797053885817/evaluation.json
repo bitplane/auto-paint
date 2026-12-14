@@ -1,0 +1,28 @@
+{
+  "description": "A coconut palm stands on a tiny sandy island in turquoise water, with an orange sun and two birds in the pale sky.",
+  "flaw": "The crowded palm crown makes some coconut outlines and leaf bases run together.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold tropical palm on a tiny sandy island in turquoise water",
+  "line": "I think it reads as a palm, though I may have packed the coconuts and leaf bases a bit too tightly.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The sweeping palm and round sun balance the composition, with clean shapes and harmonious tropical colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 510,
+      "reasoning_output_tokens": 422
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13165,
+      "output_tokens": 193,
+      "reasoning_output_tokens": 148
+    }
+  }
+}

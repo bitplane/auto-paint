@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wildlife & Animals",
+      "Space & Cosmos",
+      "Cityscapes & Architecture",
+      "Fantasy Worlds",
+      "Underwater Scenes",
+      "Still Life & Food",
+      "Vehicles & Machines",
+      "Mythical Creatures",
+      "Weather & Seasons"
+    ],
+    "selected": "Mythical Creatures",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 56,
+      "thinking_tokens": 0,
+      "total_tokens": 582
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a green dragon breathing fire on a hilltop",
+      "a white unicorn standing under a rainbow",
+      "a mermaid sitting on a seaside rock",
+      "the Loch Ness Monster swimming in a misty lake",
+      "a fiery phoenix rising above dark mountains",
+      "a giant kraken wrapping tentacles around a sailboat",
+      "a winged Pegasus flying through starry clouds",
+      "a glowing will-o'-the-wisp floating in a dark swamp"
+    ],
+    "opening": "Let's try a giant kraken wrapping tentacles around a sailboat.",
+    "selected": "a giant kraken wrapping tentacles around a sailboat",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 651,
+      "output_tokens": 343,
+      "thinking_tokens": 0,
+      "total_tokens": 994
+    }
+  },
+  "model": "gemini-4-argon-medium"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A red sailboat sits on blue water beside a dock, with green hills, a yellow sun, and a small cloud in the sky.",
+  "flaw": "The water has only a few scattered ripple lines, leaving a large empty area.",
+  "flaw_severity": "minor",
+  "intended_subject": "A sailboat in a quiet harbor",
+  "line": "I think the boat reads clearly, though I may have left too much empty water with only a few ripples.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The clean, bright color shapes make the sailboat easy to recognize.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15271,
+      "output_tokens": 701,
+      "reasoning_output_tokens": 612
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14827,
+      "output_tokens": 143,
+      "reasoning_output_tokens": 100
+    }
+  }
+}

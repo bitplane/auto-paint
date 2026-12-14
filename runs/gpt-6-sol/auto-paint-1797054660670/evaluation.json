@@ -1,0 +1,28 @@
+{
+  "description": "A red tractor sits in a green field under a sunny sky with white clouds.",
+  "flaw": "The blue bumper sticks out awkwardly past the tractor’s front.",
+  "flaw_severity": "minor",
+  "intended_subject": "A red tractor in a green field under a blue sky",
+  "line": "I think the tractor reads clearly enough, though the blue bumper sticks out too far.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean shapes and bright colors make the tractor and landscape easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 482,
+      "reasoning_output_tokens": 408
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12700,
+      "output_tokens": 96,
+      "reasoning_output_tokens": 59
+    }
+  }
+}

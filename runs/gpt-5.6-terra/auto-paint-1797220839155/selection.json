@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Fantasy scenes",
+      "Space scenes",
+      "Underwater worlds",
+      "Vehicles",
+      "Abstract compositions"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 59,
+      "reasoning_output_tokens": 12
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Parisian café street",
+      "New York skyline at dusk",
+      "Venetian canal",
+      "Tokyo crossing in rain",
+      "San Francisco cable car hill",
+      "Desert town main street",
+      "Rooftops with water tanks",
+      "Harbour city at night"
+    ],
+    "opening": "I'll paint a narrow café street with awnings, windows, and a warm sunset.",
+    "selected": "Parisian café street",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12457,
+      "output_tokens": 307,
+      "reasoning_output_tokens": 78
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

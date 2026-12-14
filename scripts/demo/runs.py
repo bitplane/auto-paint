@@ -72,10 +72,10 @@ def cost_for(row, usage, tokens):
     return usage.get("cost_usd"), row.get("cost_label", "Harness-reported cost")
 
 
-def read_run(row, base, default_paintrs_version):
+def read_run(row, base, default_paintrs_version, need_video=True):
     directory = (base / row["directory"]).resolve()
     video = directory / "drawing.mp4"
-    if not video.is_file():
+    if need_video and not video.is_file():
         raise ValueError(f"Missing recording {video}")
     report = read_json(directory / "usage.json")
     metadata = read_json(directory / "benchmark.json")

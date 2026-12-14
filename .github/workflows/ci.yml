@@ -53,6 +53,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
+      - name: Build the results site from runs/
+        run: python scripts/site.py build
       - run: pip install numpy
       - name: Check every picture ranking answer file
         run: python scripts/rank.py check

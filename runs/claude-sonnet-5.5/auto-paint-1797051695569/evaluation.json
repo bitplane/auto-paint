@@ -1,0 +1,120 @@
+{
+  "description": "A flat-style desert landscape with a pale sun, orange and dark red mountain ridges, a yellow plain, a winding blue river, and red and maroon rocky shapes in the foreground.",
+  "flaw": "The small dark triangle on the red foreground shape is unexplained and looks disconnected, and the river's edges are a little angular and abruptly cut off.",
+  "flaw_severity": "minor",
+  "intended_subject": "River bend in a red and gold valley",
+  "line": "Well, there's a river bend and the red and gold is there, though that little dark triangle in the foreground is kind of random.",
+  "matches": true,
+  "model": "sonnet",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The warm palette is cohesive, and the layered mountain bands with the winding blue river create clear depth and a strong color contrast.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1408,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1408,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0086138,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1408,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1408,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 292,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1408,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1408,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0086138,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 292,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 292,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1546,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1546,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.007278000000000001,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1546,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1546,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 109,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1546,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1546,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.007278000000000001,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 109,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

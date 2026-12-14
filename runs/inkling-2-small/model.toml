@@ -1,0 +1,6 @@
+name = "Inkling 2 Small"
+maker = "Thinking Machines"
+family = "Inkling Small"
+released = "2026-11-09"
+tier = 2
+cost_label = "OpenRouter cost"

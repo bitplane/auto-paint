@@ -1,0 +1,28 @@
+{
+  "description": "A gray-haired person in a blue top stands between two colorful potted leafy plants.",
+  "flaw": "Several plant leaves and thin stems have jagged, uneven edges.",
+  "flaw_severity": "minor",
+  "intended_subject": "a bold, warm portrait of Grandmother surrounded by leafy houseplants",
+  "line": "I think Grandmother and the plants came through, though I could have made the leaves and stems less jagged.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The balanced, symmetrical layout and bold flat colors make the central figure easy to recognize.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 337,
+      "reasoning_output_tokens": 259
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12548,
+      "output_tokens": 128,
+      "reasoning_output_tokens": 85
+    }
+  }
+}

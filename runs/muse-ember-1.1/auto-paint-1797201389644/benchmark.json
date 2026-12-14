@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 2310.707,
+  "options": {
+    "harness": "muse",
+    "model": "muse-ember-1.1",
+    "effort": "high"
+  },
+  "paintrs_version": "0.1.4"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A total solar eclipse with a spiky glowing corona and diamond-ring flare shines in a starry night sky above silhouetted mountains and a twilight horizon.",
+  "flaw": "The three pink solar prominences look like flat circles with uneven placement, and the bottom one is awkwardly clipped against the white ring.",
+  "flaw_severity": "minor",
+  "intended_subject": "A total solar eclipse over silhouetted mountains",
+  "line": "I wasn't sure those pink flares were working, and yeah, clipping the bottom one against the ring didn't really help.",
+  "matches": true,
+  "model": "gemini-4-neon-medium",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The layered corona, diamond-ring flare, and dark mountain valley create a bold, well-balanced composition with crisp shapes and strong color contrast.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 5523,
+      "output_tokens": 1294,
+      "thinking_tokens": 1076,
+      "total_tokens": 6817
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 780,
+      "output_tokens": 595,
+      "thinking_tokens": 560,
+      "total_tokens": 1375
+    }
+  }
+}

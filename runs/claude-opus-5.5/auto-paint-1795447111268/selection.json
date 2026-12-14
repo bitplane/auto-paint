@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Animals",
+      "Flowers and plants",
+      "Cityscapes",
+      "Space and planets",
+      "Food and still life",
+      "Vehicles",
+      "Fantasy creatures",
+      "Abstract patterns"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1159,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1159,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01182,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1159,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1159,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 127,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1159,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1159,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01182,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 127,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 127,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy mountain range at dawn",
+      "Desert dunes with a lone cactus",
+      "Tropical beach at sunset",
+      "Rolling green hills with a farmhouse",
+      "Lighthouse on a rocky coast",
+      "Autumn forest by a lake",
+      "Tulip fields with a windmill",
+      "Volcano under a starry night sky"
+    ],
+    "opening": "I'll do an autumn forest beside a calm lake.",
+    "selected": "Autumn forest by a lake",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1300,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1300,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.017948,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1300,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1300,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 377,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 1300,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1300,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.017948,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 377,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 377,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "opus"
+}

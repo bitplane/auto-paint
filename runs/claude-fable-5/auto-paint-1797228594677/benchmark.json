@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 371.257,
+  "options": {
+    "harness": "claude",
+    "model": "claude-fable-5",
+    "effort": "max"
+  },
+  "paintrs_version": "0.1.4"
+}

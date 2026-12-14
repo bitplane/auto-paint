@@ -1,0 +1,6 @@
+name = "Qwen4 Max"
+maker = "Alibaba"
+family = "Qwen Max"
+released = "2026-11-16"
+tier = 1
+cost_label = "OpenRouter cost"

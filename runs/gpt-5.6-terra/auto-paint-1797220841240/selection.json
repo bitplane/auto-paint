@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Nature landscapes",
+      "City scenes",
+      "Animal portraits",
+      "Underwater worlds",
+      "Outer space",
+      "Fantasy realms",
+      "Food still lifes",
+      "Sports action",
+      "Historical scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Fantasy realms",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 75,
+      "reasoning_output_tokens": 27
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Castle above a waterfall",
+      "Dragon in a crystal cave",
+      "Floating island village",
+      "Moonlit mushroom forest",
+      "Mermaid lagoon",
+      "Desert genie temple",
+      "Ice palace on a glacier",
+      "Rainbow unicorn meadow"
+    ],
+    "opening": "Giant red mushrooms beneath a pale moon.",
+    "selected": "Moonlit mushroom forest",
+    "selected_index": 3,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12456,
+      "output_tokens": 253,
+      "reasoning_output_tokens": 78
+    }
+  },
+  "model": "gpt-5.6-terra"
+}

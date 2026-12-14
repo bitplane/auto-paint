@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Lifes",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife Scenes",
+      "Abstract Compositions",
+      "Historical Scenes",
+      "Fantasy Scenes",
+      "Botanical Studies"
+    ],
+    "selected": "Fantasy Scenes",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006646,
+      "input_tokens": 350,
+      "output_tokens": 42,
+      "reasoning_tokens": 80
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon over a castle",
+      "Wizard in a tower",
+      "Floating islands",
+      "Unicorn in a moonlit forest",
+      "Mermaid on a rock",
+      "Giant mushroom village",
+      "Knight facing a troll",
+      "Crystal cave"
+    ],
+    "opening": "A small knight raises a sword before a huge green troll.",
+    "selected": "Knight facing a troll",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0008796,
+      "input_tokens": 216,
+      "output_tokens": 195,
+      "reasoning_tokens": 27
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

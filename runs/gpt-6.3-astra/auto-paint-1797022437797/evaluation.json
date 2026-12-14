@@ -1,0 +1,28 @@
+{
+  "description": "A cyclist in a yellow raincoat and red scarf rides an orange bicycle through heavy rain against a nighttime city skyline.",
+  "flaw": "Some wheel spokes extend beyond the rims, making the otherwise precise wheels look slightly untidy.",
+  "flaw_severity": "minor",
+  "intended_subject": "A cyclist in a yellow raincoat riding through driving rain at dusk",
+  "line": "I nailed that sense of speed with the flying scarf, slanting rain and water kicking up off the wheels.",
+  "matches": true,
+  "model": "gpt-6.3-astra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The windblown scarf, slanting rain and splashing wheels create a convincing sense of motion.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12741,
+      "output_tokens": 91,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12296,
+      "output_tokens": 41,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

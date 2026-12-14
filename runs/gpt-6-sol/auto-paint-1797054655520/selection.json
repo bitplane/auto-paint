@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Flowers and Plants",
+      "Still Lifes",
+      "Architecture",
+      "Fantasy Scenes",
+      "Abstract Art"
+    ],
+    "selected": "Architecture",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12538,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky point",
+      "Red barn in a field",
+      "Stone bridge over a river",
+      "City skyline at sunset",
+      "Desert adobe house",
+      "Mountain cabin in snow",
+      "Japanese temple gate",
+      "Glass greenhouse"
+    ],
+    "opening": "A red temple gate frames a path through green trees.",
+    "selected": "Japanese temple gate",
+    "selected_index": 6,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12609,
+      "output_tokens": 187,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "model": "gpt-6-sol"
+}

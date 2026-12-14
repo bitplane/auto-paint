@@ -1,0 +1,28 @@
+{
+  "description": "A stag stands among pine trees beneath a yellow sun.",
+  "flaw": "The stag’s overlapping legs look stiff and slightly unclear.",
+  "flaw_severity": "minor",
+  "intended_subject": "A standing deer in a pine forest",
+  "line": "I think the deer comes across, though I can see its overlapping legs look a bit stiff.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The stag and trees form a clear, balanced composition with well-controlled colors.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 283,
+      "reasoning_output_tokens": 215
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12691,
+      "output_tokens": 56,
+      "reasoning_output_tokens": 17
+    }
+  }
+}

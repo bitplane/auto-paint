@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Cityscapes and architecture",
+      "Animals and wildlife",
+      "Plants and flowers",
+      "People and everyday life",
+      "Food and still life",
+      "Vehicles and transport",
+      "Space and cosmos",
+      "Fantasy and mythology",
+      "Abstract and geometric art"
+    ],
+    "selected": "Cityscapes and architecture",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 530,
+      "output_tokens": 3311,
+      "thinking_tokens": 3225,
+      "total_tokens": 3841
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a city skyline at night",
+      "a red suspension bridge",
+      "a row of colourful canal houses",
+      "a tiered Japanese pagoda",
+      "blue-domed Santorini houses",
+      "a stone Roman aqueduct",
+      "a domed mosque at sunset",
+      "an elevated train in the city"
+    ],
+    "opening": "This time I'm painting a row of colourful canal houses.",
+    "selected": "a row of colourful canal houses",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 656,
+      "output_tokens": 8091,
+      "thinking_tokens": 7799,
+      "total_tokens": 8747
+    }
+  },
+  "model": "gemini-4-neon-xhigh"
+}

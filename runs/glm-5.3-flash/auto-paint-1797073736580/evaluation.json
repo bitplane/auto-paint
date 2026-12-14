@@ -1,0 +1,30 @@
+{
+  "description": "A black hole with a glowing orange and red accretion disk and a bright yellow jet of light bursting outward.",
+  "flaw": "The large yellow jet spike runs off the bottom edge and is abruptly cropped, cutting the main subject awkwardly.",
+  "flaw_severity": "major",
+  "intended_subject": "Solar eclipse with corona — black sun with yellow corona rays",
+  "line": "A black hole with a glowing orange and red accretion disk and a bright yellow jet of light bursting outward.",
+  "matches": false,
+  "model": "openrouter/z-ai/glm-5.3-flash",
+  "reaction": "mismatch",
+  "score": 6,
+  "strength": "Strong color layering of the red, orange, and yellow disk rings reads clearly as a glowing accretion disk around the black center.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000110544,
+      "input_tokens": 1056,
+      "output_tokens": 103,
+      "reasoning_tokens": 32
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000070202,
+      "input_tokens": 553,
+      "output_tokens": 10,
+      "reasoning_tokens": 112
+    }
+  }
+}

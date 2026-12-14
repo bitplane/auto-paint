@@ -1,0 +1,11 @@
+{
+  "backend": "codex",
+  "model": "gpt-6-luna",
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 319488,
+    "input_tokens": 353003,
+    "output_tokens": 10558,
+    "reasoning_output_tokens": 7682
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "model": "gemini-4-hydrogen-xhigh",
+  "intended_subject": null,
+  "description": "A black steam train with passenger cars crosses a three-arch stone bridge over water beneath a trail of white smoke.",
+  "score": 8,
+  "strength": "The locomotive is cleanly detailed with spoked wheels, connecting rods, brass bands, and glowing windows, while the bridge arches maintain consistent three-dimensional perspective.",
+  "flaw": "The middle-left section of the smoke trail separates into bead-like ovals with thick gray shading creases between them instead of flowing as one continuous cloud.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "insecure",
+  "line": "I wasn't sure how to shade the smoke, and I guess part of it did end up looking like creased beads instead of one cloud.",
+  "usage": {
+    "blind": {
+      "input_tokens": 1603,
+      "output_tokens": 115,
+      "thinking_tokens": 9303,
+      "total_tokens": 11021
+    },
+    "comparison": {
+      "input_tokens": 485,
+      "output_tokens": 51,
+      "thinking_tokens": 1572,
+      "total_tokens": 2108
+    }
+  },
+  "note": "Reviewed afterwards through the Gemini API with Auto Paint's review prompts, because the review didn't run when this was drawn."
+}

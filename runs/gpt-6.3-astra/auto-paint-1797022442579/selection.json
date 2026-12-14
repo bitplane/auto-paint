@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Wildlife",
+      "Flowers and Plants",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles",
+      "Underwater Worlds",
+      "Outer Space",
+      "Fantasy Realms"
+    ],
+    "selected": "Fantasy Realms",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12126,
+      "output_tokens": 179,
+      "reasoning_output_tokens": 126
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A dragon on a castle tower",
+      "A floating island",
+      "A mermaid lagoon",
+      "A mushroom village",
+      "A genie in the desert",
+      "A sleeping hill giant",
+      "A witch on a broomstick",
+      "A crystal cavern"
+    ],
+    "opening": "Let's put a little red cottage on an island above the clouds.",
+    "selected": "A floating island",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12199,
+      "output_tokens": 463,
+      "reasoning_output_tokens": 266
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

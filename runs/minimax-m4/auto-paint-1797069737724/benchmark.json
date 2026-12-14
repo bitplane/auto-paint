@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 374.97,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/minimax/minimax-m4",
+    "effort": "low"
+  },
+  "paintrs_version": "0.1.4"
+}

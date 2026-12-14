@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Still lifes",
+      "Portraits",
+      "Animal paintings",
+      "Abstract compositions",
+      "Cityscapes",
+      "Fantasy scenes",
+      "Floral paintings",
+      "Space scenes"
+    ],
+    "selected": "Floral paintings",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0005696,
+      "input_tokens": 362,
+      "output_tokens": 74,
+      "reasoning_tokens": 387
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflowers in a clay vase",
+      "Cherry blossom sprig",
+      "Wildflower meadow",
+      "Water lilies on a pond",
+      "Geraniums in a window box",
+      "Floating roses in a glass bowl",
+      "Wisteria over a garden arch",
+      "Tulips at a flower stall"
+    ],
+    "opening": "Painting red geraniums spilling from a window box.",
+    "selected": "Geraniums in a window box",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0020802,
+      "input_tokens": 514,
+      "output_tokens": 411,
+      "reasoning_tokens": 1515
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 547.039,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/qwen/qwen4-max",
+    "effort": "xhigh"
+  },
+  "paintrs_version": "0.1.4"
+}

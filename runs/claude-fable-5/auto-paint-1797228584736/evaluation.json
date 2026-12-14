@@ -1,0 +1,120 @@
+{
+  "description": "Three jellyfish in pink, lavender, and teal float in dark blue water surrounded by small white bubbles.",
+  "flaw": "All tentacles use the same rigid, uniform-width zigzag stroke, making the jellyfish look stiff instead of drifting.",
+  "flaw_severity": "minor",
+  "intended_subject": "Jellyfish drifting in deep water",
+  "line": "Fair point on the tentacles — they do look a bit stiff, more marching than drifting. I think the colors carry it, mostly.",
+  "matches": true,
+  "model": "claude-fable-5",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Balanced diagonal composition of three varied-size jellyfish with clean scalloped bells and a vivid palette that pops against the dark background.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2004,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2004,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.07825000000000001,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2004,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2004,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 763,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 2004,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2004,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.07825000000000001,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 763,
+          "provider": "firstParty",
+          "thinkingTokens": 219,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 763,
+      "output_tokens_details": {
+        "thinking_tokens": 219
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1543,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1543,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03963,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1543,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1543,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 175,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5": {
+          "cacheCreationEphemeral1hInputTokens": 1543,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1543,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03963,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 175,
+          "provider": "firstParty",
+          "thinkingTokens": 25,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 175,
+      "output_tokens_details": {
+        "thinking_tokens": 25
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

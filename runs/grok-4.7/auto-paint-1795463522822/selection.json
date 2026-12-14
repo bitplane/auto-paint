@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Still lifes",
+      "Portraits",
+      "Cityscapes",
+      "Wildlife",
+      "Gardens",
+      "Abstract patterns",
+      "Interiors",
+      "Skies"
+    ],
+    "selected": "Interiors",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00389912,
+      "input_tokens": 3832,
+      "output_tokens": 538,
+      "reasoning_tokens": 503,
+      "total_tokens": 5522
+    }
+  },
+  "idea": {
+    "candidates": [
+      "sunlit kitchen sink",
+      "late-night diner booth",
+      "library reading nook",
+      "clawfoot bathroom",
+      "attic dormer room",
+      "laundromat machine row",
+      "piano practice room",
+      "greenhouse potting bench"
+    ],
+    "opening": "A late-night diner booth with red seats and a checkered table.",
+    "selected": "late-night diner booth",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00545768,
+      "input_tokens": 3946,
+      "output_tokens": 1264,
+      "reasoning_tokens": 1057,
+      "total_tokens": 6362
+    }
+  },
+  "model": "grok-4.7"
+}

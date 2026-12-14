@@ -1,0 +1,28 @@
+{
+  "description": "A red torii gate stands over a gray path beneath a yellow sun.",
+  "flaw": "The path starts with a flat edge slightly above the horizon.",
+  "flaw_severity": "minor",
+  "intended_subject": "Japanese temple gate",
+  "line": "I think the gate reads clearly, though the path does seem to start a little too high and flat.",
+  "matches": true,
+  "model": "gpt-6-sol",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bold gate and simple colors make the scene easy to read.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13157,
+      "output_tokens": 222,
+      "reasoning_output_tokens": 151
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12688,
+      "output_tokens": 70,
+      "reasoning_output_tokens": 29
+    }
+  }
+}

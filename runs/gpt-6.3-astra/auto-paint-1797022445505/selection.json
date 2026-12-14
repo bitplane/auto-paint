@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cities and Towns",
+      "Wildlife",
+      "Plants and Flowers",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 8,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12126,
+      "output_tokens": 285,
+      "reasoning_output_tokens": 231
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A castle in the clouds",
+      "A sleeping dragon",
+      "A mushroom village",
+      "A moonlit mermaid",
+      "A flying carpet",
+      "A mountain giant",
+      "A fairy door",
+      "A rainbow railway"
+    ],
+    "opening": "Let's paint a dragon curled up on a pile of gold.",
+    "selected": "A sleeping dragon",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12198,
+      "output_tokens": 791,
+      "reasoning_output_tokens": 608
+    }
+  },
+  "model": "gpt-6.3-astra"
+}

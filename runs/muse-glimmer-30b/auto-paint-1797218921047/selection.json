@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Food",
+      "Buildings",
+      "Vehicles",
+      "Abstract Art",
+      "Cartoon Characters",
+      "Fantasy Scenes"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 192,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00032931,
+      "input_tokens": 129,
+      "output_tokens": 0,
+      "reasoning_tokens": 343
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Arctic fox in snow",
+      "Tropical parrot on branch",
+      "Elephant family at waterhole",
+      "Penguins on ice floe",
+      "House cat on windowsill",
+      "Dolphin leaping over waves",
+      "Bunny in garden",
+      "Wild horse in meadow"
+    ],
+    "opening": "I'll paint a dolphin jumping out of turquoise waves.",
+    "selected": "Dolphin leaping over waves",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00193966,
+      "input_tokens": 300,
+      "output_tokens": 281,
+      "reasoning_tokens": 1828
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-30b"
+}

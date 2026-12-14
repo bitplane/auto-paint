@@ -1,0 +1,28 @@
+{
+  "description": "A simple sushi restaurant scene with colorful sushi rolls on a black conveyor and a sign reading “SUSHI.”",
+  "flaw": "The disconnected, unevenly placed sign and blocky shapes make the composition look unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "A colorful sushi stall with a striped awning, counter, sushi plates, and a bold sign",
+  "line": "I did get the sushi across, but my sign wandered off and the blocky shapes make the whole stall look a bit unfinished.",
+  "matches": true,
+  "model": "gpt-5.6-luna",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The bold, repeated colors and simple shapes make the sushi theme immediately recognizable.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11696,
+      "output_tokens": 162,
+      "reasoning_output_tokens": 76
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 11260,
+      "output_tokens": 114,
+      "reasoning_output_tokens": 68
+    }
+  }
+}

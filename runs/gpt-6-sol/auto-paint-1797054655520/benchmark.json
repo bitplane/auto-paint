@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 122.171,
+  "options": {
+    "harness": "codex",
+    "model": "gpt-6-sol",
+    "effort": "low"
+  },
+  "paintrs_version": "0.1.4"
+}

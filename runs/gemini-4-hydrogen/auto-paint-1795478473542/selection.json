@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animals and Wildlife",
+      "Cityscapes and Architecture",
+      "People and Portraits",
+      "Food and Drink",
+      "Vehicles and Transportation",
+      "Space and Cosmos",
+      "Fantasy and Mythology",
+      "Festivals and Celebrations",
+      "Abstract and Geometric Art"
+    ],
+    "selected": "Vehicles and Transportation",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 527,
+      "output_tokens": 4074,
+      "thinking_tokens": 4024,
+      "total_tokens": 4601
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A red double-decker bus in the rain",
+      "A black steam train on a stone bridge",
+      "A white sailboat on a sunset sea",
+      "A yellow submarine in deep blue water",
+      "A striped hot air balloon over green hills",
+      "An orange helicopter over snowy mountains",
+      "A silver space rocket launching at night",
+      "A bright blue bicycle by a wooden fence"
+    ],
+    "opening": "I'm going to paint a black steam train on a stone bridge.",
+    "selected": "A black steam train on a stone bridge",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 652,
+      "output_tokens": 8262,
+      "thinking_tokens": 7927,
+      "total_tokens": 8914
+    }
+  },
+  "model": "gemini-4-hydrogen-xhigh"
+}

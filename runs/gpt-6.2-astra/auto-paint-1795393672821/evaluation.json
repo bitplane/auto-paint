@@ -1,0 +1,28 @@
+{
+  "description": "A red passenger train crosses an arched bridge beneath a yellow moon in a starry mountain sky.",
+  "flaw": "The dark rail cuts across the bottoms of the wheels, making them look flattened.",
+  "flaw_severity": "minor",
+  "intended_subject": "A streamlined night train crossing a mountain viaduct",
+  "line": "I think I set the rail a little too high and gave the wheels flat bottoms.",
+  "matches": true,
+  "model": "gpt-6.2-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright red train stands out against the layered blue and teal mountains, and its yellow windows echo the moon.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16419,
+      "output_tokens": 103,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16898,
+      "output_tokens": 35,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

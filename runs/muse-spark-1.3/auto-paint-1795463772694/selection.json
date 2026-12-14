@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Animal portraits",
+      "Flower gardens",
+      "Ocean scenes",
+      "Mountain landscapes",
+      "City skylines",
+      "Outer space",
+      "Forest trails",
+      "Desert sunsets",
+      "Fantasy castles",
+      "Underwater reefs"
+    ],
+    "selected": "Forest trails",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fa-fbee-70e1-b2cf-1f874a19583f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19520,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 325,
+          "reasoning_tokens": 244
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fa-fbee-70e1-b2cf-1f874a19583f",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "misty pine trail",
+      "autumn birch path",
+      "forest boardwalk",
+      "fern-lined dirt trail",
+      "mossy log bridge",
+      "snowy winter trail",
+      "bamboo forest walk",
+      "sunlit trail clearing"
+    ],
+    "opening": "Painting a bamboo forest walk with tall stalks.",
+    "selected": "bamboo forest walk",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a209fb-1332-70e1-9f33-0484bdf992cd",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19602,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1317,
+          "reasoning_tokens": 1080
+        }
+      ],
+      "run_stream": {
+        "id": "01a209fb-1332-70e1-9f33-0484bdf992cd",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animal Life",
+      "Botanical Art",
+      "Still Lifes",
+      "Vehicles",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Abstract Art"
+    ],
+    "selected": "Abstract Art",
+    "selected_index": 9,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 16753,
+      "output_tokens": 265,
+      "reasoning_output_tokens": 191
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy Bus Stop",
+      "Laundromat",
+      "Solar Eclipse",
+      "Goldfish Bowl",
+      "High Dive",
+      "Orchard in Bloom",
+      "Drum Kit",
+      "Birthday Table"
+    ],
+    "opening": "I’ll tuck a red umbrella under a gray shelter and slant the rain.",
+    "selected": "Rainy Bus Stop",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15903,
+      "output_tokens": 734,
+      "reasoning_output_tokens": 443
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still life",
+      "Floral arrangements",
+      "Abstract compositions",
+      "Cityscapes",
+      "Animals and wildlife",
+      "Fantasy and mythical scenes",
+      "Sunsets and skies"
+    ],
+    "selected": "Animals and wildlife",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 380,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 380,
+      "cache_read_input_tokens": 804,
+      "estimated_cost_usd": 0.00015224,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 380,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 380,
+          "cache_read_input_tokens": 804,
+          "input_tokens": 2,
+          "output_tokens": 136,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 380,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 380,
+          "cacheReadInputTokens": 804,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00015224,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 136,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 136,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "red fox in snow",
+      "sea turtle over reef",
+      "barn owl on fence post",
+      "elephant at waterhole",
+      "monarch butterfly on milkweed",
+      "great blue heron by pond",
+      "emperor penguins on ice",
+      "chameleon on branch"
+    ],
+    "opening": "How about a sea turtle?",
+    "selected": "sea turtle over reef",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 776,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 776,
+      "cache_read_input_tokens": 552,
+      "estimated_cost_usd": 0.0014279199999999998,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 776,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 776,
+          "cache_read_input_tokens": 552,
+          "input_tokens": 2,
+          "output_tokens": 2534,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-5-5": {
+          "cacheCreationEphemeral1hInputTokens": 776,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 776,
+          "cacheReadInputTokens": 552,
+          "canonicalModel": "claude-haiku-5-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0014279199999999998,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 2534,
+          "provider": "firstParty",
+          "thinkingTokens": 2210,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2534,
+      "output_tokens_details": {
+        "thinking_tokens": 2210
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "haiku"
+}

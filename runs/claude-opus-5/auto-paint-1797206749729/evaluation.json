@@ -1,0 +1,120 @@
+{
+  "description": "A cotton candy cart with a striped awning, pink and blue candy puffs on sticks, and a \"COTTON CANDY\" sign, standing on grass under a sunny sky.",
+  "flaw": "The awning is noticeably wider and lower on the left than the right, and the flagpole sits off the cart's true center, making the top of the stall slightly lopsided.",
+  "flaw_severity": "minor",
+  "intended_subject": "A colorful cotton candy cart with a striped canopy, big wheels, and pink and blue cotton candy puffs",
+  "line": "Glad the cart reads as a cart, I guess — though yeah, the awning droops off to the left and the flagpole ended up nowhere near the middle.",
+  "matches": true,
+  "model": "claude-opus-5",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The scalloped red-and-white awning and crisp bold sign lettering give the cart a convincing, well-balanced fairground look with clean flat color blocking.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2000,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2000,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.036485,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2000,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2000,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 659,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 2000,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2000,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.036485,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 659,
+          "provider": "firstParty",
+          "thinkingTokens": 246,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 659,
+      "output_tokens_details": {
+        "thinking_tokens": 246
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1595,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1595,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.01926,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1595,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1595,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 132,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5": {
+          "cacheCreationEphemeral1hInputTokens": 1595,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1595,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.01926,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 132,
+          "provider": "firstParty",
+          "thinkingTokens": 10,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 132,
+      "output_tokens_details": {
+        "thinking_tokens": 10
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

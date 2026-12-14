@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 611.547,
+  "options": {
+    "harness": "agy",
+    "model": "gemini-3.8-flash",
+    "effort": "medium"
+  },
+  "paintrs_version": "0.1.4"
+}

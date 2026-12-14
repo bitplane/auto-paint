@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife scenes",
+      "Floral arrangements",
+      "Abstract compositions",
+      "Mythological scenes",
+      "Everyday life scenes"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000801,
+      "input_tokens": 350,
+      "output_tokens": 41,
+      "reasoning_tokens": 125
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunset skyscraper skyline",
+      "Rainy neon street",
+      "Snowy old town square",
+      "Canal city at dawn",
+      "Busy harbor city",
+      "Rooftop garden skyline",
+      "Futuristic city at night",
+      "Elevated train downtown"
+    ],
+    "opening": "I'm painting a quiet square with snowy roofs and a clock tower.",
+    "selected": "Snowy old town square",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0016887,
+      "input_tokens": 216,
+      "output_tokens": 189,
+      "reasoning_tokens": 294
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

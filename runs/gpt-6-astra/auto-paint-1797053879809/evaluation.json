@@ -1,0 +1,28 @@
+{
+  "description": "Three pots labeled basil, rosemary, and mint sit on a windowsill in front of a pale blue window.",
+  "flaw": "The rosemary's overlapping angular stems form a cluttered center that makes individual sprigs difficult to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "Three lush kitchen herbs in terracotta pots on a sunny windowsill",
+  "line": "I think the windowsill herbs came through, though I may have tangled the rosemary a bit.",
+  "matches": true,
+  "model": "gpt-6-astra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The evenly spaced terracotta pots and distinct leaf shapes create a balanced, clearly readable composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13605,
+      "output_tokens": 89,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13166,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

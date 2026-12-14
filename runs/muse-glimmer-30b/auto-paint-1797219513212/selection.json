@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Life",
+      "Abstract Art",
+      "Animals",
+      "Vehicles",
+      "Architecture",
+      "Fantasy Creatures",
+      "Food",
+      "Flowers"
+    ],
+    "selected": "Still Life",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00045502,
+      "input_tokens": 192,
+      "output_tokens": 35,
+      "reasoning_tokens": 440
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of fruit",
+      "Stacked vintage books",
+      "Porcelain teapot set",
+      "Mason jar flowers",
+      "Cheese board still life",
+      "Cactus on windowsill",
+      "Canned goods pyramid",
+      "Old radio with vinyl"
+    ],
+    "opening": "Painting a stack of old books with a reading lamp beside them",
+    "selected": "Stacked vintage books",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00118977,
+      "input_tokens": 429,
+      "output_tokens": 127,
+      "reasoning_tokens": 1133
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-30b"
+}

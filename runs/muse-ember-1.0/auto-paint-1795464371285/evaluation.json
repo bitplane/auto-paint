@@ -1,0 +1,62 @@
+{
+  "description": "A blocky pixel-style drawing of an orange figure with a yellow face on a teal, green, blue and red background.",
+  "flaw": "Scattered disconnected blocks and awkwardly cropped elements at the top make the scene hard to read as a finished picture.",
+  "flaw_severity": "major",
+  "intended_subject": "Mermaid resting in a sea cave",
+  "line": "A blocky pixel-style drawing of an orange figure with a yellow face on a teal, green, blue and red background.",
+  "matches": false,
+  "model": "muse-ember-1.0",
+  "reaction": "mismatch",
+  "score": 4,
+  "strength": "Bold flat colours and centred rectangular blocks make the orange focal figure stand out clearly.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a09-cfd0-7cc2-9653-1d637d31b647",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20237,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1037,
+          "reasoning_tokens": 890
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a09-cfd0-7cc2-9653-1d637d31b647",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a09-e74e-79c2-92f6-5b1820e2e80b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19762,
+          "model": "muse-ember-1.0",
+          "output_tokens": 249,
+          "reasoning_tokens": 231
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a09-e74e-79c2-92f6-5b1820e2e80b",
+        "kind": "run"
+      }
+    }
+  }
+}

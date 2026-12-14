@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/qwen/qwen4-35b-a3b",
+  "usage": {
+    "cache_read_tokens": 1668416,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0159343632,
+    "input_tokens": 131033,
+    "output_tokens": 14615,
+    "reasoning_tokens": 60298
+  }
+}

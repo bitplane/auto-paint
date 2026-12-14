@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and scenery",
+      "Animals and wildlife",
+      "People and portraits",
+      "Flowers and gardens",
+      "Seascapes and boats",
+      "Buildings and cityscapes",
+      "Still life objects",
+      "Abstract patterns",
+      "Fantasy and mythical creatures",
+      "Weather and seasons"
+    ],
+    "selected": "Buildings and cityscapes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0007158,
+      "input_tokens": 307,
+      "output_tokens": 65,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Tokyo tower block at night",
+      "Venetian canal with a bridge",
+      "New York skyline at sunset",
+      "Snowy alpine village",
+      "Moroccan kasbah street",
+      "Fishing harbour lighthouse",
+      "Futuristic desert dome city",
+      "Rural red barn and silo"
+    ],
+    "opening": "How about a sci-fi city of white domes under a dusty pink sky with two moons overhead?",
+    "selected": "Futuristic desert dome city",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001729,
+      "input_tokens": 421,
+      "output_tokens": 258,
+      "reasoning_tokens": 1
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.4"
+}

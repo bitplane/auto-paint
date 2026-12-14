@@ -1,0 +1,30 @@
+{
+  "description": "An abstract pattern of clean diagonal stripes in navy, teal, green, yellow and red, arranged symmetrically around a wide central red band.",
+  "flaw": "The design is only a flat banded pattern with no subject or focal interest beyond the stripes themselves.",
+  "flaw_severity": "minor",
+  "intended_subject": "Diagonal stripe field: parallel bold color bands running bottom-left to top-right, navy at the edges with a wide warm orange center stripe.",
+  "line": "It's only stripes, I know, but that's the whole point I think, so I left it flat and called it done.",
+  "matches": true,
+  "model": "openrouter/xiaomi/mimo-v2.6-pro",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The stripes are crisp, evenly spaced, and neatly mirrored in color order around the central red band.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00054984,
+      "input_tokens": 932,
+      "output_tokens": 90,
+      "reasoning_tokens": 76
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00041847,
+      "input_tokens": 564,
+      "output_tokens": 39,
+      "reasoning_tokens": 160
+    }
+  }
+}

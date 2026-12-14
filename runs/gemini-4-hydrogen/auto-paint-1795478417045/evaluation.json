@@ -1,0 +1,28 @@
+{
+  "description": "A winding teal river cuts through a large dark green angular shape on a light blue background, with a tiny, separate landscape scribble in the upper-left corner.",
+  "flaw": "A tiny, disconnected scribble cluster floats in the upper-left corner separate from the main angular shape, which itself floats unfinished in empty space.",
+  "flaw_severity": "major",
+  "intended_subject": "A winding river through dense mangroves",
+  "line": "Yeah, it's a winding river, though I kind of left the whole thing floating in space with a random scribble in the corner.",
+  "matches": true,
+  "model": "gemini-4-hydrogen-low",
+  "reaction": "critical",
+  "score": 3,
+  "strength": "The winding teal river shape contrasts clearly against the dark green landmass.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 5537,
+      "output_tokens": 535,
+      "thinking_tokens": 318,
+      "total_tokens": 6072
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 772,
+      "output_tokens": 292,
+      "thinking_tokens": 250,
+      "total_tokens": 1064
+    }
+  }
+}

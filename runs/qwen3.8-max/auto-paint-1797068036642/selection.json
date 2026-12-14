@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape",
+      "Portrait",
+      "Still life",
+      "Abstract composition",
+      "Cityscape",
+      "Seascape",
+      "Wildlife scene",
+      "Floral study",
+      "Fantasy scene",
+      "Figurative art"
+    ],
+    "selected": "Still life",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.003216,
+      "input_tokens": 372,
+      "output_tokens": 80,
+      "reasoning_tokens": 332
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a bowl of lemons",
+      "a wine bottle and glass",
+      "a vase of sunflowers",
+      "a teapot with cups",
+      "a stack of books and coffee",
+      "a fruit basket of apples",
+      "a cheese board with grapes",
+      "a candle on a candlestick"
+    ],
+    "opening": "Painting a fruit basket full of red apples.",
+    "selected": "a fruit basket of apples",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.006062,
+      "input_tokens": 496,
+      "output_tokens": 313,
+      "reasoning_tokens": 532
+    }
+  },
+  "model": "openrouter/qwen/qwen3.8-max-0902"
+}

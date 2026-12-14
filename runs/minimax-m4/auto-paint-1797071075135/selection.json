@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Human portraits",
+      "Still-life objects",
+      "Abstract compositions",
+      "Animal subjects",
+      "Architectural scenes",
+      "Botanical studies",
+      "Marine scenes",
+      "Fantasy worlds",
+      "Everyday life scenes"
+    ],
+    "selected": "Fantasy worlds",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0017434,
+      "input_tokens": 350,
+      "output_tokens": 41,
+      "reasoning_tokens": 429
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Castle on a floating island",
+      "Dragon over a volcano",
+      "Crystal cave city",
+      "Giant mushroom village",
+      "Mermaid palace under the sea",
+      "Ice palace under the aurora",
+      "Witch's hut in a swamp",
+      "Sky whale above the clouds"
+    ],
+    "opening": "I'll make an ice palace glowing beneath the aurora.",
+    "selected": "Ice palace under the aurora",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0021847,
+      "input_tokens": 216,
+      "output_tokens": 176,
+      "reasoning_tokens": 467
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

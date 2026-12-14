@@ -1,0 +1,62 @@
+{
+  "description": "A stylized potted plant with green pointed leaves in an orange and maroon pot is shown on a white background.",
+  "flaw": "The maroon saucer under the pot is cut off by the bottom edge of the image.",
+  "flaw_severity": "minor",
+  "intended_subject": "small potted plant with bold green leaves in a terracotta pot",
+  "line": "I think the plant came out okay, though I did crop that saucer at the bottom a bit.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Symmetrical flat geometric leaves in two greens give clear balance and contrast against the orange pot.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2718c-7d3f-7dc0-8a27-014f67a7ef7a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.1",
+          "output_tokens": 895,
+          "reasoning_tokens": 748
+        }
+      ],
+      "run_stream": {
+        "id": "01a2718c-7d3f-7dc0-8a27-014f67a7ef7a",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a2718c-a7b7-7741-93b1-1365fe17367d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19309,
+          "model": "muse-ember-1.1",
+          "output_tokens": 342,
+          "reasoning_tokens": 303
+        }
+      ],
+      "run_stream": {
+        "id": "01a2718c-a7b7-7741-93b1-1365fe17367d",
+        "kind": "run"
+      }
+    }
+  }
+}

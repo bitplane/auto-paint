@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Fantasy art",
+      "Abstract art",
+      "Interior scenes",
+      "Outer space"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0010426,
+      "input_tokens": 362,
+      "output_tokens": 73,
+      "reasoning_tokens": 861
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Misty mountain lake at dawn",
+      "Golden sand dunes under a huge sun",
+      "Lighthouse on rocky coast cliffs",
+      "Lavender fields with cypress rows",
+      "Snowy cabin valley in winter",
+      "Prairie barn beneath storm clouds",
+      "Terraced rice fields at sunset",
+      "Aurora over a fjord"
+    ],
+    "opening": "An aurora over a fjord is what I'll paint.",
+    "selected": "Aurora over a fjord",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0012249,
+      "input_tokens": 513,
+      "output_tokens": 297,
+      "reasoning_tokens": 774
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

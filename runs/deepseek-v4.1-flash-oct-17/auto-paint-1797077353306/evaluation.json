@@ -1,0 +1,30 @@
+{
+  "description": "A minimalist nighttime landscape with dark blue horizontal sky bands above a low, angular mountain silhouette.",
+  "flaw": "The mountain and foreground are nearly the same black, so the ridge loses depth and detail.",
+  "flaw_severity": "minor",
+  "intended_subject": "Meteor shower over hills",
+  "line": "A minimalist nighttime landscape with dark blue horizontal sky bands above a low, angular mountain silhouette.",
+  "matches": false,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+  "reaction": "mismatch",
+  "score": 6,
+  "strength": "The clean, level color bands create a calm and recognizable twilight horizon.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00058515,
+      "input_tokens": 861,
+      "output_tokens": 76,
+      "reasoning_tokens": 684
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0002121,
+      "input_tokens": 558,
+      "output_tokens": 0,
+      "reasoning_tokens": 214
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A yellow candle and an orange round object sit on separate lines.",
+  "flaw": "The candle’s wick appears detached from its flame or holder, leaving the main object ambiguous.",
+  "flaw_severity": "minor",
+  "intended_subject": "A candle and an orange arranged side by side in a bold still life",
+  "line": "I did manage a candle and an orange, though I’ve apparently drawn the wick as if it had other plans.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The bright colors make both shapes easy to distinguish.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15271,
+      "output_tokens": 70,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14819,
+      "output_tokens": 41,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

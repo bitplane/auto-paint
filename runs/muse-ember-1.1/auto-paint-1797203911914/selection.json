@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "portraits",
+      "landscapes",
+      "seascapes",
+      "animals",
+      "plants",
+      "architecture",
+      "still lifes",
+      "vehicles",
+      "abstract art",
+      "fantasy scenes"
+    ],
+    "selected": "plants",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271b3-65cd-76e2-91f2-c84e3c06921b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1098,
+          "reasoning_tokens": 1015
+        }
+      ],
+      "run_stream": {
+        "id": "01a271b3-65cd-76e2-91f2-c84e3c06921b",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A potted cactus on a windowsill",
+      "A field of sunflowers",
+      "A monstera leaf in a vase",
+      "A hanging fern in a basket",
+      "Lily pads with a pink flower on a pond",
+      "A small bonsai tree in a blue pot",
+      "A row of herb pots on a shelf",
+      "A rose bush with red blooms"
+    ],
+    "opening": "I'll paint round green pads and one pink flower floating on water.",
+    "selected": "Lily pads with a pink flower on a pond",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271b3-8735-7760-ac5d-9ef834c2a075",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19159,
+          "model": "muse-ember-1.1",
+          "output_tokens": 967,
+          "reasoning_tokens": 681
+        }
+      ],
+      "run_stream": {
+        "id": "01a271b3-8735-7760-ac5d-9ef834c2a075",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.1"
+}

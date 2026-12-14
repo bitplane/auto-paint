@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals",
+      "Flowers",
+      "Abstracts",
+      "Cityscapes",
+      "Skyscapes",
+      "Fantasy Scenes"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00011439,
+      "input_tokens": 339,
+      "output_tokens": 63,
+      "reasoning_tokens": 140
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy neon alleyway",
+      "Rooftop water towers at sunset",
+      "Rush hour subway platform",
+      "Old stone bridge over a river",
+      "Night skyline reflected in water",
+      "Cobblestone market street",
+      "Ferris wheel at twilight",
+      "Foggy docks with cranes"
+    ],
+    "opening": "I'm going to do rooftops with wooden water towers against orange sky.",
+    "selected": "Rooftop water towers at sunset",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00020975,
+      "input_tokens": 451,
+      "output_tokens": 292,
+      "reasoning_tokens": 98
+    }
+  },
+  "model": "openrouter/deepseek/deepseek-v4.1-flash"
+}

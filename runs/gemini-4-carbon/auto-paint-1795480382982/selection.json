@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wildlife and Animals",
+      "Urban Cityscapes",
+      "Space and Sci-Fi",
+      "Fantasy Worlds",
+      "Still Life Objects",
+      "Marine and Underwater",
+      "Vehicles and Transport",
+      "Botanical and Floral",
+      "Abstract Geometry"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 526,
+      "output_tokens": 86,
+      "thinking_tokens": 0,
+      "total_tokens": 612
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating sky islands with waterfalls",
+      "Glowing mushroom forest at night",
+      "Dragon perched on a volcano",
+      "Crystal castle in snowy peaks",
+      "Sunken ruins with glowing coral",
+      "Giant turtle carrying a village",
+      "Stone portal under twin moons",
+      "Treehouse city in giant oaks"
+    ],
+    "opening": "Here comes a dragon perched on a volcano.",
+    "selected": "Dragon perched on a volcano",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 650,
+      "output_tokens": 303,
+      "thinking_tokens": 0,
+      "total_tokens": 953
+    }
+  },
+  "model": "gemini-4-carbon-low"
+}

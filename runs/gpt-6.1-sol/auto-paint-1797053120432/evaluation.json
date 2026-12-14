@@ -1,0 +1,28 @@
+{
+  "description": "A corner café has a striped awning, outdoor seating and a menu board, with trees, a streetlamp and the sun nearby.",
+  "flaw": "The right-hand window’s top edge sits awkwardly against the building’s perspective.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold illustrated corner café with a striped awning and sidewalk tables",
+  "line": "I think the café comes across, though I may have got the top of that right-hand window at the wrong angle.",
+  "matches": true,
+  "model": "gpt-6.1-sol",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Warm colors and clearly arranged shapes create a cohesive, inviting street scene.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13669,
+      "output_tokens": 488,
+      "reasoning_output_tokens": 400
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13226,
+      "output_tokens": 96,
+      "reasoning_output_tokens": 52
+    }
+  }
+}

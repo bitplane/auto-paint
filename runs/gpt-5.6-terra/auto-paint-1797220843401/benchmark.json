@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 263.546,
+  "options": {
+    "harness": "codex",
+    "model": "gpt-5.6-terra",
+    "effort": "xhigh"
+  },
+  "paintrs_version": "0.1.4"
+}

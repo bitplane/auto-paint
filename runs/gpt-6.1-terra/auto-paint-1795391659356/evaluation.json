@@ -1,0 +1,28 @@
+{
+  "description": "Snowcapped mountains and pine trees rise above a lake under a yellow sun.",
+  "flaw": "The reflected mountain shapes have abrupt edges that make the water look slightly rigid.",
+  "flaw_severity": "minor",
+  "intended_subject": "Mountain lake with snowy peaks, evergreen shore, and reflections",
+  "line": "I think I made the reflections a bit too sharp, so the water looks rather stiff.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The layered mountain shapes and restrained colors create a clear, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15898,
+      "output_tokens": 164,
+      "reasoning_output_tokens": 88
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15441,
+      "output_tokens": 72,
+      "reasoning_output_tokens": 34
+    }
+  }
+}

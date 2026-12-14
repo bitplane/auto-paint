@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/xiaomi/mimo-v2.6-pro",
+  "usage": {
+    "cache_read_tokens": 379200,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.066113565,
+    "input_tokens": 78881,
+    "output_tokens": 2823,
+    "reasoning_tokens": 32160
+  }
+}

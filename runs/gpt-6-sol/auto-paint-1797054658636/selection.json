@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Plants",
+      "Still lifes",
+      "Vehicles",
+      "Space scenes",
+      "Fantasy scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Space scenes",
+    "selected_index": 7,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12538,
+      "output_tokens": 226,
+      "reasoning_output_tokens": 181
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Moon landing",
+      "Saturn and its rings",
+      "Mars rover",
+      "Rocket launch",
+      "Comet over Earth",
+      "Astronaut spacewalk",
+      "Asteroid field",
+      "Lunar eclipse"
+    ],
+    "opening": "I'll paint a lander on a grey moon beneath a black sky.",
+    "selected": "Moon landing",
+    "selected_index": 0,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12610,
+      "output_tokens": 284,
+      "reasoning_output_tokens": 102
+    }
+  },
+  "model": "gpt-6-sol"
+}

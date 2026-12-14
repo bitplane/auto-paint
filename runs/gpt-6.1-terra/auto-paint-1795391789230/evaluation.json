@@ -1,0 +1,28 @@
+{
+  "description": "A glowing meteor streaks across a dark, star-filled sky.",
+  "flaw": "The dark blue outer trail extends beyond the bright head, slightly softening its leading edge.",
+  "flaw_severity": "minor",
+  "intended_subject": "A passing comet with a long fiery tail against a star-filled night sky",
+  "line": "I nailed the motion with those layered bands of warm and cool colors.",
+  "matches": true,
+  "model": "gpt-6.1-terra",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Layered bands of warm and cool colors give the meteor a vivid sense of motion.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15898,
+      "output_tokens": 574,
+      "reasoning_output_tokens": 495
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15437,
+      "output_tokens": 143,
+      "reasoning_output_tokens": 109
+    }
+  }
+}

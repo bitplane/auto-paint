@@ -1,0 +1,120 @@
+{
+  "description": "A teal fruit bowl on a brown table holding two red apples, an orange, a green apple, and a banana arching over them against a lavender background.",
+  "flaw": "The banana floats in the air above the fruit rather than resting among them, with its tips overlapping the apples awkwardly and no shading tying it to the bowl.",
+  "flaw_severity": "major",
+  "intended_subject": "A fruit bowl with bananas and apples",
+  "line": "Well, it's a fruit bowl with apples and a banana, though the banana's hovering over the lot like it hasn't decided whether to land yet.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "The bowl sits convincingly on the table with a grounded foot and a soft gray shadow, and the fruit colors are clean and distinct.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1427,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1427,
+      "cache_read_input_tokens": 578,
+      "estimated_cost_usd": 0.0427045,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1427,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1427,
+          "cache_read_input_tokens": 578,
+          "input_tokens": 2,
+          "output_tokens": 280,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1427,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1427,
+          "cacheReadInputTokens": 578,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0427045,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 280,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1567,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1567,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03876,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1567,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1567,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 148,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1567,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1567,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03876,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 148,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 148,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

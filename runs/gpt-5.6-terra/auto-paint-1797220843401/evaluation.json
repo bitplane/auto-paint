@@ -1,0 +1,28 @@
+{
+  "description": "A singer with a microphone stands in a yellow spotlight, surrounded by musical notes.",
+  "flaw": "The microphone stand and black background shapes look awkwardly disconnected from the figure.",
+  "flaw_severity": "minor",
+  "intended_subject": "a jazz singer performing into a microphone beneath a golden spotlight",
+  "line": "I think the jazz singer and spotlight read, though I may need to connect the microphone stand and background shapes more cleanly.",
+  "matches": true,
+  "model": "gpt-5.6-terra",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clear spotlight composition and bold, well-controlled colors make the singer easy to recognize.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12999,
+      "output_tokens": 153,
+      "reasoning_output_tokens": 75
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12545,
+      "output_tokens": 119,
+      "reasoning_output_tokens": 74
+    }
+  }
+}

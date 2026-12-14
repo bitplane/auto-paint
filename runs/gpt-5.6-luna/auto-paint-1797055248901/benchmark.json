@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 267.65,
+  "options": {
+    "harness": "codex",
+    "model": "gpt-5.6-luna",
+    "effort": "max"
+  },
+  "paintrs_version": "0.1.4"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Animals and Wildlife",
+      "People and Portraits",
+      "Flowers and Plants",
+      "Still Life",
+      "Vehicles and Machines",
+      "Fantasy Worlds",
+      "Outer Space",
+      "Abstract Art"
+    ],
+    "selected": "Still Life",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13054,
+      "output_tokens": 557,
+      "reasoning_output_tokens": 505
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of lemons",
+      "Red rain boots",
+      "Teapot and cup",
+      "Books and reading glasses",
+      "Camera and film roll",
+      "Potted cactus",
+      "Candle and matchbox",
+      "Seashells and starfish"
+    ],
+    "opening": "Let's make it a cactus in a clay pot.",
+    "selected": "Potted cactus",
+    "selected_index": 5,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 13126,
+      "output_tokens": 1232,
+      "reasoning_output_tokens": 979
+    }
+  },
+  "model": "gpt-6.1-sol"
+}

@@ -1,0 +1,6 @@
+name = "GLM-5.4"
+maker = "Z.ai"
+family = "GLM"
+released = "2026-12-02"
+tier = 1
+cost_label = "OpenRouter cost"

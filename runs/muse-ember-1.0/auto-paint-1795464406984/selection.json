@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Animal Studies",
+      "Still Lifes",
+      "Floral Arrangements",
+      "Cityscapes",
+      "Abstract Compositions",
+      "Fantasy Scenes",
+      "Geometric Patterns"
+    ],
+    "selected": "Fantasy Scenes",
+    "selected_index": 8,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a04-a9ac-7a22-817b-be99d38a0b09",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19531,
+          "model": "muse-ember-1.0",
+          "output_tokens": 330,
+          "reasoning_tokens": 281
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a04-a9ac-7a22-817b-be99d38a0b09",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "dragon over a castle",
+      "mermaid on a rock",
+      "wizard with a cauldron",
+      "unicorn in a forest",
+      "phoenix in the sky",
+      "fairy cottage in a tree",
+      "griffin on a cliff",
+      "magic carpet over dunes"
+    ],
+    "opening": "Picture a phoenix in the sky",
+    "selected": "phoenix in the sky",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a04-b886-7150-bc3f-8eb043d166c4",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19615,
+          "model": "muse-ember-1.0",
+          "output_tokens": 2377,
+          "reasoning_tokens": 2128
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a04-b886-7150-bc3f-8eb043d166c4",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

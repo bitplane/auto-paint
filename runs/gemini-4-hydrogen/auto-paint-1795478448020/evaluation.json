@@ -1,0 +1,28 @@
+{
+  "description": "A blue vintage motor scooter parked facing right on a gray street in front of a pale yellow wall.",
+  "flaw": "The small gray exhaust pipe sticks out directly from the edge of the rear tire instead of connecting beneath the frame.",
+  "flaw_severity": "minor",
+  "intended_subject": "A classic blue motor scooter",
+  "line": "I'm not totally sure about it, especially with the exhaust pipe sticking right out of the rear tire like that.",
+  "matches": true,
+  "model": "gemini-4-hydrogen-high",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Well-proportioned shapes and crisp details like the shaded brown seat, whitewall tires, and light-blue highlights create a clean, balanced illustration.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 5516,
+      "output_tokens": 2099,
+      "thinking_tokens": 1884,
+      "total_tokens": 7615
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 766,
+      "output_tokens": 611,
+      "thinking_tokens": 574,
+      "total_tokens": 1377
+    }
+  }
+}

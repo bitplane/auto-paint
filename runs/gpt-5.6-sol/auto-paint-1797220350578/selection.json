@@ -1,0 +1,49 @@
+{
+  "backend": "codex",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Scenes",
+      "Still Life",
+      "Portraits",
+      "Wildlife",
+      "Fantasy Worlds",
+      "Abstract Art",
+      "Space Scenes",
+      "Underwater Life",
+      "Everyday Activities"
+    ],
+    "selected": "Urban Scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12384,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy Night Crosswalk",
+      "Rooftop Laundry",
+      "Corner Food Cart",
+      "Subway Entrance",
+      "Canal-Side Apartments",
+      "Skatepark at Sunset",
+      "Snowy Bus Stop",
+      "Old Cinema Marquee"
+    ],
+    "opening": "I'll paint bright clotheslines above a row of city roofs.",
+    "selected": "Rooftop Laundry",
+    "selected_index": 1,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 12456,
+      "output_tokens": 237,
+      "reasoning_output_tokens": 44
+    }
+  },
+  "model": "gpt-5.6-sol"
+}

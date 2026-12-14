@@ -1,0 +1,62 @@
+{
+  "description": "Blue water holds three green lily pads, a large pink flower with a yellow center, and small light blue marks.",
+  "flaw": "The horizontal blue bars across two lily pads and scattered light blue squares look like stray marks rather than intentional details.",
+  "flaw_severity": "minor",
+  "intended_subject": "Lily pads with a pink flower on a pond",
+  "line": "I think the pink flower reads clearly, though those stray blue marks were not quite what I intended.",
+  "matches": true,
+  "model": "muse-ember-1.1",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The large central pink flower with a yellow center is a clear focal point that contrasts well with the green pads and blue water.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271bd-a2cc-7cf3-b66d-036aa0cbcfd7",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-ember-1.1",
+          "output_tokens": 1197,
+          "reasoning_tokens": 1055
+        }
+      ],
+      "run_stream": {
+        "id": "01a271bd-a2cc-7cf3-b66d-036aa0cbcfd7",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a271bd-bfcd-74d3-b852-5034b4850485",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19319,
+          "model": "muse-ember-1.1",
+          "output_tokens": 350,
+          "reasoning_tokens": 297
+        }
+      ],
+      "run_stream": {
+        "id": "01a271bd-bfcd-74d3-b852-5034b4850485",
+        "kind": "run"
+      }
+    }
+  }
+}

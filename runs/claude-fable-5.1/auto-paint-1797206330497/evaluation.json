@@ -1,0 +1,120 @@
+{
+  "description": "A blue and green Earth with white clouds floats in a starry black sky above a gray, cratered lunar surface.",
+  "flaw": "The Earth's continents are crude overlapping ovals and the two white cloud shapes read as flat stripes, making the planet look schematic rather than finished.",
+  "flaw_severity": "minor",
+  "intended_subject": "Earth rising over the grey lunar surface against a black starry sky",
+  "line": "Fair enough, the continents are just a few ovals stacked up and the clouds came out as stripes. Still reads as Earth over the Moon, I think.",
+  "matches": true,
+  "model": "claude-fable-5-1",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Clear, readable composition: the planet is centered in the upper half with a curved gray moon horizon and craters giving a convincing lunar foreground.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 2005,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 2005,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.05377,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 2005,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 2005,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 273,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 2005,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 2005,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.05377,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 273,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 273,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1555,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1555,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.03892,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1555,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1555,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 156,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-fable-5-1": {
+          "cacheCreationEphemeral1hInputTokens": 1555,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1555,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-fable-5-1",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.03892,
+          "inputTokens": 2,
+          "maxOutputTokens": 64000,
+          "outputTokens": 156,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 156,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

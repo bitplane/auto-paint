@@ -1,0 +1,28 @@
+{
+  "description": "A simple night scene with lit windows, hanging lamps, and a glowing oval on a dark foreground.",
+  "flaw": "The foreground shapes overlap awkwardly, making the glowing oval and circular marks hard to read.",
+  "flaw_severity": "minor",
+  "intended_subject": "A Diwali street celebration with a glowing central diya, colorful rangoli, and hanging lanterns",
+  "line": "I got the hanging lamps glowing, at least; the rangoli and diya turned into a bit of a muddle in the foreground.",
+  "matches": true,
+  "model": "gpt-6-luna",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The bold colors make the hanging lamps and lit windows easy to recognize.",
+  "usage": {
+    "blind": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 15271,
+      "output_tokens": 81,
+      "reasoning_output_tokens": 0
+    },
+    "comparison": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 14834,
+      "output_tokens": 45,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

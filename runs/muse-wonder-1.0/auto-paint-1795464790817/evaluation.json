@@ -1,0 +1,62 @@
+{
+  "description": "A top-down view of a teal pond with eight green lily pads, pink flowers, a small frog face, reeds, and light-blue ripples.",
+  "flaw": "The light-blue ripples are stiff, repetitive zigzags that sit on the water rather than blending into it.",
+  "flaw_severity": "minor",
+  "intended_subject": "Water Lily Pond with bold green lily pads and pink lotus flowers",
+  "line": "I think it mostly came out okay, though those zigzag ripples do look a bit stuck on top of the water.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The lily pads are evenly distributed across the frame, and the bright green, pink, and teal palette is clean and consistent.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0c-916a-7643-bcda-64eecd1c2785",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 20151,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1112,
+          "reasoning_tokens": 959
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0c-916a-7643-bcda-64eecd1c2785",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a20a0c-b536-77b0-83f3-89940c256590",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19732,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 526,
+          "reasoning_tokens": 459
+        }
+      ],
+      "run_stream": {
+        "id": "01a20a0c-b536-77b0-83f3-89940c256590",
+        "kind": "run"
+      }
+    }
+  }
+}

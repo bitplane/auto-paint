@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/minimax/minimax-m3.1-flash",
+  "usage": {
+    "cache_read_tokens": 6152801,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.1404138825,
+    "input_tokens": 257045,
+    "output_tokens": 84298,
+    "reasoning_tokens": 165667
+  }
+}
