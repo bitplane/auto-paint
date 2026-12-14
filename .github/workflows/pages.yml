@@ -32,6 +32,11 @@ jobs:
       - run: pip install numpy
       - run: python scripts/rank.py check
       - run: python scripts/rank.py publish
+      # The drawings have fewer than 256 colours, so optipng stores them as palette PNGs:
+      # every pixel stays the same and the files shrink about four times. Only the deployed copy
+      # changes; the repo keeps the originals.
+      - run: sudo apt-get update -q && sudo apt-get install -yq optipng
+      - run: find site -name '*.png' -print0 | xargs -0 -P "$(nproc)" -n 8 optipng -quiet -o2
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
