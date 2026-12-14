@@ -96,12 +96,20 @@ function sum(runs, key) {
   return runs.some((run) => run[key] === undefined) ? undefined : runs.reduce((total, run) => total + run[key], 0);
 }
 
+// The average over a model's efforts of each effort's average, so an effort with extra runs counts once.
+function effortMean(runs, key) {
+  if (!runs.length || runs.some((run) => run[key] === undefined)) return undefined;
+  const efforts = Map.groupBy(runs, (run) => run.effort);
+  return [...efforts.values()].reduce((total, group) => total + sum(group, key) / group.length, 0) / efforts.size;
+}
+
 function summarise(model) {
-  const scored = model.runs.filter((run) => run.score !== undefined);
   return {
-    score: scored.length ? scored.reduce((total, run) => total + run.score, 0) / scored.length : undefined,
+    score: effortMean(model.runs.filter((run) => run.score !== undefined), "score"),
     time: sum(model.runs, "elapsed_seconds"),
     cost: sum(model.runs, "cost_usd"),
+    timeEach: effortMean(model.runs, "elapsed_seconds"),
+    costEach: effortMean(model.runs, "cost_usd"),
   };
 }
 
@@ -135,8 +143,8 @@ const SORTS = {
   maker: (model) => `${model.maker} ${model.name}`.toLowerCase(),
   score: (model) => model.summary.score ?? -1,
   place: (model) => model.summary.place ?? Infinity,
-  time: (model) => model.summary.time ?? Infinity,
-  cost: (model) => model.summary.cost ?? Infinity,
+  time: (model) => model.summary.timeEach ?? Infinity,
+  cost: (model) => model.summary.costEach ?? Infinity,
   released: (model) => model.released ?? "",
   date: (model) => model.date,
 };
@@ -187,8 +195,8 @@ function render() {
     el("td", { class: "maker" }, logo(model.maker, 16), model.maker),
     ranking ? el("td", { class: "num" }, model.summary.place === undefined ? "—" : ordinal(model.summary.place)) : null,
     el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
-    el("td", { class: "num" }, duration(model.summary.time)),
-    el("td", { class: "num" }, money(model.summary.cost)),
+    el("td", { class: "num" }, duration(model.summary.timeEach)),
+    el("td", { class: "num" }, money(model.summary.costEach)),
     el("td", { class: "num" }, day(model.released)),
     el("td", { class: "num" }, month(model.date)),
   )));
@@ -432,7 +440,7 @@ const X_AXES = {
   cost: {
     label: "Cost per picture (log scale)",
     log: true,
-    value: (model) => (model.summary.cost === undefined ? undefined : model.summary.cost / model.runs.length),
+    value: (model) => model.summary.costEach,
     show: (value) => money(value),
   },
   score: {

@@ -211,21 +211,37 @@ def publish(options):
     publish_one(found, JUDGES, PUBLISHED_MODELS, "AI judge", "AI judges")
 
 
-def model_places(keys, drawn):
-    """Each model's place among the models, by the average score of its ranked pictures.
+def by_model_and_effort(keys, found):
+    """Each model's pictures' positions in keys, grouped by effort. A model is the folder its pictures are in."""
+    grouped = {}
+    for i, key in enumerate(keys):
+        grouped.setdefault(key.split("/")[1], {}).setdefault(found[key]["effort"], []).append(i)
+    return grouped
+
+
+def effort_mean(values, efforts):
+    """The average over a model's efforts of each effort's average, along the last axis of values.
+
+    Each effort counts once however many runs it has, so extra runs make a model's
+    place surer without tilting it towards the efforts that got them.
+    """
+    return np.mean([values[..., positions].mean(axis=-1) for positions in efforts.values()], axis=0)
+
+
+def model_places(keys, drawn, found):
+    """Each model's place among the models, by the average score of its ranked pictures, effort by effort.
 
     Averaging within each draw of the scores carries the pictures' uncertainty
-    through to the models' ranges. A model is the folder its pictures are in.
+    through to the models' ranges.
     """
-    by_model = {}
-    for i, key in enumerate(keys):
-        by_model.setdefault(key.split("/")[1], []).append(i)
+    by_model = by_model_and_effort(keys, found)
     names = sorted(by_model)
-    means = np.stack([drawn[:, by_model[name]].mean(axis=1) for name in names], axis=1)
+    means = np.stack([effort_mean(drawn, by_model[name]) for name in names], axis=1)
     places = np.argsort(np.argsort(-means, axis=1), axis=1) + 1
     low, high = np.percentile(places, RANGE, axis=0).round().astype(int)
     order = np.argsort(-means.mean(axis=0))
-    return [{"id": names[i], "place": place, "low": int(low[i]), "high": int(high[i]), "pictures": len(by_model[names[i]])}
+    return [{"id": names[i], "place": place, "low": int(low[i]), "high": int(high[i]),
+             "pictures": sum(len(positions) for positions in by_model[names[i]].values())}
             for place, i in enumerate(order, 1)]
 
 
@@ -239,7 +255,7 @@ def publish_one(found, folder, path, one, many):
         result = state(shown, every, draws=2000)
         ranked = [{"image": shown[i], "place": place, "low": int(result["low"][i]), "high": int(result["high"][i])}
                   for place, i in enumerate(result["order"], 1)]
-        models = model_places(shown, result["drawn"])
+        models = model_places(shown, result["drawn"], found)
     published = {
         "judges": len(answers),
         **({"names": sorted(answers)} if folder == JUDGES else {}),  # models are named; people aren't
@@ -317,13 +333,11 @@ def compare(options):
         x, y = fit(seen, first)[0], fit(seen, second)[0]
         print(f"  whole ranking of the {len(seen)} pictures both have seen: rank correlation {rank_correlation(x, y):.2f} "
               f"(1 is the same order, 0 unrelated)")
-        by_model = {}
-        for key, a, b in zip(seen, x, y):
-            by_model.setdefault(found[key]["model"], []).append((a, b))
+        by_model = by_model_and_effort(seen, found)
         names = sorted(by_model)
-        mx = [np.mean([a for a, _ in by_model[name]]) for name in names]
-        my = [np.mean([b for _, b in by_model[name]]) for name in names]
-        print(f"  models by their pictures' average score: rank correlation {rank_correlation(mx, my):.2f}")
+        mx = [effort_mean(x, by_model[name]) for name in names]
+        my = [effort_mean(y, by_model[name]) for name in names]
+        print(f"  models by their pictures' average score, effort by effort: rank correlation {rank_correlation(mx, my):.2f}")
         if options.models:
             place_x = {names[i]: place for place, i in enumerate(np.argsort(mx)[::-1], 1)}
             place_y = {names[i]: place for place, i in enumerate(np.argsort(my)[::-1], 1)}
