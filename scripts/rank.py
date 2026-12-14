@@ -219,28 +219,48 @@ def by_model_and_effort(keys, found):
     return grouped
 
 
+def effort_means(values, efforts):
+    """Each effort's average along the last axis of values, stacked on a new last axis in efforts' order."""
+    return np.stack([values[..., positions].mean(axis=-1) for positions in efforts.values()], axis=-1)
+
+
 def effort_mean(values, efforts):
     """The average over a model's efforts of each effort's average, along the last axis of values.
 
     Each effort counts once however many runs it has, so extra runs make a model's
     place surer without tilting it towards the efforts that got them.
     """
-    return np.mean([values[..., positions].mean(axis=-1) for positions in efforts.values()], axis=0)
+    return effort_means(values, efforts).mean(axis=-1)
+
+
+def places_of(scores):
+    """Place (1 is best) of each column in every row of draws, then each column's median place and range."""
+    places = np.argsort(np.argsort(-scores, axis=1), axis=1) + 1
+    low, high = np.percentile(places, RANGE, axis=0).round().astype(int)
+    return np.median(places, axis=0), low, high
 
 
 def model_places(keys, drawn, found):
-    """Each model's place among the models, by the average score of its ranked pictures, effort by effort.
+    """Each model's place among the models two ways: by the average score of its ranked pictures,
+    effort by effort, and by its best effort, an effort's score being the average of its pictures.
 
-    Averaging within each draw of the scores carries the pictures' uncertainty
-    through to the models' ranges.
+    Neither gives a model with more runs more chances: extra runs only make an
+    effort's average surer. Working within each draw of the scores carries the
+    pictures' uncertainty through to the models' ranges.
     """
     by_model = by_model_and_effort(keys, found)
     names = sorted(by_model)
-    means = np.stack([effort_mean(drawn, by_model[name]) for name in names], axis=1)
-    places = np.argsort(np.argsort(-means, axis=1), axis=1) + 1
-    low, high = np.percentile(places, RANGE, axis=0).round().astype(int)
+    per_effort = [effort_means(drawn, by_model[name]) for name in names]  # each (draws, efforts)
+    means = np.stack([efforts.mean(axis=-1) for efforts in per_effort], axis=1)
+    bests = np.stack([efforts.max(axis=-1) for efforts in per_effort], axis=1)
+    _, low, high = places_of(means)
+    _, best_low, best_high = places_of(bests)
+    best_place = {i: place for place, i in enumerate(np.argsort(-bests.mean(axis=0)), 1)}
+    best_effort = [list(by_model[name])[int(np.argmax(efforts.mean(axis=0)))] for name, efforts in zip(names, per_effort)]
     order = np.argsort(-means.mean(axis=0))
     return [{"id": names[i], "place": place, "low": int(low[i]), "high": int(high[i]),
+             "best": best_place[i], "best_low": int(best_low[i]), "best_high": int(best_high[i]),
+             "best_effort": best_effort[i],
              "pictures": sum(len(positions) for positions in by_model[names[i]].values())}
             for place, i in enumerate(order, 1)]
 

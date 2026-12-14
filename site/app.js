@@ -103,6 +103,12 @@ function effortMean(runs, key) {
   return [...efforts.values()].reduce((total, group) => total + sum(group, key) / group.length, 0) / efforts.size;
 }
 
+function placeCell(best) {
+  if (!best) return el("td", { class: "num" }, "—");
+  const range = best.low === best.high ? "" : `, could be ${ordinal(best.low)}–${ordinal(best.high)}`;
+  return el("td", { class: "num", title: `${effortName(best.effort)} effort${range}` }, ordinal(best.place));
+}
+
 function summarise(model) {
   return {
     score: effortMean(model.runs.filter((run) => run.score !== undefined), "score"),
@@ -152,7 +158,7 @@ const SORTS = {
   name: (model) => model.name.toLowerCase(),
   maker: (model) => `${model.maker} ${model.name}`.toLowerCase(),
   score: (model) => model.summary.score ?? -1,
-  place: (model) => model.summary.place ?? Infinity,
+  place: (model) => model.summary.place?.place ?? Infinity,
   time: (model) => model.summary.timeEach ?? Infinity,
   cost: (model) => model.summary.costEach ?? Infinity,
   released: (model) => model.released ?? "",
@@ -202,7 +208,7 @@ function render() {
   document.querySelector("#summary tbody").replaceChildren(...order.map((model) => el("tr", {},
     el("td", {}, el("a", { href: `#${model.id}` }, model.name)),
     el("td", { class: "maker" }, logo(model.maker, 16), model.maker),
-    ranking ? el("td", { class: "num" }, model.summary.place === undefined ? "—" : ordinal(model.summary.place)) : null,
+    ranking ? placeCell(model.summary.place) : null,
     el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
     el("td", { class: "num" }, duration(model.summary.timeEach)),
     el("td", { class: "num" }, money(model.summary.costEach)),
@@ -240,14 +246,22 @@ function bestRuns() {
     .map((entry) => [...byImage.get(entry.image), entry]);
 }
 
-// Point the page at one ranking, and give each model the place of its best picture in it.
+// A model's place among the models by its best effort, each effort scored by the average of its pictures,
+// so a model with more runs gets a surer place, not more chances. From rank.py, as {place, low, high, effort, of}.
+function bestEffortPlace(model, which) {
+  const list = rankings[which]?.models || [];
+  const entry = list.find((candidate) => candidate.id === model.id);
+  return entry && { place: entry.best, low: entry.best_low, high: entry.best_high, effort: entry.best_effort, of: list.length };
+}
+
+// Point the page at one ranking, and give each model its best effort's place in it.
 function useRanking(which) {
   rankedBy = rankings[which] ? which : "people";
   ranking = rankings[rankedBy];
   ranked = placesBy[rankedBy];
   for (const model of models) {
-    const places = model.runs.map((run) => ranked.get(run.image)?.place).filter((place) => place !== undefined);
-    if (places.length) model.summary.place = Math.min(...places);
+    const best = bestEffortPlace(model, rankedBy);
+    if (best) model.summary.place = best;
     else delete model.summary.place;
   }
   for (const button of document.querySelectorAll("#best-by button")) {
@@ -256,8 +270,8 @@ function useRanking(which) {
   }
   document.getElementById("best-by").hidden = !(rankings.people && rankings.models);
   document.getElementById("place-head").querySelector("button").title = rankedBy === "people"
-    ? "Where the model's best picture is in the people's ranking"
-    : "Where the model's best picture is in the AI judges' ranking";
+    ? "Place among the models in the people's ranking, by the model's best effort: the average of its pictures at that effort"
+    : "Place among the models in the AI judges' ranking, by the model's best effort: the average of its pictures at that effort";
 }
 
 function renderBest() {
@@ -485,7 +499,8 @@ function svg(tag, attributes = {}, ...children) {
   return node;
 }
 
-// Where each model sits in the chosen ranking: by the average of its pictures, or by its best one.
+// Where each model sits among the models in the chosen ranking: by the average of its pictures, effort by
+// effort, or by its best effort.
 function chartPlace(model) {
   const ranking = rankings[chart.by];
   if (!ranking) return undefined;
@@ -493,9 +508,7 @@ function chartPlace(model) {
     const entry = ranking.models?.find((candidate) => candidate.id === model.id);
     return entry && { ...entry, of: ranking.models.length };
   }
-  const best = model.runs.map((run) => placesBy[chart.by].get(run.image)).filter(Boolean)
-    .sort((a, b) => a.place - b.place)[0];
-  return best && { ...best, of: ranking.pictures.length };
+  return bestEffortPlace(model, chart.by);
 }
 
 function niceTicks(low, high, count) {
@@ -553,7 +566,7 @@ function renderChart() {
   grid.append(svg("text", { x: (left + width - right) / 2, y: height - 8, class: "axis-label" }, axis.label),
     svg("text", { x: 14, y: (top + height - bottom) / 2, class: "axis-label",
       transform: `rotate(-90 14 ${(top + height - bottom) / 2})` },
-    chart.y === "average" ? "Place among models, by average picture" : "Place of its best picture"));
+    chart.y === "average" ? "Place among models, by average picture" : "Place among models, by best effort"));
 
   // Release order within a family: is each release better than the last?
   const lines = svg("g", { class: "families" });
@@ -631,14 +644,17 @@ function renderChart() {
     if (point.model.family) {
       for (const node of plot.querySelectorAll(`[data-family="${CSS.escape(point.model.family)}"]`)) node.classList.add("on");
     }
-    const best = point.model.runs.map((run) => [run, placesBy[chart.by].get(run.image)])
+    const effort = chart.y === "best" ? point.place.effort : undefined;
+    const best = point.model.runs.filter((run) => effort === undefined || run.effort === effort)
+      .map((run) => [run, placesBy[chart.by].get(run.image)])
       .filter(([, entry]) => entry).sort((a, b) => a[1].place - b[1].place)[0];
     const { place, low, high } = point.place;
     tip.replaceChildren(
       best ? el("img", { src: best[0].image, alt: "", width: 180, height: 120 }) : null,
       el("strong", {}, point.model.name),
       el("span", {}, [point.model.maker, point.model.family].filter(Boolean).join(" · ")),
-      el("span", {}, `${ordinal(place)} of ${point.place.of}` + (low === high ? "" : ` (${ordinal(low)}–${ordinal(high)})`)),
+      el("span", {}, `${ordinal(place)} of ${point.place.of}` + (low === high ? "" : ` (${ordinal(low)}–${ordinal(high)})`)
+        + (effort ? `, ${effortName(effort).toLowerCase()} effort` : "")),
       el("span", {}, `${axis.label.replace(" (log scale)", "")}: ${axis.show(point.x)}`));
     const box = frame.getBoundingClientRect();
     const x = point.cx / width * box.width;
