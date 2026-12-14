@@ -34,8 +34,10 @@ NAME = re.compile(r"[a-z0-9][a-z0-9.-]*")  # model ids and run folder names
 DAY = re.compile(r"\d{4}-\d{2}-\d{2}")
 RUN_FILES = ("drawing.png", "benchmark.json", "evaluation.json", "selection.json", "usage.json")
 
-# What run.toml may say. The video and its second come from whoever uploaded it; the rest
-# overrides what the run's own files say, for runs recorded before those files had it.
+# What run.toml may say. video is a link to the run being drawn, its own upload or a compilation,
+# and seconds where in it the run starts. clip_seconds is the run's start in its model's video
+# file, for site.py compile. The rest overrides what the run's own files say, for runs recorded
+# before those files had it.
 VIDEO_FIELDS = {"video": str, "seconds": int, "clip_seconds": int}
 RUN_FIELDS = VIDEO_FIELDS | {
     "review": bool,  # false drops a self-review that failed for a reason outside the model's control
@@ -113,8 +115,6 @@ def read_entry(model_id, model, folder, problems):
     extra = read_toml(folder / "run.toml", RUN_FIELDS, problems)
     if extra.get("video") and not extra["video"].startswith("https://"):
         problems.append(f"{where}/run.toml: video must be an https:// URL")
-    if extra.get("video") and "seconds" not in extra:
-        problems.append(f"{where}/run.toml: a video needs the second the run starts at, as seconds")
     row = {key: model[key] for key in ("pricing", "cost_label") if key in model}
     row |= {key: value for key, value in extra.items() if key not in VIDEO_FIELDS}
     row |= {"directory": folder.name, "title": model["name"]}
@@ -362,10 +362,12 @@ def link(options):
     model = next((model for model in results["models"] if model["id"] == options.id), None)
     if model is None:
         raise ValueError(f"No model {options.id}; known: {', '.join(m['id'] for m in results['models'])}")
-    for run in model["runs"]:
+    # Only runs added with --timing are in the model's own video; contributed runs keep theirs.
+    runs = [run for run in model["runs"] if "clip_seconds" in run]
+    if not runs:
+        raise ValueError(f"{options.id}: re-add it with --timing so each run's start in its video is known")
+    for run in runs:
         if options.url:
-            if "clip_seconds" not in run:
-                raise ValueError(f"{options.id}: re-add it with --timing so each run's start is known")
             set_video(folders[run["image"]], video=options.url, seconds=run["clip_seconds"])
         else:
             set_video(folders[run["image"]], video=None, seconds=None)
@@ -405,12 +407,18 @@ def compile_videos(options):
     if output.suffix.lower() != ".mp4" or output.exists() or description.exists():
         raise ValueError(f"Choose an unused .mp4 output filename ({output})")
     results, folders = collect()
-    order = [model for model in page_order(results["models"]) if any(not run.get("video") for run in model["runs"])]
+    waiting = [run for model in results["models"] for run in model["runs"] if "video_seconds" in run and not run.get("video")]
+    if waiting:
+        raise ValueError(f"{len(waiting)} pictures are waiting for the last compilation's URL: run link-compilation first")
+
+    # Runs added with --timing know their start in their model's video file. Contributed runs
+    # bring their own video or go without, so they are never in a compilation.
+    def unlinked(model):
+        return [run for run in model["runs"] if not run.get("video") and "clip_seconds" in run]
+
+    order = [model for model in page_order(results["models"]) if unlinked(model)]
     if not order:
-        raise ValueError("Every picture already has a video")
-    unknown = [model["id"] for model in order if any("clip_seconds" not in run for run in model["runs"])]
-    if unknown:
-        raise ValueError(f"Re-add with --timing so each run's start is known: {', '.join(unknown)}")
+        raise ValueError("No picture is waiting for a video; only runs added with --timing go in a compilation")
     videos = [options.videos.resolve() / f"auto-paint-{model['id']}.mp4" for model in order]
     missing = [video.name for video in videos if not video.is_file()]
     if missing:
@@ -450,9 +458,8 @@ def compile_videos(options):
         raise ValueError(f"The sound in {output.name} has drifted: {streams['audio']['duration']}s of {frames / FPS}s")
 
     for model, start in zip(order, starts, strict=True):
-        for run in model["runs"]:
-            if not run.get("video"):
-                set_video(folders[run["image"]], seconds=start // FPS + run["clip_seconds"])
+        for run in unlinked(model):
+            set_video(folders[run["image"]], seconds=start // FPS + run["clip_seconds"])
     build(quiet=True)
 
     lines = [f"{stamp(start / FPS)} {model['name']}" for model, start in zip(order, starts, strict=True)]
@@ -499,7 +506,7 @@ def main():
     adding.add_argument("--released", help="the model's release date, YYYY-MM-DD; kept from model.toml when left out")
     adding.add_argument("--tier", type=int,
                         help="1 for the maker's flagship line, then 2, 3... for cheaper lines; the page lists low tiers first")
-    linking = commands.add_parser("link", help="set or clear the video of a model that has one to itself")
+    linking = commands.add_parser("link", help="set or clear the video of a model that has one to itself, on the runs added with --timing")
     linking.add_argument("id")
     linking.add_argument("url", nargs="?")
     compiling = commands.add_parser("compile", help="join the videos of models whose pictures have no video yet, recording each picture's start")

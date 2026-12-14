@@ -73,18 +73,18 @@ A run that fails, or finishes without drawing anything, gets no result. Leave it
 
 Don't rank or describe models by their score. Each model rates its own picture, and the rating only sets the tone of its closing line.
 
-Each picture on the site links to the second its run starts in a YouTube video. Videos go up in batches, joined into one upload, rather than one upload per model. Put each new model's video in one folder, then join the ones with pictures that have no video yet:
+A picture on the site links to the second its run starts in a video, when its `run.toml` gives one as `video` and `seconds`. Videos go up in batches, joined into one upload, rather than one upload per model. Put each new model's video in one folder, then join the ones with pictures that have no video yet:
 
 ```sh
 python scripts/site.py compile ~/Downloads/auto-paint-videos ~/Downloads/auto-paint-videos/batch-2.mp4
 ```
 
-`compile` joins them in page order without re-encoding and records the second each picture starts. It writes `batch-2.txt` beside the video: a title and a description with a chapter per model. Upload the video with that text, then give the URL to the pictures in it:
+`compile` joins them in page order without re-encoding and records the second each picture starts. It only takes runs added with `--timing` that have no video, so a model's video must hold just those runs. Contributed runs bring their own video or go without. It writes `batch-2.txt` beside the video: a title and a description with a chapter per model. Upload the video with that text, then give the URL to the pictures in it:
 
 ```sh
 python scripts/site.py link-compilation https://youtu.be/VIDEO_ID
 ```
 
-Pictures already on YouTube keep their links, even when their model is re-added. A model with a video to itself takes `python scripts/site.py link <id> <url>` instead. Until a picture has a URL, the page shows no video link for it. Uploads longer than 15 minutes need a phone-verified YouTube account.
+Pictures already on YouTube keep their links, even when their model is re-added. A model with a video to itself takes `python scripts/site.py link <id> <url>` instead, which sets it on the model's runs added with `--timing`. Until a picture has a URL, the page shows no video link for it. Uploads longer than 15 minutes need a phone-verified YouTube account.
 
 Commit `runs/<id>/` and nothing else from the run. `python scripts/site.py check` lists anything in `runs/` that the build can't read.
