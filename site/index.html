@@ -10,17 +10,38 @@
 </head>
 <body>
 <main>
-  <section class="window" aria-labelledby="intro-title">
+  <header class="window site" aria-labelledby="intro-title">
     <h1 class="titlebar" id="intro-title"><span>Auto Paint</span></h1>
-    <div class="pane intro">
+    <nav class="tabs" role="tablist" aria-label="Pages">
+      <a role="tab" href="#ranking" data-tab="ranking">Ranking</a><a role="tab" href="#models" data-tab="models">Models</a>
+    </nav>
+    <div class="pane intro" data-tab="ranking">
       <a class="screenshot" href="https://github.com/bitplane/paintrs"><img src="paintrs.png" width="822" height="640" alt="Paintrs, a Windows 98 style paint program, with a drawing of a house, a tree and a smiling sun"></a>
       <p class="lede">AI models drawing in a Windows 98 paint program.</p>
       <p>Each model picks a subject and draws it in <a href="https://github.com/bitplane/paintrs">Paintrs</a> using the mouse, keyboard and screenshots, once at each reasoning effort. Then a fresh session of the same model rates the picture out of 10, without knowing what it was meant to be, and signs off with one line about it. The rating is just for fun. Some models are far more pleased with themselves than others.</p>
-      <p>Times are wall-clock. Costs are estimates at API prices. Each run gets a random subject, so small differences are mostly luck.</p>
+      <p>Below are the best pictures so far, as people rank them, or as AI judges do. <a href="#models">Models</a> has every model and every picture it drew.</p>
       <p class="links"><a href="https://github.com/bitplane/auto-paint">Run it yourself</a> · <a href="results.json">Raw results (JSON)</a></p>
     </div>
-  </section>
+    <div class="pane tab-lede" data-tab="models" hidden>
+      <p>Every model tested, grouped by maker, with every picture it drew. Times are wall-clock, costs are estimates at API prices, and each run gets a random subject, so small differences are mostly luck. <a href="#ranking">What is this?</a></p>
+    </div>
+  </header>
 
+  <div class="tab" data-tab="ranking">
+  <section class="window" id="best" aria-labelledby="best-title" hidden>
+    <h2 class="titlebar" id="best-title"><span>Best pictures</span><span class="hint">Ranked by people or by AI judges, never by the models themselves</span></h2>
+    <div class="pane">
+      <p class="best-by" id="best-by" role="group" aria-label="Whose ranking" hidden>
+        <button type="button" data-by="people" aria-pressed="true">People</button><button type="button" data-by="models" aria-pressed="false">AI judges</button>
+      </p>
+      <p class="best-intro" id="best-intro"></p>
+      <div class="runs" id="best-runs"></div>
+      <p class="best-more"><button type="button" id="best-all" hidden></button></p>
+    </div>
+  </section>
+  </div>
+
+  <div class="tab" data-tab="models" hidden>
   <section class="window" aria-labelledby="table-title">
     <h2 class="titlebar" id="table-title"><span>Models</span><span class="hint">Click a heading to sort</span></h2>
     <div class="pane table-pane">
@@ -49,17 +70,6 @@
     </div>
   </section>
 
-  <section class="window" id="best" aria-labelledby="best-title" hidden>
-    <h2 class="titlebar" id="best-title"><span>Best pictures</span><span class="hint">Ranked by people or by AI judges, never by the models themselves</span></h2>
-    <div class="pane">
-      <p class="best-by" id="best-by" role="group" aria-label="Whose ranking" hidden>
-        <button type="button" data-by="people" aria-pressed="true">People</button><button type="button" data-by="models" aria-pressed="false">AI judges</button>
-      </p>
-      <p class="best-intro" id="best-intro"></p>
-      <div class="runs" id="best-runs"></div>
-      <p class="best-more"><button type="button" id="best-all" hidden></button></p>
-    </div>
-  </section>
 
   <div class="toolbar">
     <span>Grouped by maker, flagship models first</span>
@@ -68,6 +78,7 @@
     <button type="button" id="collapse-all">Collapse all</button>
   </div>
   <div id="models"><p class="loading">Loading results…</p></div>
+  </div>
 </main>
 
 <dialog id="run" aria-labelledby="run-title">

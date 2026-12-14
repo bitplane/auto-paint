@@ -380,10 +380,32 @@ function openRun(model, run) {
   dialog.scrollTop = 0;
 }
 
+// The page's tabs. Each has its own address; a model's or a picture's address opens Models.
+const TABS = ["ranking", "models"];
+let currentTab = "ranking";
+
+function showTab(tab) {
+  currentTab = tab;
+  for (const part of document.querySelectorAll("[data-tab]")) {
+    if (part.getAttribute("role") === "tab") {
+      part.setAttribute("aria-selected", String(part.dataset.tab === tab));
+    } else {
+      part.hidden = part.dataset.tab !== tab;
+    }
+  }
+}
+
 function showHash() {
   const [id, effort] = decodeURIComponent(location.hash.slice(1)).split("/");
+  if (!id || TABS.includes(id)) {
+    if (document.getElementById("run").open) document.getElementById("run").close();
+    if (currentTab !== (id || "ranking")) window.scrollTo(0, 0);
+    showTab(id || "ranking");
+    return;
+  }
   const model = models.find((candidate) => candidate.id === id);
   if (!model) return;
+  showTab("models");
   const section = document.getElementById(model.id).closest("details");
   if (section) section.open = true;
   const run = model.runs.find((candidate) => runKey(candidate) === effort);
@@ -460,6 +482,10 @@ function setup() {
   dialog.querySelector(".close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("close", () => {
     if (!location.hash.includes("/")) return;
+    if (currentTab !== "models") {
+      history.replaceState(null, "", `#${currentTab}`);
+      return;
+    }
     const id = location.hash.split("/")[0];
     history.replaceState(null, "", id);
     document.getElementById(id.slice(1))?.scrollIntoView({ block: "nearest" });

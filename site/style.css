@@ -60,6 +60,33 @@ main { max-width: 1120px; margin: 0 auto; }
   padding: 16px 20px;
 }
 
+/* The page's tabs: Windows 98 property-sheet tabs, the chosen one raised and joined to the pane below. */
+.tabs { display: flex; gap: 0; margin: 10px 8px 0; padding-left: 2px; }
+.tabs a {
+  position: relative;
+  top: 2px;
+  padding: 3px 16px 4px;
+  border: 2px solid;
+  border-color: var(--light) var(--dark) var(--pane-edge) var(--light);
+  border-bottom: none;
+  border-radius: 3px 3px 0 0;
+  background: var(--face);
+  color: var(--ink);
+  text-decoration: none;
+}
+.tabs a[aria-selected="true"] {
+  top: 1px;
+  z-index: 1;
+  margin: -2px -2px 0;
+  padding: 5px 18px 5px;
+  background: var(--pane);
+  font-weight: bold;
+}
+.tabs a:focus-visible { outline: 1px dotted var(--ink); outline-offset: -5px; }
+.site .pane { margin-top: 0; }
+.tab-lede p { margin: 0; max-width: 90ch; }
+.tab[hidden], .site .pane[hidden] { display: none; }
+
 .intro::after { content: ""; display: block; clear: both; }
 .intro p { max-width: 70ch; margin: 0 0 10px; }
 .intro .screenshot { float: right; width: min(40%, 411px); margin: 0 0 12px 24px; line-height: 0; }

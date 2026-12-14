@@ -19,8 +19,12 @@ Name a judge for its model and version, as the site names models where it can (c
 gpt-6.1-terra), so answers can be filtered by maker and family later; --model is the id the
 harness wants, if that differs.
 
-Only the claude harness (Claude Code's `claude -p`, stripped of its own
-prompt, tools and MCP servers) is written so far.
+Two harnesses so far: claude (Claude Code's `claude -p`, stripped of its own
+prompt, tools and MCP servers) and codex (`codex exec`, read-only, no user
+config). Codex reports tokens but no cost: --price gives the per-million rates
+to estimate one from.
+
+    judge.py gpt-6.1-terra --harness codex --price 0.75,0.075,4.5 --replay gaz
 """
 
 import argparse
@@ -95,7 +99,34 @@ def ask_claude(picture, prompt, settings, workdir):
     raise RuntimeError(f"claude gave no result: {done.stderr[-400:]}")
 
 
-HARNESSES = {"claude": ask_claude}
+def ask_codex(picture, prompt, settings, workdir):
+    """One fresh `codex exec` call with the picture attached. Returns (reply text, estimated cost or None)."""
+    image = Path(workdir) / f"grid-{threading.get_ident()}.png"
+    image.write_bytes(picture)
+    command = ["codex", "exec", "--model", settings["model"], "--ephemeral", "--skip-git-repo-check",
+               "--sandbox", "read-only", "--ignore-user-config", "--ignore-rules", "-c", 'approval_policy="never"',
+               "--json", "-i", str(image), "-"]
+    if settings.get("effort"):
+        command[2:2] = ["-c", f'model_reasoning_effort="{settings["effort"]}"']
+    done = subprocess.run(command, input=prompt, capture_output=True, text=True, cwd=workdir, timeout=900)
+    text, usage = None, None
+    for line in done.stdout.splitlines():
+        event = json.loads(line) if line.startswith("{") else {}
+        if event.get("type") == "item.completed" and event["item"].get("type") == "agent_message":
+            text = event["item"]["text"]
+        if event.get("type") == "turn.completed":
+            usage = event.get("usage")
+    if text is None:
+        raise RuntimeError(f"codex gave no answer: {done.stderr[-400:]}")
+    cost = None
+    if usage and settings.get("price"):
+        fresh, cached, out = settings["price"]
+        cost = ((usage["input_tokens"] - usage.get("cached_input_tokens", 0)) * fresh
+                + usage.get("cached_input_tokens", 0) * cached + usage["output_tokens"] * out) / 1e6
+    return text, cost
+
+
+HARNESSES = {"claude": ask_claude, "codex": ask_codex}
 
 
 def judge_grid(grid, subjects, settings, workdir):
@@ -119,6 +150,8 @@ def main():
     parser.add_argument("--model", help="the id the harness is given; defaults to the name")
     parser.add_argument("--harness", default="claude", choices=sorted(HARNESSES))
     parser.add_argument("--effort", help="reasoning effort, if the model takes one")
+    parser.add_argument("--price", help="dollars per million fresh input, cached input and output tokens, "
+                        "such as 0.75,0.075,4.5, to estimate costs a harness doesn't report")
     parser.add_argument("--grids", type=int, help="how many grids to judge (default 20, or all of a replay)")
     parser.add_argument("--replay", metavar="PERSON", help="judge the grids this person answered instead")
     parser.add_argument("--jobs", type=int, default=4, help="grids at once when replaying (default 4)")
@@ -127,7 +160,9 @@ def main():
     out = rank.JUDGES / f"{options.name}.jsonl"
     if not rank.JUDGE.match(options.name):
         raise SystemExit("a judge's name is lower-case letters, digits, dots and dashes")
+    price = [float(rate) for rate in options.price.split(",")] if options.price else None
     settings = {"harness": options.harness, "model": options.model or options.name,
+                **({"price": price} if price else {}),
                 **({"effort": options.effort} if options.effort else {}), "layout": "grid", "prompt": PROMPT_VERSION}
     found = rank.pictures()
     subjects = {key: picture["subject"] or "?" for key, picture in found.items()}
