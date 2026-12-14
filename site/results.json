@@ -4951,7 +4951,8 @@
           },
           "command": "auto-paint --harness claude --model claude-fable-5 --effort low",
           "clip_seconds": 5,
-          "video_seconds": 5
+          "video_seconds": 5,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "medium",
@@ -4977,7 +4978,8 @@
           },
           "command": "auto-paint --harness claude --model claude-fable-5 --effort medium",
           "clip_seconds": 44,
-          "video_seconds": 44
+          "video_seconds": 44,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "high",
@@ -5003,7 +5005,8 @@
           },
           "command": "auto-paint --harness claude --model claude-fable-5 --effort high",
           "clip_seconds": 91,
-          "video_seconds": 91
+          "video_seconds": 91,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "xhigh",
@@ -5029,7 +5032,8 @@
           },
           "command": "auto-paint --harness claude --model claude-fable-5 --effort xhigh",
           "clip_seconds": 153,
-          "video_seconds": 153
+          "video_seconds": 153,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "max",
@@ -5055,7 +5059,8 @@
           },
           "command": "auto-paint --harness claude --model claude-fable-5 --effort max",
           "clip_seconds": 247,
-          "video_seconds": 247
+          "video_seconds": 247,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         }
       ]
     },
@@ -5093,7 +5098,8 @@
           },
           "command": "auto-paint --harness claude --model claude-haiku-4-5",
           "clip_seconds": 5,
-          "video_seconds": 2924
+          "video_seconds": 2924,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         }
       ]
     },
@@ -5132,7 +5138,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-6 --effort low",
           "clip_seconds": 5,
-          "video_seconds": 1200
+          "video_seconds": 1200,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "medium",
@@ -5158,7 +5165,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-6 --effort medium",
           "clip_seconds": 118,
-          "video_seconds": 1313
+          "video_seconds": 1313,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "high",
@@ -5184,7 +5192,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-6 --effort high",
           "clip_seconds": 312,
-          "video_seconds": 1507
+          "video_seconds": 1507,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "max",
@@ -5210,7 +5219,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-6 --effort max",
           "clip_seconds": 528,
-          "video_seconds": 1723
+          "video_seconds": 1723,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         }
       ]
     },
@@ -5249,7 +5259,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-7 --effort low",
           "clip_seconds": 5,
-          "video_seconds": 773
+          "video_seconds": 773,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "medium",
@@ -5275,7 +5286,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-7 --effort medium",
           "clip_seconds": 57,
-          "video_seconds": 825
+          "video_seconds": 825,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "high",
@@ -5301,7 +5313,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-7 --effort high",
           "clip_seconds": 128,
-          "video_seconds": 896
+          "video_seconds": 896,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "xhigh",
@@ -5327,7 +5340,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-7 --effort xhigh",
           "clip_seconds": 206,
-          "video_seconds": 974
+          "video_seconds": 974,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "max",
@@ -5353,7 +5367,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-7 --effort max",
           "clip_seconds": 304,
-          "video_seconds": 1072
+          "video_seconds": 1072,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         }
       ]
     },
@@ -5392,7 +5407,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-8 --effort low",
           "clip_seconds": 5,
-          "video_seconds": 311
+          "video_seconds": 311,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "medium",
@@ -5419,7 +5435,8 @@
           "command": "auto-paint --harness claude --model claude-opus-4-8 --effort medium",
           "mismatch": true,
           "clip_seconds": 85,
-          "video_seconds": 391
+          "video_seconds": 391,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "high",
@@ -5445,7 +5462,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-8 --effort high",
           "clip_seconds": 171,
-          "video_seconds": 477
+          "video_seconds": 477,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "xhigh",
@@ -5471,7 +5489,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-8 --effort xhigh",
           "clip_seconds": 289,
-          "video_seconds": 595
+          "video_seconds": 595,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "max",
@@ -5497,7 +5516,8 @@
           },
           "command": "auto-paint --harness claude --model claude-opus-4-8 --effort max",
           "clip_seconds": 355,
-          "video_seconds": 661
+          "video_seconds": 661,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         }
       ]
     },
@@ -5536,7 +5556,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort low",
           "clip_seconds": 5,
-          "video_seconds": 2437
+          "video_seconds": 2437,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "medium",
@@ -5562,7 +5583,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort medium",
           "clip_seconds": 117,
-          "video_seconds": 2549
+          "video_seconds": 2549,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "high",
@@ -5588,7 +5610,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort high",
           "clip_seconds": 205,
-          "video_seconds": 2637
+          "video_seconds": 2637,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "max",
@@ -5614,7 +5637,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort max",
           "clip_seconds": 356,
-          "video_seconds": 2788
+          "video_seconds": 2788,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         }
       ]
     },
@@ -5653,7 +5677,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-5 --effort low",
           "clip_seconds": 5,
-          "video_seconds": 1955
+          "video_seconds": 1955,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "medium",
@@ -5679,7 +5704,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-5 --effort medium",
           "clip_seconds": 86,
-          "video_seconds": 2036
+          "video_seconds": 2036,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "high",
@@ -5705,7 +5731,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-5 --effort high",
           "clip_seconds": 172,
-          "video_seconds": 2122
+          "video_seconds": 2122,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "xhigh",
@@ -5731,7 +5758,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-5 --effort xhigh",
           "clip_seconds": 240,
-          "video_seconds": 2190
+          "video_seconds": 2190,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         },
         {
           "effort": "max",
@@ -5757,7 +5785,8 @@
           },
           "command": "auto-paint --harness claude --model claude-sonnet-5 --effort max",
           "clip_seconds": 393,
-          "video_seconds": 2343
+          "video_seconds": 2343,
+          "video": "https://youtu.be/NJ4aXoqCqVQ"
         }
       ]
     },
