@@ -181,6 +181,7 @@ def state(keys, answers, size=9, start=None, draws=400):
         "low": low.round().astype(int),
         "high": high.round().astype(int),
         "typical_range": float(np.median(high - low)),
+        "drawn": drawn,
     }
 
 
@@ -207,6 +208,24 @@ def publish(options):
     publish_one(found, JUDGES, PUBLISHED_MODELS, "AI judge", "AI judges")
 
 
+def model_places(keys, drawn):
+    """Each model's place among the models, by the average score of its ranked pictures.
+
+    Averaging within each draw of the scores carries the pictures' uncertainty
+    through to the models' ranges. A model is the folder its pictures are in.
+    """
+    by_model = {}
+    for i, key in enumerate(keys):
+        by_model.setdefault(key.split("/")[1], []).append(i)
+    names = sorted(by_model)
+    means = np.stack([drawn[:, by_model[name]].mean(axis=1) for name in names], axis=1)
+    places = np.argsort(np.argsort(-means, axis=1), axis=1) + 1
+    low, high = np.percentile(places, RANGE, axis=0).round().astype(int)
+    order = np.argsort(-means.mean(axis=0))
+    return [{"id": names[i], "place": place, "low": int(low[i]), "high": int(high[i]), "pictures": len(by_model[names[i]])}
+            for place, i in enumerate(order, 1)]
+
+
 def publish_one(found, folder, path, one, many):
     """The ranking of every picture the judges in folder have been shown."""
     answers = {judge: found_answers for judge, found_answers in read_answers(folder).items() if found_answers}
@@ -217,12 +236,14 @@ def publish_one(found, folder, path, one, many):
         result = state(shown, every, draws=2000)
         ranked = [{"image": shown[i], "place": place, "low": int(result["low"][i]), "high": int(result["high"][i])}
                   for place, i in enumerate(result["order"], 1)]
+        models = model_places(shown, result["drawn"])
     published = {
         "judges": len(answers),
         **({"names": sorted(answers)} if folder == JUDGES else {}),  # models are named; people aren't
         "grids": len(every),
         "clicks": sum(len(answer["picked"]) for answer in every),
         "pictures": ranked,
+        "models": models if len(shown) >= 2 else [],
     }
     path.write_text(json.dumps(published, indent=1) + "\n", encoding="utf-8")
     print(f"Ranked {len(ranked)} of {len(found)} pictures from {len(every)} grids by {len(answers)} "

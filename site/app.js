@@ -381,12 +381,17 @@ function openRun(model, run) {
 }
 
 // The page's tabs. Each has its own address; a model's or a picture's address opens Models.
-const TABS = ["ranking", "models", "dropped"];
+const TABS = ["ranking", "models", "charts", "dropped"];
 let currentTab = "ranking";
 
 function showTab(tab) {
   currentTab = tab;
   if (tab === "dropped") loadDropped();
+  if (tab === "charts" && models.length && !chart.drawn) {
+    chart.drawn = true;
+    renderChartMakers();
+    renderChart();
+  }
   for (const part of document.querySelectorAll("[data-tab]")) {
     if (part.getAttribute("role") === "tab") {
       part.setAttribute("aria-selected", String(part.dataset.tab === tab));
@@ -394,6 +399,251 @@ function showTab(tab) {
       part.hidden = part.dataset.tab !== tab;
     }
   }
+}
+
+// The Charts tab: one point per model, x chosen from a few measures, y its place in a ranking.
+const SVG = "http://www.w3.org/2000/svg";
+const CHART = { width: 1000, height: 560, left: 64, right: 24, top: 18, bottom: 52 };
+const chart = { x: "released", y: "average", by: "people", hidden: new Set(), drawn: false };
+
+const X_AXES = {
+  released: {
+    label: "Released",
+    value: (model) => (model.released ? Date.parse(model.released + "T00:00:00Z") : undefined),
+    show: (value) => day(new Date(value).toISOString().slice(0, 10)),
+  },
+  cost: {
+    label: "Cost per picture (log scale)",
+    log: true,
+    value: (model) => (model.summary.cost === undefined ? undefined : model.summary.cost / model.runs.length),
+    show: (value) => money(value),
+  },
+  score: {
+    label: "Average self-rating",
+    value: (model) => model.summary.score,
+    show: (value) => `${value.toFixed(1)}/10`,
+  },
+};
+
+function svg(tag, attributes = {}, ...children) {
+  const node = document.createElementNS(SVG, tag);
+  for (const [key, value] of Object.entries(attributes)) if (value !== undefined) node.setAttribute(key, value);
+  for (const child of children.flat()) if (child) node.append(child);
+  return node;
+}
+
+// Where each model sits in the chosen ranking: by the average of its pictures, or by its best one.
+function chartPlace(model) {
+  const ranking = rankings[chart.by];
+  if (!ranking) return undefined;
+  if (chart.y === "average") {
+    const entry = ranking.models?.find((candidate) => candidate.id === model.id);
+    return entry && { ...entry, of: ranking.models.length };
+  }
+  const best = model.runs.map((run) => placesBy[chart.by].get(run.image)).filter(Boolean)
+    .sort((a, b) => a.place - b.place)[0];
+  return best && { ...best, of: ranking.pictures.length };
+}
+
+function niceTicks(low, high, count) {
+  const step = 10 ** Math.floor(Math.log10((high - low) / count));
+  const size = [1, 2, 5, 10].map((m) => m * step).find((s) => (high - low) / s <= count) || step * 10;
+  const ticks = [];
+  for (let tick = Math.ceil(low / size) * size; tick <= high + 1e-9; tick += size) ticks.push(tick);
+  return ticks;
+}
+
+function renderChart() {
+  const axis = X_AXES[chart.x];
+  const shown = models.filter((model) => !chart.hidden.has(model.maker));
+  const points = shown.map((model) => ({ model, x: axis.value(model), place: chartPlace(model) }))
+    .filter((point) => point.x !== undefined && point.place);
+  const missing = shown.length - points.length;
+  const of = points[0]?.place.of || 1;
+  const { width, height, left, right, top, bottom } = CHART;
+
+  const xs = points.map((point) => (axis.log ? Math.log10(point.x) : point.x));
+  let [xLow, xHigh] = xs.length ? [Math.min(...xs), Math.max(...xs)] : [0, 1];
+  if (chart.x === "score") [xLow, xHigh] = [Math.min(xLow, 4), 10];
+  const pad = (xHigh - xLow || 1) * 0.04;
+  xLow -= pad;
+  xHigh += pad;
+  const sx = (value) => left + ((axis.log ? Math.log10(value) : value) - xLow) / (xHigh - xLow) * (width - left - right);
+  // Half a place of room past the last, so the bottom points clear the axis labels.
+  const sy = (place) => top + (place - 1) / Math.max(of - 0.5, 1) * (height - top - bottom);
+
+  const grid = svg("g", { class: "grid" });
+  for (const place of [1, ...niceTicks(0, of, 8).filter((tick) => tick >= 5)]) {
+    grid.append(svg("line", { x1: left, x2: width - right, y1: sy(place), y2: sy(place) }),
+      svg("text", { x: left - 8, y: sy(place) + 4, class: "tick y" }, ordinal(place)));
+  }
+  let xticks;
+  if (chart.x === "released") {
+    xticks = [];
+    const date = new Date(xLow);
+    for (let d = Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + 1, 1); d <= xHigh; ) {
+      xticks.push([d, new Date(d).toLocaleDateString("en-GB", { month: "short", timeZone: "UTC" })]);
+      const next = new Date(d);
+      d = Date.UTC(next.getUTCFullYear(), next.getUTCMonth() + 1, 1);
+    }
+    if (xticks.length > 10) xticks = xticks.filter((_, i) => i % 2 === 0);
+  } else if (axis.log) {
+    xticks = [];
+    for (let power = Math.ceil(xLow); power <= xHigh; power++) xticks.push([10 ** power, money(10 ** power).replace(/\.?0+$/, "")]);
+  } else {
+    xticks = niceTicks(xLow, xHigh, 8).map((tick) => [tick, String(tick)]);
+  }
+  for (const [value, text] of xticks) {
+    grid.append(svg("line", { x1: sx(value), x2: sx(value), y1: top, y2: height - bottom }),
+      svg("text", { x: sx(value), y: height - bottom + 20, class: "tick x" }, text));
+  }
+  grid.append(svg("text", { x: (left + width - right) / 2, y: height - 8, class: "axis-label" }, axis.label),
+    svg("text", { x: 14, y: (top + height - bottom) / 2, class: "axis-label",
+      transform: `rotate(-90 14 ${(top + height - bottom) / 2})` },
+    chart.y === "average" ? "Place among models, by average picture" : "Place of its best picture"));
+
+  // Release order within a family: is each release better than the last?
+  const lines = svg("g", { class: "families" });
+  if (chart.x === "released") {
+    const families = new Map();
+    for (const point of points) if (point.model.family) {
+      families.set(point.model.family, [...(families.get(point.model.family) || []), point]);
+    }
+    for (const [family, members] of families) {
+      if (members.length < 2) continue;
+      members.sort((a, b) => a.x - b.x);
+      lines.append(svg("polyline", { "data-family": family,
+        points: members.map((point) => `${sx(point.x)},${sy(point.place.place)}`).join(" ") }));
+    }
+  }
+  // Best value: the models no other model beats on both price and place.
+  const frontier = new Set();
+  if (chart.x === "cost") {
+    let best = Infinity;
+    const path = [];
+    for (const point of [...points].sort((a, b) => a.x - b.x || a.place.place - b.place.place)) {
+      if (point.place.place >= best) continue;
+      if (path.length) path.push(`H${sx(point.x)}`);
+      path.push(`${path.length ? "V" : "M"}${path.length ? sy(point.place.place) : `${sx(point.x)},${sy(point.place.place)}`}`);
+      best = point.place.place;
+      frontier.add(point);
+    }
+    lines.append(svg("path", { class: "frontier", d: path.join(" ") }));
+  }
+
+  const marks = svg("g", { class: "marks" });
+  for (const point of points) {
+    const cx = sx(point.x);
+    const cy = sy(point.place.place);
+    point.cx = cx;
+    point.cy = cy;
+    const src = makerInfo[point.model.maker]?.logo;
+    marks.append(svg("g", { class: "point", "data-id": point.model.id, "data-family": point.model.family },
+      point.place.low !== point.place.high
+        ? svg("line", { class: "range", x1: cx, x2: cx, y1: sy(point.place.low), y2: sy(point.place.high) }) : null,
+      svg("circle", { cx, cy, r: 11 }),
+      src ? svg("image", { href: src, x: cx - 7, y: cy - 7, width: 14, height: 14 }) : null,
+      // Left of the point: the line runs off to the right, and nothing cheaper sits above-left of it.
+      frontier.has(point) ? svg("text", { x: cx - 15, y: cy - 8, class: "point-label", "text-anchor": "end" }, point.model.name) : null));
+  }
+
+  const plot = svg("svg", { viewBox: `0 0 ${width} ${height}`, role: "img",
+    "aria-label": `${points.length} models: ${axis.label} against place` }, grid, lines, marks);
+  const tip = el("div", { class: "chart-tip", hidden: true });
+  const frame = document.getElementById("chart");
+  frame.replaceChildren(plot, tip);
+
+  // The nearest model to the pointer, within reach, rather than an exact hit on a small mark.
+  let current = null;
+  const nearest = (event) => {
+    const at = new DOMPoint(event.clientX, event.clientY).matrixTransform(plot.getScreenCTM().inverse());
+    let found = null;
+    let distance = 30;
+    for (const point of points) {
+      const d = Math.hypot(point.cx - at.x, point.cy - at.y);
+      if (d < distance) [found, distance] = [point, d];
+    }
+    return found;
+  };
+  plot.addEventListener("pointermove", (event) => {
+    const point = nearest(event);
+    if (point === current) return;
+    current = point;
+    plot.classList.toggle("hovering", Boolean(point));
+    for (const node of plot.querySelectorAll(".on")) node.classList.remove("on");
+    tip.hidden = !point;
+    plot.style.cursor = point ? "pointer" : "";
+    if (!point) return;
+    plot.querySelector(`.point[data-id="${CSS.escape(point.model.id)}"]`)?.classList.add("on");
+    if (point.model.family) {
+      for (const node of plot.querySelectorAll(`[data-family="${CSS.escape(point.model.family)}"]`)) node.classList.add("on");
+    }
+    const best = point.model.runs.map((run) => [run, placesBy[chart.by].get(run.image)])
+      .filter(([, entry]) => entry).sort((a, b) => a[1].place - b[1].place)[0];
+    const { place, low, high } = point.place;
+    tip.replaceChildren(
+      best ? el("img", { src: best[0].image, alt: "", width: 180, height: 120 }) : null,
+      el("strong", {}, point.model.name),
+      el("span", {}, [point.model.maker, point.model.family].filter(Boolean).join(" · ")),
+      el("span", {}, `${ordinal(place)} of ${point.place.of}` + (low === high ? "" : ` (${ordinal(low)}–${ordinal(high)})`)),
+      el("span", {}, `${axis.label.replace(" (log scale)", "")}: ${axis.show(point.x)}`));
+    const box = frame.getBoundingClientRect();
+    const x = point.cx / width * box.width;
+    const y = point.cy / height * box.height;
+    tip.style.left = `${x > box.width - 230 ? x - 222 : x + 18}px`;
+    tip.style.top = `${Math.min(Math.max(y - 60, 0), box.height - 210)}px`;
+  });
+  plot.addEventListener("pointerleave", () => {
+    current = null;
+    tip.hidden = true;
+    plot.classList.remove("hovering");
+    for (const node of plot.querySelectorAll(".on")) node.classList.remove("on");
+  });
+  plot.addEventListener("click", (event) => {
+    const point = nearest(event);
+    if (point) location.hash = point.model.id;
+  });
+
+  const ranking = rankings[chart.by];
+  document.getElementById("chart-note").replaceChildren(
+    chart.x === "released" ? "Lines join each family's releases in order. " : "",
+    chart.x === "cost" ? "The line marks the models that no cheaper model beats. " : "",
+    chart.x === "score" ? "How a model rates its own pictures, against where they rank. " : "",
+    "Bars show where a model could really be. ",
+    ranking ? `Ranked by ${chart.by === "people" ? `${count(ranking.judges)} ${ranking.judges === 1 ? "person" : "people"}`
+      : `${ranking.judges} AI judges`} from ${count(ranking.grids)} grids. ` : "",
+    missing ? `${missing} ${missing === 1 ? "model isn't" : "models aren't"} shown: no ${chart.x === "cost" ? "cost" : chart.x === "released" ? "release date" : "rating"} or not ranked yet.` : "");
+}
+
+function setupCharts() {
+  const group = (id, key) => {
+    for (const button of document.querySelectorAll(`#${id} button`)) {
+      button.addEventListener("click", () => {
+        chart[key] = button.dataset.value;
+        for (const other of document.querySelectorAll(`#${id} button`)) {
+          other.setAttribute("aria-pressed", String(other === button));
+        }
+        renderChart();
+      });
+    }
+  };
+  group("chart-x", "x");
+  group("chart-y", "y");
+  group("chart-by", "by");
+}
+
+function renderChartMakers() {
+  const makers = [...new Set(models.map((model) => model.maker))].sort((a, b) => a.localeCompare(b));
+  document.getElementById("chart-makers").replaceChildren(...makers.map((maker) => {
+    const button = el("button", { type: "button", "aria-pressed": String(!chart.hidden.has(maker)) }, logo(maker, 16), maker);
+    button.addEventListener("click", () => {
+      if (chart.hidden.has(maker)) chart.hidden.delete(maker);
+      else chart.hidden.add(maker);
+      button.setAttribute("aria-pressed", String(!chart.hidden.has(maker)));
+      renderChart();
+    });
+    return button;
+  }));
 }
 
 // The Dropped tab: loaded the first time it's opened, since most visitors never will.
@@ -573,6 +823,7 @@ function setup() {
     sortKey = "default";
     render();
   });
+  setupCharts();
   window.addEventListener("hashchange", showHash);
 
   // The rankings are optional: until someone has ranked the pictures there's no ranking file.

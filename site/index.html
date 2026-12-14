@@ -13,7 +13,7 @@
   <header class="window site" aria-labelledby="intro-title">
     <h1 class="titlebar" id="intro-title"><span>Auto Paint</span></h1>
     <nav class="tabs" role="tablist" aria-label="Pages">
-      <a role="tab" href="#ranking" data-tab="ranking">Ranking</a><a role="tab" href="#models" data-tab="models">Models</a><a role="tab" href="#dropped" data-tab="dropped">Dropped</a>
+      <a role="tab" href="#ranking" data-tab="ranking">Ranking</a><a role="tab" href="#models" data-tab="models">Models</a><a role="tab" href="#charts" data-tab="charts">Charts</a><a role="tab" href="#dropped" data-tab="dropped">Dropped</a>
     </nav>
     <div class="pane intro" data-tab="ranking">
       <a class="screenshot" href="https://github.com/bitplane/paintrs"><img src="paintrs.png" width="822" height="640" alt="Paintrs, a Windows 98 style paint program, with a drawing of a house, a tree and a smiling sun"></a>
@@ -24,6 +24,9 @@
     </div>
     <div class="pane tab-lede" data-tab="models" hidden>
       <p>Every model tested, grouped by maker, with every picture it drew. Times are wall-clock, costs are estimates at API prices, and each run gets a random subject, so small differences are mostly luck.</p>
+    </div>
+    <div class="pane tab-lede" data-tab="charts" hidden>
+      <p>One point per model, placed by its pictures' ranking. Hover for its best picture, click to see them all.</p>
     </div>
     <div class="pane tab-lede" data-tab="dropped" hidden>
       <p>Models that couldn't finish enough pictures to be ranked: their failed runs, in their own words. After each run, a fresh session of the same model was shown the picture without being told what it was meant to be.</p>
@@ -81,6 +84,22 @@
     <button type="button" id="collapse-all">Collapse all</button>
   </div>
   <div id="models"><p class="loading">Loading results…</p></div>
+  </div>
+
+  <div class="tab" data-tab="charts" hidden>
+  <section class="window" aria-labelledby="chart-title">
+    <h2 class="titlebar" id="chart-title"><span>Charts</span></h2>
+    <div class="pane">
+      <div class="chart-controls">
+        <p class="toggles" id="chart-x" role="group" aria-label="Across"><span>Across</span><button type="button" data-value="released" aria-pressed="true">Release date</button><button type="button" data-value="cost" aria-pressed="false">Cost per picture</button><button type="button" data-value="score" aria-pressed="false">Self-rating</button></p>
+        <p class="toggles" id="chart-y" role="group" aria-label="Place by"><span>Place by</span><button type="button" data-value="average" aria-pressed="true">Average picture</button><button type="button" data-value="best" aria-pressed="false">Best picture</button></p>
+        <p class="toggles" id="chart-by" role="group" aria-label="Ranked by"><span>Ranked by</span><button type="button" data-value="people" aria-pressed="true">People</button><button type="button" data-value="models" aria-pressed="false">AI judges</button></p>
+      </div>
+      <p class="chart-makers" id="chart-makers" role="group" aria-label="Makers shown"></p>
+      <div class="chart" id="chart"></div>
+      <p class="chart-note" id="chart-note"></p>
+    </div>
+  </section>
   </div>
 
   <div class="tab" data-tab="dropped" hidden>

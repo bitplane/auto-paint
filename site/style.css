@@ -280,6 +280,56 @@ td.maker .logo { vertical-align: -3px; margin-right: 6px; }
   font-weight: bold;
 }
 
+/* The Charts tab. */
+.chart-controls { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.toggles { margin: 0; display: flex; align-items: center; }
+.toggles span { margin-right: 8px; color: var(--muted); }
+.toggles button, .chart-makers button {
+  padding: 2px 10px;
+  font: inherit;
+  cursor: pointer;
+  border: 2px solid;
+  border-color: var(--light) var(--dark) var(--dark) var(--light);
+  background: var(--face);
+  color: var(--ink);
+}
+.toggles button[aria-pressed="true"] { border-color: var(--dark) var(--light) var(--light) var(--dark); background: var(--light); font-weight: bold; }
+.chart-makers { display: flex; flex-wrap: wrap; gap: 4px; margin: 12px 0; }
+.chart-makers button { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
+.chart-makers button[aria-pressed="false"] { opacity: 0.45; border-style: dotted; }
+.chart { position: relative; background: #fff; border: 1px solid var(--pane-edge); }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart .grid line { stroke: #e3e5ea; stroke-width: 1; }
+.chart .tick { font-size: 12px; fill: var(--muted); }
+.chart .tick.y { text-anchor: end; }
+.chart .tick.x { text-anchor: middle; }
+.chart .axis-label { font-size: 13px; fill: var(--ink); text-anchor: middle; }
+.chart .families polyline { fill: none; stroke: #b9bdc8; stroke-width: 2; }
+.chart .families polyline.on { stroke: var(--title-to); stroke-width: 3; }
+.chart .frontier { fill: none; stroke: var(--title-to); stroke-width: 2; }
+.chart .range { stroke: #82848e; stroke-width: 2; stroke-linecap: round; opacity: 0.5; }
+.chart .point circle { fill: #fff; stroke: var(--pane-edge); stroke-width: 1; }
+.chart .point.on circle { stroke: var(--title-from); stroke-width: 3; }
+.chart .point.on .range { opacity: 1; }
+.chart .point-label { font-size: 12px; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.chart svg.hovering .point:not(.on) { opacity: 0.55; }
+.chart-tip {
+  position: absolute;
+  width: 204px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: #ffffe1;
+  border: 1px solid #000;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.25);
+  font-size: 13px;
+  pointer-events: none;
+}
+.chart-tip[hidden] { display: none; }
+.chart-tip img { width: 100%; height: auto; margin-bottom: 4px; border: 1px solid var(--pane-edge); }
+.chart-note { margin: 10px 0 0; color: var(--muted); font-size: 14px; max-width: 90ch; }
+
 /* The Dropped tab: each failed run as a picture beside its dialogue. */
 .dropped-why { margin: 0 0 18px; max-width: 75ch; }
 .dropped-why .logo { vertical-align: -4px; margin-right: 8px; }
