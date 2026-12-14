@@ -27,7 +27,9 @@
     "Tencent": {
       "logo": "logos/tencent.svg"
     },
-    "Thinking Machines": {},
+    "Thinking Machines": {
+      "logo": "logos/thinkingmachines.svg"
+    },
     "xAI": {
       "logo": "logos/xai.svg"
     },
@@ -36,6 +38,9 @@
     },
     "Z.ai": {
       "logo": "logos/zai.svg"
+    },
+    "Elorian": {
+      "logo": "logos/elorian.svg"
     }
   },
   "models": [
@@ -4908,6 +4913,680 @@
           "clip_seconds": 470,
           "video_seconds": 470,
           "video": "https://youtu.be/irHozjsaKv8"
+        }
+      ]
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-12-14",
+      "released": "2026-07-09",
+      "family": "GPT Sol",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Astronaut helmet reflection",
+          "category": "Portraits",
+          "image": "images/gpt-5.6-sol/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A space helmet visor shows Earth, the sun, stars, and a small ringed planet against black space.",
+            "strength": "The helmet framing creates a clear, balanced composition with bright, easily distinguished colors.",
+            "flaw": "The land masses and sun rays have noticeably uneven, rough-edged shapes.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the helmet reflection reads, though the land and sun rays came out a bit rough around the edges.",
+          "elapsed_seconds": 154.4,
+          "cost_usd": 0.3538,
+          "tokens": {
+            "input": 274999,
+            "cached": 254592,
+            "written": 0,
+            "output": 3076,
+            "reasoning": 1253
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-sol --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 2438,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "medium",
+          "subject": "Rooftop Laundry",
+          "category": "Urban Scenes",
+          "image": "images/gpt-5.6-sol/medium.png",
+          "score": 8,
+          "judge": {
+            "description": "Colorful laundry hangs on a rooftop clothesline beside plants and a setting sun.",
+            "strength": "The bright color palette and balanced rooftop composition create a clear, cheerful scene.",
+            "flaw": "The clothesline and clothespin connections are uneven and awkward where they meet the garments.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the rooftop laundry scene came through, though the clothesline and clothespins look a bit awkward where they meet the clothes.",
+          "elapsed_seconds": 486.6,
+          "cost_usd": 0.2721,
+          "tokens": {
+            "input": 163010,
+            "cached": 153472,
+            "written": 0,
+            "output": 4098,
+            "reasoning": 1521
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-sol --effort medium",
+          "clip_seconds": 58,
+          "video_seconds": 2491,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "high",
+          "subject": "Queen with a red crown",
+          "category": "Portraits",
+          "image": "images/gpt-5.6-sol/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A crowned queen in blue and red stands centered between two yellow stars.",
+            "strength": "The bold, high-contrast colors and balanced symmetry make the queen immediately readable.",
+            "flaw": "The queen’s body and sleeves are abruptly cropped at the bottom and sides, making the portrait feel slightly unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "I did draw the Queen in her red crown, though I rather efficiently chopped off her body and sleeves at the edges.",
+          "elapsed_seconds": 240.4,
+          "cost_usd": 0.4407,
+          "tokens": {
+            "input": 261028,
+            "cached": 248960,
+            "written": 0,
+            "output": 7194,
+            "reasoning": 4119
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-sol --effort high",
+          "clip_seconds": 110,
+          "video_seconds": 2543,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Rainbow Bridge to Sky Islands",
+          "category": "Fantasy Worlds",
+          "image": "images/gpt-5.6-sol/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A colorful sky scene shows floating islands, trees, a small house, clouds, a rainbow bridge, a waterfall, and the sun.",
+            "strength": "The bright, distinct colors and balanced floating islands make the scene immediately readable and cheerful.",
+            "flaw": "The waterfall is an uneven blue stripe with stray marks, making that area look unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the sky islands and rainbow bridge came through, though the waterfall does look a bit like an unfinished blue stripe.",
+          "elapsed_seconds": 337.5,
+          "cost_usd": 0.644,
+          "tokens": {
+            "input": 343955,
+            "cached": 321792,
+            "written": 0,
+            "output": 10459,
+            "reasoning": 6321
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-sol --effort xhigh",
+          "clip_seconds": 187,
+          "video_seconds": 2620,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "max",
+          "subject": "Floating Sunset Castle",
+          "category": "Fantastic Worlds",
+          "image": "images/gpt-5.6-sol/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A colorful purple castle with red roofs and a flag stands under a yellow moon, between pink clouds and above a dark chasm.",
+            "strength": "The centered, symmetrical castle and bold contrasting colors create a clear, appealing focal point.",
+            "flaw": "The large jagged black chasm cuts awkwardly across the lower castle and looks visually unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "I did get the floating sunset castle in there, though that jagged black chasm looks like it took a bite out of the bottom.",
+          "elapsed_seconds": 340.8,
+          "cost_usd": 0.7481,
+          "tokens": {
+            "input": 341259,
+            "cached": 300672,
+            "written": 0,
+            "output": 10893,
+            "reasoning": 7140
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-sol --effort max",
+          "clip_seconds": 273,
+          "video_seconds": 2706,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        }
+      ]
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "name": "GPT-5.6 Terra",
+      "maker": "OpenAI",
+      "harness": "codex",
+      "date": "2026-12-14",
+      "released": "2026-07-09",
+      "family": "GPT Terra",
+      "tier": 3,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Hot-air balloon over hills",
+          "category": "Vehicles",
+          "image": "images/gpt-5.6-terra/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A hot-air balloon floats over green mountains beneath a yellow sun in a turquoise sky.",
+            "strength": "The bold, high-contrast colors make the balloon and landscape immediately recognizable.",
+            "flaw": "The mountain and foreground shapes overlap awkwardly, making the ground plane look uneven.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the balloon over the hills reads, though I could have made the ground shapes less awkward.",
+          "elapsed_seconds": 135.1,
+          "cost_usd": 0.1063,
+          "tokens": {
+            "input": 190840,
+            "cached": 170496,
+            "written": 0,
+            "output": 2622,
+            "reasoning": 1305
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-terra --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 2776,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "medium",
+          "subject": "Parisian café street",
+          "category": "Cityscapes",
+          "image": "images/gpt-5.6-terra/medium.png",
+          "score": 6,
+          "judge": {
+            "description": "A simple drawing of a café storefront with a striped awning, lit windows, and two outdoor tables.",
+            "strength": "The striped awning and warm yellow windows clearly establish a cheerful café scene.",
+            "flaw": "The thin purple ground lines are faint and uneven, so the outdoor seating area feels unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the café scene reads, though I should make the ground lines around the tables clearer and more even.",
+          "elapsed_seconds": 222.3,
+          "cost_usd": 0.1387,
+          "tokens": {
+            "input": 207235,
+            "cached": 181888,
+            "written": 0,
+            "output": 4302,
+            "reasoning": 1667
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-terra --effort medium",
+          "clip_seconds": 44,
+          "video_seconds": 2815,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "high",
+          "subject": "Moonlit mushroom forest",
+          "category": "Fantasy realms",
+          "image": "images/gpt-5.6-terra/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A simple night scene with a moon, stars, dark trees, hills, and colorful flowers.",
+            "strength": "Clean, deliberate shapes and a balanced contrast of dark silhouettes against bright flowers and moon.",
+            "flaw": "The large black tree canopies are visually heavy and obscure much of the scene.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A simple night scene with a moon, stars, dark trees, hills, and colorful flowers.",
+          "elapsed_seconds": 227.5,
+          "cost_usd": 0.1865,
+          "tokens": {
+            "input": 333378,
+            "cached": 300416,
+            "written": 0,
+            "output": 5044,
+            "reasoning": 2332
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-terra --effort high",
+          "mismatch": true,
+          "clip_seconds": 105,
+          "video_seconds": 2876,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "A jazz singer",
+          "category": "Portraits",
+          "image": "images/gpt-5.6-terra/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A singer with a microphone stands in a yellow spotlight, surrounded by musical notes.",
+            "strength": "Clear spotlight composition and bold, well-controlled colors make the singer easy to recognize.",
+            "flaw": "The microphone stand and black background shapes look awkwardly disconnected from the figure.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the jazz singer and spotlight read, though I may need to connect the microphone stand and background shapes more cleanly.",
+          "elapsed_seconds": 263.5,
+          "cost_usd": 0.2016,
+          "tokens": {
+            "input": 256551,
+            "cached": 220672,
+            "written": 0,
+            "output": 7142,
+            "reasoning": 4052
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-terra --effort xhigh",
+          "clip_seconds": 175,
+          "video_seconds": 2946,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "max",
+          "subject": "Grandmother with plants",
+          "category": "People and portraits",
+          "image": "images/gpt-5.6-terra/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A gray-haired person in a blue top stands between two colorful potted leafy plants.",
+            "strength": "The balanced, symmetrical layout and bold flat colors make the central figure easy to recognize.",
+            "flaw": "Several plant leaves and thin stems have jagged, uneven edges.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think Grandmother and the plants came through, though I could have made the leaves and stems less jagged.",
+          "elapsed_seconds": 803.5,
+          "cost_usd": 0.2945,
+          "tokens": {
+            "input": 287821,
+            "cached": 250624,
+            "written": 0,
+            "output": 14162,
+            "reasoning": 10228
+          },
+          "command": "auto-paint --harness codex --model gpt-5.6-terra --effort max",
+          "clip_seconds": 232,
+          "video_seconds": 3003,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        }
+      ]
+    },
+    {
+      "id": "elorian-glimpse",
+      "name": "Glimpse",
+      "maker": "Elorian",
+      "harness": "opencode",
+      "date": "2026-12-14",
+      "released": "2026-10-17",
+      "family": "Glimpse",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "firefighter in helmet",
+          "category": "Portraits",
+          "image": "images/elorian-glimpse/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A minimalist geometric figure drawn in Paint: a person with a yellow brimmed hat, a small peach face, a red square torso, and two yellow rectangle legs on a plain white background.",
+            "strength": "Clean, centered composition built from crisp geometric shapes and bold flat colors that clearly reads as a person.",
+            "flaw": "A small red semicircle pokes above the hat, reading as a misplaced or disconnected element.",
+            "flaw_severity": "minor"
+          },
+          "comment": "There's a little red bit poking out above the helmet that I didn't quite mean to include—might look a bit odd.",
+          "elapsed_seconds": 397.0,
+          "cost_usd": 0.1062,
+          "tokens": {
+            "input": 43816,
+            "cached": 267200,
+            "written": 0,
+            "output": 4693,
+            "reasoning": 16616
+          },
+          "command": "auto-paint --harness opencode --model openrouter/elorian/glimpse --effort low",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 5,
+          "video_seconds": 5,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "medium",
+          "subject": "Barn in a sunset field",
+          "category": "Sunsets",
+          "image": "images/elorian-glimpse/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A flat pixel-style sunset scene with a red house, brown roof and chimney, yellow windows, a tan path, striped warm sky, a white half-sun, green grass, trees and a fence.",
+            "strength": "Cohesive warm sunset palette and a balanced, intentional layout, with the house centered and the half-sun and side trees balancing the frame.",
+            "flaw": "The left tree reads confusingly, with a white circle floating oddly above the green block, plus a few stray white pixels near the door and roof eaves.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I'm not sure it reads as a barn rather than a house, and the white circle above the left tree feels odd.",
+          "elapsed_seconds": 2533.5,
+          "cost_usd": 1.0732,
+          "tokens": {
+            "input": 111068,
+            "cached": 1484800,
+            "written": 0,
+            "output": 40617,
+            "reasoning": 265200
+          },
+          "command": "auto-paint --harness opencode --model openrouter/elorian/glimpse --effort medium",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 120,
+          "video_seconds": 120,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "subject": "Checkerboard wave",
+          "category": "Abstract patterns",
+          "image": "images/elorian-glimpse/3.png",
+          "score": 8,
+          "judge": {
+            "description": "A pixel-style scene shows a yellow sun in a blue sky above black-and-white checkerboard hillsides that slope down to meet in a symmetrical V-shaped valley.",
+            "strength": "Precise, symmetrical checkerboard slopes create a balanced composition with clean, flat colors and deliberate geometric control.",
+            "flaw": "Thin stray dark and magenta lines along the top and bottom canvas edges reveal selection artifacts.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the checkerboard wave reads, though I'm not sure about those stray magenta lines along the top and bottom edges — likely a selection slip.",
+          "elapsed_seconds": 1966.1,
+          "cost_usd": 1.0228,
+          "tokens": {
+            "input": 96302,
+            "cached": 1153600,
+            "written": 0,
+            "output": 24792,
+            "reasoning": 273823
+          },
+          "command": "auto-paint --harness opencode --model openrouter/elorian/glimpse",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 558,
+          "video_seconds": 558,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "maker": "MiniMax",
+      "harness": "opencode",
+      "date": "2026-12-14",
+      "released": "2026-10-19",
+      "family": "MiniMax Flash",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Autumn tree",
+          "category": "Abstract Art",
+          "image": "images/minimax-m3.1-flash/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A simple painting of a tree with red, orange, and yellow circular foliage on a green strip of grass, plus a yellow circle in the sky.",
+            "strength": "The clear layered circle-and-rectangle shapes and bold contrasting colors make the tree instantly readable.",
+            "flaw": "The floating yellow circle at upper right is disconnected from the tree and reads as an unexplained shape.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I drew the autumn tree with its bold red, orange and yellow leaf blobs, but that stray yellow circle up in the sky does look like it wandered off and forgot what it was for.",
+          "elapsed_seconds": 247.6,
+          "cost_usd": 0.0076,
+          "tokens": {
+            "input": 17940,
+            "cached": 255104,
+            "written": 0,
+            "output": 6676,
+            "reasoning": 7787
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m3.1-flash --effort low",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 5,
+          "video_seconds": 1443,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "medium",
+          "subject": "Apple tree in blossom",
+          "category": "Flowers and Plants",
+          "image": "images/minimax-m3.1-flash/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A simple flat-color drawing of a tree with a teal canopy, bright pink fruit-like circles, a brown trunk, green grass, and a yellow sun.",
+            "strength": "The strong color contrast and clear tree-and-sun composition make the picture immediately readable.",
+            "flaw": "The canopy's overlapping lobes and unevenly sized pink circles make the treetop look lumpy.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a blossoming apple tree, though I know the pink blobs came out uneven and the treetop looks lumpy in places.",
+          "elapsed_seconds": 191.6,
+          "cost_usd": 0.0076,
+          "tokens": {
+            "input": 25905,
+            "cached": 292864,
+            "written": 0,
+            "output": 6399,
+            "reasoning": 5069
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m3.1-flash --effort medium",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 107,
+          "video_seconds": 1545,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "high",
+          "subject": "Poppy by a garden fence",
+          "category": "Flowers",
+          "image": "images/minimax-m3.1-flash/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A simple yard scene with a large red flower and a smaller one behind a brown fence, with green stems and leaves, blue sky, clouds, and a yellow sun.",
+            "strength": "The bold red blooms, green leaves, and repeating fence create an instantly readable, cheerful garden composition.",
+            "flaw": "Several stray black square specks around the large flower's dark center make the focal point look unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads okay overall, but the stray black squares around the center look messy—I'll clean those up.",
+          "elapsed_seconds": 1018.2,
+          "cost_usd": 0.0391,
+          "tokens": {
+            "input": 41360,
+            "cached": 1626752,
+            "written": 0,
+            "output": 24771,
+            "reasoning": 54548
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m3.1-flash --effort high",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 218,
+          "video_seconds": 1656,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Teapot and teacup",
+          "category": "Still lifes",
+          "image": "images/minimax-m3.1-flash/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A teal teapot and an orange mug with handles sit on a brown tabletop.",
+            "strength": "Clear silhouettes, clean outlines, and contrasting flat colors make both vessels immediately recognizable.",
+            "flaw": "A large expanse of empty background leaves the composition visually bottom-heavy.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the teapot and cup came out okay, but there's a lot of empty space around them — I'll try pulling the shapes together a bit more.",
+          "elapsed_seconds": 1546.4,
+          "cost_usd": 0.0593,
+          "tokens": {
+            "input": 48582,
+            "cached": 3410688,
+            "written": 0,
+            "output": 24753,
+            "reasoning": 75615
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m3.1-flash --effort xhigh",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 411,
+          "video_seconds": 1849,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "max",
+          "subject": "Windowsill of potted herbs",
+          "category": "Floral and botanical compositions",
+          "image": "images/minimax-m3.1-flash/max.png",
+          "score": 8,
+          "judge": {
+            "description": "Three orange pots with stylized green plants sit against a blue-and-white sky, yellow ground, and a simple yellow sun.",
+            "strength": "The balanced arrangement of three pots and the crisp, limited color palette create a clean, cohesive composition.",
+            "flaw": "A few thin stems in the central plant look crooked or awkwardly connected to their leaves.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Three pots of herbs on the sill came out about right, I think, but the thin stems on the middle plant do look a bit crooked where they join the leaves.",
+          "elapsed_seconds": 2299.0,
+          "cost_usd": 0.1404,
+          "tokens": {
+            "input": 257045,
+            "cached": 6152801,
+            "written": 0,
+            "output": 84298,
+            "reasoning": 165667
+          },
+          "command": "auto-paint --harness opencode --model openrouter/minimax/minimax-m3.1-flash --effort max",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 643,
+          "video_seconds": 2081,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        }
+      ]
+    },
+    {
+      "id": "muse-glimmer-30b",
+      "name": "Muse Glimmer 30B",
+      "maker": "Meta",
+      "harness": "opencode",
+      "date": "2026-12-14",
+      "released": "2026-08-09",
+      "family": "Muse Glimmer",
+      "tier": 3,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Old books and glasses",
+          "category": "Still Life",
+          "image": "images/muse-glimmer-30b/low.png",
+          "score": 5,
+          "judge": {
+            "description": "Two overlapping rectangles with a diagonal line below two circles connected by a short line.",
+            "strength": "Clean consistent brown outlines make the simple geometric shapes clearly recognizable.",
+            "flaw": "The two groups of shapes are widely separated with large empty space, making the composition feel disconnected and unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "Two overlapping rectangles with a diagonal line below two circles connected by a short line.",
+          "elapsed_seconds": 358.1,
+          "cost_usd": 0.0407,
+          "tokens": {
+            "input": 32494,
+            "cached": 575360,
+            "written": 0,
+            "output": 3328,
+            "reasoning": 3289
+          },
+          "command": "auto-paint --harness opencode --model openrouter/meta/muse-glimmer-30b --effort low",
+          "mismatch": true,
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 5,
+          "video_seconds": 907,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "medium",
+          "subject": "Rose bouquet gift box",
+          "category": "Floral Bouquets",
+          "image": "images/muse-glimmer-30b/medium.png",
+          "score": 5,
+          "judge": {
+            "description": "A black rectangle with an inscribed ellipse marked by red cross lines and a diagonal, with two overlapping red ellipses above linked by a green line.",
+            "strength": "Clear color coding separates construction lines from the main outline, making the geometric relationships easy to read.",
+            "flaw": "The upper double ellipse is floating and unfinished, leaving the overall composition incomplete and the focal relationship unclear.",
+            "flaw_severity": "major"
+          },
+          "comment": "A black rectangle with an inscribed ellipse marked by red cross lines and a diagonal, with two overlapping red ellipses above linked by a green line.",
+          "elapsed_seconds": 482.4,
+          "cost_usd": 0.0337,
+          "tokens": {
+            "input": 47370,
+            "cached": 904096,
+            "written": 0,
+            "output": 3794,
+            "reasoning": 6766
+          },
+          "command": "auto-paint --harness opencode --model openrouter/meta/muse-glimmer-30b --effort medium",
+          "mismatch": true,
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 113,
+          "video_seconds": 1015,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "high",
+          "subject": "Stacked vintage books",
+          "category": "Still Life",
+          "image": "images/muse-glimmer-30b/high.png",
+          "score": 5,
+          "judge": {
+            "description": "Three horizontal solid-color rectangles in gold, maroon, and green stacked vertically with a thin outlined bracket on the left.",
+            "strength": "Flat solid color rectangles are neatly formed with straight, clean edges.",
+            "flaw": "The thin partial outline bracket on the left is misaligned and incomplete, making the layout feel unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "I was going for stacked vintage books but they came out as three flat colored blocks, and that thin bracket on the left is misaligned and incomplete.",
+          "elapsed_seconds": 764.5,
+          "cost_usd": 0.044,
+          "tokens": {
+            "input": 40247,
+            "cached": 1294512,
+            "written": 0,
+            "output": 3288,
+            "reasoning": 11042
+          },
+          "command": "auto-paint --harness opencode --model openrouter/meta/muse-glimmer-30b --effort high",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 255,
+          "video_seconds": 1157,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Dolphin leaping over waves",
+          "category": "Animals",
+          "image": "images/muse-glimmer-30b/xhigh.png",
+          "score": 5,
+          "judge": {
+            "description": "A white abstract blob with a small circle and a triangular point sits on a solid teal background.",
+            "strength": "High-contrast white-on-teal silhouette is clear and immediately legible.",
+            "flaw": "The shape is placed low and off-center, leaving excessive empty space that makes the composition feel unbalanced.",
+            "flaw_severity": "major"
+          },
+          "comment": "A white abstract blob with a small circle and a triangular point sits on a solid teal background.",
+          "elapsed_seconds": 584.4,
+          "cost_usd": 0.0515,
+          "tokens": {
+            "input": 127381,
+            "cached": 1181872,
+            "written": 0,
+            "output": 2523,
+            "reasoning": 10003
+          },
+          "command": "auto-paint --harness opencode --model openrouter/meta/muse-glimmer-30b --effort xhigh",
+          "mismatch": true,
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 387,
+          "video_seconds": 1289,
+          "video": "https://youtu.be/uBaQj_eJw5Y"
         }
       ]
     }
