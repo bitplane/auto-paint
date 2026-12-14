@@ -1,4 +1,43 @@
 {
+  "makers": {
+    "Alibaba": {
+      "logo": "logos/alibaba.svg"
+    },
+    "Anthropic": {
+      "logo": "logos/anthropic.svg"
+    },
+    "DeepSeek": {
+      "logo": "logos/deepseek.svg"
+    },
+    "Google": {
+      "logo": "logos/google.svg"
+    },
+    "Meta": {
+      "logo": "logos/meta.svg"
+    },
+    "MiniMax": {
+      "logo": "logos/minimax.svg"
+    },
+    "Moonshot": {
+      "logo": "logos/moonshot.svg"
+    },
+    "OpenAI": {
+      "logo": "logos/openai.svg"
+    },
+    "Tencent": {
+      "logo": "logos/tencent.svg"
+    },
+    "Thinking Machines": {},
+    "xAI": {
+      "logo": "logos/xai.svg"
+    },
+    "Xiaomi": {
+      "logo": "logos/xiaomi.svg"
+    },
+    "Z.ai": {
+      "logo": "logos/zai.svg"
+    }
+  },
   "models": [
     {
       "id": "gpt-6.1-terra",

@@ -35,7 +35,13 @@ def save(results):
 def check(results):
     """Every image the JSON names exists, and every image in site/images is named."""
     named = set()
+    makers = results.get("makers", {})
+    for maker, info in makers.items():
+        if info.get("logo") and not (SITE / info["logo"]).is_file():
+            raise ValueError(f"{maker}: missing logo {info['logo']}")
     for model in results["models"]:
+        if model["maker"] not in makers:
+            raise ValueError(f"{model['id']}: maker {model['maker']!r} is not under makers in results.json")
         if "released" in model and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", model["released"]):
             raise ValueError(f"{model['id']}: released must be YYYY-MM-DD")
         for run in model["runs"]:
@@ -143,6 +149,7 @@ def add(options):
         "paintrs_version": runs[0].paintrs_version,
         "runs": entries,
     }
+    results.setdefault("makers", {}).setdefault(maker, {})  # its logo, if any, is added by hand
     results["models"] = [m for m in results["models"] if m["id"] != model_id] + [
         {key: value for key, value in model.items() if value is not None}]
     save(results)

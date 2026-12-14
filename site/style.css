@@ -152,6 +152,16 @@ td .note { color: var(--muted); }
 }
 .provider[open] summary::before { content: "−"; }
 .provider-name { font-size: 26px; font-weight: bold; }
+/* Logos sit on a button-face tile, so dark ones still show on the teal desktop. */
+.logo { flex: none; object-fit: contain; }
+.provider summary .logo {
+  align-self: center;
+  padding: 3px;
+  background: var(--face);
+  border: 2px solid;
+  border-color: var(--light) var(--dark) var(--dark) var(--light);
+}
+td.maker .logo { vertical-align: -3px; margin-right: 6px; }
 .provider-meta { opacity: 0.85; }
 .provider summary:focus-visible { outline: 2px dotted #fff; outline-offset: 4px; }
 

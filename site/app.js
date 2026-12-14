@@ -73,6 +73,12 @@ function withVideo(button, run) {
     video ? el("a", { class: "watch-link", href: video, target: "_blank", rel: "noopener" }, "▶ Watch it draw") : null);
 }
 
+// The maker's logo, or nothing for a maker without one. The name always sits beside it, so it's decoration.
+function logo(maker, size) {
+  const src = makerInfo[maker]?.logo;
+  return src ? el("img", { class: "logo", src, alt: "", width: size, height: size }) : null;
+}
+
 function sum(runs, key) {
   return runs.some((run) => run[key] === undefined) ? undefined : runs.reduce((total, run) => total + run[key], 0);
 }
@@ -92,6 +98,7 @@ function sortedRuns(model) {
 }
 
 let models = [];
+let makerInfo = {};  // Maker name to {logo}, from results.json.
 let sortKey = "default";
 let ascending = false;
 const closed = new Set();
@@ -159,7 +166,7 @@ function render() {
   document.querySelector("#summary tbody").replaceChildren(...order.map((model) => el("tr", {},
     el("td", {}, el("a", { href: `#${model.id}` }, model.name),
       model.runs.length === EFFORTS.length ? null : el("span", { class: "note" }, ` (${model.runs.length} runs)`)),
-    el("td", {}, model.maker),
+    el("td", { class: "maker" }, logo(model.maker, 16), model.maker),
     ranking ? el("td", { class: "num" }, model.summary.place === undefined ? "—" : ordinal(model.summary.place)) : null,
     el("td", { class: "num" }, model.summary.score === undefined ? "—" : model.summary.score.toFixed(1)),
     el("td", { class: "num" }, duration(model.summary.time)),
@@ -178,6 +185,7 @@ function render() {
   document.getElementById("models").replaceChildren(...[...makers].map(([maker, group]) => {
     const section = el("details", { class: "provider", open: !closed.has(maker) },
       el("summary", {},
+        logo(maker, 24),
         el("span", { class: "provider-name" }, maker),
         el("span", { class: "provider-meta" },
           `${group.length} ${group.length === 1 ? "model" : "models"}`)),
@@ -462,6 +470,7 @@ function setup() {
       return Promise.all([response.json(), people]);
     })
     .then(([data, people]) => {
+      makerInfo = data.makers || {};
       ranking = people?.pictures?.length ? people : null;
       for (const entry of ranking?.pictures || []) ranked.set(entry.image, entry);
       models = data.models.map((model) => {
