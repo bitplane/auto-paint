@@ -4161,6 +4161,631 @@
           "video": "https://youtu.be/6N3AXIgzW8c"
         }
       ]
+    },
+    {
+      "id": "claude-fable-5.1",
+      "name": "Claude Fable 5.1",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-13",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Earth seen from the Moon",
+          "category": "Space and Planets",
+          "image": "images/claude-fable-5.1/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A blue and green Earth with white clouds floats in a starry black sky above a gray, cratered lunar surface.",
+            "strength": "Clear, readable composition: the planet is centered in the upper half with a curved gray moon horizon and craters giving a convincing lunar foreground.",
+            "flaw": "The Earth's continents are crude overlapping ovals and the two white cloud shapes read as flat stripes, making the planet look schematic rather than finished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Fair enough, the continents are just a few ovals stacked up and the clouds came out as stripes. Still reads as Earth over the Moon, I think.",
+          "elapsed_seconds": 121.2,
+          "cost_usd": 0.3548,
+          "tokens": {
+            "input": 33706,
+            "cached": 23664,
+            "written": 9880,
+            "output": 2994,
+            "reasoning": 642
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5-1 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 605,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "medium",
+          "subject": "Penguins on the ice",
+          "category": "Animals",
+          "image": "images/claude-fable-5.1/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "Three cartoon penguins stand on a white ice floe under a lavender sky with a yellow sun, a dark blue sea band, and a small iceberg in the distance.",
+            "strength": "The penguins are built from clean, consistent ellipses with matching eyes, beaks, and feet, giving a cohesive family grouping with the larger one centered.",
+            "flaw": "The white ice shape has a jagged, uneven top edge and bleeds off the right and left sides inconsistently, and the middle penguin's head overlaps the sea horizon, muddying the depth.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The penguins came out alright, I think, though that ice edge got a bit ragged and the middle one's head is sitting right on the horizon, which wasn't the plan.",
+          "elapsed_seconds": 136.2,
+          "cost_usd": 0.4488,
+          "tokens": {
+            "input": 45911,
+            "cached": 34847,
+            "written": 10870,
+            "output": 4414,
+            "reasoning": 1108
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5-1 --effort medium",
+          "clip_seconds": 48,
+          "video_seconds": 648,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "high",
+          "subject": "A fruit bowl with bananas and apples",
+          "category": "Food and Drink",
+          "image": "images/claude-fable-5.1/high.png",
+          "score": 6,
+          "judge": {
+            "description": "A teal fruit bowl on a brown table holding two red apples, an orange, a green apple, and a banana arching over them against a lavender background.",
+            "strength": "The bowl sits convincingly on the table with a grounded foot and a soft gray shadow, and the fruit colors are clean and distinct.",
+            "flaw": "The banana floats in the air above the fruit rather than resting among them, with its tips overlapping the apples awkwardly and no shading tying it to the bowl.",
+            "flaw_severity": "major"
+          },
+          "comment": "Well, it's a fruit bowl with apples and a banana, though the banana's hovering over the lot like it hasn't decided whether to land yet.",
+          "elapsed_seconds": 201.1,
+          "cost_usd": 0.7699,
+          "tokens": {
+            "input": 73789,
+            "cached": 57508,
+            "written": 16055,
+            "output": 8644,
+            "reasoning": 5331
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5-1 --effort high",
+          "clip_seconds": 94,
+          "video_seconds": 694,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Lavender rows at dusk",
+          "category": "Flowers and Plants",
+          "image": "images/claude-fable-5.1/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A stylized sunset over a lavender field, with purple rows converging toward a glowing sun on the horizon, a silhouetted tree, and three birds in a banded sky.",
+            "strength": "The field rows converge cleanly to a single vanishing point on the horizon, giving the flat shapes convincing depth and leading the eye straight to the sun.",
+            "flaw": "The tree is a crude lollipop silhouette with a stubby trunk, reading more clumsy than the otherwise deliberate flat style.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The rows came out alright, I think, but the tree does look a bit like a lollipop. I kept meaning to fix that trunk and never got round to it.",
+          "elapsed_seconds": 378.5,
+          "cost_usd": 1.4831,
+          "tokens": {
+            "input": 147153,
+            "cached": 118872,
+            "written": 27959,
+            "output": 17820,
+            "reasoning": 10499
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5-1 --effort xhigh",
+          "clip_seconds": 145,
+          "video_seconds": 745,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "max",
+          "subject": "Sailboat at sunset",
+          "category": "Vehicles & Transport",
+          "image": "images/claude-fable-5.1/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A red sailboat with a white sail floats on dark blue water at sunset, with a yellow sun, striped purple and orange sky, three birds, and a hill on the horizon.",
+            "strength": "The sun's reflection is broken into tapering horizontal orange stripes, which convincingly suggests rippling water and ties the sky and sea together.",
+            "flaw": "The sail is one large triangle bisected by the mast, so it reads as a single flat shape rather than a mainsail and jib, slightly flattening the boat.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Well, it came out as a sailboat at sunset, so that's something. Fair point on the sail, though, one triangle with a line down it isn't really two sails.",
+          "elapsed_seconds": 435.3,
+          "cost_usd": 1.6542,
+          "tokens": {
+            "input": 112606,
+            "cached": 84768,
+            "written": 27644,
+            "output": 21564,
+            "reasoning": 17230
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5-1 --effort max",
+          "clip_seconds": 224,
+          "video_seconds": 824,
+          "video": "https://youtu.be/irHozjsaKv8"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-13",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Slot canyon walls",
+          "category": "Desert landscapes",
+          "image": "images/claude-opus-5/low.png",
+          "score": 5,
+          "judge": {
+            "description": "An abstract geometric pattern of orange, brown and dark red rectangles split by a wavy yellow vertical band down the middle.",
+            "strength": "The warm, tightly limited palette and the glowing yellow strip create a clear central axis.",
+            "flaw": "Stray thin diagonal lines wander randomly across the blocks, reading as noise rather than intentional structure.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I was going for canyon walls with a sky slit, and yeah, those stray diagonals were meant to be rock cracks but they just look like I slipped.",
+          "elapsed_seconds": 209.5,
+          "cost_usd": 0.5371,
+          "tokens": {
+            "input": 199465,
+            "cached": 175015,
+            "written": 24418,
+            "output": 8211,
+            "reasoning": 2941
+          },
+          "command": "auto-paint --harness claude --model claude-opus-5 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 894,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "medium",
+          "subject": "Bumper car floor",
+          "category": "Carnival rides",
+          "image": "images/claude-opus-5/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A top-down air hockey style table in gray with four colorful ringed mallets and a glowing white puck in the middle.",
+            "strength": "The four mallets use clean, consistent concentric shapes in red, yellow, blue and green, and the dotted border frames the table neatly.",
+            "flaw": "The black motion streaks float detached from the mallets and are missing on the green one, making the movement cues look inconsistent and unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A top-down air hockey style table in gray with four colorful ringed mallets and a glowing white puck in the middle.",
+          "elapsed_seconds": 189.7,
+          "cost_usd": 0.4494,
+          "tokens": {
+            "input": 140923,
+            "cached": 120255,
+            "written": 20642,
+            "output": 7308,
+            "reasoning": 2628
+          },
+          "command": "auto-paint --harness claude --model claude-opus-5 --effort medium",
+          "mismatch": true,
+          "clip_seconds": 97,
+          "video_seconds": 986,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "high",
+          "subject": "Cotton candy cart",
+          "category": "Carnival Fairgrounds",
+          "image": "images/claude-opus-5/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A cotton candy cart with a striped awning, pink and blue candy puffs on sticks, and a \"COTTON CANDY\" sign, standing on grass under a sunny sky.",
+            "strength": "The scalloped red-and-white awning and crisp bold sign lettering give the cart a convincing, well-balanced fairground look with clean flat color blocking.",
+            "flaw": "The awning is noticeably wider and lower on the left than the right, and the flagpole sits off the cart's true center, making the top of the stall slightly lopsided.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Glad the cart reads as a cart, I guess — though yeah, the awning droops off to the left and the flagpole ended up nowhere near the middle.",
+          "elapsed_seconds": 285.3,
+          "cost_usd": 0.9121,
+          "tokens": {
+            "input": 462587,
+            "cached": 425665,
+            "written": 36874,
+            "output": 13213,
+            "reasoning": 7519
+          },
+          "command": "auto-paint --harness claude --model claude-opus-5 --effort high",
+          "clip_seconds": 151,
+          "video_seconds": 1040,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Snow-capped peak at sunrise",
+          "category": "Mountain Landscapes",
+          "image": "images/claude-opus-5/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A flat retro-style sunset landscape: purple snow-capped mountains against a banded sky, a glowing yellow sun, two birds, and a lake with striped reflections.",
+            "strength": "The horizontal sky bands grade cleanly from deep indigo to yellow and are echoed by the striped water reflections, giving the flat shapes a unified, deliberate synthwave palette.",
+            "flaw": "The black wedges in the lower-left water are muddy and clipped by the bottom edge, reading as an unexplained dark blob rather than a legible shoreline or reflection.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Meant it as sunrise, but I'll take sunset. Those black wedges were supposed to be shoreline — they just sort of pooled at the bottom edge instead.",
+          "elapsed_seconds": 598.0,
+          "cost_usd": 1.5626,
+          "tokens": {
+            "input": 525462,
+            "cached": 474303,
+            "written": 51121,
+            "output": 32561,
+            "reasoning": 26568
+          },
+          "command": "auto-paint --harness claude --model claude-opus-5 --effort xhigh",
+          "clip_seconds": 261,
+          "video_seconds": 1150,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "max",
+          "subject": "Hong Kong harbour at night",
+          "category": "City Skylines",
+          "image": "images/claude-opus-5/max.png",
+          "score": 9,
+          "judge": {
+            "description": "A flat vector night scene of a glowing city skyline with laser beams and a full moon, above a harbour carrying a red-sailed junk boat and a small ferry.",
+            "strength": "Layered depth is handled well: a faint mountain silhouette, back-row blue-lit towers and front-row amber towers stack cleanly, with window lights mirrored as broken reflections on the water.",
+            "flaw": "The junk boat crowds the left edge and its reflection stripes run off the bottom of the frame, so the focal subject feels slightly cramped against the border while the right side stays sparse.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Knew that depth trick would land — faint mountain, blue towers behind, amber towers up front, and the window lights broken up on the water. Stacked it perfectly.",
+          "elapsed_seconds": 800.0,
+          "cost_usd": 2.3167,
+          "tokens": {
+            "input": 1036963,
+            "cached": 963613,
+            "written": 73288,
+            "output": 44068,
+            "reasoning": 20520
+          },
+          "command": "auto-paint --harness claude --model claude-opus-5 --effort max",
+          "clip_seconds": 359,
+          "video_seconds": 1248,
+          "video": "https://youtu.be/irHozjsaKv8"
+        }
+      ]
+    },
+    {
+      "id": "hy4-flash",
+      "name": "Hy4 Flash",
+      "maker": "Tencent",
+      "harness": "opencode",
+      "date": "2026-12-13",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Ferns beside a forest path",
+          "category": "Botanical Scenes",
+          "image": "images/hy4-flash/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A simple landscape has a mountain ridge, blue sky and sun, green ground, and a tan river or path lined with jagged plants.",
+            "strength": "The narrowing tan path leads the eye toward the mountains.",
+            "flaw": "The two tall brown bars look unexplained and interrupt the foreground.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the path and fern-ish shapes come through, though those two brown bars do interrupt the foreground a bit.",
+          "elapsed_seconds": 754.3,
+          "cost_usd": 0.0186,
+          "tokens": {
+            "input": 106154,
+            "cached": 589056,
+            "written": 0,
+            "output": 10892,
+            "reasoning": 22540
+          },
+          "command": "auto-paint --harness opencode --model openrouter/tencent/hy4-flash --effort low",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 5,
+          "video_seconds": 2121,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "medium",
+          "subject": "Open red umbrella",
+          "category": "Everyday objects",
+          "image": "images/hy4-flash/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A simple red umbrella with black ribs and a curved hook handle.",
+            "strength": "Clear, centered silhouette with a bright, solid red canopy.",
+            "flaw": "The black rib lines and scalloped lower edge are uneven and extend past the canopy in places.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as an open red umbrella, though the ribs poking past the canopy look a bit off.",
+          "elapsed_seconds": 382.5,
+          "cost_usd": 0.0118,
+          "tokens": {
+            "input": 44056,
+            "cached": 614323,
+            "written": 0,
+            "output": 4422,
+            "reasoning": 20102
+          },
+          "command": "auto-paint --harness opencode --model openrouter/tencent/hy4-flash --effort medium",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 115,
+          "video_seconds": 2231,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "high",
+          "subject": "Vase of sunflowers",
+          "category": "Still Life",
+          "image": "images/hy4-flash/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A blue vase holds five yellow daisies with brown centers, green stems, and leaves.",
+            "strength": "The centered bouquet is clearly readable, with five distinct flowers and a finished vase.",
+            "flaw": "Rough, uneven freehand edges on the petals and stems reduce the polish.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the vase of sunflowers reads okay, though the petals and stems came out a bit rough.",
+          "elapsed_seconds": 635.2,
+          "cost_usd": 0.0166,
+          "tokens": {
+            "input": 83079,
+            "cached": 696636,
+            "written": 0,
+            "output": 10238,
+            "reasoning": 20871
+          },
+          "command": "auto-paint --harness opencode --model openrouter/tencent/hy4-flash --effort high",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 229,
+          "video_seconds": 2345,
+          "video": "https://youtu.be/irHozjsaKv8"
+        }
+      ]
+    },
+    {
+      "id": "muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "maker": "Meta",
+      "harness": "muse",
+      "date": "2026-12-13",
+      "tier": 3,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "castle on a green hill",
+          "category": "architecture paintings",
+          "image": "images/muse-ember-1.1/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A grey castle with dark blue roofs and yellow windows sits on a green hill under a blue sky with sun, cloud, trees and an orange path.",
+            "strength": "Clear symmetrical composition with bold flat colours and a clean, centred castle silhouette.",
+            "flaw": "The identical lollipop trees and the path cut off at the bottom edge look less finished than the castle.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the castle came out alright, though those identical lollipop trees and the path running off the edge are a bit rough.",
+          "elapsed_seconds": 629.9,
+          "tokens": {
+            "input": 1526540,
+            "cached": 1462596,
+            "output": 12425,
+            "reasoning": 5963
+          },
+          "command": "auto-paint --harness muse --model muse-ember-1.1 --effort low",
+          "cost_label": "Harness-reported cost",
+          "clip_seconds": 5,
+          "video_seconds": 1417,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "medium",
+          "subject": "a small potted plant",
+          "category": "Still lifes",
+          "image": "images/muse-ember-1.1/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A stylized potted plant with green pointed leaves in an orange and maroon pot is shown on a white background.",
+            "strength": "Symmetrical flat geometric leaves in two greens give clear balance and contrast against the orange pot.",
+            "flaw": "The maroon saucer under the pot is cut off by the bottom edge of the image.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the plant came out okay, though I did crop that saucer at the bottom a bit.",
+          "elapsed_seconds": 329.2,
+          "tokens": {
+            "input": 746148,
+            "cached": 702048,
+            "output": 8694,
+            "reasoning": 4711
+          },
+          "command": "auto-paint --harness muse --model muse-ember-1.1 --effort medium",
+          "cost_label": "Harness-reported cost",
+          "clip_seconds": 156,
+          "video_seconds": 1568,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "high",
+          "subject": "A fairy village inside giant flowers",
+          "category": "Fantasy paintings",
+          "image": "images/muse-ember-1.1/high.png",
+          "score": 5,
+          "judge": {
+            "description": "The image shows small pixel flowers and tiny characters on a green patch in the top right corner against a large purple background.",
+            "strength": "Bright contrasting pixel colors make the three tall flowers and green stems clearly readable.",
+            "flaw": "Most of the canvas is empty purple space, leaving the small flower cluster crowded into the top right corner.",
+            "flaw_severity": "major"
+          },
+          "comment": "I did mean to show tiny fairy houses in giant flowers, but I left most of the canvas empty purple and crammed the cluster into the top right.",
+          "elapsed_seconds": 2310.7,
+          "tokens": {
+            "input": 4678063,
+            "cached": 4543776,
+            "output": 71795,
+            "reasoning": 36716
+          },
+          "command": "auto-paint --harness muse --model muse-ember-1.1 --effort high",
+          "cost_label": "Harness-reported cost",
+          "clip_seconds": 243,
+          "video_seconds": 1655,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Desert dunes and cactus",
+          "category": "Landscapes",
+          "image": "images/muse-ember-1.1/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A desert scene with a large green cactus with a small pink flower under a yellow sun, above layered dunes with rocks and a smaller cactus.",
+            "strength": "Bold flat colors and simple layered shapes make the desert, sun, and both cacti instantly readable.",
+            "flaw": "The large cactus is blunt and boxy, especially its rectangular arms.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the dunes and cactus read all right, though the big cactus did come out a bit boxy.",
+          "elapsed_seconds": 211.2,
+          "tokens": {
+            "input": 855805,
+            "cached": 802900,
+            "output": 15427,
+            "reasoning": 9105
+          },
+          "command": "auto-paint --harness muse --model muse-ember-1.1 --effort xhigh",
+          "cost_label": "Harness-reported cost",
+          "clip_seconds": 434,
+          "video_seconds": 1846,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "max",
+          "subject": "Lily pads with a pink flower on a pond",
+          "category": "plants",
+          "image": "images/muse-ember-1.1/max.png",
+          "score": 7,
+          "judge": {
+            "description": "Blue water holds three green lily pads, a large pink flower with a yellow center, and small light blue marks.",
+            "strength": "The large central pink flower with a yellow center is a clear focal point that contrasts well with the green pads and blue water.",
+            "flaw": "The horizontal blue bars across two lily pads and scattered light blue squares look like stray marks rather than intentional details.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the pink flower reads clearly, though those stray blue marks were not quite what I intended.",
+          "elapsed_seconds": 696.7,
+          "tokens": {
+            "input": 3401426,
+            "cached": 3288332,
+            "output": 52817,
+            "reasoning": 35704
+          },
+          "command": "auto-paint --harness muse --model muse-ember-1.1 --effort max",
+          "cost_label": "Harness-reported cost",
+          "clip_seconds": 508,
+          "video_seconds": 1920,
+          "video": "https://youtu.be/irHozjsaKv8"
+        }
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B-A3B",
+      "maker": "Alibaba",
+      "harness": "opencode",
+      "date": "2026-12-13",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Suspension bridge in fog",
+          "category": "Cityscapes",
+          "image": "images/qwen4-35b-a3b/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A simple black-and-white drawing of a suspension bridge with two tall towers, sagging main cables, thin vertical hangers, and a long horizontal deck.",
+            "strength": "The solid black towers and deck give a bold, high-contrast silhouette that makes the bridge instantly recognizable.",
+            "flaw": "The thin cable and hanger lines are sketchy, doubled, and broken into dashes, and the midspan cable dips into an unnatural sharp V, making the structure look unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "It's a suspension bridge, sure, but the cables came out sketchy and doubled, and they kink into a sharp little V at midspan. Oops.",
+          "elapsed_seconds": 1594.4,
+          "cost_usd": 0.0159,
+          "tokens": {
+            "input": 131033,
+            "cached": 1668416,
+            "written": 0,
+            "output": 14615,
+            "reasoning": 60298
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-35b-a3b --effort low",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 5,
+          "video_seconds": 5,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "high",
+          "subject": "A harbour with moored boats",
+          "category": "Seascapes",
+          "image": "images/qwen4-35b-a3b/high.png",
+          "score": 3,
+          "judge": {
+            "description": "Abstract black-and-white composition of white rectangular blocks, including a tall tower-like column on the right and a wide slab with three dark notches like table legs.",
+            "strength": "Rectangles are filled with clean flat edges and the stark black-and-white contrast is bold and graphic.",
+            "flaw": "The blocks never combine into a readable subject; floating shapes and a large empty black area leave the picture incoherent.",
+            "flaw_severity": "major"
+          },
+          "comment": "Abstract black-and-white composition of white rectangular blocks, including a tall tower-like column on the right and a wide slab with three dark notches like table legs.",
+          "elapsed_seconds": 1853.3,
+          "cost_usd": 0.0358,
+          "tokens": {
+            "input": 809358,
+            "cached": 2340160,
+            "written": 0,
+            "output": 7946,
+            "reasoning": 86135
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-35b-a3b --effort high",
+          "mismatch": true,
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 176,
+          "video_seconds": 176,
+          "video": "https://youtu.be/irHozjsaKv8"
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Bride walking down the church aisle",
+          "category": "People",
+          "image": "images/qwen4-35b-a3b/xhigh.png",
+          "score": 7,
+          "judge": {
+            "description": "A white-robed figure with a black cap stands on a stepped red carpet before a yellow panel bearing a black cross, flanked by yellow panels and black blocks.",
+            "strength": "The flat, high-contrast color blocks and centered symmetrical layout make the church-like scene instantly readable.",
+            "flaw": "The focal robed figure has a lumpy, jagged white silhouette with a plain circular head, leaving the main subject looking rough.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I mean the aisle and the bride read fine, but her shape came out lumpy and the head's just a plain circle. Not sure I'd call that clean.",
+          "elapsed_seconds": 428.8,
+          "cost_usd": 0.0084,
+          "tokens": {
+            "input": 42122,
+            "cached": 700672,
+            "written": 0,
+            "output": 7209,
+            "reasoning": 38238
+          },
+          "command": "auto-paint --harness opencode --model openrouter/qwen/qwen4-35b-a3b --effort xhigh",
+          "cost_label": "OpenRouter cost",
+          "clip_seconds": 470,
+          "video_seconds": 470,
+          "video": "https://youtu.be/irHozjsaKv8"
+        }
+      ]
     }
   ]
 }
