@@ -381,11 +381,12 @@ function openRun(model, run) {
 }
 
 // The page's tabs. Each has its own address; a model's or a picture's address opens Models.
-const TABS = ["ranking", "models"];
+const TABS = ["ranking", "models", "dropped"];
 let currentTab = "ranking";
 
 function showTab(tab) {
   currentTab = tab;
+  if (tab === "dropped") loadDropped();
   for (const part of document.querySelectorAll("[data-tab]")) {
     if (part.getAttribute("role") === "tab") {
       part.setAttribute("aria-selected", String(part.dataset.tab === tab));
@@ -393,6 +394,52 @@ function showTab(tab) {
       part.hidden = part.dataset.tab !== tab;
     }
   }
+}
+
+// The Dropped tab: loaded the first time it's opened, since most visitors never will.
+let droppedLoading = null;
+
+function loadDropped() {
+  droppedLoading ??= fetch("dropped.json")
+    .then((response) => {
+      if (!response.ok) throw new Error(`dropped.json: HTTP ${response.status}`);
+      return response.json();
+    })
+    .then((data) => document.getElementById("dropped").replaceChildren(...data.models.map(droppedWindow)))
+    .catch((error) => {
+      document.getElementById("dropped").replaceChildren(el("p", { class: "loading" }, `Could not load: ${error.message}`));
+    });
+}
+
+function droppedWindow(model) {
+  return el("section", { class: "window model", id: `dropped-${model.id}`, "aria-labelledby": `dropped-${model.id}-title` },
+    el("h2", { class: "titlebar" },
+      el("span", { id: `dropped-${model.id}-title` }, model.name),
+      el("span", { class: "meta" }, `${model.maker} · ${model.via} · dropped ${day(model.dropped)}`)),
+    el("div", { class: "pane" },
+      el("p", { class: "dropped-why" }, logo(model.maker, 20), model.why),
+      ...model.runs.map((run) => droppedRun(model, run))));
+}
+
+function droppedRun(model, run) {
+  const heading = [run.effort ? `${effortName(run.effort)} effort` : "Default effort",
+    run.attempt > 1 ? `, try ${run.attempt}` : "", run.subject ? `: ${run.subject}` : ""].join("");
+  const speaker = (line) => ({
+    model: model.name,
+    reviewer: `${model.name}, shown it blind`,
+    provider: line.name,
+    harness: "auto-paint",
+  })[line.who];
+  return el("article", { class: `scene${run.image ? "" : " no-picture"}${run.counted ? " counted" : ""}` },
+    run.image ? el("span", { class: "frame" },
+      el("img", { src: run.image, alt: run.subject || "", width: 720, height: 480, loading: "lazy" })) : null,
+    el("div", { class: "dialogue" },
+      el("h3", {}, heading),
+      // A speaker's name only where the speaker changes, as in a script.
+      ...run.lines.map((line, i) => line.who === "stage"
+        ? el("p", { class: "stage" }, `(${line.text}.)`)
+        : el("p", { class: `line ${line.who}` },
+          speaker(line) === speaker(run.lines[i - 1] || {}) ? null : [el("b", {}, speaker(line)), " "], line.text))));
 }
 
 function showHash() {

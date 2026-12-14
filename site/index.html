@@ -13,7 +13,7 @@
   <header class="window site" aria-labelledby="intro-title">
     <h1 class="titlebar" id="intro-title"><span>Auto Paint</span></h1>
     <nav class="tabs" role="tablist" aria-label="Pages">
-      <a role="tab" href="#ranking" data-tab="ranking">Ranking</a><a role="tab" href="#models" data-tab="models">Models</a>
+      <a role="tab" href="#ranking" data-tab="ranking">Ranking</a><a role="tab" href="#models" data-tab="models">Models</a><a role="tab" href="#dropped" data-tab="dropped">Dropped</a>
     </nav>
     <div class="pane intro" data-tab="ranking">
       <a class="screenshot" href="https://github.com/bitplane/paintrs"><img src="paintrs.png" width="822" height="640" alt="Paintrs, a Windows 98 style paint program, with a drawing of a house, a tree and a smiling sun"></a>
@@ -24,6 +24,9 @@
     </div>
     <div class="pane tab-lede" data-tab="models" hidden>
       <p>Every model tested, grouped by maker, with every picture it drew. Times are wall-clock, costs are estimates at API prices, and each run gets a random subject, so small differences are mostly luck.</p>
+    </div>
+    <div class="pane tab-lede" data-tab="dropped" hidden>
+      <p>Models that couldn't finish enough pictures to be ranked: their failed runs, in their own words. After each run, a fresh session of the same model was shown the picture without being told what it was meant to be.</p>
     </div>
   </header>
 
@@ -78,6 +81,10 @@
     <button type="button" id="collapse-all">Collapse all</button>
   </div>
   <div id="models"><p class="loading">Loading results…</p></div>
+  </div>
+
+  <div class="tab" data-tab="dropped" hidden>
+    <div id="dropped"><p class="loading">Loading…</p></div>
   </div>
 </main>
 

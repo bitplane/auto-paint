@@ -52,9 +52,19 @@ def check(results):
             named.add(run["image"])
             if not (SITE / run["image"]).is_file():
                 raise ValueError(f"{model['id']}: missing {run['image']}")
+    # Dropped models' pictures are listed in dropped.json instead.
+    dropped = SITE / "dropped.json"
+    if dropped.is_file():
+        for model in json.loads(dropped.read_text(encoding="utf-8"))["models"]:
+            for run in model["runs"]:
+                if run.get("image"):
+                    named.add(run["image"])
+                    if not (SITE / run["image"]).is_file():
+                        raise ValueError(f"dropped {model['id']}: missing {run['image']}")
     for path in (SITE / "images").rglob("*"):
         if path.is_file() and path.relative_to(SITE).as_posix() not in named:
-            raise ValueError(f"{path.relative_to(SITE)} is not in results.json; delete it")
+            listed = "dropped.json" if path.relative_to(SITE / "images").parts[0] == "dropped" else "results.json"
+            raise ValueError(f"{path.relative_to(SITE)} is not in {listed}; delete it")
 
 
 def started(directory):

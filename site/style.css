@@ -280,6 +280,24 @@ td.maker .logo { vertical-align: -3px; margin-right: 6px; }
   font-weight: bold;
 }
 
+/* The Dropped tab: each failed run as a picture beside its dialogue. */
+.dropped-why { margin: 0 0 18px; max-width: 75ch; }
+.dropped-why .logo { vertical-align: -4px; margin-right: 8px; }
+.scene { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 20px; padding: 16px 0; border-top: 1px solid var(--rule); }
+.scene.no-picture { grid-template-columns: minmax(0, 1fr); }
+.scene .frame { align-self: start; line-height: 0; }
+.scene .frame img { width: 100%; height: auto; border: 1px solid var(--pane-edge); box-shadow: 4px 4px 0 rgba(6, 90, 96, 0.25); }
+.scene h3 { margin: 0 0 8px; font-size: 16px; }
+.scene p { margin: 0 0 8px; max-width: 70ch; }
+.scene .line b { font-weight: bold; }
+.scene .line b::after { content: ":"; }
+.scene .reviewer b, .scene .provider b, .scene .harness b { color: var(--muted); }
+.scene .provider, .scene .harness { font-family: "Liberation Mono", Consolas, monospace; font-size: 14px; }
+.scene .provider b, .scene .harness b { font-family: "Liberation Sans", Arial, Helvetica, sans-serif; font-size: 15px; }
+.scene .stage { color: var(--muted); font-style: italic; }
+.scene.counted h3::after { content: " (finished)"; color: var(--muted); font-weight: normal; }
+@media (max-width: 700px) { .scene { grid-template-columns: minmax(0, 1fr); } }
+
 /* Run details. */
 dialog {
   width: min(820px, calc(100vw - 24px));
