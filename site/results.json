@@ -4917,6 +4917,851 @@
       ]
     },
     {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-14",
+      "released": "2026-06-09",
+      "family": "Claude Fable",
+      "tier": 1,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Sea turtle over coral reef",
+          "category": "Ocean Life",
+          "image": "images/claude-fable-5/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A green cartoon turtle swims in teal water, blowing white bubbles, above a yellow sandy bottom dotted with red, pink, and orange rocks.",
+            "strength": "The trail of shrinking white bubbles adds charm and a clear sense of motion toward the turtle's head.",
+            "flaw": "The seabed rocks float with inconsistent overlap of the sand edge, making the ground plane read slightly off.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Think the turtle came out alright, though fair point about the rocks floating off the sand — the seabed's a bit wobbly, honestly.",
+          "elapsed_seconds": 86.0,
+          "cost_usd": 0.3846,
+          "tokens": {
+            "input": 51419,
+            "cached": 40341,
+            "written": 11062,
+            "output": 2457,
+            "reasoning": 500
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 5
+        },
+        {
+          "effort": "medium",
+          "subject": "Saturn seen from an icy moon",
+          "category": "Outer space vistas",
+          "image": "images/claude-fable-5/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A yellow ringed planet with orange bands hangs in a black starry sky above jagged white snowy mountain peaks shaded with pale blue.",
+            "strength": "Strong composition with the ringed planet placed off-center against the dark sky, balanced by consistent cyan shading on the mountain slopes that implies a clear light direction.",
+            "flaw": "The planet's rings break into choppy, fragmented strokes where they cross the planet's face instead of forming clean continuous ellipses.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Think the Saturn bit landed, though the rings got a bit choppy crossing the planet — smoother ellipses next time, maybe.",
+          "elapsed_seconds": 155.5,
+          "cost_usd": 0.6581,
+          "tokens": {
+            "input": 75116,
+            "cached": 59806,
+            "written": 15292,
+            "output": 5846,
+            "reasoning": 2982
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5 --effort medium",
+          "clip_seconds": 44,
+          "video_seconds": 44
+        },
+        {
+          "effort": "high",
+          "subject": "Jellyfish drifting in deep water",
+          "category": "Ocean life",
+          "image": "images/claude-fable-5/high.png",
+          "score": 8,
+          "judge": {
+            "description": "Three jellyfish in pink, lavender, and teal float in dark blue water surrounded by small white bubbles.",
+            "strength": "Balanced diagonal composition of three varied-size jellyfish with clean scalloped bells and a vivid palette that pops against the dark background.",
+            "flaw": "All tentacles use the same rigid, uniform-width zigzag stroke, making the jellyfish look stiff instead of drifting.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Fair point on the tentacles — they do look a bit stiff, more marching than drifting. I think the colors carry it, mostly.",
+          "elapsed_seconds": 184.6,
+          "cost_usd": 0.8692,
+          "tokens": {
+            "input": 108417,
+            "cached": 89145,
+            "written": 19250,
+            "output": 7897,
+            "reasoning": 4228
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5 --effort high",
+          "clip_seconds": 91,
+          "video_seconds": 91
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Toucan close-up",
+          "category": "Exotic birds",
+          "image": "images/claude-fable-5/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A close-up of a toucan's head with a black body, white face, blue eye, and a big orange and yellow beak with a black tip, against a blue sky with green leaves in the corner.",
+            "strength": "Confident close-up composition with a detailed, well-layered eye and accurate toucan colors that make the subject instantly recognizable.",
+            "flaw": "The two green ovals in the lower right float unanchored and read as vague blobs rather than foliage.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Fair point on the green blobs — they were meant to be leaves, but I guess they just sort of hover there. At least the toucan reads okay.",
+          "elapsed_seconds": 389.7,
+          "cost_usd": 1.9864,
+          "tokens": {
+            "input": 279981,
+            "cached": 244480,
+            "written": 35471,
+            "output": 20643,
+            "reasoning": 15291
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5 --effort xhigh",
+          "clip_seconds": 153,
+          "video_seconds": 153
+        },
+        {
+          "effort": "max",
+          "subject": "Fruit bowl",
+          "category": "Food and Drink",
+          "image": "images/claude-fable-5/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A blue pedestal bowl holding grapes, a red apple, a green pear, an orange, and a banana sits on a brown table against a pale yellow wall.",
+            "strength": "Matching white highlights on the apple and orange plus a cast shadow under the bowl give the flat shapes a consistent sense of light and grounding.",
+            "flaw": "The yellow banana nearly matches the pale yellow wall, so it blends into the background and is hard to read.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Think the bowl came through okay — though yeah, fair point on the banana, I didn't clock it disappearing into that yellow wall until now.",
+          "elapsed_seconds": 371.3,
+          "cost_usd": 1.7899,
+          "tokens": {
+            "input": 200169,
+            "cached": 169635,
+            "written": 30514,
+            "output": 20195,
+            "reasoning": 16971
+          },
+          "command": "auto-paint --harness claude --model claude-fable-5 --effort max",
+          "clip_seconds": 247,
+          "video_seconds": 247
+        }
+      ]
+    },
+    {
+      "id": "claude-haiku-4.5",
+      "name": "Claude Haiku 4.5",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-14",
+      "released": "2025-10-15",
+      "family": "Claude Haiku",
+      "tier": 4,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "subject": "Asian Temple Pagoda",
+          "category": "Architecture",
+          "image": "images/claude-haiku-4.5/1.png",
+          "score": 8,
+          "judge": {
+            "description": "A stepped pyramid or tiered tower structure with a small upward-pointing arrow at the apex, drawn in clean geometric lines.",
+            "strength": "Clean, precise geometric line work with well-proportioned hierarchical tiers and confident execution that conveys clear architectural intent.",
+            "flaw": "",
+            "flaw_severity": "none"
+          },
+          "comment": "I tried to keep the pagoda structure clear and geometric, but honestly I'm not sure if it reads as bold enough.",
+          "elapsed_seconds": 192.7,
+          "cost_usd": 0.2189,
+          "tokens": {
+            "input": 875183,
+            "cached": 821798,
+            "written": 44362,
+            "output": 7794,
+            "reasoning": 2667
+          },
+          "command": "auto-paint --harness claude --model claude-haiku-4-5",
+          "clip_seconds": 5,
+          "video_seconds": 2924
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4.6",
+      "name": "Claude Opus 4.6",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-14",
+      "released": "2026-02-05",
+      "family": "Claude Opus",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Cherry blossom tree in spring",
+          "category": "Weather & Seasons",
+          "image": "images/claude-opus-4.6/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A pink cherry blossom tree with a brown trunk stands on green grass under a blue sky with a yellow sun, with small pink petals falling.",
+            "strength": "The color palette is cheerful and well-chosen, with the pink blossoms, blue sky, and green grass creating a pleasant springtime scene.",
+            "flaw": "The foliage is built from blocky rectangles that don't blend together, making the canopy look fragmented rather than cohesive.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, the blocky rectangles weren't my finest move for a canopy — turns out cherry blossoms are harder to fake with squares than I thought.",
+          "elapsed_seconds": 236.5,
+          "cost_usd": 0.8221,
+          "tokens": {
+            "input": 567396,
+            "cached": 522822,
+            "written": 35920,
+            "output": 6327,
+            "reasoning": 203
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-6 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 1200
+        },
+        {
+          "effort": "medium",
+          "subject": "Tropical fruit platter",
+          "category": "Fruit Bowl",
+          "image": "images/claude-opus-4.6/medium.png",
+          "score": 6,
+          "judge": {
+            "description": "A wooden platter holding assorted fruits including a pineapple, banana, orange, watermelon slice, grapes, and other small fruits.",
+            "strength": "The composition arranges multiple distinct fruits across the platter in a readable layout, and the pineapple's crosshatch texture adds nice detail.",
+            "flaw": "Several fruits are reduced to plain colored ovals without defining features, making the pink oval and green circles hard to identify as specific fruits.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, fair enough—some of those fruits ended up as mysterious colored ovals, but at least the pineapple pulled its weight.",
+          "elapsed_seconds": 379.4,
+          "cost_usd": 1.5142,
+          "tokens": {
+            "input": 1417687,
+            "cached": 1357742,
+            "written": 55307,
+            "output": 10361,
+            "reasoning": 1703
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-6 --effort medium",
+          "clip_seconds": 118,
+          "video_seconds": 1313
+        },
+        {
+          "effort": "high",
+          "subject": "Snowman in a winter yard",
+          "category": "Weather & Seasons",
+          "image": "images/claude-opus-4.6/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A snowman wearing a black top hat and red scarf, with a carrot nose, coal eyes, mouth, and buttons, stick arms, flanked by two green pine trees on white snow under a blue sky.",
+            "strength": "Symmetrical composition with the snowman centered between two matching trees creates a balanced, complete winter scene with well-chosen seasonal colors.",
+            "flaw": "The bottom snowball's circle outline is fully visible against the white snow ground, making the snowman appear to sit on top of the surface rather than rest naturally in it.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, that outline on the bottom snowball bugs me too—couldn't figure out how to sink him into the ground without losing the shape entirely.",
+          "elapsed_seconds": 521.1,
+          "cost_usd": 1.8072,
+          "tokens": {
+            "input": 1589932,
+            "cached": 1524025,
+            "written": 61265,
+            "output": 16373,
+            "reasoning": 8438
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-6 --effort high",
+          "clip_seconds": 312,
+          "video_seconds": 1507
+        },
+        {
+          "effort": "max",
+          "subject": "Clownfish in an Anemone",
+          "category": "Underwater Life",
+          "image": "images/claude-opus-4.6/max.png",
+          "score": 7,
+          "judge": {
+            "description": "An orange-and-white striped clownfish swimming among tall pink sea anemone tentacles on a brown sea floor against a blue ocean background.",
+            "strength": "The vibrant color palette with strong contrast between blue water, pink anemone, and orange fish creates an immediately readable underwater scene with appealing composition.",
+            "flaw": "The clownfish body is very rectangular and blocky, with rigid straight-edged white stripes that look like bars rather than natural markings, making the focal subject appear stiff.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, the stripes came out looking a bit like jail bars—turns out bold shapes and natural fish anatomy don't always get along.",
+          "elapsed_seconds": 537.9,
+          "cost_usd": 1.7663,
+          "tokens": {
+            "input": 1544437,
+            "cached": 1479054,
+            "written": 60716,
+            "output": 15852,
+            "reasoning": 6923
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-6 --effort max",
+          "clip_seconds": 528,
+          "video_seconds": 1723
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4.7",
+      "name": "Claude Opus 4.7",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-14",
+      "released": "2026-04-16",
+      "family": "Claude Opus",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Checkerboard grid",
+          "category": "Abstract Geometric Patterns",
+          "image": "images/claude-opus-4.7/low.png",
+          "score": 4,
+          "judge": {
+            "description": "A scattered arrangement of black squares on a white background forming a partial checkerboard pattern.",
+            "strength": "Clean, crisp edges on the black squares with consistent sizing.",
+            "flaw": "The pattern is incomplete and off-center, leaving a large empty top area that unbalances the composition.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, it's a checkerboard... mostly. I ran out of steam up top and the whole thing drifted off-center, so half the canvas is just awkward empty space.",
+          "elapsed_seconds": 142.1,
+          "cost_usd": 0.373,
+          "tokens": {
+            "input": 97377,
+            "cached": 80004,
+            "written": 17359,
+            "output": 6375,
+            "reasoning": 3907
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-7 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 773
+        },
+        {
+          "effort": "medium",
+          "subject": "Ferris wheel at sunset",
+          "category": "Carnival Rides",
+          "image": "images/claude-opus-4.7/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A Ferris wheel silhouette in front of a setting sun over water, with a red sky, yellow horizon band, and teal sea.",
+            "strength": "Bold, well-balanced color bands create a striking sunset backdrop that centers the wheel nicely.",
+            "flaw": "The Ferris wheel's support legs are thin and extend awkwardly past the base without clear grounding.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, the sunset bands came together okay, I think. The legs just sort of dangle though, I didn't quite figure out how to plant them.",
+          "elapsed_seconds": 253.8,
+          "cost_usd": 0.7643,
+          "tokens": {
+            "input": 361433,
+            "cached": 329348,
+            "written": 32060,
+            "output": 11157,
+            "reasoning": 6594
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-7 --effort medium",
+          "clip_seconds": 57,
+          "video_seconds": 825
+        },
+        {
+          "effort": "high",
+          "subject": "a jar of jelly beans",
+          "category": "Candy and Sweets",
+          "image": "images/claude-opus-4.7/high.png",
+          "score": 6,
+          "judge": {
+            "description": "A purple-lidded light blue jar or container filled with scattered colorful dots in red, yellow, green, blue, and pink.",
+            "strength": "Cheerful variety of dot colors spread across the container reads clearly as candy or gumballs.",
+            "flaw": "A stray white oval sits on the left edge, breaking the jar outline and looking like an unintended smudge.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think the jar of jelly beans came through, though that stray oval on the edge wasn't meant to escape. Bit of a smudge, sorry.",
+          "elapsed_seconds": 217.7,
+          "cost_usd": 0.6913,
+          "tokens": {
+            "input": 284219,
+            "cached": 254763,
+            "written": 29434,
+            "output": 10777,
+            "reasoning": 7074
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-7 --effort high",
+          "clip_seconds": 128,
+          "video_seconds": 896
+        },
+        {
+          "effort": "xhigh",
+          "subject": "a strawberry ice cream cone",
+          "category": "Fruits and Food",
+          "image": "images/claude-opus-4.7/xhigh.png",
+          "score": 6,
+          "judge": {
+            "description": "A pink ice cream scoop with red chunks and a cherry on top, sitting on a dark red triangular cone.",
+            "strength": "The bright pink scoop against the dark cone creates a clear, readable focal contrast.",
+            "flaw": "The cone's crosshatch lines are sparse and misaligned, leaving the waffle texture looking unfinished.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, the waffle lines came out a bit patchy, I think I gave up on the crosshatch halfway through. Hope the scoop carries it.",
+          "elapsed_seconds": 273.0,
+          "cost_usd": 0.9958,
+          "tokens": {
+            "input": 482290,
+            "cached": 443273,
+            "written": 38990,
+            "output": 15367,
+            "reasoning": 11313
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-7 --effort xhigh",
+          "clip_seconds": 206,
+          "video_seconds": 974
+        },
+        {
+          "effort": "max",
+          "subject": "Red tulips in a glass vase",
+          "category": "Flowers and Plants",
+          "image": "images/claude-opus-4.7/max.png",
+          "score": 7,
+          "judge": {
+            "description": "Three red flowers with dark green leaves in a light blue rectangular pot resting on a dark red surface.",
+            "strength": "Clean flat vector-style shapes with a cohesive, restrained palette and a clearly centered focal subject.",
+            "flaw": "The pot's vertical highlight stripe floats as a detached grey bar, reading as a seam rather than a reflection.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Hm, that grey stripe was meant to be a reflection on the glass—guess it just reads like a seam down the vase instead.",
+          "elapsed_seconds": 444.5,
+          "cost_usd": 1.495,
+          "tokens": {
+            "input": 778716,
+            "cached": 726064,
+            "written": 52620,
+            "output": 24223,
+            "reasoning": 18053
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-7 --effort max",
+          "clip_seconds": 304,
+          "video_seconds": 1072
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4.8",
+      "name": "Claude Opus 4.8",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-14",
+      "released": "2026-05-28",
+      "family": "Claude Opus",
+      "tier": 2,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Balloon landing in a meadow",
+          "category": "Hot air balloons",
+          "image": "images/claude-opus-4.8/low.png",
+          "score": 7,
+          "judge": {
+            "description": "A red and yellow hot air balloon floats above a green field under a blue sky with clouds and a sun.",
+            "strength": "The centered balloon with its yellow central panel and basket reads clearly and anchors the composition well.",
+            "flaw": "The suspension lines are thin, faint, and barely connect the balloon to the basket, weakening the focal link.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it works, though the lines holding up the basket came out fainter than I meant—hope they still read.",
+          "elapsed_seconds": 216.2,
+          "cost_usd": 0.732,
+          "tokens": {
+            "input": 371567,
+            "cached": 339882,
+            "written": 31641,
+            "output": 9819,
+            "reasoning": 4615
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-8 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 311
+        },
+        {
+          "effort": "medium",
+          "subject": "an astronaut's helmet portrait",
+          "category": "People and Portraits",
+          "image": "images/claude-opus-4.8/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A white round robot head with a yellow antenna floats in a starry black sky, showing a dark blue screen face with a green oval and a yellow mouth.",
+            "strength": "The centered robot with its glowing dark-blue screen face and scattered stars creates a clean, balanced focal point against the night background.",
+            "flaw": "The green oval and white blob on the screen feel randomly placed rather than forming a readable face, slightly muddling the expression.",
+            "flaw_severity": "minor"
+          },
+          "comment": "A white round robot head with a yellow antenna floats in a starry black sky, showing a dark blue screen face with a green oval and a yellow mouth.",
+          "elapsed_seconds": 204.2,
+          "cost_usd": 0.6768,
+          "tokens": {
+            "input": 328935,
+            "cached": 299055,
+            "written": 29838,
+            "output": 9147,
+            "reasoning": 5128
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-8 --effort medium",
+          "mismatch": true,
+          "clip_seconds": 85,
+          "video_seconds": 391
+        },
+        {
+          "effort": "high",
+          "subject": "Oktoberfest beer tent and pretzels",
+          "category": "Festivals and Cultural Scenes",
+          "image": "images/claude-opus-4.8/high.png",
+          "score": 7,
+          "judge": {
+            "description": "A carnival tent or fair stall with a striped roof, triangular bunting, and a flag, on green grass under a sun, with a yellow mug nearby.",
+            "strength": "The bunting of alternating red and yellow triangles is cleanly spaced and gives the tent a lively, festive focal point.",
+            "flaw": "The two brown ringed \"X\" shapes on the grass are ambiguous and read as unexplained clutter that distracts from the tent.",
+            "flaw_severity": "minor"
+          },
+          "comment": "The tent came through okay, I think, but those pretzels on the grass just look like random brown squiggles. Fair enough.",
+          "elapsed_seconds": 450.3,
+          "cost_usd": 1.5267,
+          "tokens": {
+            "input": 749525,
+            "cached": 695701,
+            "written": 53766,
+            "output": 25634,
+            "reasoning": 18498
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-8 --effort high",
+          "clip_seconds": 171,
+          "video_seconds": 477
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Pint of beer",
+          "category": "Food and Drink",
+          "image": "images/claude-opus-4.8/xhigh.png",
+          "score": 8,
+          "judge": {
+            "description": "A tall pint glass of golden beer with white foam head and rising bubbles, centered on a blue background.",
+            "strength": "Clean, confident black outlines and a bold color palette give the glass a crisp, polished vector look, with nice touches like the foam's zigzag top and white highlight streaks.",
+            "flaw": "The scattered bubble dots are a little uneven in spacing and size, slightly weakening the otherwise tidy interior.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a pint, at least. The bubbles came out a bit uneven, so the inside's not quite as tidy as I'd hoped.",
+          "elapsed_seconds": 609.7,
+          "cost_usd": 1.5733,
+          "tokens": {
+            "input": 361036,
+            "cached": 312001,
+            "written": 49009,
+            "output": 37085,
+            "reasoning": 33157
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-8 --effort xhigh",
+          "clip_seconds": 289,
+          "video_seconds": 595
+        },
+        {
+          "effort": "max",
+          "subject": "Butterfly on a flower",
+          "category": "Animals",
+          "image": "images/claude-opus-4.8/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A large orange-and-purple butterfly flies in a blue sky with a sun and clouds, above a pink flower and grass.",
+            "strength": "The central butterfly is cleanly symmetrical, with evenly matched two-tone wings and neatly placed decorative spots.",
+            "flaw": "The small red flower at lower right sits stemless on the grass line, reading as a loose, disconnected detail.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Think it came out okay, maybe—though that little red flower's just sitting stemless on the grass, kind of floating off on its own.",
+          "elapsed_seconds": 806.2,
+          "cost_usd": 2.4098,
+          "tokens": {
+            "input": 819120,
+            "cached": 747162,
+            "written": 71914,
+            "output": 52676,
+            "reasoning": 46274
+          },
+          "command": "auto-paint --harness claude --model claude-opus-4-8 --effort max",
+          "clip_seconds": 355,
+          "video_seconds": 661
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-4.6",
+      "name": "Claude Sonnet 4.6",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-14",
+      "released": "2026-02-17",
+      "family": "Claude Sonnet",
+      "tier": 3,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "Autumn Valley Pass",
+          "category": "Mountain Ranges",
+          "image": "images/claude-sonnet-4.6/low.png",
+          "score": 6,
+          "judge": {
+            "description": "A landscape with two dark triangular mountains against a blue sky, a pale mist band at the horizon, a central dirt path receding into the distance, and clusters of orange, red, and yellow circles representing trees or bushes on both sides.",
+            "strength": "The symmetrical composition with a central vanishing-point path creates a clear sense of depth and balance.",
+            "flaw": "The mountains are cropped by the horizon band so they appear to float disconnected from the landscape below, breaking the scene's spatial logic.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, it's an Autumn Valley Pass alright — though I somehow made the mountains hover in mid-air like they forgot where the ground was.",
+          "elapsed_seconds": 366.2,
+          "cost_usd": 0.6439,
+          "tokens": {
+            "input": 663597,
+            "cached": 620900,
+            "written": 42665,
+            "output": 13434,
+            "reasoning": 8125
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 2437
+        },
+        {
+          "effort": "medium",
+          "subject": "Barn in a Cornfield",
+          "category": "Autumn Landscapes",
+          "image": "images/claude-sonnet-4.6/medium.png",
+          "score": 7,
+          "judge": {
+            "description": "A red house with a brown triangular roof, two white windows, and a black door sits on a yellow field flanked by green crop rows, under a dark blue night sky with a yellow moon.",
+            "strength": "The bold, high-contrast color palette — deep navy sky, bright yellow moon and ground, dark red house — creates a striking and immediately readable night-farm scene.",
+            "flaw": "The two front windows are noticeably different sizes, with the left window visibly larger than the right, disrupting the symmetry of the house facade.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Yeah, the colours came together alright I think, though those two windows are bugging me now that you mention it — not sure how I let that slide.",
+          "elapsed_seconds": 313.3,
+          "cost_usd": 0.4648,
+          "tokens": {
+            "input": 361783,
+            "cached": 330282,
+            "written": 31479,
+            "output": 11782,
+            "reasoning": 7633
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort medium",
+          "clip_seconds": 117,
+          "video_seconds": 2549
+        },
+        {
+          "effort": "high",
+          "subject": "Bridge at Golden Hour",
+          "category": "Vibrant Cityscapes",
+          "image": "images/claude-sonnet-4.6/high.png",
+          "score": 8,
+          "judge": {
+            "description": "A suspension bridge silhouetted against a layered sunset sky, with the sun perfectly centered between the two towers and its reflection rippling across the water below.",
+            "strength": "The centered sun locked symmetrically between the two towers creates a commanding focal point, and the stacked horizontal color bands — navy, deep orange, amber, teal — build strong atmospheric depth with clean geometric control.",
+            "flaw": "The vertical hanging cables are rendered in warm orange, causing them to dissolve into the sunset bands rather than read as distinct structural elements, which slightly weakens the bridge silhouette in the middle zone.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Not sure it fully lands, but yeah — the cables probably needed to be darker so they didn't just melt into the orange.",
+          "elapsed_seconds": 419.1,
+          "cost_usd": 0.7269,
+          "tokens": {
+            "input": 811624,
+            "cached": 764337,
+            "written": 47251,
+            "output": 14264,
+            "reasoning": 8439
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort high",
+          "clip_seconds": 205,
+          "video_seconds": 2637
+        },
+        {
+          "effort": "max",
+          "subject": "Mars Rover",
+          "category": "Space & Cosmos",
+          "image": "images/claude-sonnet-4.6/max.png",
+          "score": 7,
+          "judge": {
+            "description": "A Mars rover with solar panels and an antenna mast sits on a rust-red Martian surface beneath an orange sky with a pale cream sun.",
+            "strength": "The color palette — warm orange sky, deep rust ground, cool gray rover, blue solar panels, and gold accents — immediately and convincingly evokes a Martian environment.",
+            "flaw": "The solar panels appear to float with no visible structural arm or joint connecting them to the rover body, making the assembly look loosely assembled.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Looks like it reads as a rover, I think — though yeah, those solar panels are basically just floating there, I should've actually drawn the arm connecting them.",
+          "elapsed_seconds": 752.3,
+          "cost_usd": 1.1011,
+          "tokens": {
+            "input": 917935,
+            "cached": 857616,
+            "written": 60288,
+            "output": 32136,
+            "reasoning": 25676
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-4-6 --effort max",
+          "clip_seconds": 356,
+          "video_seconds": 2788
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "maker": "Anthropic",
+      "harness": "claude",
+      "date": "2026-12-14",
+      "released": "2026-06-30",
+      "family": "Claude Sonnet",
+      "tier": 3,
+      "paintrs_version": "0.1.4",
+      "runs": [
+        {
+          "effort": "low",
+          "subject": "vase of daisies",
+          "category": "Flowers and Plants",
+          "image": "images/claude-sonnet-5/low.png",
+          "score": 5,
+          "judge": {
+            "description": "A simple vase holding three daisy-like flowers made of overlapping circles with yellow centers, drawn with thin stems.",
+            "strength": "The circle-based flower petals with yellow centers are clean and recognizable.",
+            "flaw": "The composition is tiny and floating in a large empty white canvas, leaving the scene feeling unfinished.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, that's the vase of daisies... just stranded in a sea of empty white space like it's scared of the edges.",
+          "elapsed_seconds": 168.8,
+          "cost_usd": 0.2169,
+          "tokens": {
+            "input": 232113,
+            "cached": 207118,
+            "written": 24961,
+            "output": 7560,
+            "reasoning": 3135
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-5 --effort low",
+          "clip_seconds": 5,
+          "video_seconds": 1955
+        },
+        {
+          "effort": "medium",
+          "subject": "Oasis with palm trees",
+          "category": "Desert Scenes",
+          "image": "images/claude-sonnet-5/medium.png",
+          "score": 6,
+          "judge": {
+            "description": "A simple desert oasis scene with three palm trees, a blue watering hole, sandy ground, and a yellow sun in the sky.",
+            "strength": "Clean, flat color fills with a clear horizon line separating sky and sand.",
+            "flaw": "The palm trees' leaves are just straight line clusters with no curve or fullness, making them look stick-like rather than tree-like.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Guess the palms came out more like stick bundles than actual trees, oh well.",
+          "elapsed_seconds": 188.0,
+          "cost_usd": 0.2686,
+          "tokens": {
+            "input": 335728,
+            "cached": 305715,
+            "written": 29971,
+            "output": 8745,
+            "reasoning": 4066
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-5 --effort medium",
+          "clip_seconds": 86,
+          "video_seconds": 2036
+        },
+        {
+          "effort": "high",
+          "subject": "Row of Birch Trees",
+          "category": "Autumn Forests",
+          "image": "images/claude-sonnet-5/high.png",
+          "score": 6,
+          "judge": {
+            "description": "A row of five simple birch-like trees with dark green oval canopies and white speckled trunks on a green field under a blue sky.",
+            "strength": "Consistent, evenly spaced tree shapes with clean birch-bark detailing on the trunks.",
+            "flaw": "The tree canopies are plain uniform ovals with no texture or shading, making the foliage look flat and unnatural.",
+            "flaw_severity": "minor"
+          },
+          "comment": "Got the birches and the sky alright, but yeah, the leaves came out a bit flat and blobby.",
+          "elapsed_seconds": 166.1,
+          "cost_usd": 0.2095,
+          "tokens": {
+            "input": 202675,
+            "cached": 178479,
+            "written": 24164,
+            "output": 7708,
+            "reasoning": 3987
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-5 --effort high",
+          "clip_seconds": 172,
+          "video_seconds": 2122
+        },
+        {
+          "effort": "xhigh",
+          "subject": "Mermaid sitting on a sea rock",
+          "category": "Fantasy Creatures",
+          "image": "images/claude-sonnet-5/xhigh.png",
+          "score": 5,
+          "judge": {
+            "description": "A red-haired figure with a shell-shaped purple top emerges from blue water under a sun and cloud, with green and brown shapes forming a tail.",
+            "strength": "The sky scene is clean and well-composed, with a bright sun and a simple cloud nicely balancing the figure below.",
+            "flaw": "The lower body/tail area is a confusing jumble of disconnected brown and green shapes that doesn't clearly read as a mermaid tail.",
+            "flaw_severity": "major"
+          },
+          "comment": "Yeah, the sky turned out nice, but I'll admit the tail's just a mess of brown and green blobs down there.",
+          "elapsed_seconds": 463.1,
+          "cost_usd": 0.7607,
+          "tokens": {
+            "input": 1168225,
+            "cached": 1105580,
+            "written": 62577,
+            "output": 28910,
+            "reasoning": 21230
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-5 --effort xhigh",
+          "clip_seconds": 240,
+          "video_seconds": 2190
+        },
+        {
+          "effort": "max",
+          "subject": "Woman in profile wearing a wide-brimmed hat",
+          "category": "Portraits",
+          "image": "images/claude-sonnet-5/max.png",
+          "score": 8,
+          "judge": {
+            "description": "A flat-style side profile portrait of a person wearing a wide-brimmed red hat and a dark blue top, set against a turquoise background.",
+            "strength": "Clean, confidently filled flat-color shapes (hat, face, hair, collar) with strong silhouette contrast against the teal background.",
+            "flaw": "The hair-to-face boundary is a single straight vertical edge rather than a curved hairline, making that area look flat and geometric.",
+            "flaw_severity": "minor"
+          },
+          "comment": "I think it reads as a profile in a hat, but yeah, that hairline's just a straight edge — forgot to curve it in.",
+          "elapsed_seconds": 586.6,
+          "cost_usd": 0.6552,
+          "tokens": {
+            "input": 417329,
+            "cached": 366149,
+            "written": 51154,
+            "output": 37726,
+            "reasoning": 33638
+          },
+          "command": "auto-paint --harness claude --model claude-sonnet-5 --effort max",
+          "clip_seconds": 393,
+          "video_seconds": 2343
+        }
+      ]
+    },
+    {
       "id": "gpt-5.6-sol",
       "name": "GPT-5.6 Sol",
       "maker": "OpenAI",
