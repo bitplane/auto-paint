@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Underwater Worlds",
+      "Outer Space",
+      "Cityscapes and Architecture",
+      "Animals and Wildlife",
+      "Fantasy Realms",
+      "Food and Drinks",
+      "Vehicles and Machines",
+      "Portraits and Characters",
+      "Abstract Patterns"
+    ],
+    "selected": "Underwater Worlds",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 806,
+      "thinking_tokens": 764,
+      "total_tokens": 1335
+    }
+  },
+  "idea": {
+    "candidates": [
+      "yellow submarine near sea rocks",
+      "sunken shipwreck on the seabed",
+      "glowing jellyfish in dark water",
+      "clownfish by a coral reef",
+      "sea turtle under sunbeams",
+      "open treasure chest on the ocean floor",
+      "deep-sea anglerfish with a glowing lure",
+      "sunken temple ruins in a kelp forest"
+    ],
+    "opening": "Let's paint a sunken shipwreck on the seabed.",
+    "selected": "sunken shipwreck on the seabed",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 2184,
+      "thinking_tokens": 1868,
+      "total_tokens": 2837
+    }
+  },
+  "model": "gemini-4-neon-high"
+}

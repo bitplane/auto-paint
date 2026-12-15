@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Marine life",
+      "Outer space",
+      "Wild animals",
+      "Urban cityscapes",
+      "Fantasy worlds",
+      "Still life",
+      "Abstract patterns",
+      "Cultural festivals",
+      "Character portraits"
+    ],
+    "selected": "Character portraits",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 495,
+      "output_tokens": 1014,
+      "thinking_tokens": 941,
+      "total_tokens": 1509
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Astronaut in a reflective helmet",
+      "Bearded pirate captain",
+      "Chef in a tall white toque",
+      "Cyberpunk hacker with a glowing visor",
+      "Medieval knight in full armor",
+      "Victorian detective holding a pipe",
+      "Vintage deep-sea diver",
+      "Wizard in a starry pointed hat"
+    ],
+    "opening": "How about a cyberpunk hacker with a glowing visor?",
+    "selected": "Cyberpunk hacker with a glowing visor",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 619,
+      "output_tokens": 2169,
+      "thinking_tokens": 1869,
+      "total_tokens": 2788
+    }
+  },
+  "model": "gemini-3.8-flash-high"
+}

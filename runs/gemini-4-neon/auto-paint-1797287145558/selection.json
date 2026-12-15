@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Wildlife and animals",
+      "Cityscapes and architecture",
+      "Outer space and cosmos",
+      "Underwater worlds",
+      "Fantasy and mythology",
+      "Still life and food",
+      "Vehicles and transportation",
+      "Portraits and characters",
+      "Abstract and geometric art"
+    ],
+    "selected": "Portraits and characters",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 317,
+      "thinking_tokens": 270,
+      "total_tokens": 846
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a chef tossing pizza dough",
+      "a friendly tin robot",
+      "a diver in a brass helmet",
+      "a jazz saxophonist in profile",
+      "a witch flying on a broomstick",
+      "a smiling scarecrow in a field",
+      "a detective with a magnifying glass",
+      "a samurai beneath a red sun"
+    ],
+    "opening": "Let me paint a detective with a magnifying glass.",
+    "selected": "a detective with a magnifying glass",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 1269,
+      "thinking_tokens": 1071,
+      "total_tokens": 1924
+    }
+  },
+  "model": "gemini-4-neon-medium"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife",
+      "Architecture",
+      "Seascapes",
+      "Cityscapes",
+      "Abstract compositions",
+      "Fantasy scenes",
+      "Botanical studies"
+    ],
+    "selected": "Fantasy scenes",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006414,
+      "input_tokens": 352,
+      "output_tokens": 38,
+      "reasoning_tokens": 76
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon over a castle",
+      "Enchanted forest",
+      "Wizard's tower",
+      "Mermaid lagoon",
+      "Floating islands",
+      "Giant mushroom village",
+      "Phoenix rising",
+      "Crystal cave"
+    ],
+    "opening": "I'm painting a mermaid resting in a moonlit lagoon.",
+    "selected": "Mermaid lagoon",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0008006,
+      "input_tokens": 218,
+      "output_tokens": 170,
+      "reasoning_tokens": 26
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

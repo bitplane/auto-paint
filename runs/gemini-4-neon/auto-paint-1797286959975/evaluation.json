@@ -1,0 +1,28 @@
+{
+  "description": "A penguin slides on its belly across a floating ice floe in teal water, with two icebergs and a yellow sun in the background.",
+  "flaw": "The penguin's raised flipper looks like a blunt black rectangle rather than a tapered wing.",
+  "flaw_severity": "minor",
+  "intended_subject": "A penguin sliding on an ice floe",
+  "line": "Yeah, I wasn't quite sure about that flipper either—it definitely came out a bit too blocky.",
+  "matches": true,
+  "model": "gemini-4-neon-low",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean geometric shapes and cohesive cool colors with effective shading on the ice floe and icebergs.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 581,
+      "thinking_tokens": 445,
+      "total_tokens": 3810
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 767,
+      "output_tokens": 367,
+      "thinking_tokens": 335,
+      "total_tokens": 1134
+    }
+  }
+}

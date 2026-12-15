@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 258.633,
+  "options": {
+    "effort": "medium",
+    "harness": "agy",
+    "model": "gemini-4-neon"
+  },
+  "paintrs_version": "0.1.4"
+}

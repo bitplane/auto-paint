@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 847.262,
+  "options": {
+    "effort": "low",
+    "harness": "opencode",
+    "model": "openrouter/deepseek/deepseek-v4.1-flash-1017"
+  },
+  "paintrs_version": "0.1.4"
+}

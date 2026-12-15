@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still life arrangements",
+      "Abstract compositions",
+      "Cityscapes",
+      "Seascapes",
+      "Wildlife scenes",
+      "Floral studies",
+      "Fantasy worlds",
+      "Outer space vistas"
+    ],
+    "selected": "Wildlife scenes",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002053425,
+      "input_tokens": 334,
+      "output_tokens": 43,
+      "reasoning_tokens": 326
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in the snow",
+      "Elephants at a waterhole",
+      "Heron in the shallows",
+      "Stag in a pine clearing",
+      "Penguins on an ice floe",
+      "Owl under a full moon",
+      "Sea turtle on a reef",
+      "Bear catching a salmon"
+    ],
+    "opening": "Two elephants drinking side by side as the sun goes down.",
+    "selected": "Elephants at a waterhole",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00931095,
+      "input_tokens": 459,
+      "output_tokens": 313,
+      "reasoning_tokens": 1712
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

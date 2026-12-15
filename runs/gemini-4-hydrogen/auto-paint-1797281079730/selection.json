@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Underwater Worlds",
+      "Outer Space",
+      "Cityscapes & Skylines",
+      "Animals & Wildlife",
+      "Fantasy Worlds",
+      "Food & Treats",
+      "Vehicles & Transport",
+      "Festive Celebrations",
+      "Abstract Geometry"
+    ],
+    "selected": "Animals & Wildlife",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 557,
+      "thinking_tokens": 476,
+      "total_tokens": 1086
+    }
+  },
+  "idea": {
+    "candidates": [
+      "red fox in snow",
+      "toucan on a rainforest branch",
+      "pod of whales at sunset",
+      "barn owl in moonlight",
+      "sea turtle over coral reef",
+      "giraffe by an acacia tree",
+      "kingfisher over a pond",
+      "penguins on an ice floe"
+    ],
+    "opening": "Time for a tall giraffe standing next to an acacia tree.",
+    "selected": "giraffe by an acacia tree",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 976,
+      "thinking_tokens": 767,
+      "total_tokens": 1630
+    }
+  },
+  "model": "gemini-4-hydrogen-high"
+}

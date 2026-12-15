@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/z-ai/glm-5.4",
+  "usage": {
+    "cache_read_tokens": 124288,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.13361888,
+    "input_tokens": 23300,
+    "output_tokens": 4867,
+    "reasoning_tokens": 10743
+  }
+}

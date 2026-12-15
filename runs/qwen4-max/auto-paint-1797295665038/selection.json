@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Flowers and Gardens",
+      "Still Life",
+      "Abstract Patterns",
+      "Outer Space",
+      "Fantasy Worlds"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00274455,
+      "input_tokens": 333,
+      "output_tokens": 41,
+      "reasoning_tokens": 490
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky point",
+      "Sailboats at sunset",
+      "Palm tree beach",
+      "Storm waves on a cliff",
+      "Fishing harbour at dawn",
+      "Whale tail under the moon",
+      "Cliffside village by the sea",
+      "Arctic icebergs"
+    ],
+    "opening": "Fishing boats and tall masts mirrored in flat water at sunrise.",
+    "selected": "Fishing harbour at dawn",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0060306,
+      "input_tokens": 458,
+      "output_tokens": 206,
+      "reasoning_tokens": 1052
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

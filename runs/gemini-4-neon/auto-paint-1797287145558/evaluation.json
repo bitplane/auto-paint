@@ -1,0 +1,28 @@
+{
+  "description": "A detective in a brown fedora and trench coat holds up a magnifying glass showing a fingerprint against a yellow circle on a dark blue background.",
+  "flaw": "The flat brown patch on the left side of the trench coat looks stiff and slightly awkward compared to the clean geometric shapes elsewhere.",
+  "flaw_severity": "minor",
+  "intended_subject": "A noir detective in a fedora and trench coat holding a magnifying glass",
+  "line": "I guess he reads as a detective, though that flat brown patch on the coat did come out looking a little stiff.",
+  "matches": true,
+  "model": "gemini-4-neon-medium",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The large yellow spotlight circle frames the detective and magnifying glass in a bold, well-balanced composition with strong color contrast.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 1548,
+      "thinking_tokens": 1410,
+      "total_tokens": 4777
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 781,
+      "output_tokens": 636,
+      "thinking_tokens": 602,
+      "total_tokens": 1417
+    }
+  }
+}

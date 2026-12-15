@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Exotic Wildlife",
+      "Cosmic Space Scenes",
+      "Underwater Worlds",
+      "Whimsical Fantasy Realms",
+      "Vibrant Cityscapes",
+      "Culinary Delights",
+      "Retro Vehicles",
+      "Abstract Geometric Art",
+      "Botanical Gardens"
+    ],
+    "selected": "Abstract Geometric Art",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 54,
+      "thinking_tokens": 0,
+      "total_tokens": 583
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A cubist guitar still life",
+      "A Bauhaus geometric face",
+      "A triangle mountain sunset",
+      "A stained glass cathedral window",
+      "An origami crane in flight",
+      "A Mondrian city grid",
+      "A geometric desert cactus",
+      "A faceted owl portrait"
+    ],
+    "opening": "How about we draw a geometric desert cactus?",
+    "selected": "A geometric desert cactus",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 181,
+      "thinking_tokens": 0,
+      "total_tokens": 835
+    }
+  },
+  "model": "gemini-4-argon-medium"
+}

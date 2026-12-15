@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wildlife and Animals",
+      "Cityscapes and Architecture",
+      "Outer Space and Planets",
+      "Underwater Worlds",
+      "Food and Still Life",
+      "Fantasy and Mythology",
+      "Vehicles and Machines",
+      "Botanicals and Gardens",
+      "Abstract Geometry and Patterns"
+    ],
+    "selected": "Abstract Geometry and Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 87,
+      "thinking_tokens": 0,
+      "total_tokens": 616
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bauhaus shapes composition",
+      "Moroccan mosaic tiles",
+      "concentric rainbow ripples",
+      "Mondrian colour grid",
+      "isometric cube illusion",
+      "stained glass rosette",
+      "retro chevron waves",
+      "overlapping translucent circles"
+    ],
+    "opening": "I'll put together a tumbling isometric cube illusion.",
+    "selected": "isometric cube illusion",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 176,
+      "thinking_tokens": 0,
+      "total_tokens": 831
+    }
+  },
+  "model": "gemini-4-carbon-low"
+}

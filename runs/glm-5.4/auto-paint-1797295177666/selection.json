@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Animals and Wildlife",
+      "Landscapes and Nature",
+      "People and Portraits",
+      "Fantasy Creatures",
+      "Vehicles and Transport",
+      "Buildings and Cityscapes",
+      "Flowers and Gardens",
+      "Food and Drink",
+      "Abstract Patterns",
+      "Outer Space and Sci-Fi"
+    ],
+    "selected": "Landscapes and Nature",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0014842,
+      "input_tokens": 309,
+      "output_tokens": 55,
+      "reasoning_tokens": 184
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A snowy mountain peak at sunrise",
+      "A desert with cacti",
+      "A waterfall into a forest pool",
+      "Terraced rice fields in mist",
+      "A lavender field at sunset",
+      "A lighthouse on a cliff",
+      "An autumn forest path",
+      "A tropical beach with palms"
+    ],
+    "opening": "A curved sandy beach with two leaning palms and bright turquoise water.",
+    "selected": "A tropical beach with palms",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0102664,
+      "input_tokens": 422,
+      "output_tokens": 222,
+      "reasoning_tokens": 1977
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.4"
+}

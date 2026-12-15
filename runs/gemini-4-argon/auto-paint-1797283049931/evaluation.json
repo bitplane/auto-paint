@@ -1,0 +1,28 @@
+{
+  "description": "A volcano erupts at night under a crescent moon, sending glowing lava streams down its slopes and lightning-filled ash clouds into the starry sky above dark water.",
+  "flaw": "Stray thin black outline strokes remain visible across the volcano slopes and inner peaks, along with a dark gap bordering the ash cloud against the sky bands.",
+  "flaw_severity": "minor",
+  "intended_subject": "Erupting volcano at night",
+  "line": "I hope it holds together okay, though I clearly missed covering up those stray black lines on the slopes and that gap around the ash cloud.",
+  "matches": true,
+  "model": "gemini-4-argon-high",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Layered concentric color bands around the crater and multi-toned lava streams with water reflections create a vivid, dramatic glow.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 826,
+      "thinking_tokens": 680,
+      "total_tokens": 4055
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 782,
+      "output_tokens": 449,
+      "thinking_tokens": 413,
+      "total_tokens": 1231
+    }
+  }
+}

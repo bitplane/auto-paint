@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wildlife and Animals",
+      "Urban Architecture",
+      "Space and Sci-Fi",
+      "Underwater Worlds",
+      "Food and Still Life",
+      "Fantasy Realms",
+      "Vehicles and Transport",
+      "Abstract Patterns",
+      "Festivals and Carnivals"
+    ],
+    "selected": "Underwater Worlds",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 84,
+      "thinking_tokens": 0,
+      "total_tokens": 613
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a coral reef with clownfish",
+      "a yellow submarine in the deep",
+      "a sunken pirate ship",
+      "glowing jellyfish in dark water",
+      "a sea turtle over a kelp forest",
+      "a giant octopus near an anchor",
+      "a blue whale under sunbeams",
+      "a treasure chest on the seabed"
+    ],
+    "opening": "Let's draw a yellow submarine in the deep.",
+    "selected": "a yellow submarine in the deep",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 191,
+      "thinking_tokens": 0,
+      "total_tokens": 844
+    }
+  },
+  "model": "gemini-4-argon-low"
+}

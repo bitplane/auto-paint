@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/minimax/minimax-m4",
+  "usage": {
+    "cache_read_tokens": 3055036,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.4776784000000001,
+    "input_tokens": 42846,
+    "output_tokens": 20945,
+    "reasoning_tokens": 72813
+  }
+}

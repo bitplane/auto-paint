@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Mountain Landscapes",
+      "Ocean Seascapes",
+      "City Skylines",
+      "Human Portraits",
+      "Wild Animals",
+      "Flowers and Gardens",
+      "Still Life Objects",
+      "Abstract Geometry",
+      "Outer Space",
+      "Mythical Creatures"
+    ],
+    "selected": "Mountain Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001568925,
+      "input_tokens": 333,
+      "output_tokens": 46,
+      "reasoning_tokens": 210
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy twin peaks at sunrise",
+      "Erupting volcano at night",
+      "Misty terraced rice hills",
+      "Red desert mesas",
+      "Alpine lake with pine trees",
+      "Winding mountain pass road",
+      "Green sheep hills",
+      "Jagged peaks under aurora"
+    ],
+    "opening": "A grey road looping in hairpins up a brown rocky slope.",
+    "selected": "Winding mountain pass road",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00190665,
+      "input_tokens": 459,
+      "output_tokens": 194,
+      "reasoning_tokens": 99
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

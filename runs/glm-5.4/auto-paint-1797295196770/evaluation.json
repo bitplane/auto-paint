@@ -1,0 +1,30 @@
+{
+  "description": "A simple underwater scene with orange and blue fish, bubbles, green seaweed, colorful coral, a starfish and light rays over a sandy floor.",
+  "flaw": "The light rays are hard-edged diagonal bands that read as pasted stripes rather than light, and the purple rock is clipped by the right edge.",
+  "flaw_severity": "minor",
+  "intended_subject": "Coral reef with tropical fish",
+  "line": "I think the reef and fish came through okay. The light rays do look more like tape than light, and I hadn't noticed the purple rock running off the edge.",
+  "matches": true,
+  "model": "openrouter/z-ai/glm-5.4",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clear focal point: the large striped orange fish sits center-stage, framed by seaweed and coral along a balanced sandy floor.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0065384,
+      "input_tokens": 1056,
+      "output_tokens": 105,
+      "reasoning_tokens": 1045
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0052254,
+      "input_tokens": 555,
+      "output_tokens": 45,
+      "reasoning_tokens": 966
+    }
+  }
+}

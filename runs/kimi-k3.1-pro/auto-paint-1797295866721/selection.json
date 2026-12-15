@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits and People",
+      "Animals and Wildlife",
+      "Floral and Botanical Art",
+      "Still Life",
+      "Cityscapes and Architecture",
+      "Seascapes and Marine Life",
+      "Fantasy and Mythology",
+      "Space and Astronomy",
+      "Abstract Art"
+    ],
+    "selected": "Space and Astronomy",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00210774,
+      "input_tokens": 394,
+      "output_tokens": 62,
+      "reasoning_tokens": 188
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet over a moon",
+      "Rocket launch at night",
+      "Astronaut on the Moon",
+      "Solar eclipse over mountains",
+      "Comet over an observatory",
+      "Spiral galaxy",
+      "Satellite above Earth",
+      "Mars rover at sunset"
+    ],
+    "opening": "I'll paint a rocket climbing through stars on an orange plume.",
+    "selected": "Rocket launch at night",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00526575,
+      "input_tokens": 505,
+      "output_tokens": 276,
+      "reasoning_tokens": 361
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.1-pro"
+}

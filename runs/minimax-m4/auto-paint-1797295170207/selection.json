@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals",
+      "Architecture",
+      "Vehicles",
+      "Food",
+      "Space Scenes",
+      "Fantasy Worlds",
+      "Abstract Designs"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 264,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0014229,
+      "input_tokens": 216,
+      "output_tokens": 33,
+      "reasoning_tokens": 366
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert dunes at sunset",
+      "Snowy mountain valley",
+      "Tropical beach",
+      "Autumn forest lake",
+      "Rolling green countryside",
+      "Red rock canyon",
+      "Volcanic island",
+      "Rice terraces at dawn"
+    ],
+    "opening": "I'll stack warm red cliffs around a narrow blue river.",
+    "selected": "Red rock canyon",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0020677,
+      "input_tokens": 217,
+      "output_tokens": 199,
+      "reasoning_tokens": 406
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

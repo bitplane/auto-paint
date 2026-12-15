@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Life",
+      "Animals",
+      "Architecture",
+      "Cityscapes",
+      "Seascapes",
+      "Botanical Art",
+      "Fantasy Scenes",
+      "Abstract Designs"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 476,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0003277,
+      "input_tokens": 4,
+      "output_tokens": 37,
+      "reasoning_tokens": 60
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse at dusk",
+      "Tropical lagoon",
+      "Fishing harbor",
+      "Shipwreck in a storm",
+      "Coral reef",
+      "Iceberg bay",
+      "Sailboat at sunset",
+      "Rocky tide pool"
+    ],
+    "opening": "I'll set a small sailboat in front of a huge orange sun.",
+    "selected": "Sailboat at sunset",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001889,
+      "input_tokens": 206,
+      "output_tokens": 205,
+      "reasoning_tokens": 345
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Tropical Landscapes",
+      "Underwater Worlds",
+      "Cosmic Scenes",
+      "Wildlife Portraits",
+      "Bustling Cityscapes",
+      "Fantasy Castles",
+      "Botanical Gardens",
+      "Abstract Patterns",
+      "Festive Celebrations",
+      "Vintage Vehicles"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 217,
+      "thinking_tokens": 177,
+      "total_tokens": 746
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Concentric neon rings",
+      "Overlapping pastel triangles",
+      "Checkered optical wave",
+      "Scattered confetti dots",
+      "Interlocking geometric maze",
+      "Radiating sunburst stripes",
+      "Flowing liquid ribbons",
+      "Stacked Bauhaus blocks"
+    ],
+    "opening": "Let's paint radiating sunburst stripes.",
+    "selected": "Radiating sunburst stripes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 573,
+      "thinking_tokens": 308,
+      "total_tokens": 1226
+    }
+  },
+  "model": "gemini-4-hydrogen-low"
+}

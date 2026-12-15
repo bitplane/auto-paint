@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/qwen/qwen4-max",
+  "usage": {
+    "cache_read_tokens": 248832,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.258022755,
+    "input_tokens": 70545,
+    "output_tokens": 7309,
+    "reasoning_tokens": 25385
+  }
+}

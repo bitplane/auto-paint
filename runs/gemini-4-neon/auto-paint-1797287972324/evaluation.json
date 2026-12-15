@@ -1,0 +1,28 @@
+{
+  "description": "A yellow submarine travels underwater beneath light rays past three small fish, rising bubbles, seaweed, a starfish, and colorful coral.",
+  "flaw": "The black outline along the top-right curve of the submarine's hull cuts off abruptly past the rightmost porthole, leaving the upper nose unoutlined against the water.",
+  "flaw_severity": "minor",
+  "intended_subject": "A yellow submarine over a coral reef",
+  "line": "I guess it mostly came together, though I apparently gave up on outlining the nose past the last porthole.",
+  "matches": true,
+  "model": "gemini-4-neon-xhigh",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The well-layered composition creates strong depth, framing the bright yellow submarine between diagonal blue sunbeams above and a varied coral reef below.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3231,
+      "output_tokens": 5135,
+      "thinking_tokens": 4977,
+      "total_tokens": 8366
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 788,
+      "output_tokens": 2561,
+      "thinking_tokens": 2528,
+      "total_tokens": 3349
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "description": "A tall white candle with a flame and a dull glow stands beside a brown birthday cake with three red candles on a dark green table, with a match at the right edge.",
+  "flaw": "The candle's glow is a large dull gray-brown diamond that reads as a muddy backdrop rather than light, and the match at the right is cropped by the frame edge.",
+  "flaw_severity": "minor",
+  "intended_subject": "A lit candle with flame next to a matchbox and matches",
+  "line": "I meant the glow to feel warm, but it's more of a muddy shape behind the candle, and I clipped that match at the edge more than I'd like.",
+  "matches": true,
+  "model": "openrouter/z-ai/glm-5.4",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The flat shapes are cleanly drawn with a consistent red, yellow, white and brown palette, and the cake's layered top and window-like label are easy to read.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0031724,
+      "input_tokens": 1056,
+      "output_tokens": 139,
+      "reasoning_tokens": 246
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0015426,
+      "input_tokens": 577,
+      "output_tokens": 45,
+      "reasoning_tokens": 122
+    }
+  }
+}

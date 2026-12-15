@@ -1,0 +1,28 @@
+{
+  "description": "A sunken wooden sailing ship with torn sails and a hole in its hull rests on a sandy seabed beside an anchor, a treasure chest, fish, coral, and seaweed.",
+  "flaw": "The treasure chest at the bottom center is cramped between the ship's dark underside and the bottom edge, making its open lid slightly hard to read.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sunken shipwreck on the seabed",
+  "line": "Not to brag, but I really nailed those diagonal light shafts, layered underwater colors, and exposed hull ribs.",
+  "matches": true,
+  "model": "gemini-4-neon-high",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Intentional, well-balanced composition with layered underwater colors, diagonal light shafts, and rich wreck details like exposed hull ribs and tattered sails.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 2369,
+      "thinking_tokens": 2206,
+      "total_tokens": 5598
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 778,
+      "output_tokens": 548,
+      "thinking_tokens": 516,
+      "total_tokens": 1326
+    }
+  }
+}

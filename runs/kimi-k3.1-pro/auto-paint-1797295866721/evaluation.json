@@ -1,0 +1,27 @@
+{
+  "model": "openrouter/moonshotai/kimi-k3.1-pro",
+  "intended_subject": "A bold white rocket launching through orange flames and smoke into a starry midnight-blue night sky",
+  "description": "A red-and-white rocket launches through clouds above dark mountains, beneath a starry sky and crescent moon.",
+  "score": 8,
+  "strength": "The centered rocket, bright exhaust, and pale smoke form a clear focal point against the dark blue sky.",
+  "flaw": "A visible dark gap between the rocket and its flame makes the exhaust look slightly detached.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "insecure",
+  "line": "I think the night launch reads clearly, but that gap does make my flame look a little detached.",
+  "usage": {
+    "blind": {
+      "input_tokens": 916,
+      "output_tokens": 537,
+      "reasoning_tokens": 453,
+      "cost_usd": 0.00532948
+    },
+    "comparison": {
+      "input_tokens": 445,
+      "output_tokens": 162,
+      "reasoning_tokens": 121,
+      "cost_usd": 0.0023845
+    }
+  },
+  "note": "Reviewed afterwards through the OpenRouter API with Auto Paint's review prompts, by the same model at the same effort, because OpenRouter refused the review for credit when this was drawn."
+}

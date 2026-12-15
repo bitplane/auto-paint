@@ -1,0 +1,28 @@
+{
+  "description": "Six colorful gabled houses sit between two trees along a canal with striped reflections and a small boat flying a red, white, and blue flag.",
+  "flaw": "Both flanking tree canopies are clipped flat against the left and right canvas borders, making the side framing slightly tight.",
+  "flaw_severity": "minor",
+  "intended_subject": "Colourful Dutch houses along a canal",
+  "line": "I totally nailed those crisp varied gables, neat window grids, hoisting hooks, and the brown frames on that yellow house!",
+  "matches": true,
+  "model": "gemini-4-hydrogen-xhigh",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp, clean execution across varied gable styles, neat window grids, small architectural details like hoisting hooks and door transoms, and smart color contrast such as brown window frames on the yellow house.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3231,
+      "output_tokens": 9009,
+      "thinking_tokens": 8850,
+      "total_tokens": 12240
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 778,
+      "output_tokens": 5916,
+      "thinking_tokens": 5881,
+      "total_tokens": 6694
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A solid yellow background with a small rectangular sunburst of alternating red and orange rays in the lower-right area.",
+  "flaw": "The small sunburst floats awkwardly in a large empty yellow background, making the composition feel unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "Radiating sunburst stripes",
+  "line": "I know, that tiny sunburst looks pretty lost floating in all that empty yellow.",
+  "matches": true,
+  "model": "gemini-4-hydrogen-low",
+  "reaction": "critical",
+  "score": 4,
+  "strength": "Crisp, symmetrical radiating rays in alternating red and orange.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 431,
+      "thinking_tokens": 295,
+      "total_tokens": 3660
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 748,
+      "output_tokens": 310,
+      "thinking_tokens": 284,
+      "total_tokens": 1058
+    }
+  }
+}

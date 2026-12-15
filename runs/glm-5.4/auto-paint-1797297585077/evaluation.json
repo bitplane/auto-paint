@@ -1,0 +1,30 @@
+{
+  "description": "A simple cartoon rocket with a yellow nose cone, red fins and blue porthole sits on a cloudy exhaust above a green ground against a dark blue sky.",
+  "flaw": "The body has a stray red band and overlapping white rectangle that break the fuselage's otherwise clean shape.",
+  "flaw_severity": "minor",
+  "intended_subject": "Rocket blasting off at night with flame, fins, window and stars",
+  "line": "I was going for a rocket blasting off, though I'm not sure the blast really reads. I hear there's a stray red band on the body, which I can't quite picture myself.",
+  "matches": true,
+  "model": "openrouter/z-ai/glm-5.4",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clean, well-aligned geometric shapes with a balanced, centered composition and a coherent color palette.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0018832,
+      "input_tokens": 1056,
+      "output_tokens": 91,
+      "reasoning_tokens": 1
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0013134,
+      "input_tokens": 583,
+      "output_tokens": 49,
+      "reasoning_tokens": 64
+    }
+  }
+}

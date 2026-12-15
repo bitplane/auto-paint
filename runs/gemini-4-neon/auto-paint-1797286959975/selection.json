@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Nature landscapes",
+      "Wildlife and animals",
+      "Cityscapes and architecture",
+      "Fantasy worlds",
+      "Outer space",
+      "Underwater scenes",
+      "Food and still life",
+      "Vehicles and transport",
+      "Festivals and celebrations",
+      "Abstract geometric art"
+    ],
+    "selected": "Wildlife and animals",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 227,
+      "thinking_tokens": 184,
+      "total_tokens": 756
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a red fox in the snow",
+      "a flamingo standing in shallow water",
+      "a sea turtle swimming over coral",
+      "an owl perched on a moonlit branch",
+      "a giraffe eating from a tall acacia tree",
+      "a penguin sliding on an ice floe",
+      "a frog sitting on a lily pad",
+      "a humpback whale breaching at sunset"
+    ],
+    "opening": "Next up is a penguin sliding on an ice floe.",
+    "selected": "a penguin sliding on an ice floe",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 770,
+      "thinking_tokens": 566,
+      "total_tokens": 1424
+    }
+  },
+  "model": "gemini-4-neon-low"
+}

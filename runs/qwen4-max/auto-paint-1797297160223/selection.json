@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still Life",
+      "Wildlife",
+      "Flowers and Gardens",
+      "Abstract Patterns",
+      "Space Scenes",
+      "Fantasy Worlds"
+    ],
+    "selected": "Flowers and Gardens",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00265905,
+      "input_tokens": 333,
+      "output_tokens": 51,
+      "reasoning_tokens": 460
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower field",
+      "Rose arch over a garden gate",
+      "Tulip rows and a windmill",
+      "Flower pots on a windowsill",
+      "Cherry blossom tree on a lawn",
+      "Blooming desert cactus",
+      "Lavender rows with bees",
+      "Water lily pond"
+    ],
+    "opening": "Red roses climbing over a white gate, with a path going through.",
+    "selected": "Rose arch over a garden gate",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00515565,
+      "input_tokens": 459,
+      "output_tokens": 326,
+      "reasoning_tokens": 727
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

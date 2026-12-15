@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wild Animals",
+      "Marine Worlds",
+      "Urban Cityscapes",
+      "Outer Space",
+      "Culinary Still Lifes",
+      "Fantasy Realms",
+      "Festive Celebrations",
+      "Classic Vehicles",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 275,
+      "thinking_tokens": 235,
+      "total_tokens": 804
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bauhaus geometric blocks",
+      "Overlapping translucent circles",
+      "Retro wavy stripes",
+      "Primary colour grid",
+      "Concentric target rings",
+      "Honeycomb hexagon tiles",
+      "Floating Memphis shapes",
+      "Radiating sunburst rays"
+    ],
+    "opening": "For this one, I'll paint radiating sunburst rays.",
+    "selected": "Radiating sunburst rays",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 648,
+      "thinking_tokens": 490,
+      "total_tokens": 1301
+    }
+  },
+  "model": "gemini-4-carbon-medium"
+}

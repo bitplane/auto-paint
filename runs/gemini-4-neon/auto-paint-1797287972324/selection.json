@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animal Kingdom",
+      "People and Portraits",
+      "Architecture and Cityscapes",
+      "Vehicles and Transportation",
+      "Flowers and Plants",
+      "Food and Drinks",
+      "Outer Space",
+      "Fantasy and Mythology",
+      "Abstract and Geometric Art"
+    ],
+    "selected": "Vehicles and Transportation",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 530,
+      "output_tokens": 4332,
+      "thinking_tokens": 4250,
+      "total_tokens": 4862
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A steam train crossing a stone bridge",
+      "A sailboat passing a coastal lighthouse",
+      "A yellow submarine over a coral reef",
+      "A vintage biplane flying through sunset clouds",
+      "A red double-decker bus on a rainy street",
+      "An orange cable car above snowy peaks",
+      "A green tractor in a golden wheat field",
+      "A space rocket launching into a starry sky"
+    ],
+    "opening": "Time to paint a yellow submarine over a coral reef.",
+    "selected": "A yellow submarine over a coral reef",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 12792,
+      "thinking_tokens": 12460,
+      "total_tokens": 13447
+    }
+  },
+  "model": "gemini-4-neon-xhigh"
+}

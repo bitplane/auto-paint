@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "landscapes",
+      "seascapes",
+      "portraits",
+      "still lifes",
+      "animals",
+      "flowers",
+      "cityscapes",
+      "fantasy scenes",
+      "abstract designs",
+      "space scenes"
+    ],
+    "selected": "animals",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001515,
+      "input_tokens": 350,
+      "output_tokens": 37,
+      "reasoning_tokens": 128
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Cat curled on a windowsill",
+      "Goldfish in a round bowl",
+      "Elephant spraying water",
+      "Owl on a moonlit branch",
+      "Sheep grazing on a hillside",
+      "Fox in the snow",
+      "Parrot on a jungle branch",
+      "Whale breaching the sea"
+    ],
+    "opening": "A sleepy ginger cat curled up on a sunny windowsill.",
+    "selected": "Cat curled on a windowsill",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0004203,
+      "input_tokens": 462,
+      "output_tokens": 184,
+      "reasoning_tokens": 401
+    }
+  },
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1017"
+}

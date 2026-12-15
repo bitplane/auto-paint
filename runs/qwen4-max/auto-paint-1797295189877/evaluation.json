@@ -1,0 +1,30 @@
+{
+  "description": "An adult elephant and a calf drink from a blue watering hole on an orange savanna under a red sun, with a green tree, grass tufts, and two birds in a yellow sky.",
+  "flaw": "The two flat navy ellipses inside the pond read as unexplained dark holes rather than shadows or reflections, slightly muddying the water area.",
+  "flaw_severity": "minor",
+  "intended_subject": "Two bold gray elephants (adult and calf) drinking at a blue waterhole on a sunset savanna, with an acacia tree and sun",
+  "line": "I think the elephants came out okay, but those dark ovals in the pond were meant to be shadows and I'm not sure they don't just look like holes.",
+  "matches": true,
+  "model": "openrouter/qwen/qwen4-max",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The mirrored elephants leaning toward the pond, with white ripple rings at their trunk tips, create a balanced, readable focal point and a clear drinking narrative.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.01087275,
+      "input_tokens": 955,
+      "output_tokens": 120,
+      "reasoning_tokens": 2105
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0033402,
+      "input_tokens": 625,
+      "output_tokens": 46,
+      "reasoning_tokens": 527
+    }
+  }
+}

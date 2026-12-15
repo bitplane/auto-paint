@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Seascapes & Beaches",
+      "Portraits & People",
+      "Animals & Wildlife",
+      "Flowers & Plants",
+      "Still Life & Objects",
+      "Cities & Architecture",
+      "Abstract Shapes & Patterns",
+      "Fantasy & Mythical Scenes",
+      "Space & Science Fiction"
+    ],
+    "selected": "Abstract Shapes & Patterns",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00328011,
+      "input_tokens": 329,
+      "output_tokens": 32,
+      "reasoning_tokens": 363
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Koi Pond of Circles",
+      "Triangle Mountain Valley",
+      "Checkerboard City Skyline",
+      "Striped Balloon Hills",
+      "Spiral Shell Beach",
+      "Honeycomb Flower Garden",
+      "Zigzag Sailboat Sea",
+      "Patchwork Sunrise Farm"
+    ],
+    "opening": "I'll paint a patchwork farm with square fields and a round rising sun.",
+    "selected": "Patchwork Sunrise Farm",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.01493715,
+      "input_tokens": 505,
+      "output_tokens": 205,
+      "reasoning_tokens": 1626
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.1-pro"
+}

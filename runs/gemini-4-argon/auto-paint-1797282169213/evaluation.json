@@ -1,0 +1,28 @@
+{
+  "description": "A yellow submarine shines its headlight on an anglerfish and a jellyfish near the sea floor.",
+  "flaw": "The headlight beam originates from the top and bottom edges of the hull rather than aligning with the circular red lamp on the nose.",
+  "flaw_severity": "minor",
+  "intended_subject": "a yellow submarine in the deep",
+  "line": "I think the sub turned out okay, though I definitely lined the headlight beam up with the whole hull instead of the nose lamp.",
+  "matches": true,
+  "model": "gemini-4-argon-low",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The layered ocean depth bands and bright headlight cone create an effective underwater scene with crisp, playful character shapes.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3191,
+      "output_tokens": 135,
+      "thinking_tokens": 0,
+      "total_tokens": 3326
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 762,
+      "output_tokens": 34,
+      "thinking_tokens": 0,
+      "total_tokens": 796
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes and beaches",
+      "Animals and wildlife",
+      "Flowers and gardens",
+      "Portraits and people",
+      "Cityscapes and architecture",
+      "Still life",
+      "Fantasy and mythology",
+      "Outer space",
+      "Festivals and celebrations"
+    ],
+    "selected": "Fantasy and mythology",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001229,
+      "input_tokens": 309,
+      "output_tokens": 52,
+      "reasoning_tokens": 129
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon on a hoard of gold",
+      "Mermaid on a rock",
+      "Phoenix rising",
+      "Unicorn in a forest clearing",
+      "Thor's hammer in the storm",
+      "Kraken attacking a ship",
+      "Wizard casting a spell",
+      "Pegasus over the clouds"
+    ],
+    "opening": "A winged white horse flies high above soft pink and blue clouds.",
+    "selected": "Pegasus over the clouds",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0016366,
+      "input_tokens": 421,
+      "output_tokens": 216,
+      "reasoning_tokens": 22
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.4"
+}

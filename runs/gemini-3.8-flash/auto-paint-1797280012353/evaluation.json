@@ -1,0 +1,28 @@
+{
+  "description": "A cyberpunk character wearing a glowing visor and high-collared jacket stands before a neon-lit futuristic cityscape.",
+  "flaw": "The curved headset arc above the head has rough, uneven outlines that contrast with the crisp straight lines.",
+  "flaw_severity": "minor",
+  "intended_subject": "Cyberpunk hacker with glowing visor",
+  "line": "Yeah, I had some trouble with that headset curve, so it ended up looking kind of uneven.",
+  "matches": true,
+  "model": "gemini-3.8-flash-high",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Vibrant and cohesive neon color scheme with sharp geometric shapes that clearly establish a futuristic cyberpunk aesthetic.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3150,
+      "output_tokens": 1435,
+      "thinking_tokens": 1294,
+      "total_tokens": 4585
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 727,
+      "output_tokens": 1016,
+      "thinking_tokens": 986,
+      "total_tokens": 1743
+    }
+  }
+}

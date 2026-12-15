@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Life",
+      "Abstract Patterns",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife",
+      "Floral Gardens",
+      "Outer Space",
+      "Fantasy Worlds"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00155325,
+      "input_tokens": 334,
+      "output_tokens": 40,
+      "reasoning_tokens": 212
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rooftops at sunset",
+      "Neon alley in the rain",
+      "Canal houses",
+      "Red double-decker bus",
+      "Foggy suspension bridge",
+      "Elevated train at dusk",
+      "Snowy clock tower square",
+      "Street market awnings"
+    ],
+    "opening": "Soft snow on the square, with warm yellow windows in the tower.",
+    "selected": "Snowy clock tower square",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.005065875,
+      "input_tokens": 459,
+      "output_tokens": 201,
+      "reasoning_tokens": 831
+    }
+  },
+  "model": "openrouter/qwen/qwen4-max"
+}

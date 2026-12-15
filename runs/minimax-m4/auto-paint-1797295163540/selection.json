@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape Paintings",
+      "Portrait Paintings",
+      "Still Life Paintings",
+      "Wildlife Paintings",
+      "Cityscape Paintings",
+      "Seascape Paintings",
+      "Fantasy Paintings",
+      "Abstract Paintings",
+      "Architectural Paintings",
+      "Botanical Paintings"
+    ],
+    "selected": "Landscape Paintings",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 184,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0008102,
+      "input_tokens": 296,
+      "output_tokens": 43,
+      "reasoning_tokens": 139
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert canyon at sunset",
+      "Snowy mountain lake",
+      "Tropical beach with palm",
+      "Autumn forest path",
+      "Moonlit lighthouse coast",
+      "African savanna at dawn",
+      "Rice terraces in the mountains",
+      "Volcanic island"
+    ],
+    "opening": "I'll make a black volcano with a red glow and a grey smoke plume.",
+    "selected": "Volcanic island",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0022351,
+      "input_tokens": 217,
+      "output_tokens": 194,
+      "reasoning_tokens": 465
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

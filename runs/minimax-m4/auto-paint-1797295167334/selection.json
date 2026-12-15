@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals",
+      "Architecture",
+      "Cityscapes",
+      "Seascapes",
+      "Floral Scenes",
+      "Fantasy Worlds",
+      "Abstract Compositions"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 264,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0005394,
+      "input_tokens": 216,
+      "output_tokens": 38,
+      "reasoning_tokens": 76
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A rainy neon street at night",
+      "A sunrise over the rooftops",
+      "A busy harbor skyline",
+      "A snowy old-town square",
+      "An elevated train at dusk",
+      "A sunlit desert city",
+      "A canal city at sunset",
+      "A futuristic skyline in fog"
+    ],
+    "opening": "I'll make layered towers fading into mist, with one glowing dome.",
+    "selected": "A futuristic skyline in fog",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0018918,
+      "input_tokens": 218,
+      "output_tokens": 210,
+      "reasoning_tokens": 338
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

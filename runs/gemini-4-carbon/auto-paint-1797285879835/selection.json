@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animal Kingdom",
+      "Plants and Flowers",
+      "Cityscapes and Architecture",
+      "Food and Drink",
+      "Vehicles and Machines",
+      "Outer Space",
+      "Fantasy and Mythology",
+      "Character Portraits",
+      "Festivals and Celebrations"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 13309,
+      "thinking_tokens": 13266,
+      "total_tokens": 13838
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet with moons",
+      "Retro rocket in flight",
+      "Astronaut on a spacewalk",
+      "Mars rover on red dunes",
+      "Earthrise over lunar craters",
+      "Bright comet in deep space",
+      "Satellite with solar panels",
+      "Total solar eclipse"
+    ],
+    "opening": "Let me paint a satellite with solar panels.",
+    "selected": "Satellite with solar panels",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 5409,
+      "thinking_tokens": 5120,
+      "total_tokens": 6062
+    }
+  },
+  "model": "gemini-4-carbon-high"
+}

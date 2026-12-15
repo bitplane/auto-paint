@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Marine Life",
+      "Outer Space",
+      "Urban Skylines",
+      "Wildlife",
+      "Fantasy Worlds",
+      "Abstract Patterns",
+      "Botanical Flowers",
+      "Food and Sweets",
+      "Festivals and Carnivals"
+    ],
+    "selected": "Natural Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 495,
+      "output_tokens": 569,
+      "thinking_tokens": 530,
+      "total_tokens": 1064
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert sand dunes at sunset",
+      "Snowy mountain peaks",
+      "Tropical island with a lone palm tree",
+      "Woodland waterfall",
+      "Erupting volcano at night",
+      "Ocean cliff overlooking waves",
+      "Rolling green hills",
+      "Northern lights over frozen ice"
+    ],
+    "opening": "How about a tropical island with a lone palm tree?",
+    "selected": "Tropical island with a lone palm tree",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 619,
+      "output_tokens": 1100,
+      "thinking_tokens": 803,
+      "total_tokens": 1719
+    }
+  },
+  "model": "gemini-3.8-flash-medium"
+}

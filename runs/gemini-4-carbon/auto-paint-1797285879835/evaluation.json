@@ -1,0 +1,28 @@
+{
+  "description": "A satellite with blue solar panels and a dish antenna orbits in starry space above the curved horizon of Earth, with a bright sun in the upper left.",
+  "flaw": "The landmasses and clouds on the Earth below are rough, sharp-cornered polygons that look noticeably cruder than the smooth horizon arc and detailed satellite.",
+  "flaw_severity": "minor",
+  "intended_subject": "Satellite with solar panels orbiting above Earth",
+  "line": "I'm not totally sold on how it came out, especially since I left the clouds and continents down below looking so jagged and rough.",
+  "matches": true,
+  "model": "gemini-4-carbon-high",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean three-dimensional construction of the tilted satellite with consistent directional lighting from the upper-left sun across the gold-foil body, dish, and shaded solar panels.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3296,
+      "output_tokens": 5624,
+      "thinking_tokens": 5469,
+      "total_tokens": 8920
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 790,
+      "output_tokens": 897,
+      "thinking_tokens": 861,
+      "total_tokens": 1687
+    }
+  }
+}

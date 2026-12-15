@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Cityscapes & Architecture",
+      "Space & Cosmos",
+      "Animals & Wildlife",
+      "Flowers & Botanicals",
+      "People & Portraits",
+      "Food & Still Life",
+      "Vehicles & Transportation",
+      "Fantasy & Mythology",
+      "Abstract & Geometric Art"
+    ],
+    "selected": "Cityscapes & Architecture",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 530,
+      "output_tokens": 6167,
+      "thinking_tokens": 6120,
+      "total_tokens": 6697
+    }
+  },
+  "idea": {
+    "candidates": [
+      "glowing city skyline over a river",
+      "red suspension bridge in morning mist",
+      "whitewashed coastal town with blue domes",
+      "tiered red pagoda beside misty hills",
+      "rainy street lined with warm streetlamps",
+      "stone railway viaduct across a green valley",
+      "twin-spired cathedral at sunset",
+      "colourful Dutch houses along a canal"
+    ],
+    "opening": "I'm ready to paint colourful Dutch houses along a canal.",
+    "selected": "colourful Dutch houses along a canal",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 656,
+      "output_tokens": 7607,
+      "thinking_tokens": 7283,
+      "total_tokens": 8263
+    }
+  },
+  "model": "gemini-4-hydrogen-xhigh"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Human portraits",
+      "Wild animals",
+      "City streets",
+      "Still-life arrangements",
+      "Ocean scenes",
+      "Fantasy worlds",
+      "Abstract compositions",
+      "Outer space",
+      "Historical events"
+    ],
+    "selected": "Still-life arrangements",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0008615,
+      "input_tokens": 352,
+      "output_tokens": 36,
+      "reasoning_tokens": 149
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lemons in a blue bowl",
+      "Teapot and teacup",
+      "Sunflowers in a glass jar",
+      "Wine, bread, and cheese",
+      "Potted cacti on a windowsill",
+      "Books and a candle",
+      "Paintbrushes and paint tubes",
+      "Seashells and a starfish"
+    ],
+    "opening": "Old books are stacked under a softly glowing candle.",
+    "selected": "Books and a candle",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 372,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0027691,
+      "input_tokens": 218,
+      "output_tokens": 205,
+      "reasoning_tokens": 626
+    }
+  },
+  "model": "openrouter/minimax/minimax-m4"
+}

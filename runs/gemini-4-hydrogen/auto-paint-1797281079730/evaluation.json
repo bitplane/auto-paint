@@ -1,0 +1,28 @@
+{
+  "description": "A yellow spotted giraffe stands on brown ground, reaching its head toward a flat-topped green acacia tree under a sunny blue sky.",
+  "flaw": "The dull grey-brown patches on top of the tree canopy match the distant hill color and read slightly like dirt rather than sunlit leaves.",
+  "flaw_severity": "minor",
+  "intended_subject": "A giraffe standing beside an acacia tree on the savanna",
+  "line": "I think it's alright, though those grey-brown patches on top of the tree probably do look more like dirt than sunlit leaves.",
+  "matches": true,
+  "model": "gemini-4-hydrogen-high",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Well-balanced composition with clean geometric shapes and effective depth cues, such as the peach-tinted far legs and shadowed canopy underside.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3226,
+      "output_tokens": 1317,
+      "thinking_tokens": 1176,
+      "total_tokens": 4543
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 780,
+      "output_tokens": 678,
+      "thinking_tokens": 640,
+      "total_tokens": 1458
+    }
+  }
+}

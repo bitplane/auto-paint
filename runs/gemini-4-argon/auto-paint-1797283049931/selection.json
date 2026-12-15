@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Exotic Wildlife",
+      "Outer Space Scenes",
+      "Fantasy Worlds",
+      "Urban Architecture",
+      "Underwater Marine Life",
+      "Botanical Still Lifes",
+      "Whimsical Characters",
+      "Vintage Vehicles",
+      "Geometric Abstractions"
+    ],
+    "selected": "Natural Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 305,
+      "thinking_tokens": 262,
+      "total_tokens": 834
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red rock canyon with cacti",
+      "Snowy mountains over an alpine lake",
+      "Tropical beach with a palm tree",
+      "Erupting volcano at night",
+      "Northern lights over arctic icebergs",
+      "Jungle waterfall and plunge pool",
+      "Rolling green hills with a rainbow",
+      "Savanna sunset with an acacia tree"
+    ],
+    "opening": "Here I'll draw an erupting volcano at night.",
+    "selected": "Erupting volcano at night",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 1555,
+      "thinking_tokens": 1242,
+      "total_tokens": 2208
+    }
+  },
+  "model": "gemini-4-argon-high"
+}

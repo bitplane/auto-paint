@@ -1,0 +1,30 @@
+{
+  "description": "A storefront with a pink striped awning, orange interior, two round pendant lights, and two bowls of food on a bright blue counter.",
+  "flaw": "The dark figure and small white block in the center are hard to identify, and the black counter merges with the empty background below.",
+  "flaw_severity": "minor",
+  "intended_subject": "Neon noodle stall at night",
+  "line": "I figured the counter would pop, but maybe it just blends into the dark down there. And I'm not sure that little figure in the middle reads at all.",
+  "matches": true,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bold flat color palette and symmetrical layout make the awning and shopfront read instantly.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000048438,
+      "input_tokens": 863,
+      "output_tokens": 100,
+      "reasoning_tokens": 0
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00014001,
+      "input_tokens": 585,
+      "output_tokens": 42,
+      "reasoning_tokens": 438
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A stylized geometric sunburst with concentric warm-colored rings inside a white twelve-pointed star, radiating red, orange, and yellow rays to the edges.",
+  "flaw": "Thin dark hairline pixels protrude past the tips of the four diagonal red spikes around the central star.",
+  "flaw_severity": "minor",
+  "intended_subject": "Radiating sunburst rays with bold multi-toned geometric wedges and a layered glowing central sun",
+  "line": "You bet it pops—I nailed that crisp symmetry and warm palette to get the whole canvas glowing.",
+  "matches": true,
+  "model": "gemini-4-carbon-medium",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp radial symmetry and a cohesive warm palette create a bold, energetic focal glow across the entire canvas.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3226,
+      "output_tokens": 1335,
+      "thinking_tokens": 1203,
+      "total_tokens": 4561
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 766,
+      "output_tokens": 221,
+      "thinking_tokens": 193,
+      "total_tokens": 987
+    }
+  }
+}
