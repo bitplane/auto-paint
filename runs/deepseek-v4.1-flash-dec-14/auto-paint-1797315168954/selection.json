@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape scenes",
+      "Seascape scenes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Plants and flowers",
+      "Cityscapes",
+      "Abstract compositions",
+      "Fantasy scenes",
+      "Space scenes"
+    ],
+    "selected": "Seascape scenes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001716,
+      "input_tokens": 348,
+      "output_tokens": 41,
+      "reasoning_tokens": 301
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky point",
+      "Red fishing boat in a quiet harbour",
+      "Palm-fringed tropical cove",
+      "Stormy sea with a breaking wave",
+      "Sailboat at sunset",
+      "Wooden pier with circling gulls",
+      "Rocky tide pools with starfish",
+      "Iceberg in a cold polar sea"
+    ],
+    "opening": "A single sailboat drifts across a calm sea beneath a big orange setting sun.",
+    "selected": "Sailboat at sunset",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001115,
+      "input_tokens": 462,
+      "output_tokens": 319,
+      "reasoning_tokens": 2353
+    }
+  },
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214"
+}

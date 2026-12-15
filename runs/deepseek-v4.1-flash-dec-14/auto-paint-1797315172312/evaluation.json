@@ -1,0 +1,30 @@
+{
+  "description": "A minimalist nighttime landscape of three snow-capped mountains behind teal water, with a pale yellow moon and halo rings in a navy sky.",
+  "flaw": "",
+  "flaw_severity": "none",
+  "intended_subject": "A bold, graphic snowy mountain lake with layered alpine peaks, pine silhouettes, and a reflective blue lake beneath a dusk sky.",
+  "line": "I kept those snowcaps crisp and faceted, and that tight cool palette with warm cream highlights is what gives it such clean depth and that bold geometric look.",
+  "matches": true,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Clean faceted snowcaps and a cohesive cool palette with warm cream highlights create clear depth and an intentional geometric style.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00036668,
+      "input_tokens": 861,
+      "output_tokens": 76,
+      "reasoning_tokens": 2902
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00007164,
+      "input_tokens": 568,
+      "output_tokens": 0,
+      "reasoning_tokens": 262
+    }
+  }
+}

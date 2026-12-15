@@ -1,0 +1,30 @@
+{
+  "description": "A stylized garden archway ringed with green bead-like topiary, framing a path through layered green hills under a sunny sky with clouds.",
+  "flaw": "The trailing green squiggle below the right-hand beads reads as a disconnected, unfinished line against the white column.",
+  "flaw_severity": "minor",
+  "intended_subject": "A rose-covered garden arch framing a sunlit path",
+  "line": "A stylized garden archway ringed with green bead-like topiary, framing a path through layered green hills under a sunny sky with clouds.",
+  "matches": false,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "reaction": "mismatch",
+  "score": 8,
+  "strength": "The centered arch, symmetrical landscape layers, and cohesive green, cream, and blue palette create a clean, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00017694,
+      "input_tokens": 863,
+      "output_tokens": 37,
+      "reasoning_tokens": 1042
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00011678,
+      "input_tokens": 591,
+      "output_tokens": 0,
+      "reasoning_tokens": 695
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still lifes",
+      "Animal scenes",
+      "Floral scenes",
+      "Interior scenes",
+      "Fantasy scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001656,
+      "input_tokens": 348,
+      "output_tokens": 41,
+      "reasoning_tokens": 286
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snow-capped mountain range",
+      "Desert with saguaro cacti",
+      "Tropical beach at sunset",
+      "Rolling farmland with a red barn",
+      "Misty pine forest",
+      "Quiet lake with a wooden dock",
+      "Night sky over a lonely hill",
+      "Autumn river bend"
+    ],
+    "opening": "Green hills, a red barn, and a winding fence line.",
+    "selected": "Rolling farmland with a red barn",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0004844,
+      "input_tokens": 460,
+      "output_tokens": 178,
+      "reasoning_tokens": 918
+    }
+  },
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214"
+}

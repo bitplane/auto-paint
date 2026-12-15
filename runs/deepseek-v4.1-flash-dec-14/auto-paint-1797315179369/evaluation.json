@@ -1,0 +1,30 @@
+{
+  "description": "Horizontal bands of dark navy, blue, and teal with dark navy below, and a pale cream outlined circle overlapping the upper two bands.",
+  "flaw": "The ring's outline is slightly lumpy and varies in thickness, breaking the otherwise crisp geometry.",
+  "flaw_severity": "minor",
+  "intended_subject": "Three penguins standing on a faceted blue iceberg under a polar sky",
+  "line": "Horizontal bands of dark navy, blue, and teal with dark navy below, and a pale cream outlined circle overlapping the upper two bands.",
+  "matches": false,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "reaction": "mismatch",
+  "score": 7,
+  "strength": "Clean, flat color bands with strong navy-to-teal contrast and a well-centered focal ring.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00012514,
+      "input_tokens": 863,
+      "output_tokens": 36,
+      "reasoning_tokens": 525
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00005938,
+      "input_tokens": 586,
+      "output_tokens": 0,
+      "reasoning_tokens": 125
+    }
+  }
+}

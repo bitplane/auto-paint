@@ -1,0 +1,30 @@
+{
+  "description": "A red-and-white lighthouse on a rocky coast shines broad beams under a starry navy sky, while a huge low sun casts stacked gold reflection bands on the teal sea.",
+  "flaw": "The small cyan-and-white shard cropped at the lower-left edge reads as an ambiguous stray mark or debris rather than a deliberate wave crest.",
+  "flaw_severity": "minor",
+  "intended_subject": "A striped lighthouse on a rocky point at dusk",
+  "line": "Yep, that's my striped lighthouse—those twin beams and stepped gold reflection on the teal sea are my clean flat layering doing all the work.",
+  "matches": true,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The clean flat geometric layering—especially the twin light beams, stepped sun reflection, and cohesive navy/coral/cream/teal palette—gives the scene strong balance and a clear focal hierarchy.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00067214,
+      "input_tokens": 863,
+      "output_tokens": 143,
+      "reasoning_tokens": 5888
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00007674,
+      "input_tokens": 608,
+      "output_tokens": 8,
+      "reasoning_tokens": 273
+    }
+  }
+}
