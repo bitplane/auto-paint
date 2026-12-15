@@ -172,9 +172,10 @@ function compare(x, y) {
   return x < y ? -1 : x > y ? 1 : 0;
 }
 
-// The version number in a model's name, such as [6, 3] for "GPT-6.3 Astra".
+// The version number in a model's name, such as [6, 3] for "GPT-6.3 Astra". A size such as the
+// "30B" in "Muse Glimmer 30B" is not a version.
 function version(model) {
-  return (model.name.match(/\d+(?:\.\d+)*/) || ["0"])[0].split(".").map(Number);
+  return (model.name.match(/\d+(?:\.\d+)*(?![\d.]|[Bb]\b)/) || ["0"])[0].split(".").map(Number);
 }
 
 function newerFirst(a, b) {
