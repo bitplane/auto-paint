@@ -139,7 +139,7 @@ let models = [];
 let makerInfo = {};  // Maker name to {logo}, from results.json.
 let sortKey = "default";
 let ascending = false;
-const closed = new Set();
+const opened = new Set();  // Maker sections start closed, so the page doesn't load every picture at once.
 let pageRuns = [];  // Every [model, run] pair in the order the page shows them, for arrow-key browsing.
 let browse = null;  // The list the open picture was opened from: pageRuns, or the best pictures in order.
 let current = null;
@@ -185,7 +185,8 @@ function newerFirst(a, b) {
   return 0;
 }
 
-// Default order: makers by their most recent test, then each maker's flagship line first, newest version first.
+// Default order: makers by their most recent test, then each maker's flagship line first, newest version first,
+// and a model's later releases under one version number (such as dated updates) newest first.
 function defaultOrder(list) {
   const latest = new Map();
   for (const model of list) {
@@ -193,7 +194,8 @@ function defaultOrder(list) {
   }
   return [...list].sort((a, b) =>
     compare(latest.get(b.maker), latest.get(a.maker)) || compare(a.maker, b.maker) ||
-    (a.tier ?? 99) - (b.tier ?? 99) || newerFirst(a, b) || compare(a.name, b.name));
+    (a.tier ?? 99) - (b.tier ?? 99) || newerFirst(a, b) || compare(b.released ?? "", a.released ?? "") ||
+    compare(a.name, b.name));
 }
 
 function render() {
@@ -227,7 +229,7 @@ function render() {
   }
   pageRuns = [...makers.values()].flat().flatMap((model) => runRows(model).flat().filter(Boolean).map((run) => [model, run]));
   document.getElementById("models").replaceChildren(...[...makers].map(([maker, group]) => {
-    const section = el("details", { class: "provider", open: !closed.has(maker), "data-maker": maker },
+    const section = el("details", { class: "provider", open: opened.has(maker), "data-maker": maker },
       el("summary", {},
         logo(maker, 24),
         el("span", { class: "provider-name" }, maker),
@@ -235,8 +237,8 @@ function render() {
           `${group.length} ${group.length === 1 ? "model" : "models"}`)),
       group.map(modelWindow));
     section.addEventListener("toggle", () => {
-      if (section.open) closed.delete(maker);
-      else closed.add(maker);
+      if (section.open) opened.add(maker);
+      else opened.delete(maker);
     });
     return section;
   }));
@@ -414,7 +416,6 @@ function showMaker(maker) {
   const section = [...document.querySelectorAll("details.provider")].find((node) => node.dataset.maker === maker);
   if (!section) return;
   section.open = true;
-  closed.delete(maker);
   section.scrollIntoView();
 }
 
