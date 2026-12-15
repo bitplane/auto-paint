@@ -249,12 +249,12 @@ function bestRuns() {
     .map((entry) => [...byImage.get(entry.image), entry]);
 }
 
-// A model's place among the models by its best effort, each effort scored by the average of its pictures,
-// so a model with more runs gets a surer place, not more chances. From rank.py, as {place, low, high, effort, of}.
-function bestEffortPlace(model, which) {
+// A model's place among the models by its best effort, an effort scored by the average of its pictures.
+// From rank.py, as {place, low, high, effort, of}.
+function modelPlace(model, which) {
   const list = rankings[which]?.models || [];
   const entry = list.find((candidate) => candidate.id === model.id);
-  return entry && { place: entry.best, low: entry.best_low, high: entry.best_high, effort: entry.best_effort, of: list.length };
+  return entry && { place: entry.place, low: entry.low, high: entry.high, effort: entry.effort, of: list.length };
 }
 
 // Point the page at one ranking, and give each model its best effort's place in it.
@@ -263,7 +263,7 @@ function useRanking(which) {
   ranking = rankings[rankedBy];
   ranked = placesBy[rankedBy];
   for (const model of models) {
-    const best = bestEffortPlace(model, rankedBy);
+    const best = modelPlace(model, rankedBy);
     if (best) model.summary.place = best;
     else delete model.summary.place;
   }
@@ -308,7 +308,7 @@ function renderBest() {
 }
 
 const GROUP_HOW = {
-  maker: "Each maker is placed by its best model.",
+  maker: "Each maker is placed by its best model at its best effort.",
   model: "Each model is placed by its best effort, an effort scoring the average of its pictures, so more runs make a place surer, not better.",
   effort: "Each model at each effort is placed by the average of its pictures.",
   picture: "",
@@ -332,12 +332,12 @@ function groupEntries(level, within) {
   }
   if (level === "model") {
     return (ranking.models || []).filter((entry) => !within || byId.get(entry.id)?.maker === within)
-      .sort((a, b) => a.best - b.best).flatMap((entry) => {
+      .sort((a, b) => a.place - b.place).flatMap((entry) => {
         const model = byId.get(entry.id);
-        const runs = model ? rankedAt(model, entry.best_effort) : [];
-        return runs.length ? [{ place: { place: entry.best, low: entry.best_low, high: entry.best_high }, model, run: bestOf(runs),
+        const runs = model ? rankedAt(model, entry.effort) : [];
+        return runs.length ? [{ place: { place: entry.place, low: entry.low, high: entry.high }, model, run: bestOf(runs),
           title: model.name, name: model.name,
-          note: entry.best_effort ? `Best at ${effortName(entry.best_effort).toLowerCase()} effort` : "",
+          note: entry.effort ? `Best at ${effortName(entry.effort).toLowerCase()} effort` : "",
           children: () => groupEntries("effort", model.id).slice(0, 3) }] : [];
       });
   }
@@ -594,7 +594,7 @@ function showTab(tab) {
 const SVG = "http://www.w3.org/2000/svg";
 const CHART = { width: 1000, height: 560, left: 64, right: 24, top: 18, bottom: 52 };
 // The AI judges' ranking by default: they have seen every picture, and people only some.
-const chart = { x: "released", y: "average", by: "models", hidden: new Set(), drawn: false };
+const chart = { x: "released", by: "models", hidden: new Set(), drawn: false };
 
 const X_AXES = {
   released: {
@@ -622,16 +622,9 @@ function svg(tag, attributes = {}, ...children) {
   return node;
 }
 
-// Where each model sits among the models in the chosen ranking: by the average of its pictures, effort by
-// effort, or by its best effort.
+// Where each model sits among the models in the chosen ranking, by its best effort.
 function chartPlace(model) {
-  const ranking = rankings[chart.by];
-  if (!ranking) return undefined;
-  if (chart.y === "average") {
-    const entry = ranking.models?.find((candidate) => candidate.id === model.id);
-    return entry && { ...entry, of: ranking.models.length };
-  }
-  return bestEffortPlace(model, chart.by);
+  return modelPlace(model, chart.by);
 }
 
 function niceTicks(low, high, count) {
@@ -689,7 +682,7 @@ function renderChart() {
   grid.append(svg("text", { x: (left + width - right) / 2, y: height - 8, class: "axis-label" }, axis.label),
     svg("text", { x: 14, y: (top + height - bottom) / 2, class: "axis-label",
       transform: `rotate(-90 14 ${(top + height - bottom) / 2})` },
-    chart.y === "average" ? "Place among models, by average picture" : "Place among models, by best effort"));
+    "Place among models, by best effort"));
 
   // Release order within a family: is each release better than the last?
   const lines = svg("g", { class: "families" });
@@ -767,8 +760,8 @@ function renderChart() {
     if (point.model.family) {
       for (const node of plot.querySelectorAll(`[data-family="${CSS.escape(point.model.family)}"]`)) node.classList.add("on");
     }
-    const effort = chart.y === "best" ? point.place.effort : undefined;
-    const best = point.model.runs.filter((run) => effort === undefined || run.effort === effort)
+    const effort = point.place.effort;
+    const best = point.model.runs.filter((run) => (run.effort ?? null) === effort)
       .map((run) => [run, placesBy[chart.by].get(run.image)])
       .filter(([, entry]) => entry).sort((a, b) => a[1].place - b[1].place)[0];
     const { place, low, high } = point.place;
@@ -820,7 +813,6 @@ function setupCharts() {
     }
   };
   group("chart-x", "x");
-  group("chart-y", "y");
   group("chart-by", "by");
 }
 

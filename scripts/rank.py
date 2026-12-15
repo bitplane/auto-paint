@@ -224,15 +224,6 @@ def effort_means(values, efforts):
     return np.stack([values[..., positions].mean(axis=-1) for positions in efforts.values()], axis=-1)
 
 
-def effort_mean(values, efforts):
-    """The average over a model's efforts of each effort's average, along the last axis of values.
-
-    Each effort counts once however many runs it has, so extra runs make a model's
-    place surer without tilting it towards the efforts that got them.
-    """
-    return effort_means(values, efforts).mean(axis=-1)
-
-
 def places_of(scores):
     """Place (1 is best) of each column in every row of draws, then each column's median place and range."""
     places = np.argsort(np.argsort(-scores, axis=1), axis=1) + 1
@@ -248,49 +239,44 @@ def ranked(scores, entries):
 
 
 def group_places(keys, drawn, found):
-    """Each model at each effort, by the average of its pictures, and each maker, by its best model's best
-    effort: the groups the ranking page can show in place of single pictures."""
+    """The groups the ranking page can show in place of single pictures: entries, models and makers.
+
+    An entry is one model at one effort, and is placed by the average of its pictures: they are
+    attempts at the same task, so they can be averaged. Nothing is averaged across entries. A model
+    is placed by its best entry and a maker by its best model's best entry. Each best entry is picked
+    once, by its average over all the draws, then placed by its score in every draw, so a model or
+    maker with more entries gets no extra chances at a lucky draw. More runs at an effort only make
+    that entry's average surer.
+    """
     by_model = by_model_and_effort(keys, found)
-    names = sorted(by_model)
     columns, entries = [], []
-    for name in names:
+    for name in sorted(by_model):
         means = effort_means(drawn, by_model[name])
         for column, (effort, positions) in enumerate(by_model[name].items()):
             columns.append(means[:, column])
             entries.append({"id": name, "effort": effort, "pictures": len(positions)})
-    efforts = ranked(np.stack(columns, axis=1), entries)
+    scores = np.stack(columns, axis=1)
+    average = scores.mean(axis=0)
+
+    def best_of(members):
+        """The best of a group's entries, given as positions in entries, by its average over the draws."""
+        return max(members, key=lambda i: average[i])
+
+    model_best = {}
+    for i, entry in enumerate(entries):
+        model_best.setdefault(entry["id"], []).append(i)
+    model_best = {name: best_of(members) for name, members in model_best.items()}
+    models = ranked(scores[:, list(model_best.values())], [entries[i] for i in model_best.values()])
 
     maker_of = {key.split("/")[1]: found[key]["maker"] for key in keys}
-    makers = sorted(set(maker_of.values()))
-    bests = {name: effort_means(drawn, by_model[name]).max(axis=-1) for name in names}
-    scores = np.stack([np.max([bests[name] for name in names if maker_of[name] == maker], axis=0) for maker in makers], axis=1)
-    makers = ranked(scores, [{"maker": maker, "models": sum(maker_of[name] == maker for name in names)} for maker in makers])
-    return efforts, makers
-
-
-def model_places(keys, drawn, found):
-    """Each model's place among the models two ways: by the average score of its ranked pictures,
-    effort by effort, and by its best effort, an effort's score being the average of its pictures.
-
-    Neither gives a model with more runs more chances: extra runs only make an
-    effort's average surer. Working within each draw of the scores carries the
-    pictures' uncertainty through to the models' ranges.
-    """
-    by_model = by_model_and_effort(keys, found)
-    names = sorted(by_model)
-    per_effort = [effort_means(drawn, by_model[name]) for name in names]  # each (draws, efforts)
-    means = np.stack([efforts.mean(axis=-1) for efforts in per_effort], axis=1)
-    bests = np.stack([efforts.max(axis=-1) for efforts in per_effort], axis=1)
-    _, low, high = places_of(means)
-    _, best_low, best_high = places_of(bests)
-    best_place = {i: place for place, i in enumerate(np.argsort(-bests.mean(axis=0)), 1)}
-    best_effort = [list(by_model[name])[int(np.argmax(efforts.mean(axis=0)))] for name, efforts in zip(names, per_effort)]
-    order = np.argsort(-means.mean(axis=0))
-    return [{"id": names[i], "place": place, "low": int(low[i]), "high": int(high[i]),
-             "best": best_place[i], "best_low": int(best_low[i]), "best_high": int(best_high[i]),
-             "best_effort": best_effort[i],
-             "pictures": sum(len(positions) for positions in by_model[names[i]].values())}
-            for place, i in enumerate(order, 1)]
+    maker_models = {}
+    for name in model_best:
+        maker_models.setdefault(maker_of[name], []).append(name)
+    maker_best = {maker: best_of([model_best[name] for name in names]) for maker, names in sorted(maker_models.items())}
+    makers = ranked(scores[:, list(maker_best.values())],
+                    [{"maker": maker, "models": len(maker_models[maker]), "id": entries[i]["id"], "effort": entries[i]["effort"]}
+                     for maker, i in maker_best.items()])
+    return ranked(scores, entries), models, makers
 
 
 def publish_one(found, folder, path, one, many):
@@ -303,8 +289,7 @@ def publish_one(found, folder, path, one, many):
         result = state(shown, every, draws=2000)
         ranked = [{"image": shown[i], "place": place, "low": int(result["low"][i]), "high": int(result["high"][i])}
                   for place, i in enumerate(result["order"], 1)]
-        models = model_places(shown, result["drawn"], found)
-        efforts, makers = group_places(shown, result["drawn"], found)
+        efforts, models, makers = group_places(shown, result["drawn"], found)
     published = {
         "judges": len(answers),
         **({"names": sorted(answers)} if folder == JUDGES else {}),  # models are named; people aren't
@@ -386,9 +371,9 @@ def compare(options):
               f"(1 is the same order, 0 unrelated)")
         by_model = by_model_and_effort(seen, found)
         names = sorted(by_model)
-        mx = [effort_mean(x, by_model[name]) for name in names]
-        my = [effort_mean(y, by_model[name]) for name in names]
-        print(f"  models by their pictures' average score, effort by effort: rank correlation {rank_correlation(mx, my):.2f}")
+        mx = [effort_means(x, by_model[name]).max() for name in names]
+        my = [effort_means(y, by_model[name]).max() for name in names]
+        print(f"  models by their best effort's average score: rank correlation {rank_correlation(mx, my):.2f}")
         if options.models:
             place_x = {names[i]: place for place, i in enumerate(np.argsort(mx)[::-1], 1)}
             place_y = {names[i]: place for place, i in enumerate(np.argsort(my)[::-1], 1)}
