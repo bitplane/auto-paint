@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Seascapes",
+      "Animals",
+      "Portraits",
+      "Still lifes",
+      "Fantasy scenes",
+      "Abstract art",
+      "Flowers",
+      "Vehicles"
+    ],
+    "selected": "Fantasy scenes",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0005855,
+      "input_tokens": 365,
+      "output_tokens": 92,
+      "reasoning_tokens": 384
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon above a hilltop castle",
+      "Wizard tower under a purple moon",
+      "Mermaid lagoon with coral arches",
+      "Floating island with a waterfall",
+      "Unicorn drinking at a forest pond",
+      "Fairy ring of glowing mushrooms",
+      "Phoenix rising from a bonfire",
+      "Knight facing a mountain giant"
+    ],
+    "opening": "I'm picturing a mermaid lagoon framed by coral arches.",
+    "selected": "Mermaid lagoon with coral arches",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0010031,
+      "input_tokens": 517,
+      "output_tokens": 399,
+      "reasoning_tokens": 449
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

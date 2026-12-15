@@ -1,0 +1,30 @@
+{
+  "description": "A simple flat-color beach scene with a purple sky, yellow sun, white clouds, teal ocean with a small sailboat, sandy shore, and two palm trees.",
+  "flaw": "Several white oval blobs float on the teal water with no clear meaning, breaking the sea's consistency.",
+  "flaw_severity": "minor",
+  "intended_subject": "Tropical beach with palm trees: bold sky, sun, sea, sand, and curving palms",
+  "line": "I think the beach reads right with the palms and all, though I admit those white blobs on the water were meant as waves but I'm not sure they landed.",
+  "matches": true,
+  "model": "openrouter/xiaomi/mimo-v2.6-pro",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clean flat color fills and a balanced layout with the two palms framing the sailboat between them.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00064815,
+      "input_tokens": 934,
+      "output_tokens": 94,
+      "reasoning_tokens": 184
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00031581,
+      "input_tokens": 564,
+      "output_tokens": 45,
+      "reasoning_tokens": 36
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Flowers and Gardens",
+      "Wildlife and Animals",
+      "Portraits and Figures",
+      "Cityscapes and Architecture",
+      "Still Life",
+      "Abstract Compositions",
+      "Skies and Weather",
+      "Fantasy and Dreams"
+    ],
+    "selected": "Cityscapes and Architecture",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000027088,
+      "input_tokens": 312,
+      "output_tokens": 50,
+      "reasoning_tokens": 26
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Golden Gate Bridge at sunset",
+      "Row of colourful Amsterdam canal houses",
+      "New York skyline in blue dusk",
+      "Japanese pagoda among cherry trees",
+      "Lighthouse on a rocky cliff",
+      "Paris street with the Eiffel Tower",
+      "Santorini white houses with blue domes",
+      "Windmill beside a tulip field"
+    ],
+    "opening": "I'll paint the red bridge towers over an orange sky and calm water.",
+    "selected": "Golden Gate Bridge at sunset",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000070842,
+      "input_tokens": 425,
+      "output_tokens": 257,
+      "reasoning_tokens": 31
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.3-flash"
+}

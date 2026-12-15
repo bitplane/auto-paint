@@ -1,0 +1,13 @@
+{
+  "backend": "grok",
+  "model": "grok-4.7",
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1291648,
+    "cost_usd": 0.420937,
+    "input_tokens": 177508,
+    "output_tokens": 39535,
+    "reasoning_tokens": 36385,
+    "total_tokens": 1508691
+  }
+}

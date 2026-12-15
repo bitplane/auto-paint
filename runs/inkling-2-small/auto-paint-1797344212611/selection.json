@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife scenes",
+      "Floral paintings",
+      "Fantasy scenes",
+      "Abstract compositions",
+      "Historical scenes"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00035194,
+      "input_tokens": 237,
+      "output_tokens": 75,
+      "reasoning_tokens": 202
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy mountain sunrise",
+      "Golden desert dunes",
+      "Lighthouse on rocky coast",
+      "Quiet river bend",
+      "Autumn forest path",
+      "Lavender field at dusk",
+      "Volcano above cloud sea",
+      "Village under stormy sky"
+    ],
+    "opening": "Lavender field at dusk stretching toward a violet horizon.",
+    "selected": "Lavender field at dusk",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0008268,
+      "input_tokens": 516,
+      "output_tokens": 276,
+      "reasoning_tokens": 396
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

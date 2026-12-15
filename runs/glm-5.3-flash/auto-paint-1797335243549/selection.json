@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still Lifes",
+      "Animals and Wildlife",
+      "Flowers and Gardens",
+      "Cityscapes",
+      "Abstract Art",
+      "Space Scenes",
+      "Fantasy Worlds"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 8,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000023032,
+      "input_tokens": 304,
+      "output_tokens": 54,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating islands with waterfalls",
+      "Castle on a hill at sunset",
+      "Dragon flying over mountains",
+      "Wizard tower with a glowing moon",
+      "Enchanted forest with glowing mushrooms",
+      "Sailing ship in a stormy sea",
+      "Rainbow bridge between two cliffs",
+      "Desert oasis with a palm tree"
+    ],
+    "opening": "I'll paint dark trees with little glowing spots below.",
+    "selected": "Enchanted forest with glowing mushrooms",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000070206,
+      "input_tokens": 423,
+      "output_tokens": 285,
+      "reasoning_tokens": 0
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.3-flash"
+}

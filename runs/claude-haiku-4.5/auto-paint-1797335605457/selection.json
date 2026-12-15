@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Life",
+      "Abstract Compositions",
+      "Wildlife",
+      "Architecture",
+      "Seascapes",
+      "Florals",
+      "Fantasy Worlds",
+      "Urban Scenes"
+    ],
+    "selected": "Still Life",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.002947,
+      "fallback_credit": null,
+      "inference_geo": "not_available",
+      "input_tokens": 1337,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1337,
+          "output_tokens": 322,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-4-5-20251001": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-4-5",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.002947,
+          "inputTokens": 1337,
+          "maxOutputTokens": 32000,
+          "outputTokens": 322,
+          "provider": "firstParty",
+          "thinkingTokens": 222,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 322,
+      "output_tokens_details": {
+        "thinking_tokens": 222
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Coffee and Saucer",
+      "Fruit Bowl",
+      "Bookshelf Moment",
+      "Garden Vase",
+      "Wine and Grapes",
+      "Kitchen Prep",
+      "Candlelight",
+      "Tea Service"
+    ],
+    "opening": "Teapot, cups, and saucers arranged for an afternoon tea party.",
+    "selected": "Tea Service",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.007816,
+      "fallback_credit": null,
+      "inference_geo": "not_available",
+      "input_tokens": 1436,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1436,
+          "output_tokens": 1276,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-4-5-20251001": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-4-5",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.007816,
+          "inputTokens": 1436,
+          "maxOutputTokens": 32000,
+          "outputTokens": 1276,
+          "provider": "firstParty",
+          "thinkingTokens": 907,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1276,
+      "output_tokens_details": {
+        "thinking_tokens": 907
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-haiku-4-5-20251001"
+}

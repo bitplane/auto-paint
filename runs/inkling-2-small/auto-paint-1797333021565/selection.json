@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Fantasy worlds",
+      "Sports scenes",
+      "Music and dance",
+      "Festivals and holidays",
+      "Abstract art"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0009905,
+      "input_tokens": 365,
+      "output_tokens": 108,
+      "reasoning_tokens": 773
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of lemons",
+      "Sunflowers in a terracotta jug",
+      "Croissant and café au lait",
+      "Stack of books with reading glasses",
+      "Violin resting on a velvet chair",
+      "Artist's jar of paintbrushes",
+      "Copper pot with pears",
+      "Shells and driftwood on pale sand"
+    ],
+    "opening": "I'm painting a bowl of lemons on a cobalt cloth.",
+    "selected": "Bowl of lemons",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0017768,
+      "input_tokens": 516,
+      "output_tokens": 400,
+      "reasoning_tokens": 1222
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

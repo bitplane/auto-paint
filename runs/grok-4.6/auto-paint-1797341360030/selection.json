@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Sunset landscapes",
+      "Ocean wildlife",
+      "Garden flowers",
+      "City night scenes",
+      "Tropical birds",
+      "Mountain meadows",
+      "Festival markets",
+      "Coral reefs",
+      "Autumn forests",
+      "Desert canyons"
+    ],
+    "selected": "City night scenes",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00328848,
+      "input_tokens": 4323,
+      "output_tokens": 75,
+      "reasoning_tokens": 29,
+      "total_tokens": 5550
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Neon diner on a wet street",
+      "Subway entrance at midnight",
+      "Rooftop water towers under stars",
+      "Traffic lights at an empty crosswalk",
+      "Bridge with a string of headlights",
+      "Corner newsstand with a lamp",
+      "High-rise windows in a grid",
+      "Harbor cranes and a moon path"
+    ],
+    "opening": "I'm doing the stairs down to a lit subway mouth.",
+    "selected": "Subway entrance at midnight",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00385424,
+      "input_tokens": 4438,
+      "output_tokens": 314,
+      "reasoning_tokens": 91,
+      "total_tokens": 5904
+    }
+  },
+  "model": "grok-4.6"
+}

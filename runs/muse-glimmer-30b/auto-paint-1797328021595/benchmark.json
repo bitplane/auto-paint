@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 208.778,
+  "options": {
+    "effort": "xhigh",
+    "harness": "opencode",
+    "model": "openrouter/meta/muse-glimmer-30b"
+  },
+  "paintrs_version": "0.1.4"
+}

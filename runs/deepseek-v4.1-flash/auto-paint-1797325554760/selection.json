@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Abstracts",
+      "Fantasy scenes",
+      "Skyscapes"
+    ],
+    "selected": "Flowers",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00013993,
+      "input_tokens": 341,
+      "output_tokens": 0,
+      "reasoning_tokens": 256
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflowers in a field",
+      "Tulip rows in Holland",
+      "A single rose in a vase",
+      "Cherry blossoms on a branch",
+      "Daisies in a meadow",
+      "A lotus on a pond",
+      "Poppies in a wheat field",
+      "A window box of pansies"
+    ],
+    "opening": "A wooden window box overflowing with purple and yellow pansies.",
+    "selected": "A window box of pansies",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00056505,
+      "input_tokens": 453,
+      "output_tokens": 293,
+      "reasoning_tokens": 837
+    }
+  },
+  "model": "openrouter/deepseek/deepseek-v4.1-flash"
+}

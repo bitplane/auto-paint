@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Vibrant Cityscapes",
+      "Wildlife and Pets",
+      "Cosmic Space Scenes",
+      "Fantasy Worlds",
+      "Food and Still Life",
+      "Underwater Worlds",
+      "Festive Celebrations",
+      "Vintage Vehicles",
+      "Abstract Geometry"
+    ],
+    "selected": "Food and Still Life",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 41,
+      "thinking_tokens": 0,
+      "total_tokens": 570
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A bowl of fruit on a wooden table",
+      "A stack of pancakes with syrup",
+      "A steaming cup of coffee and a croissant",
+      "Three bright popsicles on a plate",
+      "A slice of watermelon on a picnic blanket",
+      "A wedge of cheese and red grapes",
+      "A fried egg in a cast iron skillet",
+      "A vase of sunflowers next to a lemon"
+    ],
+    "opening": "Today I'm painting a juicy slice of watermelon on a checkered blanket.",
+    "selected": "A slice of watermelon on a picnic blanket",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 234,
+      "thinking_tokens": 0,
+      "total_tokens": 889
+    }
+  },
+  "model": "gemini-4-argon-medium"
+}

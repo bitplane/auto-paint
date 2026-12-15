@@ -1,0 +1,30 @@
+{
+  "description": "A green field scattered with gray stones of varying sizes, a few small white pebbles and tiny black specks arranged loosely in a ring.",
+  "flaw": "There is no clear focal subject; the stones read as an abstract pattern rather than a finished picture, and the scattered black dots look accidental.",
+  "flaw_severity": "major",
+  "intended_subject": "A school of sardines swirling in a spiral, on a deep teal ocean background",
+  "line": "A green field scattered with gray stones of varying sizes, a few small white pebbles and tiny black specks arranged loosely in a ring.",
+  "matches": false,
+  "model": "openrouter/z-ai/glm-5.3-flash",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "The flat stone shapes have a coherent color palette and a clear radial arrangement across the canvas.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000073918,
+      "input_tokens": 1059,
+      "output_tokens": 111,
+      "reasoning_tokens": 49
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000025812,
+      "input_tokens": 562,
+      "output_tokens": 11,
+      "reasoning_tokens": 1
+    }
+  }
+}

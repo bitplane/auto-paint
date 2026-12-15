@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Coastal Landscapes",
+      "Botanical Gardens",
+      "Cosmic Scenes",
+      "Underwater Reefs",
+      "Busy Cityscapes",
+      "Wildlife Portraits",
+      "Festive Celebrations",
+      "Abstract Geometry",
+      "Fantasy Castles",
+      "Vintage Vehicles"
+    ],
+    "selected": "Abstract Geometry",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 211,
+      "thinking_tokens": 171,
+      "total_tokens": 740
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bauhaus primary colour blocks",
+      "overlapping translucent circles",
+      "a checkerboard perspective tunnel",
+      "interlocking isometric cubes",
+      "a sunburst of radiating triangles",
+      "concentric target rings",
+      "diagonal stripes and floating spheres",
+      "a Mondrian-style grid"
+    ],
+    "opening": "I'm going to paint diagonal stripes and floating spheres.",
+    "selected": "diagonal stripes and floating spheres",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 615,
+      "thinking_tokens": 331,
+      "total_tokens": 1268
+    }
+  },
+  "model": "gemini-4-hydrogen-low"
+}

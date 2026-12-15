@@ -1,0 +1,30 @@
+{
+  "description": "A crowned red and orange bird flies above a snow-capped black mountain against a blue sky.",
+  "flaw": "The bird's face is hard to read because the eye, crown, and yellow beak blur into the body.",
+  "flaw_severity": "minor",
+  "intended_subject": "A phoenix soaring above a snow-capped mountain peak",
+  "line": "I think the phoenix over the peak reads okay, though the face may be a bit muddled where the eye, crown, and beak run together.",
+  "matches": true,
+  "model": "openrouter/tencent/hy4-flash",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The centered bird-over-mountain layout is bold and balanced.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000601102,
+      "input_tokens": 952,
+      "output_tokens": 112,
+      "reasoning_tokens": 1790
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000197056,
+      "input_tokens": 543,
+      "output_tokens": 44,
+      "reasoning_tokens": 522
+    }
+  }
+}

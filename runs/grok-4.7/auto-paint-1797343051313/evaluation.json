@@ -1,0 +1,32 @@
+{
+  "description": "A red-and-white lighthouse on a brown rock casts a yellow beam across a starry night sky with a full moon.",
+  "flaw": "The yellow beam is a heavy wedge that crowds the left side and meets the black foreground along an uneven diagonal.",
+  "flaw_severity": "minor",
+  "intended_subject": "A lighthouse under a starry night sky",
+  "line": "I think the lighthouse at night reads, though the yellow beam is a heavy wedge crowding the left and the edge where it meets the dark ground looks uneven.",
+  "matches": true,
+  "model": "grok-4.7",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold flat colors and a clear lighthouse silhouette make the night scene instantly readable.",
+  "usage": {
+    "blind": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00564604,
+      "input_tokens": 5075,
+      "output_tokens": 980,
+      "reasoning_tokens": 893,
+      "total_tokens": 7207
+    },
+    "comparison": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00535024,
+      "input_tokens": 4553,
+      "output_tokens": 1009,
+      "reasoning_tokens": 968,
+      "total_tokens": 6714
+    }
+  }
+}

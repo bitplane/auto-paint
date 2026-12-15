@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Botanical scenes",
+      "Cityscapes",
+      "Still life",
+      "Seascapes",
+      "Space scenes",
+      "Fantasy scenes",
+      "Abstract art"
+    ],
+    "selected": "Fantasy scenes",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000215237,
+      "input_tokens": 317,
+      "output_tokens": 49,
+      "reasoning_tokens": 638
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Green dragon over a stone castle",
+      "Wizard in a dark forest",
+      "Floating island with waterfalls",
+      "Knight facing a fire turtle",
+      "Mermaid palace under the sea",
+      "Phoenix above a snowy peak",
+      "Sleeping giant beneath stars",
+      "Portal to a golden city"
+    ],
+    "opening": "I'm painting a phoenix above a snowy peak.",
+    "selected": "Phoenix above a snowy peak",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000942717,
+      "input_tokens": 433,
+      "output_tokens": 303,
+      "reasoning_tokens": 2944
+    }
+  },
+  "model": "openrouter/tencent/hy4-flash"
+}

@@ -1,0 +1,32 @@
+{
+  "description": "A flat night garden with a glowing stone lantern, hanging lanterns on black bushes, a yellow moon, stars, colorful pebbles, and a small pond.",
+  "flaw": "A loose black oval in the middle of the lawn looks like an unexplained blob.",
+  "flaw_severity": "minor",
+  "intended_subject": "Lantern night garden with a glowing stone lantern, hanging paper lanterns, a moon, and flowers",
+  "line": "I think the night garden is there, though that black oval in the middle of the lawn still looks like a blob I can't explain.",
+  "matches": true,
+  "model": "grok-4.7",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Warm lantern and moon colors stand out clearly against the dark sky and black silhouettes.",
+  "usage": {
+    "blind": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00662524,
+      "input_tokens": 5075,
+      "output_tokens": 1460,
+      "reasoning_tokens": 1370,
+      "total_tokens": 7687
+    },
+    "comparison": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.005729,
+      "input_tokens": 4567,
+      "output_tokens": 1190,
+      "reasoning_tokens": 1154,
+      "total_tokens": 6909
+    }
+  }
+}

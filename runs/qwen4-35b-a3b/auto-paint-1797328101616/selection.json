@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Plants and Flowers",
+      "People and Portraits",
+      "Landscapes",
+      "Oceans and Underwater Worlds",
+      "Cities and Architecture",
+      "Vehicles and Machines",
+      "Food and Drink",
+      "Fantasy and Science Fiction",
+      "Outer Space"
+    ],
+    "selected": "People and Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00004332,
+      "input_tokens": 353,
+      "output_tokens": 49,
+      "reasoning_tokens": 193
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a fisherman on a small boat",
+      "a queen in a big crown",
+      "a drummer behind his kit",
+      "two kids under one umbrella",
+      "an old man mending a net",
+      "a bride waiting at the door",
+      "a boy blowing bubbles",
+      "a boxer in his corner"
+    ],
+    "opening": "I'll draw a sweaty man with gloves raised and corner posts behind.",
+    "selected": "a boxer in his corner",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001002,
+      "input_tokens": 479,
+      "output_tokens": 217,
+      "reasoning_tokens": 399
+    }
+  },
+  "model": "openrouter/qwen/qwen4-35b-a3b"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "landscapes",
+      "seascapes",
+      "cityscapes",
+      "portraits",
+      "floral still lifes",
+      "wildlife",
+      "abstract patterns",
+      "mythological scenes",
+      "cosmic skies",
+      "interiors"
+    ],
+    "selected": "interiors",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000201405,
+      "input_tokens": 317,
+      "output_tokens": 53,
+      "reasoning_tokens": 20
+    }
+  },
+  "idea": {
+    "candidates": [
+      "sunlit kitchen",
+      "grand staircase",
+      "rainy café interior",
+      "library reading room",
+      "empty art gallery",
+      "attic bedroom",
+      "bathroom with clawfoot tub",
+      "workshop bench"
+    ],
+    "opening": "I'll paint a café with small tables and rain on the big window.",
+    "selected": "rainy café interior",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000462405,
+      "input_tokens": 431,
+      "output_tokens": 235,
+      "reasoning_tokens": 81
+    }
+  },
+  "model": "openrouter/xiaomi/mimo-v2.6-pro"
+}

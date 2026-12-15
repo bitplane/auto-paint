@@ -1,0 +1,30 @@
+{
+  "description": "A white ring-shaped space station with blue solar panels and small pods floats near a ringed orange planet and scattered stars.",
+  "flaw": "The solar panels have small black gaps where they should attach to the hub.",
+  "flaw_severity": "minor",
+  "intended_subject": "A ring-shaped space station with solar panels, central hub and antenna dish among stars",
+  "line": "I think that's close enough, though those little black gaps where the panels meet the hub do look a bit off.",
+  "matches": true,
+  "model": "openrouter/tencent/hy4-flash",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean symmetry and bold blue-white-on-black contrast make the station instantly readable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000477462,
+      "input_tokens": 952,
+      "output_tokens": 80,
+      "reasoning_tokens": 1382
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000392632,
+      "input_tokens": 543,
+      "output_tokens": 37,
+      "reasoning_tokens": 1225
+    }
+  }
+}

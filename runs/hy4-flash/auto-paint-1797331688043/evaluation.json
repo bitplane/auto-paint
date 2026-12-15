@@ -1,0 +1,30 @@
+{
+  "description": "A firefighter in yellow stands in front of a red fire truck holding a hose.",
+  "flaw": "The diagonal black hose merges with the truck's outline, so what he is holding is unclear.",
+  "flaw_severity": "minor",
+  "intended_subject": "a firefighter standing in front of a red fire truck",
+  "line": "I think the firefighter and red truck read fine, though that hose may be blending into the truck a bit.",
+  "matches": true,
+  "model": "openrouter/tencent/hy4-flash",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bold black outlines keep the firefighter, ladder, and fire truck clearly separated.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000551646,
+      "input_tokens": 952,
+      "output_tokens": 94,
+      "reasoning_tokens": 1632
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000110297,
+      "input_tokens": 544,
+      "output_tokens": 33,
+      "reasoning_tokens": 224
+    }
+  }
+}

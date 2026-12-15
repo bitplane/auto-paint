@@ -1,0 +1,28 @@
+{
+  "description": "A centered sunburst of concentric white, yellow, orange, and red circles surrounded by eight pointed spikes and eight striped rays on a teal background.",
+  "flaw": "Un-antialiased pixel stair-stepping is visible along the diagonal striped rays, the thin red spike borders, and the concentric circle edges.",
+  "flaw_severity": "minor",
+  "intended_subject": "A radiating sunburst pattern",
+  "line": "I totally nailed that clean radial symmetry, making those crisp navy-bordered rays and vibrant warm rings pop off the teal!",
+  "matches": true,
+  "model": "gemini-4-hydrogen-xhigh",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Clean radial symmetry and a vibrant color palette pair concentric warm sun rings and two-tone spikes with crisp navy-bordered rays that stand out boldly against the teal background.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3571,
+      "output_tokens": 26496,
+      "thinking_tokens": 26323,
+      "total_tokens": 30067
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 773,
+      "output_tokens": 2670,
+      "thinking_tokens": 2635,
+      "total_tokens": 3443
+    }
+  }
+}

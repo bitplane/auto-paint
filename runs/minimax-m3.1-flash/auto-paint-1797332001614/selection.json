@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Portraits and People",
+      "Animals and Wildlife",
+      "Still Life and Objects",
+      "Abstract Patterns",
+      "Cityscapes and Architecture",
+      "Flowers and Plants",
+      "Underwater Scenes",
+      "Fantasy Creatures and Magic",
+      "Seasonal and Holiday Themes"
+    ],
+    "selected": "Fantasy Creatures and Magic",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00009771,
+      "input_tokens": 366,
+      "output_tokens": 82,
+      "reasoning_tokens": 149
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon guarding a gold hoard",
+      "Wizard casting a spell",
+      "Unicorn in a moonlit forest",
+      "Goblin treasure hunter",
+      "Phoenix rising from flames",
+      "Mermaid on a rocky shore",
+      "Giant mushroom village",
+      "Wizard's spellbook in a tower"
+    ],
+    "opening": "I'll paint a winged dragon guarding a pile of gold coins.",
+    "selected": "Dragon guarding a gold hoard",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00013731,
+      "input_tokens": 466,
+      "output_tokens": 215,
+      "reasoning_tokens": 123
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

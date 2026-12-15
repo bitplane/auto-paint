@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animal Kingdom",
+      "Plants and Flowers",
+      "Outer Space",
+      "Cities and Architecture",
+      "Vehicles and Machines",
+      "Food and Drink",
+      "People and Portraits",
+      "Fantasy and Mythology",
+      "Abstract Art"
+    ],
+    "selected": "Animal Kingdom",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 9472,
+      "thinking_tokens": 9432,
+      "total_tokens": 10001
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Elephant on a sunset savanna",
+      "Panda in a bamboo grove",
+      "Owl on a moonlit branch",
+      "Penguin on an iceberg",
+      "Sea turtle over a coral reef",
+      "Frog on a lily pad",
+      "Bumblebee on a sunflower",
+      "Red crab on a sandy beach"
+    ],
+    "opening": "Today I'm painting an owl on a moonlit branch.",
+    "selected": "Owl on a moonlit branch",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 12233,
+      "thinking_tokens": 12039,
+      "total_tokens": 12886
+    }
+  },
+  "model": "gemini-4-carbon-high"
+}

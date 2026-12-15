@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 2133.7,
+  "options": {
+    "effort": "high",
+    "harness": "opencode",
+    "model": "openrouter/tencent/hy4"
+  },
+  "paintrs_version": "0.1.4"
+}

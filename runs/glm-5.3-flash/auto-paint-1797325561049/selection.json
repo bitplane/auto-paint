@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Sunset Landscapes",
+      "Underwater Scenes",
+      "Outer Space",
+      "Tropical Birds",
+      "Flower Gardens",
+      "City Skylines",
+      "Abstract Patterns",
+      "Fantasy Castles",
+      "Hot Air Balloons",
+      "Fruit Bowls"
+    ],
+    "selected": "Fantasy Castles",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00008008,
+      "input_tokens": 312,
+      "output_tokens": 75,
+      "reasoning_tokens": 289
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating castle above the clouds",
+      "Castle on a sea cliff",
+      "Dragon over a castle",
+      "Ice castle in snowy mountains",
+      "Moonlit castle with bats",
+      "Underwater castle",
+      "Castle with a drawbridge",
+      "Castle in a misty forest"
+    ],
+    "opening": "Time to paint a moat, a drawbridge and flag towers.",
+    "selected": "Castle with a drawbridge",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000192056,
+      "input_tokens": 424,
+      "output_tokens": 192,
+      "reasoning_tokens": 755
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.3-flash"
+}

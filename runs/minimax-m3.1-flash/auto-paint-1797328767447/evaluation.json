@@ -1,0 +1,30 @@
+{
+  "description": "A cartoon chef in a white hat and jacket tosses a pancake from a frying pan, with a stack of pancakes and yellow sparkles nearby.",
+  "flaw": "The tossed pancake's square yellow patch and the scattered yellow marks around it read as confusing shapes.",
+  "flaw_severity": "minor",
+  "intended_subject": "A chef tossing a golden pancake in the air, drawn with bold outlined shapes",
+  "line": "I think the chef and the pancake read okay, but that square yellow bit on the tossed pancake still looks like a mistake to me. Might need to round it out.",
+  "matches": true,
+  "model": "openrouter/minimax/minimax-m3.1-flash",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold, clean outlines and flat, distinct colors make the chef and pancake stack instantly readable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000283785,
+      "input_tokens": 1075,
+      "output_tokens": 103,
+      "reasoning_tokens": 571
+    },
+    "comparison": {
+      "cache_read_tokens": 184,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00006663,
+      "input_tokens": 542,
+      "output_tokens": 47,
+      "reasoning_tokens": 35
+    }
+  }
+}

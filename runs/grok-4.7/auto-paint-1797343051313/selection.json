@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Mountain landscapes",
+      "Coastal scenes",
+      "Floral studies",
+      "Animal portraits",
+      "Fruit still lifes",
+      "Urban skylines",
+      "Forest interiors",
+      "Desert vistas",
+      "Night skies",
+      "Abstract compositions"
+    ],
+    "selected": "Night skies",
+    "selected_index": 8,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00469608,
+      "input_tokens": 4323,
+      "output_tokens": 765,
+      "reasoning_tokens": 726,
+      "total_tokens": 6240
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Crescent moon over a lake",
+      "Aurora over snowy pines",
+      "Full moon city skyline",
+      "Desert meteor shower",
+      "Lightning over the ocean",
+      "Lighthouse under the stars",
+      "Campfire under the Milky Way",
+      "Red moon over a canyon"
+    ],
+    "opening": "A lighthouse beam cuts through a starry sky.",
+    "selected": "Lighthouse under the stars",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00786012,
+      "input_tokens": 4437,
+      "output_tokens": 2278,
+      "reasoning_tokens": 2082,
+      "total_tokens": 7867
+    }
+  },
+  "model": "grok-4.7"
+}

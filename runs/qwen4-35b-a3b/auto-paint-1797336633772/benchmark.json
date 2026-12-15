@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 816.598,
+  "options": {
+    "effort": "low",
+    "harness": "opencode",
+    "model": "openrouter/qwen/qwen4-35b-a3b"
+  },
+  "paintrs_version": "0.1.4"
+}

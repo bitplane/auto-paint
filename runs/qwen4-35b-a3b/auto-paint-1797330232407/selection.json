@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Animals",
+      "Portraits",
+      "Flowers",
+      "Still life",
+      "Vehicles",
+      "Fantasy worlds",
+      "Outer space"
+    ],
+    "selected": "Outer space",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00007008,
+      "input_tokens": 352,
+      "output_tokens": 49,
+      "reasoning_tokens": 379
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Crescent moon over a jagged ridge",
+      "Ringed planet over a cratered plain",
+      "Rocket lifting off on a plume",
+      "Astronaut on a tether",
+      "Comet with a long tail",
+      "Space station above Earth",
+      "Red planet with a rover",
+      "Total solar eclipse"
+    ],
+    "opening": "I'll paint a total solar eclipse: a black disc inside a thin white halo.",
+    "selected": "Total solar eclipse",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000183072,
+      "input_tokens": 476,
+      "output_tokens": 222,
+      "reasoning_tokens": 970
+    }
+  },
+  "model": "openrouter/qwen/qwen4-35b-a3b"
+}

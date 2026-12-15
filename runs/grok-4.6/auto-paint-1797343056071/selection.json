@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Tropical beaches",
+      "Mountain sunsets",
+      "Flower gardens",
+      "Jungle wildlife",
+      "Neon cityscapes",
+      "Fruit still lifes",
+      "Coral reefs",
+      "Autumn forests",
+      "Festival markets",
+      "Starry night skies"
+    ],
+    "selected": "Fruit still lifes",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.0042534,
+      "input_tokens": 4323,
+      "output_tokens": 548,
+      "reasoning_tokens": 508,
+      "total_tokens": 6023
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of red apples",
+      "Watermelon wedges",
+      "Grape cluster platter",
+      "Lemons and a knife",
+      "Spilled strawberry basket",
+      "Single green pear",
+      "Stacked oranges",
+      "Pineapple on a leaf"
+    ],
+    "opening": "A whole pineapple standing on a broad banana leaf.",
+    "selected": "Pineapple on a leaf",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00561544,
+      "input_tokens": 4439,
+      "output_tokens": 1177,
+      "reasoning_tokens": 993,
+      "total_tokens": 6768
+    }
+  },
+  "model": "grok-4.6"
+}

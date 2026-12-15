@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Tropical landscapes",
+      "Floral still lifes",
+      "Coastal sunsets",
+      "City skylines",
+      "Animal portraits",
+      "Abstract compositions",
+      "Market scenes",
+      "Mountain ranges",
+      "Carnival parades",
+      "Garden views"
+    ],
+    "selected": "Floral still lifes",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.00420036,
+      "input_tokens": 5475,
+      "output_tokens": 234,
+      "reasoning_tokens": 193,
+      "total_tokens": 5709
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflowers in a blue jug",
+      "White lilies in a glass vase",
+      "Wildflowers in a tin can",
+      "Red roses by a rainy window",
+      "Tulips spilling from a basket",
+      "Cherry blossoms in a teacup",
+      "Dried lavender tied with twine",
+      "Poppies in a clay pot"
+    ],
+    "opening": "Orange poppies grow from a squat clay pot on a stone step.",
+    "selected": "Poppies in a clay pot",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00413644,
+      "input_tokens": 4439,
+      "output_tokens": 452,
+      "reasoning_tokens": 213,
+      "total_tokens": 6043
+    }
+  },
+  "model": "grok-4.7"
+}

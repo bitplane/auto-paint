@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Exotic Wildlife",
+      "Outer Space Scenes",
+      "Underwater Worlds",
+      "Urban Cityscapes",
+      "Fantasy Realms",
+      "Food and Still Life",
+      "Vehicles and Machines",
+      "Festivals and Celebrations",
+      "Abstract Geometric Art"
+    ],
+    "selected": "Festivals and Celebrations",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 233,
+      "thinking_tokens": 188,
+      "total_tokens": 762
+    }
+  },
+  "idea": {
+    "candidates": [
+      "fireworks over a harbour bridge",
+      "a birthday cake with lit candles",
+      "floating sky lanterns at dusk",
+      "a striped carnival tent with bunting",
+      "glowing jack-o'-lanterns on a porch",
+      "a beach bonfire under the stars",
+      "a festive maypole with colourful ribbons",
+      "red paper lanterns strung across an alley"
+    ],
+    "opening": "Let's paint fireworks over a harbour bridge.",
+    "selected": "fireworks over a harbour bridge",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 656,
+      "output_tokens": 1118,
+      "thinking_tokens": 792,
+      "total_tokens": 1774
+    }
+  },
+  "model": "gemini-4-carbon-medium"
+}

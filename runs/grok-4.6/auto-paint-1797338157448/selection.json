@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Tropical beaches",
+      "Mountain landscapes",
+      "Flower gardens",
+      "City skylines",
+      "Ocean wildlife",
+      "Forest scenes",
+      "Desert canyons",
+      "Night skies",
+      "Farm animals",
+      "Abstract patterns"
+    ],
+    "selected": "Ocean wildlife",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00472056,
+      "input_tokens": 4323,
+      "output_tokens": 777,
+      "reasoning_tokens": 739,
+      "total_tokens": 6252
+    }
+  },
+  "idea": {
+    "candidates": [
+      "breaching humpback whale",
+      "sea turtle over coral",
+      "clownfish in an anemone",
+      "octopus on the seafloor",
+      "dolphins leaping a wave",
+      "jellyfish in deep water",
+      "seals on a tide rock",
+      "manta ray from above"
+    ],
+    "opening": "Going with jellyfish glowing in dark water.",
+    "selected": "jellyfish in deep water",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5504,
+      "cost_usd": 0.00368832,
+      "input_tokens": 85,
+      "output_tokens": 1321,
+      "reasoning_tokens": 1125,
+      "total_tokens": 6910
+    }
+  },
+  "model": "grok-4.6"
+}

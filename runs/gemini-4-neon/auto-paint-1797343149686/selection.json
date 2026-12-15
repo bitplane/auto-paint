@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Wildlife and animals",
+      "Undersea worlds",
+      "Outer space",
+      "Bustling cityscapes",
+      "Fantasy realms",
+      "Still life and food",
+      "Vehicles and machines",
+      "Abstract patterns",
+      "Festive celebrations"
+    ],
+    "selected": "Still life and food",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 421,
+      "thinking_tokens": 379,
+      "total_tokens": 950
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a steaming mug of coffee beside a croissant",
+      "a bowl of ripe red cherries",
+      "a stack of pancakes with butter and syrup",
+      "sunflowers in a blue vase",
+      "a wedge of Swiss cheese and a bunch of grapes",
+      "a slice of watermelon on a checkered cloth",
+      "a brass teapot and two small teacups",
+      "a crusty baguette and a bottle of olive oil"
+    ],
+    "opening": "Let's do a bowl of ripe red cherries.",
+    "selected": "a bowl of ripe red cherries",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 1482,
+      "thinking_tokens": 1258,
+      "total_tokens": 2137
+    }
+  },
+  "model": "gemini-4-neon-medium"
+}

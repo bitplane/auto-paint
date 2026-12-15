@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Mountain landscapes",
+      "Ocean sunsets",
+      "Flower gardens",
+      "Wildlife scenes",
+      "City skylines",
+      "Fruit still lifes",
+      "Forest canopies",
+      "Desert vistas",
+      "Harbor views",
+      "Night skies"
+    ],
+    "selected": "Flower gardens",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00399636,
+      "input_tokens": 4323,
+      "output_tokens": 422,
+      "reasoning_tokens": 381,
+      "total_tokens": 5897
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rose arch over a path",
+      "Sunflower row by a fence",
+      "Lily pond",
+      "Striped tulip beds",
+      "Lavender rows",
+      "Porch hanging baskets",
+      "Greenhouse pot bench",
+      "Moonlit white garden"
+    ],
+    "opening": "Pink lilies and round green pads float on a still blue pond.",
+    "selected": "Lily pond",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00499596,
+      "input_tokens": 4437,
+      "output_tokens": 874,
+      "reasoning_tokens": 665,
+      "total_tokens": 6463
+    }
+  },
+  "model": "grok-4.7"
+}

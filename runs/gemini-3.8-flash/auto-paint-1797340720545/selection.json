@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Ocean and marine life",
+      "Outer space and galaxies",
+      "Cityscapes and architecture",
+      "Wild animals and birds",
+      "Botanical gardens and flowers",
+      "Fantasy and mythical realms",
+      "Festivals and celebrations",
+      "Abstract and geometric patterns",
+      "Still life and food"
+    ],
+    "selected": "Cityscapes and architecture",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 495,
+      "output_tokens": 903,
+      "thinking_tokens": 851,
+      "total_tokens": 1398
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Golden Gate Bridge in the fog",
+      "Santorini cliffside village",
+      "Tokyo neon street at dusk",
+      "Venice canal with an arched bridge",
+      "Manhattan skyline at night",
+      "Taj Mahal with a reflecting pool",
+      "Parisian rooftops and the Eiffel Tower",
+      "Medieval stone castle on a hill"
+    ],
+    "opening": "Let's create the majestic Taj Mahal reflected in still water.",
+    "selected": "Taj Mahal with a reflecting pool",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 621,
+      "output_tokens": 1512,
+      "thinking_tokens": 1195,
+      "total_tokens": 2133
+    }
+  },
+  "model": "gemini-3.8-flash-medium"
+}

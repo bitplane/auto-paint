@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Underwater scenes",
+      "Space scenes",
+      "Fantasy creatures",
+      "Abstract art"
+    ],
+    "selected": "Portraits",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000091316,
+      "input_tokens": 317,
+      "output_tokens": 43,
+      "reasoning_tokens": 203
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Smiling chef in a white hat",
+      "Firefighter in a red helmet",
+      "Pirate with an eye patch",
+      "Grandma with round glasses",
+      "Astronaut in a white helmet",
+      "Rock singer with a mic",
+      "Farmer in a straw hat",
+      "Kid in a yellow raincoat"
+    ],
+    "opening": "How about a farmer in a straw hat.",
+    "selected": "Farmer in a straw hat",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001656036,
+      "input_tokens": 431,
+      "output_tokens": 319,
+      "reasoning_tokens": 5467
+    }
+  },
+  "model": "openrouter/tencent/hy4-flash"
+}

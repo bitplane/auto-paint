@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Cityscapes and architecture",
+      "Outer space",
+      "Animals and wildlife",
+      "Flowers and plants",
+      "People and portraits",
+      "Food and drink",
+      "Vehicles and transport",
+      "Fantasy and mythology",
+      "Abstract patterns"
+    ],
+    "selected": "Abstract patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 530,
+      "output_tokens": 2223,
+      "thinking_tokens": 2142,
+      "total_tokens": 2753
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A wavy checkerboard illusion",
+      "A primary colour-block collage",
+      "Nested mid-century arches",
+      "Colourful chevron stripes",
+      "A radiating sunburst pattern",
+      "Overlapping concentric rings",
+      "Scattered terrazzo chips",
+      "Angular stained-glass shards"
+    ],
+    "opening": "I'd love to paint a radiating sunburst pattern.",
+    "selected": "A radiating sunburst pattern",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 10578,
+      "thinking_tokens": 10297,
+      "total_tokens": 11232
+    }
+  },
+  "model": "gemini-4-hydrogen-xhigh"
+}

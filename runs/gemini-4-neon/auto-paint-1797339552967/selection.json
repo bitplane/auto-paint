@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animals and Wildlife",
+      "Architecture and Cityscapes",
+      "Space and Sci-Fi",
+      "Fantasy and Mythology",
+      "Food and Still Life",
+      "Vehicles and Transportation",
+      "Portraits and Characters",
+      "Flowers and Botanicals",
+      "Abstract and Geometric Art"
+    ],
+    "selected": "Flowers and Botanicals",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 907,
+      "thinking_tokens": 847,
+      "total_tokens": 1436
+    }
+  },
+  "idea": {
+    "candidates": [
+      "pink water lilies on a blue pond",
+      "potted cacti on a sunny windowsill",
+      "a cherry blossom branch against the sky",
+      "yellow sunflowers beside a wooden fence",
+      "white daisies in a blue glass jar",
+      "green ferns on a mossy forest floor",
+      "rows of purple lavender on a hillside",
+      "tropical monstera leaves in a yellow pot"
+    ],
+    "opening": "Let's do a painting of tropical monstera leaves in a yellow pot.",
+    "selected": "tropical monstera leaves in a yellow pot",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 2508,
+      "thinking_tokens": 2182,
+      "total_tokens": 3163
+    }
+  },
+  "model": "gemini-4-neon-high"
+}

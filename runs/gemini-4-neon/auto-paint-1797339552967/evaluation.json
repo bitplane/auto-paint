@@ -1,0 +1,28 @@
+{
+  "description": "A potted monstera plant with layered green leaves sits in a yellow pot on an orange surface in front of a light blue arch and pale yellow wall.",
+  "flaw": "The bottom contour of the yellow pot is slightly jagged and uneven, leaving a thin sliver of the brown cast shadow peeking out under its lit left base.",
+  "flaw_severity": "minor",
+  "intended_subject": "Tropical monstera leaves in a yellow pot",
+  "line": "Yeah, I'm pretty proud of how those layered greens, pot highlights, and peek-through leaf holes matching the background turned out!",
+  "matches": true,
+  "model": "gemini-4-neon-high",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Strong, balanced composition with well-layered shades of green, consistent shading and highlights on the pot, and leaf holes accurately colored to match the arch and wall behind them.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 3193,
+      "thinking_tokens": 3028,
+      "total_tokens": 6422
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 785,
+      "output_tokens": 556,
+      "thinking_tokens": 517,
+      "total_tokens": 1341
+    }
+  }
+}

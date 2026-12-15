@@ -1,0 +1,9 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 3705.182,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/z-ai/glm-5v-turbo"
+  },
+  "paintrs_version": "0.1.4"
+}

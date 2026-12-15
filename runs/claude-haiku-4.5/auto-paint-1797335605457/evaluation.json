@@ -1,0 +1,120 @@
+{
+  "description": "A minimalist composition of black circles in various sizes arranged on a horizontal platform line.",
+  "flaw": "Ambiguous subject matter reduces clarity and apparent purpose of the composition",
+  "flaw_severity": "minor",
+  "intended_subject": "Tea Service - teapot, teacup, sugar bowl, and tray",
+  "line": "A minimalist composition of black circles in various sizes arranged on a horizontal platform line.",
+  "matches": false,
+  "model": "claude-haiku-4-5-20251001",
+  "reaction": "mismatch",
+  "score": 6,
+  "strength": "Clean, precisely-rendered circular shapes with balanced composition and clear visual hierarchy using size variation",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.012281,
+      "fallback_credit": null,
+      "inference_geo": "not_available",
+      "input_tokens": 2056,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2056,
+          "output_tokens": 2045,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-4-5-20251001": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-4-5",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.012281,
+          "inputTokens": 2056,
+          "maxOutputTokens": 32000,
+          "outputTokens": 2045,
+          "provider": "firstParty",
+          "thinkingTokens": 1673,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2045,
+      "output_tokens_details": {
+        "thinking_tokens": 1673
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.004775,
+      "fallback_credit": null,
+      "inference_geo": "not_available",
+      "input_tokens": 1545,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1545,
+          "output_tokens": 646,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-4-5-20251001": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-4-5",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.004775,
+          "inputTokens": 1545,
+          "maxOutputTokens": 32000,
+          "outputTokens": 646,
+          "provider": "firstParty",
+          "thinkingTokens": 418,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 646,
+      "output_tokens_details": {
+        "thinking_tokens": 418
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

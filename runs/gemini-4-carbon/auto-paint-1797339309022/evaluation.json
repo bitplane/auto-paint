@@ -1,0 +1,28 @@
+{
+  "description": "A brown owl with bright yellow eyes perches on a tree branch at night in front of a glowing full moon and starry sky.",
+  "flaw": "On the small forked twig to the right of the owl, the black side shoot stops just short of the rightmost leaf, leaving a tiny sky gap.",
+  "flaw_severity": "minor",
+  "intended_subject": "Owl on a moonlit branch",
+  "line": "Not to brag, but I nailed those crisp moonlight highlights catching the edges of the owl, branches, leaves, and trunk.",
+  "matches": true,
+  "model": "gemini-4-carbon-high",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Consistent directional moonlight places crisp bright highlights along the moon-facing edges of the owl, branches, two-tone leaves, and tree trunk.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3241,
+      "output_tokens": 5841,
+      "thinking_tokens": 5696,
+      "total_tokens": 9082
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 770,
+      "output_tokens": 830,
+      "thinking_tokens": 795,
+      "total_tokens": 1600
+    }
+  }
+}

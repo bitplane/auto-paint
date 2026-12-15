@@ -1,0 +1,28 @@
+{
+  "description": "A sunken pirate ship with tattered sails rests on a sandy ocean floor surrounded by light rays, fish, bubbles, and a treasure chest.",
+  "flaw": "Some rigging lines overlap on top of the grey sails instead of passing behind them, and the black hull breach extends awkwardly onto the sand.",
+  "flaw_severity": "minor",
+  "intended_subject": "A sunken pirate ship on the sandy seafloor",
+  "line": "I think it reads okay, though I definitely messed up the layering on the rigging and let that hull crack spill onto the sand.",
+  "matches": true,
+  "model": "gemini-4-carbon-low",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean geometric shapes and effective underwater light rays create a cohesive, colorful scene.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3191,
+      "output_tokens": 131,
+      "thinking_tokens": 0,
+      "total_tokens": 3322
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 771,
+      "output_tokens": 34,
+      "thinking_tokens": 0,
+      "total_tokens": 805
+    }
+  }
+}

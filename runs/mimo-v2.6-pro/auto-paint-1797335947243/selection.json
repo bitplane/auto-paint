@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife",
+      "Portraits",
+      "Still Life",
+      "Abstract Patterns",
+      "Space Scenes",
+      "Fantasy Worlds",
+      "Flowers and Gardens"
+    ],
+    "selected": "Still Life",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000200535,
+      "input_tokens": 317,
+      "output_tokens": 52,
+      "reasoning_tokens": 20
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lemons on a blue cloth",
+      "Copper kettle and apples",
+      "Wine bottle and glass",
+      "Bread and eggs",
+      "Wildflowers in a glass jar",
+      "Teapot and two cups",
+      "Bowl of oranges",
+      "Candle and an old book"
+    ],
+    "opening": "A stubby candle burning next to a closed leather book.",
+    "selected": "Candle and an old book",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000714705,
+      "input_tokens": 431,
+      "output_tokens": 241,
+      "reasoning_tokens": 365
+    }
+  },
+  "model": "openrouter/xiaomi/mimo-v2.6-pro"
+}

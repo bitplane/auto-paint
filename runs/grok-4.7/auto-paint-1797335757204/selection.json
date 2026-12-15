@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife",
+      "Gardens",
+      "Skies",
+      "Interiors",
+      "Abstracts"
+    ],
+    "selected": "Wildlife",
+    "selected_index": 5,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00436356,
+      "input_tokens": 4323,
+      "output_tokens": 602,
+      "reasoning_tokens": 567,
+      "total_tokens": 6077
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in snow",
+      "Elephant at a waterhole",
+      "Penguin on an ice shelf",
+      "Barn owl on a branch",
+      "Giraffe by acacia trees",
+      "Sea turtle in blue water",
+      "Wolf on a moonlit ridge",
+      "Flamingos in a pink lagoon"
+    ],
+    "opening": "I'll paint a red fox sitting in fresh snow.",
+    "selected": "Red fox in snow",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.006154,
+      "input_tokens": 4436,
+      "output_tokens": 1442,
+      "reasoning_tokens": 1239,
+      "total_tokens": 7030
+    }
+  },
+  "model": "grok-4.7"
+}

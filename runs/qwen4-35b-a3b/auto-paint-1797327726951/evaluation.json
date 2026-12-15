@@ -1,0 +1,30 @@
+{
+  "description": "A simple Paint drawing of a city skyline: teal and blue towers against pink, red, and yellow horizontal sunset bands, with a low red sun.",
+  "flaw": "The red sun sits low in a gap between two towers, reading slightly like a stray ball rather than a sun clearly set in the sky bands.",
+  "flaw_severity": "minor",
+  "intended_subject": "Dusk skyline of glass towers with banded sunset sky, sun, and bold silhouetted towers",
+  "line": "It's the dusk skyline, I think — though that red sun's wedged in there and might just read as a stray ball.",
+  "matches": true,
+  "model": "openrouter/qwen/qwen4-35b-a3b",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold, clean color blocks and straight rectangular towers give the skyline a cohesive, poster-like finish.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000769872,
+      "input_tokens": 974,
+      "output_tokens": 120,
+      "reasoning_tokens": 5064
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00003912,
+      "input_tokens": 616,
+      "output_tokens": 42,
+      "reasoning_tokens": 127
+    }
+  }
+}

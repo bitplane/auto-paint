@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Wildlife & Animals",
+      "Space & Sci-Fi",
+      "Fantasy & Mythology",
+      "Cityscapes & Architecture",
+      "Underwater Worlds",
+      "Food & Still Life",
+      "Vehicles & Transport",
+      "Abstract & Geometric",
+      "Festivals & Celebrations"
+    ],
+    "selected": "Underwater Worlds",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 48,
+      "thinking_tokens": 0,
+      "total_tokens": 577
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A yellow submarine near a coral reef",
+      "Glowing jellyfish in the midnight zone",
+      "A sunken pirate ship on the sandy seafloor",
+      "A giant kelp forest with swimming fish",
+      "An anglerfish luring prey in the deep dark",
+      "A sea turtle gliding over starfish and shells",
+      "Sunken ancient ruins with marble columns",
+      "Deep-sea hydrothermal vents smoking in the dark"
+    ],
+    "opening": "Today I'll paint a sunken pirate ship on the sandy seafloor.",
+    "selected": "A sunken pirate ship on the sandy seafloor",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 653,
+      "output_tokens": 215,
+      "thinking_tokens": 0,
+      "total_tokens": 868
+    }
+  },
+  "model": "gemini-4-carbon-low"
+}

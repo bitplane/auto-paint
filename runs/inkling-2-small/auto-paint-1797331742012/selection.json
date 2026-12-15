@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Seascapes",
+      "Human portraits",
+      "Wildlife and animals",
+      "Cityscapes and buildings",
+      "Still life scenes",
+      "Flowers and gardens",
+      "Fantasy worlds",
+      "Space and planets",
+      "Abstract designs"
+    ],
+    "selected": "Fantasy worlds",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0007975,
+      "input_tokens": 365,
+      "output_tokens": 71,
+      "reasoning_tokens": 617
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A dragon perched on a crystal castle spire",
+      "Floating islands above a cloud sea",
+      "An enchanted forest path lit by lantern mushrooms",
+      "A mermaid city beneath turquoise waves",
+      "A wizard’s tower under three moons",
+      "A phoenix rising from a volcanic crater",
+      "A goblin market around a glowing forge",
+      "A snowy yeti village beneath aurora lights"
+    ],
+    "opening": "I’ll paint a snowy yeti village beneath aurora lights.",
+    "selected": "A snowy yeti village beneath aurora lights",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0010764,
+      "input_tokens": 518,
+      "output_tokens": 329,
+      "reasoning_tokens": 592
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

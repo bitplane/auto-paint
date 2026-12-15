@@ -1,0 +1,28 @@
+{
+  "description": "A bearded wizard in a purple robe and pointed hat casts glowing magic with a staff under a crescent moon and starry night sky.",
+  "flaw": "The yellow four-pointed starburst is drawn on top of the staff's brown crescent prongs, partially obscuring the structure of the staff head.",
+  "flaw_severity": "minor",
+  "intended_subject": "Wizard with a Glowing Staff",
+  "line": "I knew those crisp geometric shapes, layered beard shading, and cyan glow rings would make my wizard look like a total masterpiece!",
+  "matches": true,
+  "model": "gemini-4-argon-high",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Crisp geometric shapes, layered shading on the beard and hat, and concentric cyan glow rings create a vibrant and well-balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3241,
+      "output_tokens": 1057,
+      "thinking_tokens": 906,
+      "total_tokens": 4298
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 765,
+      "output_tokens": 362,
+      "thinking_tokens": 328,
+      "total_tokens": 1127
+    }
+  }
+}

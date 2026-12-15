@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Wildlife",
+      "Floral Art",
+      "Still Life",
+      "Abstract Art",
+      "Fantasy Scenes",
+      "Space Scenes"
+    ],
+    "selected": "Wildlife",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00012897,
+      "input_tokens": 317,
+      "output_tokens": 46,
+      "reasoning_tokens": 334
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in snow",
+      "Bald eagle over water",
+      "Lion on savanna",
+      "Giant panda with bamboo",
+      "Humpback whale breaching",
+      "Owl in moonlit tree",
+      "Sea turtle on sand",
+      "Giraffe by acacia"
+    ],
+    "opening": "A giraffe stretching toward an acacia tree.",
+    "selected": "Giraffe by acacia",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000958594,
+      "input_tokens": 431,
+      "output_tokens": 316,
+      "reasoning_tokens": 2988
+    }
+  },
+  "model": "openrouter/tencent/hy4-flash"
+}

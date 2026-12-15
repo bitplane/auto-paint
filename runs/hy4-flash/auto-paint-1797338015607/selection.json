@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Botanical Scenes",
+      "Still Life",
+      "Cityscapes",
+      "Vehicles",
+      "Space Scenes",
+      "Fantasy Creatures",
+      "Abstract Designs"
+    ],
+    "selected": "Space Scenes",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000118854,
+      "input_tokens": 317,
+      "output_tokens": 49,
+      "reasoning_tokens": 295
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Ringed planet",
+      "Moon lander",
+      "Space station",
+      "Floating astronaut",
+      "Mars rover",
+      "Twin-moon desert",
+      "Comet streak",
+      "Spiral galaxy"
+    ],
+    "opening": "I'll draw the station crossing a blue Earth below.",
+    "selected": "Space station",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000574256,
+      "input_tokens": 432,
+      "output_tokens": 185,
+      "reasoning_tokens": 1751
+    }
+  },
+  "model": "openrouter/tencent/hy4-flash"
+}

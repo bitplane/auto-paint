@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 1493.065,
+  "options": {
+    "effort": "high",
+    "harness": "opencode",
+    "model": "openrouter/xiaomi/mimo-v2.6-pro"
+  },
+  "paintrs_version": "0.1.4"
+}

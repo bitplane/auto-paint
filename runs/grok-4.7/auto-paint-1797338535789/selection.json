@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife",
+      "Cityscapes",
+      "Gardens",
+      "Skies",
+      "Interiors",
+      "Abstracts"
+    ],
+    "selected": "Gardens",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00441252,
+      "input_tokens": 4323,
+      "output_tokens": 626,
+      "reasoning_tokens": 591,
+      "total_tokens": 6101
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Brick garden gate",
+      "Scarecrow vegetable patch",
+      "Koi pond and stones",
+      "Rose arch walkway",
+      "Glass greenhouse",
+      "Zen gravel garden",
+      "Rooftop planter terrace",
+      "Lantern night garden"
+    ],
+    "opening": "How about paper lanterns glowing over a dark path.",
+    "selected": "Lantern night garden",
+    "selected_index": 7,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00747456,
+      "input_tokens": 4437,
+      "output_tokens": 2089,
+      "reasoning_tokens": 1895,
+      "total_tokens": 7678
+    }
+  },
+  "model": "grok-4.7"
+}

@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife",
+      "Cityscapes",
+      "Gardens",
+      "Skies",
+      "Abstracts",
+      "Interiors"
+    ],
+    "selected": "Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.0046512,
+      "input_tokens": 4323,
+      "output_tokens": 743,
+      "reasoning_tokens": 708,
+      "total_tokens": 6218
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Grandmother in a red scarf",
+      "Kid with a yellow balloon",
+      "Jazz player in a fedora",
+      "Pirate with an eyepatch",
+      "Queen in a gold crown",
+      "Firefighter in a yellow helmet",
+      "Astronaut in a bubble helmet",
+      "Bearded sea captain"
+    ],
+    "opening": "I'm painting a calm queen beneath a gold crown.",
+    "selected": "Queen in a gold crown",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00726036,
+      "input_tokens": 4437,
+      "output_tokens": 1984,
+      "reasoning_tokens": 1779,
+      "total_tokens": 7573
+    }
+  },
+  "model": "grok-4.7"
+}

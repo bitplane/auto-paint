@@ -1,0 +1,30 @@
+{
+  "description": "A flat, simple seascape with a red boat and a teal boat with yellow cabins on dark blue water, plus a small black boat, a yellow sun, and two birds.",
+  "flaw": "The tiny black boat in the center reads inconsistently, with a stubby mast over a detached white line, making its relationship to the water unclear.",
+  "flaw_severity": "minor",
+  "intended_subject": "Fishing boats on a calm harbour with bold shapes",
+  "line": "The boats and the harbour read okay to me, but that little black one with the stubby mast over the white line — I can't tell if it's sitting in the water.",
+  "matches": true,
+  "model": "openrouter/qwen/qwen4-35b-a3b",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold, cohesive flat-color palette with clean trapezoid hull shapes and a balanced layout anchored by the sun at upper right.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000096792,
+      "input_tokens": 973,
+      "output_tokens": 135,
+      "reasoning_tokens": 375
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00003528,
+      "input_tokens": 618,
+      "output_tokens": 49,
+      "reasoning_tokens": 93
+    }
+  }
+}

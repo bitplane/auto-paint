@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Seascapes",
+      "Mythological scenes",
+      "Abstract compositions",
+      "Sports scenes"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000038835,
+      "input_tokens": 353,
+      "output_tokens": 38,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rooftops at dusk",
+      "Rainy street with neon signs",
+      "Back-alley fire escape",
+      "Skyline behind a river",
+      "Corner café terrace",
+      "Highway overpass",
+      "Bus stop at night",
+      "Construction site skyline"
+    ],
+    "opening": "You'll see a crane and half-built towers against a pale morning sky.",
+    "selected": "Construction site skyline",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00010506,
+      "input_tokens": 476,
+      "output_tokens": 210,
+      "reasoning_tokens": 18
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

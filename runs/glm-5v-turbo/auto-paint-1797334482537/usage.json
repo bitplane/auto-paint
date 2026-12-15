@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/z-ai/glm-5v-turbo",
+  "usage": {
+    "cache_read_tokens": 85120,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.8683376,
+    "input_tokens": 672304,
+    "output_tokens": 5187,
+    "reasoning_tokens": 5099
+  }
+}

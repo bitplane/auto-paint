@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Plant life",
+      "Architecture",
+      "Vehicles",
+      "Food and drink",
+      "Space scenes",
+      "Everyday objects",
+      "Abstract designs"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000202873,
+      "input_tokens": 317,
+      "output_tokens": 42,
+      "reasoning_tokens": 601
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fox in snow",
+      "Penguins on an ice floe",
+      "Elephant at sunset",
+      "Cat in a sunny window",
+      "Whale jumping from the sea",
+      "Owl under the moon",
+      "Frog on a lily pad",
+      "Camel crossing dunes"
+    ],
+    "opening": "A frog on a lily pad",
+    "selected": "Frog on a lily pad",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000723608,
+      "input_tokens": 430,
+      "output_tokens": 181,
+      "reasoning_tokens": 2287
+    }
+  },
+  "model": "openrouter/tencent/hy4-flash"
+}

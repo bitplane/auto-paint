@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animals and Wildlife",
+      "Cityscapes and Architecture",
+      "People and Portraits",
+      "Still Life and Food",
+      "Vehicles and Transportation",
+      "Outer Space and Cosmos",
+      "Fantasy and Mythology",
+      "Festivals and Celebrations",
+      "Abstract and Geometric Art"
+    ],
+    "selected": "Abstract and Geometric Art",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 530,
+      "output_tokens": 1368,
+      "thinking_tokens": 1319,
+      "total_tokens": 1898
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Mondrian-style city skyline",
+      "Bauhaus mountain sunrise",
+      "Cubist guitar still life",
+      "Op-art checkered tunnel",
+      "Impossible isometric staircase",
+      "Abstract sailboats on triangular waves",
+      "Geometric owl on a branch",
+      "Kandinsky-style solar system"
+    ],
+    "opening": "I'll do a geometric owl on a branch.",
+    "selected": "Geometric owl on a branch",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 656,
+      "output_tokens": 19136,
+      "thinking_tokens": 18843,
+      "total_tokens": 19792
+    }
+  },
+  "model": "gemini-4-neon-xhigh"
+}

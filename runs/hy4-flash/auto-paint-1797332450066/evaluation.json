@@ -1,0 +1,30 @@
+{
+  "description": "A green cartoon frog with large eyes sits on a lily pad against a blue background.",
+  "flaw": "The lily pad's sharp triangular left point looks more like an odd green wedge than a leaf.",
+  "flaw_severity": "minor",
+  "intended_subject": "A green frog sitting on a lily pad in a pond",
+  "line": "Yeah, the frog reads fine, though I'm not sure that sharp wedge on the lily pad's left is helping much.",
+  "matches": true,
+  "model": "openrouter/tencent/hy4-flash",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Bold dark outlines and controlled circular shapes make the frog instantly readable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000461164,
+      "input_tokens": 952,
+      "output_tokens": 98,
+      "reasoning_tokens": 1306
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000163126,
+      "input_tokens": 540,
+      "output_tokens": 37,
+      "reasoning_tokens": 409
+    }
+  }
+}

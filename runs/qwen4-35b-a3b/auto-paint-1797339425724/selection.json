@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "City skylines",
+      "Animals",
+      "Flowers",
+      "Portraits",
+      "Fantasy creatures",
+      "Space scenes",
+      "Vehicles",
+      "Abstract patterns"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000038544,
+      "input_tokens": 352,
+      "output_tokens": 39,
+      "reasoning_tokens": 170
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Misty mountain lake at sunrise",
+      "Wheat field and lone oak",
+      "Desert canyon at midday",
+      "Fishing boats on a calm harbour",
+      "Snowy pine forest",
+      "Terraced rice fields",
+      "Coastal cliffs and lighthouse",
+      "River winding through autumn woods"
+    ],
+    "opening": "I'd like to paint a calm harbour with a few fishing boats moored up.",
+    "selected": "Fishing boats on a calm harbour",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000074808,
+      "input_tokens": 477,
+      "output_tokens": 215,
+      "reasoning_tokens": 225
+    }
+  },
+  "model": "openrouter/qwen/qwen4-35b-a3b"
+}

@@ -1,0 +1,11 @@
+{
+  "backend": "agy",
+  "model": "gemini-3.8-flash-high",
+  "usage": {
+    "cache_read_tokens": 2668589,
+    "input_tokens": 220884,
+    "output_tokens": 59193,
+    "thinking_tokens": 41967,
+    "total_tokens": 280077
+  }
+}

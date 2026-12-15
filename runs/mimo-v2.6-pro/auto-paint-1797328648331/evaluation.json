@@ -1,0 +1,30 @@
+{
+  "description": "A simple flat-color Paint drawing of a soldier in profile wearing a green helmet and backpack, holding a black rifle, standing on brown ground under a blue sky with a yellow sun.",
+  "flaw": "The figure's legs and boots are cut off by the bottom edge of the canvas, awkwardly cropping the main subject.",
+  "flaw_severity": "major",
+  "intended_subject": "Soldier in profile with helmet, backpack and rifle, bold shapes",
+  "line": "Yep, that's my soldier in profile — helmet, backpack, rifle and all. Though I ran out of room at the bottom and chopped his legs off mid-boot.",
+  "matches": true,
+  "model": "openrouter/xiaomi/mimo-v2.6-pro",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Clear, readable silhouette with a bold, consistent flat-color palette that makes the soldier instantly recognizable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006612,
+      "input_tokens": 934,
+      "output_tokens": 101,
+      "reasoning_tokens": 192
+    },
+    "comparison": {
+      "cache_read_tokens": 80,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000330453,
+      "input_tokens": 485,
+      "output_tokens": 47,
+      "reasoning_tokens": 90
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "An underwater city sits inside three glass domes on a sandy seabed, with glowing yellow windows, rising bubbles, seaweed, and angled light rays.",
+  "flaw": "The angled light ray cuts across the upper-right edge of the central dome, breaking its circular silhouette, and the dome highlights look slightly segmented.",
+  "flaw_severity": "minor",
+  "intended_subject": "A sunken domed city on the ocean floor with glowing towers, satellite domes, sunbeams, and underwater life",
+  "line": "Guess it worked well enough, though I probably shouldn't have let that light ray cut into the main dome's edge like that.",
+  "matches": true,
+  "model": "gemini-4-neon-low",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Strong symmetrical composition and cohesive cool-versus-warm color palette with crisp, readable buildings and glowing windows.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 567,
+      "thinking_tokens": 418,
+      "total_tokens": 3796
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 788,
+      "output_tokens": 354,
+      "thinking_tokens": 316,
+      "total_tokens": 1142
+    }
+  }
+}

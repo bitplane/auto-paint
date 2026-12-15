@@ -1,0 +1,9 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 170.076,
+  "options": {
+    "harness": "claude",
+    "model": "claude-haiku-4-5"
+  },
+  "paintrs_version": "0.1.4"
+}

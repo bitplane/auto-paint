@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Still life",
+      "Vehicles",
+      "Fantasy scenes",
+      "Abstract art",
+      "Outer space"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0012035,
+      "input_tokens": 365,
+      "output_tokens": 69,
+      "reasoning_tokens": 1025
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in a snowy clearing",
+      "Orange cat on a sunny windowsill",
+      "Elephant on the dusk savanna",
+      "Flamingo in a pink lagoon",
+      "Penguin family on an iceberg",
+      "Honeybee over lavender",
+      "Octopus among coral",
+      "Stag under a full moon"
+    ],
+    "opening": "Painting a red fox crossing a snowy clearing.",
+    "selected": "Red fox in a snowy clearing",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0013225,
+      "input_tokens": 515,
+      "output_tokens": 317,
+      "reasoning_tokens": 851
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

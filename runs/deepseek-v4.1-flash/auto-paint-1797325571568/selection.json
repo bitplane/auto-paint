@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Abstract designs",
+      "Fantasy scenes",
+      "Outer space"
+    ],
+    "selected": "Animals",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00010825,
+      "input_tokens": 341,
+      "output_tokens": 48,
+      "reasoning_tokens": 142
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sleeping tabby cat on a windowsill",
+      "Penguin on a small ice floe",
+      "Giraffe nibbling acacia leaves",
+      "Goldfish in a round glass bowl",
+      "Hedgehog with an apple on its back",
+      "Geese flying in V formation",
+      "Humpback whale spouting water",
+      "Peacock with tail feathers spread"
+    ],
+    "opening": "Here's a hedgehog shuffling by with a red apple stuck on its spines.",
+    "selected": "Hedgehog with an apple on its back",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00078628,
+      "input_tokens": 452,
+      "output_tokens": 151,
+      "reasoning_tokens": 1440
+    }
+  },
+  "model": "openrouter/deepseek/deepseek-v4.1-flash"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Life",
+      "Animals",
+      "Architecture",
+      "Abstract Art",
+      "Fantasy Scenes",
+      "Floral Art",
+      "Seascapes",
+      "Cityscapes"
+    ],
+    "selected": "Abstract Art",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0012496,
+      "input_tokens": 308,
+      "output_tokens": 49,
+      "reasoning_tokens": 171
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Stormy Sea at Dusk",
+      "Geometric City Skyline",
+      "Dancing Colour Spirals",
+      "Layered Mountain Peaks",
+      "Abstract Flower Garden",
+      "Cosmic Nebula Swirl",
+      "Rhythmic Music Waves",
+      "Fragmented Sun Reflection"
+    ],
+    "opening": "I'm drawing a row of blocky buildings in silhouette against a warm gradient sunset.",
+    "selected": "Geometric City Skyline",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0024176,
+      "input_tokens": 418,
+      "output_tokens": 296,
+      "reasoning_tokens": 183
+    }
+  },
+  "model": "openrouter/z-ai/glm-5v-turbo"
+}

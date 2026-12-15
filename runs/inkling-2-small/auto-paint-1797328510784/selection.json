@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Animals",
+      "People",
+      "Plants and flowers",
+      "Vehicles",
+      "Space scenes",
+      "Food and drink",
+      "Fantasy worlds",
+      "Everyday objects"
+    ],
+    "selected": "Plants and flowers",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0014275,
+      "input_tokens": 365,
+      "output_tokens": 84,
+      "reasoning_tokens": 1234
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflowers in a terracotta pot",
+      "Cherry blossom over a park bench",
+      "Cactus in a desert bowl",
+      "Water lilies on a pond",
+      "Lavender rows in Provence",
+      "Hanging pothos by a window",
+      "Tulip market stall",
+      "Rose arbor over a garden gate"
+    ],
+    "opening": "This one is hanging pothos by a window.",
+    "selected": "Hanging pothos by a window",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0025861,
+      "input_tokens": 517,
+      "output_tokens": 644,
+      "reasoning_tokens": 1787
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}

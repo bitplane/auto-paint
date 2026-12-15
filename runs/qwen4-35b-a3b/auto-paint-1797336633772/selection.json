@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "landscapes",
+      "cityscapes",
+      "seascapes",
+      "portraits",
+      "still lifes",
+      "wildlife",
+      "flowers",
+      "night skies",
+      "fantasy worlds",
+      "underwater scenes"
+    ],
+    "selected": "landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000053376,
+      "input_tokens": 352,
+      "output_tokens": 39,
+      "reasoning_tokens": 273
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rolling hills at sunset",
+      "Log cabin in a pine forest",
+      "Red barn in a farm field",
+      "Mountain lake at dawn",
+      "Winding country road",
+      "Lighthouse on a rocky shore",
+      "Desert dunes with cacti",
+      "Snowy village rooftops"
+    ],
+    "opening": "I'd mirror the peaks in flat still water and keep just two or three colours.",
+    "selected": "Mountain lake at dawn",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000330552,
+      "input_tokens": 477,
+      "output_tokens": 229,
+      "reasoning_tokens": 1987
+    }
+  },
+  "model": "openrouter/qwen/qwen4-35b-a3b"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "Colorful fireworks burst in the night sky over a large gray arch bridge, with lit city buildings behind it and bright reflections across the dark water below.",
+  "flaw": "Where the road deck meets each tower, its top trim and bottom shadow stop abruptly so the roadway merges flatly into the darker half of the masonry.",
+  "flaw_severity": "minor",
+  "intended_subject": "Fireworks bursting in the night sky over an arched harbour bridge and shimmering water",
+  "line": "I knew matching those multi-toned firework bursts to the water reflections right under that sharp steel arch would pay off.",
+  "matches": true,
+  "model": "gemini-4-carbon-medium",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Multi-tone radial firework bursts pair cleanly with color-matched water reflections and a well-proportioned steel truss arch.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3229,
+      "output_tokens": 1716,
+      "thinking_tokens": 1570,
+      "total_tokens": 4945
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 779,
+      "output_tokens": 219,
+      "thinking_tokens": 186,
+      "total_tokens": 998
+    }
+  }
+}

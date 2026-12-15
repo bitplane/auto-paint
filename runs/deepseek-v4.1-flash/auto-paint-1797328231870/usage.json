@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash",
+  "usage": {
+    "cache_read_tokens": 393472,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.024707945999999998,
+    "input_tokens": 17805,
+    "output_tokens": 9036,
+    "reasoning_tokens": 25829
+  }
+}

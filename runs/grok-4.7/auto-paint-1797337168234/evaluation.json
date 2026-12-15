@@ -1,0 +1,32 @@
+{
+  "description": "A bright geometric drawing of a crowned parade float with red flags, gold trim, and black wheels against a blue background.",
+  "flaw": "Jagged pixel-stepped edges and slightly uneven crown points and side ornaments.",
+  "flaw_severity": "minor",
+  "intended_subject": "A front-facing royal throne on a parade float, with a gold crown, crimson cushions, side flags, and wheels",
+  "line": "I'm not totally sure about the jagged edges, and the crown points and side ornaments look a little uneven.",
+  "matches": true,
+  "model": "grok-4.7",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold, balanced color blocks and a centered, nearly symmetrical composition make the float immediately readable.",
+  "usage": {
+    "blind": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00546448,
+      "input_tokens": 5078,
+      "output_tokens": 890,
+      "reasoning_tokens": 808,
+      "total_tokens": 7120
+    },
+    "comparison": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.005899,
+      "input_tokens": 4562,
+      "output_tokens": 1275,
+      "reasoning_tokens": 1245,
+      "total_tokens": 6989
+    }
+  }
+}

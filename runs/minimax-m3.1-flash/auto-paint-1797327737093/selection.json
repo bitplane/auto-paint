@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "landscapes",
+      "still lifes",
+      "portraits",
+      "animals",
+      "cityscapes",
+      "seascapes",
+      "flowers",
+      "interiors",
+      "figurative scenes",
+      "abstract compositions"
+    ],
+    "selected": "landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00003981,
+      "input_tokens": 366,
+      "output_tokens": 38,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy mountain sunrise",
+      "Rocky lighthouse coast",
+      "Desert canyon sunset",
+      "Pine forest lake",
+      "Hilltop windmill",
+      "Snowy mountain village",
+      "Jungle waterfall",
+      "Aurora over tundra"
+    ],
+    "opening": "I'm painting a jungle waterfall surrounded by palm trees.",
+    "selected": "Jungle waterfall",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000269325,
+      "input_tokens": 591,
+      "output_tokens": 173,
+      "reasoning_tokens": 577
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

@@ -1,0 +1,28 @@
+{
+  "description": "A vibrant pixel art cityscape at night with neon-lit skyscrapers reflecting onto water.",
+  "flaw": "The skyline is stranded near the top of the canvas, leaving a vast, empty black space across the bottom.",
+  "flaw_severity": "major",
+  "intended_subject": "Cyberpunk neon skyline",
+  "line": "Yeah, I accidentally shoved the whole skyline to the top and left a massive black void across the bottom.",
+  "matches": true,
+  "model": "gemini-3.8-flash-high",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "Clean pixel styling with a vivid neon color palette and crisp architectural details.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "input_tokens": 3190,
+      "output_tokens": 3472,
+      "thinking_tokens": 3340,
+      "total_tokens": 6662
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "input_tokens": 715,
+      "output_tokens": 804,
+      "thinking_tokens": 773,
+      "total_tokens": 1519
+    }
+  }
+}

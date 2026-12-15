@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/thinkingmachines/inkling-2-small",
+  "usage": {
+    "cache_read_tokens": 1280768,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.10295573999999999,
+    "input_tokens": 108739,
+    "output_tokens": 7996,
+    "reasoning_tokens": 23915
+  }
+}

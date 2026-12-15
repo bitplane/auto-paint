@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and countryside",
+      "Portraits and figures",
+      "Still life arrangements",
+      "Wildlife and animals",
+      "Seascapes and oceans",
+      "Cityscapes and streets",
+      "Flowers and gardens",
+      "Abstract compositions",
+      "Fantasy and mythology",
+      "Space and celestial scenes"
+    ],
+    "selected": "Abstract compositions",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0009487645,
+      "input_tokens": 311,
+      "output_tokens": 60,
+      "reasoning_tokens": 595
+    }
+  },
+  "idea": {
+    "candidates": [
+      "city skyline at dusk",
+      "harbour with sailing boats",
+      "vase of flowers on a table",
+      "hot air balloons over fields",
+      "rainy street with umbrellas",
+      "desert road with a cactus",
+      "train crossing a bridge",
+      "clock tower in snow"
+    ],
+    "opening": "I'll put hot air balloons over fields.",
+    "selected": "hot air balloons over fields",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0188634465,
+      "input_tokens": 425,
+      "output_tokens": 276,
+      "reasoning_tokens": 14667
+    }
+  },
+  "model": "openrouter/tencent/hy4"
+}

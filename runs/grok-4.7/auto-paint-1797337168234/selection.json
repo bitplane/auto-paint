@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Flower gardens",
+      "Ocean sunsets",
+      "Tropical birds",
+      "Mountain lakes",
+      "City nights",
+      "Fruit bowls",
+      "Coral reefs",
+      "Autumn forests",
+      "Desert blooms",
+      "Carnival parades"
+    ],
+    "selected": "Carnival parades",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00414324,
+      "input_tokens": 4323,
+      "output_tokens": 494,
+      "reasoning_tokens": 458,
+      "total_tokens": 5969
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Giant feather float",
+      "Marching drumline",
+      "Spinning samba dancer",
+      "Giant parade puppet",
+      "Royal throne float",
+      "Confetti on the crowd",
+      "Night stilt walker",
+      "Steel drum truck"
+    ],
+    "opening": "King and queen on a throne float, both waving.",
+    "selected": "Royal throne float",
+    "selected_index": 4,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00814844,
+      "input_tokens": 4438,
+      "output_tokens": 2419,
+      "reasoning_tokens": 2147,
+      "total_tokens": 8009
+    }
+  },
+  "model": "grok-4.7"
+}

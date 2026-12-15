@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "Abstract Art",
+      "Architecture",
+      "Fantasy Creatures",
+      "Floral Designs",
+      "Food & Drink",
+      "Vehicles & Transportation"
+    ],
+    "selected": "Vehicles & Transportation",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0012096,
+      "input_tokens": 308,
+      "output_tokens": 50,
+      "reasoning_tokens": 160
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red Vintage Beetle",
+      "Airplane Above Clouds",
+      "Sailboat on Blue Water",
+      "Classic Bicycle",
+      "Steam Locomotive Train",
+      "Hot Air Balloon",
+      "Rocket Launch",
+      "Yellow School Bus"
+    ],
+    "opening": "A black steam engine chugging along with smoke puffs coming from its chimney.",
+    "selected": "Steam Locomotive Train",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002084,
+      "input_tokens": 420,
+      "output_tokens": 208,
+      "reasoning_tokens": 187
+    }
+  },
+  "model": "openrouter/z-ai/glm-5v-turbo"
+}

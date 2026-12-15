@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Flower gardens",
+      "Coral reefs",
+      "Bird flocks",
+      "Fruit bowls",
+      "Harbor towns",
+      "Carnival parades",
+      "Desert dunes",
+      "Autumn woodlands",
+      "Mountain lakes",
+      "Street markets"
+    ],
+    "selected": "Coral reefs",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00384948,
+      "input_tokens": 4323,
+      "output_tokens": 350,
+      "reasoning_tokens": 314,
+      "total_tokens": 5825
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Turtle over brain coral",
+      "Clownfish in an anemone",
+      "Manta ray above the reef",
+      "Anchor on the reef floor",
+      "School of yellow fish",
+      "Seahorse by the coral",
+      "Diver over a reef wall",
+      "Moray in a coral hole"
+    ],
+    "opening": "Here's a rusty anchor resting on the sandy reef floor.",
+    "selected": "Anchor on the reef floor",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.0049572,
+      "input_tokens": 4437,
+      "output_tokens": 855,
+      "reasoning_tokens": 645,
+      "total_tokens": 6444
+    }
+  },
+  "model": "grok-4.7"
+}

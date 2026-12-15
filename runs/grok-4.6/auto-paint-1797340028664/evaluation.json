@@ -1,0 +1,32 @@
+{
+  "description": "A banded landscape with blue sky, a row of green blocky structures on gray posts, and teal-to-navy water below.",
+  "flaw": "The green structures are noisy and fragmented, so the main subject is hard to read as a single scene.",
+  "flaw_severity": "major",
+  "intended_subject": "Lakeside aspens with gold foliage, white trunks, and a blue lake",
+  "line": "A banded landscape with blue sky, a row of green blocky structures on gray posts, and teal-to-navy water below.",
+  "matches": false,
+  "model": "grok-4.6",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "Clear stacked color bands that read as sky, a waterfront row, and water.",
+  "usage": {
+    "blind": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.0045526,
+      "input_tokens": 5084,
+      "output_tokens": 441,
+      "reasoning_tokens": 350,
+      "total_tokens": 6677
+    },
+    "comparison": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00369444,
+      "input_tokens": 4566,
+      "output_tokens": 193,
+      "reasoning_tokens": 184,
+      "total_tokens": 5911
+    }
+  }
+}

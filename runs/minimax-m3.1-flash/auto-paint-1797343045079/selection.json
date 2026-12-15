@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Still lifes",
+      "Portraits",
+      "Animals",
+      "Flowers and plants",
+      "Seascapes",
+      "Cityscapes",
+      "Abstract compositions",
+      "Mythological scenes",
+      "Sports and games"
+    ],
+    "selected": "Abstract compositions",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00004071,
+      "input_tokens": 366,
+      "output_tokens": 41,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sailboat on a stylised sea",
+      "City skyline at sunset",
+      "Train crossing a bridge",
+      "Bird among abstract leaves",
+      "Mountain landscape",
+      "Fish in coral water",
+      "Dancer under a spotlight",
+      "Autumn tree in a field"
+    ],
+    "opening": "I'm putting simple skyscrapers against an orange and purple sky.",
+    "selected": "City skyline at sunset",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00012867,
+      "input_tokens": 334,
+      "output_tokens": 194,
+      "reasoning_tokens": 145
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

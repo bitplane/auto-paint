@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Marine and ocean life",
+      "Cosmic and space scenes",
+      "Cityscapes and architecture",
+      "Wildlife and animals",
+      "Human portraits and figures",
+      "Fantasy and mythological realms",
+      "Botanical still lifes",
+      "Vehicles and transportation",
+      "Abstract geometric patterns"
+    ],
+    "selected": "Cityscapes and architecture",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 495,
+      "output_tokens": 1483,
+      "thinking_tokens": 1433,
+      "total_tokens": 1978
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Golden Gate Bridge",
+      "Venetian canal with a gondola",
+      "Sunlit adobe pueblo village",
+      "Traditional Japanese pagoda",
+      "Cyberpunk neon skyline",
+      "Santorini cliffside village",
+      "London street with Big Ben",
+      "Brick warehouse with a water tower"
+    ],
+    "opening": "We'll paint a glowing neon skyscraper skyline.",
+    "selected": "Cyberpunk neon skyline",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 621,
+      "output_tokens": 2509,
+      "thinking_tokens": 2219,
+      "total_tokens": 3130
+    }
+  },
+  "model": "gemini-3.8-flash-high"
+}

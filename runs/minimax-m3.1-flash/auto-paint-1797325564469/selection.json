@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits and figures",
+      "Still lifes",
+      "Flowers and plants",
+      "Animals and wildlife",
+      "Seascapes and marine scenes",
+      "Architecture and cityscapes",
+      "Abstract and geometric compositions",
+      "Fantasy and mythological scenes",
+      "Everyday life and domestic interiors"
+    ],
+    "selected": "Animals and wildlife",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00015501,
+      "input_tokens": 366,
+      "output_tokens": 68,
+      "reasoning_tokens": 354
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Elephant at a watering hole",
+      "Owl on a bare branch",
+      "Breaching humpback whale",
+      "Red fox in fresh snow",
+      "Flamingos on a pink lake",
+      "Butterfly on a big flower",
+      "Penguins on an ice floe",
+      "Lion resting on a rock"
+    ],
+    "opening": "A round owl perches on a branch in front of a full moon.",
+    "selected": "Owl on a bare branch",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 186,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000253545,
+      "input_tokens": 418,
+      "output_tokens": 280,
+      "reasoning_tokens": 456
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

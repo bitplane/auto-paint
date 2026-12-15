@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Still Life",
+      "Space",
+      "Vehicles",
+      "Weather"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000361485,
+      "input_tokens": 317,
+      "output_tokens": 47,
+      "reasoning_tokens": 210
+    }
+  },
+  "idea": {
+    "candidates": [
+      "desert dunes at sunset",
+      "lighthouse on a cliff",
+      "autumn forest path",
+      "mountain lake reflection",
+      "winter village at dusk",
+      "tropical beach with palms",
+      "wheat field with red barn",
+      "waterfall in a green gorge"
+    ],
+    "opening": "I'll add leaning palm trees over pale sand and turquoise water.",
+    "selected": "tropical beach with palms",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 80,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000368298,
+      "input_tokens": 352,
+      "output_tokens": 225,
+      "reasoning_tokens": 22
+    }
+  },
+  "model": "openrouter/xiaomi/mimo-v2.6-pro"
+}

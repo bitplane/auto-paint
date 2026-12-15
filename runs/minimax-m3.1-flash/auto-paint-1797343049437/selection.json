@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and Countryside",
+      "Seascapes and Beaches",
+      "Portraits and Human Figures",
+      "Animals and Wildlife",
+      "Flowers and Plants",
+      "Still Life with Fruit and Objects",
+      "Architecture and Buildings",
+      "Fantasy Creatures and Mythology",
+      "Night Scenes and City Lights",
+      "Underwater Scenes"
+    ],
+    "selected": "Still Life with Fruit and Objects",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00010971,
+      "input_tokens": 366,
+      "output_tokens": 90,
+      "reasoning_tokens": 181
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of apples on a table",
+      "Bananas in a blue bowl",
+      "Halved watermelon and a glass jug",
+      "Grapes, a knife and a wine glass",
+      "Pears in a wicker basket",
+      "Teapot, cup and oranges on a tray",
+      "Peaches spilling from a copper pot",
+      "Pomegranate, open book and candle"
+    ],
+    "opening": "I'll put a white teapot, a cup and two oranges on a tray.",
+    "selected": "Teapot, cup and oranges on a tray",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000263085,
+      "input_tokens": 479,
+      "output_tokens": 299,
+      "reasoning_tokens": 455
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

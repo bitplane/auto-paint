@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/tencent/hy4",
+  "usage": {
+    "cache_read_tokens": 1791232,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.30748998650000003,
+    "input_tokens": 177319,
+    "output_tokens": 15091,
+    "reasoning_tokens": 141592
+  }
+}

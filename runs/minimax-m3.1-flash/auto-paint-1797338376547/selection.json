@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Portraits",
+      "Still lifes",
+      "Cityscapes",
+      "Seascapes",
+      "Flowers and plants",
+      "Fantasy creatures",
+      "Vehicles",
+      "Abstract compositions"
+    ],
+    "selected": "Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000030795,
+      "input_tokens": 225,
+      "output_tokens": 40,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A tired fisherman mending nets",
+      "A ballerina tying her shoe",
+      "An old man smoking a pipe",
+      "A violinist on a street corner",
+      "A chef shouting in a kitchen",
+      "A girl holding a birthday cake",
+      "A soldier saluting",
+      "A woman reading on a train"
+    ],
+    "opening": "Picture a smiling girl in a party hat offering a chocolate cake with seven candles, against a teal wall.",
+    "selected": "A girl holding a birthday cake",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000128685,
+      "input_tokens": 475,
+      "output_tokens": 307,
+      "reasoning_tokens": 0
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

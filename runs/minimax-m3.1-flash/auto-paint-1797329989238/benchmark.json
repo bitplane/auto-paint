@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 2459.117,
+  "options": {
+    "effort": "high",
+    "harness": "opencode",
+    "model": "openrouter/minimax/minimax-m3.1-flash"
+  },
+  "paintrs_version": "0.1.4"
+}

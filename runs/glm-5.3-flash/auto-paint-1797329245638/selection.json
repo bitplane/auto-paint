@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers and Gardens",
+      "Seascapes",
+      "Still Lifes",
+      "Cityscapes",
+      "Abstract Art",
+      "Space Scenes",
+      "Fantasy Worlds"
+    ],
+    "selected": "Still Lifes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000025616,
+      "input_tokens": 312,
+      "output_tokens": 68,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of fruit on a table",
+      "Vase of sunflowers by a window",
+      "Stack of old books with a candle",
+      "Teapot and cups on a tray",
+      "Fish on a plate with lemon",
+      "Wine bottle, glass and grapes",
+      "Watering can beside potted herbs",
+      "Skull and candle on a draped cloth"
+    ],
+    "opening": "This scene will show a whole fish on a plate with lemon slices.",
+    "selected": "Fish on a plate with lemon",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00006855,
+      "input_tokens": 423,
+      "output_tokens": 258,
+      "reasoning_tokens": 18
+    }
+  },
+  "model": "openrouter/z-ai/glm-5.3-flash"
+}

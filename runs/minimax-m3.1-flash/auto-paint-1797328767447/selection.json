@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Seascapes",
+      "Mythological scenes",
+      "Abstract compositions",
+      "Sports scenes"
+    ],
+    "selected": "Portraits",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000038835,
+      "input_tokens": 353,
+      "output_tokens": 38,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A street musician playing a guitar",
+      "A knight in silver armour",
+      "A fisherman mending nets",
+      "A ballerina on a stage",
+      "An astronaut above Earth",
+      "A chef tossing a pancake",
+      "A girl flying a red kite",
+      "A jazz singer at a microphone"
+    ],
+    "opening": "I'll paint a chef tossing a pancake in a warm kitchen.",
+    "selected": "A chef tossing a pancake",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00021357,
+      "input_tokens": 334,
+      "output_tokens": 204,
+      "reasoning_tokens": 418
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

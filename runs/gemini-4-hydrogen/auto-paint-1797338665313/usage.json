@@ -1,0 +1,11 @@
+{
+  "backend": "agy",
+  "model": "gemini-4-hydrogen-high",
+  "usage": {
+    "cache_read_tokens": 453922,
+    "input_tokens": 114476,
+    "output_tokens": 33018,
+    "thinking_tokens": 19392,
+    "total_tokens": 147494
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Ocean life",
+      "Outer space",
+      "Wild animals",
+      "City skylines",
+      "Blooming gardens",
+      "Fantasy creatures",
+      "Geometric abstracts",
+      "Vintage vehicles",
+      "Culinary treats"
+    ],
+    "selected": "City skylines",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 1378,
+      "thinking_tokens": 1342,
+      "total_tokens": 1907
+    }
+  },
+  "idea": {
+    "candidates": [
+      "City silhouettes at orange sunset",
+      "Nighttime harbor skyline with lit windows",
+      "Foggy skyline behind a red suspension bridge",
+      "Snowy old-town spires under a starry sky",
+      "Pastel coastal skyline with sailboats",
+      "Rainy neon skyline over dark water",
+      "Industrial brick skyline with tall smokestacks",
+      "Desert city skyline at purple twilight"
+    ],
+    "opening": "Here I'll paint snowy old-town spires under a starry sky.",
+    "selected": "Snowy old-town spires under a starry sky",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 1648,
+      "thinking_tokens": 1321,
+      "total_tokens": 2302
+    }
+  },
+  "model": "gemini-4-hydrogen-high"
+}

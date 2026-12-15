@@ -1,0 +1,30 @@
+{
+  "description": "A stylized figure stands on a dark rock overlooking a striped sunset sky, with a large sun reflecting on the water below and birds flying above.",
+  "flaw": "The figure's arm and torso dissolve into the rock and sky without clear edges, making the pose hard to read.",
+  "flaw_severity": "minor",
+  "intended_subject": "Mermaid sitting on a rock silhouetted against a sunset sea",
+  "line": "The sunset and rock came out fine, but the figure's arm and torso kind of melt into the sky, so her pose is hard to read.",
+  "matches": true,
+  "model": "openrouter/deepseek/deepseek-v4.1-flash",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The layered sunset sky and striped gradient create a cohesive, warm palette with a clear horizon and readable silhouettes.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0000907,
+      "input_tokens": 854,
+      "output_tokens": 100,
+      "reasoning_tokens": 0
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00018875,
+      "input_tokens": 559,
+      "output_tokens": 42,
+      "reasoning_tokens": 293
+    }
+  }
+}

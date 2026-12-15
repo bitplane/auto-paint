@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Vibrant Wildlife",
+      "Cosmic Space Scenes",
+      "Bustling Cityscapes",
+      "Whimsical Fantasy Worlds",
+      "Culinary Still Lifes",
+      "Retro Vehicles & Machines",
+      "Underwater Marine Life",
+      "Architectural Wonders",
+      "Abstract Geometric Art"
+    ],
+    "selected": "Underwater Marine Life",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 46,
+      "thinking_tokens": 0,
+      "total_tokens": 575
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A sea turtle over a coral reef",
+      "Glowing jellyfish in the deep ocean",
+      "A red octopus on the sandy seabed",
+      "Two clownfish in a sea anemone",
+      "A blue whale under sunbeams",
+      "A yellow seahorse in green kelp",
+      "A hammerhead shark near a sunken anchor",
+      "Starfish and shells in a shallow tide pool"
+    ],
+    "opening": "I'm going to paint a sea turtle gliding over a colorful coral reef.",
+    "selected": "A sea turtle over a coral reef",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 654,
+      "output_tokens": 231,
+      "thinking_tokens": 0,
+      "total_tokens": 885
+    }
+  },
+  "model": "gemini-4-argon-low"
+}

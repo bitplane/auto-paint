@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still Life",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Abstract Art",
+      "Outer Space",
+      "Food"
+    ],
+    "selected": "Outer Space",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000250125,
+      "input_tokens": 317,
+      "output_tokens": 48,
+      "reasoning_tokens": 81
+    }
+  },
+  "idea": {
+    "candidates": [
+      "ringed planet",
+      "rocket launch",
+      "lunar lander",
+      "spiral galaxy",
+      "space station",
+      "meteor shower",
+      "alien planet vista",
+      "nebula clouds"
+    ],
+    "opening": "I'll paint two moons over a rocky red desert under a hazy pink sky.",
+    "selected": "alien planet vista",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000431955,
+      "input_tokens": 431,
+      "output_tokens": 244,
+      "reasoning_tokens": 37
+    }
+  },
+  "model": "openrouter/xiaomi/mimo-v2.6-pro"
+}

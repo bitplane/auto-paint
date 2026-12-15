@@ -1,0 +1,49 @@
+{
+  "backend": "agy",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Animals and Wildlife",
+      "Still Life and Food",
+      "Space and Sci-Fi",
+      "Fantasy and Mythology",
+      "Vehicles and Transport",
+      "Architecture and Cities",
+      "Undersea Worlds",
+      "Portraits and Characters",
+      "Abstract and Geometric"
+    ],
+    "selected": "Portraits and Characters",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 529,
+      "output_tokens": 288,
+      "thinking_tokens": 229,
+      "total_tokens": 817
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bearded Sea Captain",
+      "Smiling Robot Chef",
+      "Vampire in a High Collar",
+      "Astronaut Helmet Portrait",
+      "Wizard with a Glowing Staff",
+      "Clown with a Red Nose",
+      "Knight in a Silver Visor",
+      "Detective with a Magnifying Glass"
+    ],
+    "opening": "I'll sketch an old wizard in a pointy hat holding a glowing staff.",
+    "selected": "Wizard with a Glowing Staff",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "input_tokens": 655,
+      "output_tokens": 963,
+      "thinking_tokens": 754,
+      "total_tokens": 1618
+    }
+  },
+  "model": "gemini-4-argon-high"
+}

@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 822.972,
+  "options": {
+    "effort": "high",
+    "harness": "grok",
+    "model": "grok-4.6"
+  },
+  "paintrs_version": "0.1.4"
+}

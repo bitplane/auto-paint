@@ -1,0 +1,53 @@
+{
+  "backend": "grok",
+  "category": {
+    "candidates": [
+      "Sunset landscapes",
+      "Ocean wildlife",
+      "Garden flowers",
+      "City night scenes",
+      "Tropical birds",
+      "Mountain valleys",
+      "Coral reefs",
+      "Harvest still life",
+      "Carnival parades",
+      "Autumn forests"
+    ],
+    "selected": "Autumn forests",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cost_usd": 0.00386172,
+      "input_tokens": 5475,
+      "output_tokens": 68,
+      "reasoning_tokens": 31,
+      "total_tokens": 5543
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Maple trail at dusk",
+      "Lakeside aspens",
+      "Cabin in falling leaves",
+      "Foggy redwood grove",
+      "Covered bridge over creek",
+      "Hillside pumpkin orchard",
+      "Deer at the treeline",
+      "Stone church in birch woods"
+    ],
+    "opening": "I'll paint gold aspens mirrored in a still autumn lake.",
+    "selected": "Lakeside aspens",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1152,
+      "cost_usd": 0.00385968,
+      "input_tokens": 4437,
+      "output_tokens": 317,
+      "reasoning_tokens": 102,
+      "total_tokens": 5906
+    }
+  },
+  "model": "grok-4.6"
+}

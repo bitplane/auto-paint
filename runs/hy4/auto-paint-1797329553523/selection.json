@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "People",
+      "Animals",
+      "Plants",
+      "Still lifes",
+      "Vehicles",
+      "Underwater worlds",
+      "Outer space",
+      "Fantasy worlds",
+      "Abstract designs"
+    ],
+    "selected": "Abstract designs",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.015063158,
+      "input_tokens": 311,
+      "output_tokens": 66,
+      "reasoning_tokens": 11876
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Geometric sunrise over hills",
+      "Striped sailboat on blocky waves",
+      "Rectangle skyline at dusk",
+      "Triangle cat on a windowsill",
+      "Overlapping fruit circles on a table",
+      "Patchwork hot-air balloon over fields",
+      "Winding road between triangle pines",
+      "Ribbon dancer under a spotlight"
+    ],
+    "opening": "Let's do a striped sailboat on blocky waves.",
+    "selected": "Striped sailboat on blocky waves",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.013842689,
+      "input_tokens": 425,
+      "output_tokens": 305,
+      "reasoning_tokens": 10623
+    }
+  },
+  "model": "openrouter/tencent/hy4"
+}

@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Portraits",
+      "Vehicles",
+      "Buildings",
+      "Flowers",
+      "Food",
+      "Skies",
+      "Patterns",
+      "Objects"
+    ],
+    "selected": "Food",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0041069999999999995,
+      "fallback_credit": null,
+      "inference_geo": "not_available",
+      "input_tokens": 1337,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1337,
+          "output_tokens": 554,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-4-5-20251001": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-4-5",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.0041069999999999995,
+          "inputTokens": 1337,
+          "maxOutputTokens": 32000,
+          "outputTokens": 554,
+          "provider": "firstParty",
+          "thinkingTokens": 461,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 554,
+      "output_tokens_details": {
+        "thinking_tokens": 461
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Pizza slice",
+      "Watermelon halves",
+      "Stacked sandwich",
+      "Ice cream cone",
+      "Sushi platter",
+      "Glazed donuts",
+      "Coffee and croissant",
+      "Bowl of fruit"
+    ],
+    "opening": "Painting a fresh watermelon cut in half with red flesh and black seeds.",
+    "selected": "Watermelon halves",
+    "selected_index": 1,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.008015,
+      "fallback_credit": null,
+      "inference_geo": "not_available",
+      "input_tokens": 1435,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 1435,
+          "output_tokens": 1316,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-haiku-4-5-20251001": {
+          "cacheCreationEphemeral1hInputTokens": 0,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 0,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-haiku-4-5",
+          "contextWindow": 200000,
+          "costBasis": "list",
+          "costUSD": 0.008015,
+          "inputTokens": 1435,
+          "maxOutputTokens": 32000,
+          "outputTokens": 1316,
+          "provider": "firstParty",
+          "thinkingTokens": 928,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1316,
+      "output_tokens_details": {
+        "thinking_tokens": 928
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-haiku-4-5-20251001"
+}

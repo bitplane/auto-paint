@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Still lifes",
+      "Portraits",
+      "Animal portraits",
+      "Flowers and plants",
+      "Seascapes",
+      "Cityscapes",
+      "Mythological scenes",
+      "Abstract compositions",
+      "Religious and historical scenes"
+    ],
+    "selected": "Abstract compositions",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00004131,
+      "input_tokens": 366,
+      "output_tokens": 43,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "City skyline",
+      "Mountain village",
+      "Forest creek",
+      "Desert dunes",
+      "Ocean waves",
+      "Hot-air balloons",
+      "Harbour at sunset",
+      "Rolling train"
+    ],
+    "opening": "Let's paint rolling ocean waves.",
+    "selected": "Ocean waves",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 128,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00039291,
+      "input_tokens": 462,
+      "output_tokens": 201,
+      "reasoning_tokens": 990
+    }
+  },
+  "model": "openrouter/minimax/minimax-m3.1-flash"
+}

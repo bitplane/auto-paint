@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still life",
+      "Animals",
+      "Flowers and plants",
+      "City scenes",
+      "Fantasy worlds",
+      "Abstract patterns",
+      "Cartoon characters"
+    ],
+    "selected": "City scenes",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0005185,
+      "input_tokens": 365,
+      "output_tokens": 73,
+      "reasoning_tokens": 336
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy neon crossing",
+      "Rooftop water tower skyline",
+      "Old tram on cobblestone street",
+      "Canal bridge at dusk",
+      "Busy night market alley",
+      "Construction cranes over downtown",
+      "Snowy subway entrance stairs",
+      "Art deco cinema marquee"
+    ],
+    "opening": "I'll capture a busy night market alley glowing with lanterns.",
+    "selected": "Busy night market alley",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0016965,
+      "input_tokens": 515,
+      "output_tokens": 469,
+      "reasoning_tokens": 1073
+    }
+  },
+  "model": "openrouter/thinkingmachines/inkling-2-small"
+}
