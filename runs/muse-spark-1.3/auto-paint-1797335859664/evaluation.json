@@ -1,0 +1,62 @@
+{
+  "description": "Red dots form a rough face-like shape with two yellow eyes on a solid blue background.",
+  "flaw": "The main shape is split into disconnected dot clusters that are hard to read as one subject.",
+  "flaw_severity": "major",
+  "intended_subject": "Tribal chief portrait with large feathered headdress, bold face paint, and necklace",
+  "line": "Red dots form a rough face-like shape with two yellow eyes on a solid blue background.",
+  "matches": false,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "mismatch",
+  "score": 3,
+  "strength": "The red and yellow dots contrast sharply with the solid blue background.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b0-d99f-7d32-b4b6-824f7585f9f5",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19775,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 2202,
+          "reasoning_tokens": 2115
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b0-d99f-7d32-b4b6-824f7585f9f5",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b1-3e93-7eb1-b364-ae3dac2c4dbe",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19287,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 891,
+          "reasoning_tokens": 838
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b1-3e93-7eb1-b364-ae3dac2c4dbe",
+        "kind": "run"
+      }
+    }
+  }
+}

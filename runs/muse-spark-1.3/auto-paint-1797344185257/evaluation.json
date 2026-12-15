@@ -1,0 +1,62 @@
+{
+  "description": "Three snow-capped green pine trees stand on white snow under a yellow moon and white stars at night.",
+  "flaw": "White snow strip is uneven and leaves dark blue showing at the lower right edge",
+  "flaw_severity": "minor",
+  "intended_subject": "Snowy pine forest with bold triangular pines under a winter sky",
+  "line": "I guess it came out alright, though the snow along the lower right is a bit uneven.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clean solid tree triangles contrast clearly against the dark sky",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a13-ac4b-71a0-8cd4-1949d5f4a0f3",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19775,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 982,
+          "reasoning_tokens": 855
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a13-ac4b-71a0-8cd4-1949d5f4a0f3",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a13-f2f5-79a1-bb2b-2de85b906c31",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19282,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1122,
+          "reasoning_tokens": 1043
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a13-f2f5-79a1-bb2b-2de85b906c31",
+        "kind": "run"
+      }
+    }
+  }
+}

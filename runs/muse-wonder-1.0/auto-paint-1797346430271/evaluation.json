@@ -1,0 +1,62 @@
+{
+  "description": "A bearded old sailor in a yellow hat and blue coat smokes a pipe against a blue sky with a sun, clouds and birds.",
+  "flaw": "The dark coat is cut off flat by the bottom edge, so the figure lacks a finished lower boundary.",
+  "flaw_severity": "minor",
+  "intended_subject": "Old sailor with a big white beard, bold portrait",
+  "line": "I think it mostly works, though I guess I ran out of room and cut the coat off flat at the bottom.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Bold, clean flat shapes and strong blue, yellow and white contrast make the centered sailor instantly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a34-e4f4-7311-8798-f17146e34b06",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 757,
+          "reasoning_tokens": 592
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a34-e4f4-7311-8798-f17146e34b06",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a35-08c2-7952-952d-916268b0e65b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19318,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 240,
+          "reasoning_tokens": 198
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a35-08c2-7952-952d-916268b0e65b",
+        "kind": "run"
+      }
+    }
+  }
+}

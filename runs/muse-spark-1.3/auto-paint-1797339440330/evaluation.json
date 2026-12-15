@@ -1,0 +1,62 @@
+{
+  "description": "A yellow sun shines in a blue sky above red and tan mesas over pale yellow desert sand.",
+  "flaw": "thin jagged orange streak cuts through the middle of the pale foreground",
+  "flaw_severity": "minor",
+  "intended_subject": "Desert canyon ridge with layered mesas under a bold sun",
+  "line": "I got the mesas and sun in there, but yeah that orange streak across the foreground looks pretty rough.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "solid round yellow sun with clear contrast against the flat blue sky",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279db-fd95-7f70-929f-90151a55e9ca",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19775,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1636,
+          "reasoning_tokens": 1476
+        }
+      ],
+      "run_stream": {
+        "id": "01a279db-fd95-7f70-929f-90151a55e9ca",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279dc-6ab8-7ef3-b937-d3cb5e5c3e15",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19279,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1186,
+          "reasoning_tokens": 1111
+        }
+      ],
+      "run_stream": {
+        "id": "01a279dc-6ab8-7ef3-b937-d3cb5e5c3e15",
+        "kind": "run"
+      }
+    }
+  }
+}

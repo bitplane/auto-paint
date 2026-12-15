@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape scenes",
+      "Portrait studies",
+      "Animal figures",
+      "Floral still lifes",
+      "Architectural views",
+      "Seascape scenes",
+      "Fantasy scenes",
+      "Abstract patterns",
+      "Fruit still lifes",
+      "City scenes"
+    ],
+    "selected": "Floral still lifes",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a37-f19a-7a71-9ce4-08913074ec51",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 240,
+          "reasoning_tokens": 178
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a37-f19a-7a71-9ce4-08913074ec51",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflowers in a blue jug",
+      "Tulips in a white vase",
+      "Wildflowers in a jam jar",
+      "Daisies in a terracotta pot",
+      "White lilies on a wooden tray",
+      "Poppies in a milk bottle",
+      "Lavender in a ceramic mug",
+      "Roses and hydrangeas in a basket"
+    ],
+    "opening": "I'm painting roses and hydrangeas in a basket.",
+    "selected": "Roses and hydrangeas in a basket",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a37-ff4e-7250-9661-a9fd94725a7b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19163,
+          "model": "muse-ember-1.0",
+          "output_tokens": 734,
+          "reasoning_tokens": 506
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a37-ff4e-7250-9661-a9fd94725a7b",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

@@ -1,0 +1,62 @@
+{
+  "description": "A solid yellow background fills the image with a small rectangular grid of orange dots positioned in the lower right area.",
+  "flaw": "The dotted rectangle is small and off-center, leaving most of the canvas as empty yellow space so the composition feels unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "Cat napping in a sunbeam",
+  "line": "A solid yellow background fills the image with a small rectangular grid of orange dots positioned in the lower right area.",
+  "matches": false,
+  "model": "muse-ember-1.0",
+  "reaction": "mismatch",
+  "score": 3,
+  "strength": "The dotted grid is evenly sized and regularly spaced, giving a clear controlled pattern in a bold orange against the flat yellow.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a1f-8aaf-7db0-837f-cb7dfc9060cb",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 874,
+          "reasoning_tokens": 722
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a1f-8aaf-7db0-837f-cb7dfc9060cb",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a1f-b2de-7782-8a36-1e027bcaeb23",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19314,
+          "model": "muse-ember-1.0",
+          "output_tokens": 160,
+          "reasoning_tokens": 144
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a1f-b2de-7782-8a36-1e027bcaeb23",
+        "kind": "run"
+      }
+    }
+  }
+}

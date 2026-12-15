@@ -1,0 +1,62 @@
+{
+  "description": "Two snow-capped diamond mountains, one black and one gray, sit between a green sky with a yellow sun and a blue foreground with two white bars.",
+  "flaw": "The mountains are plain overlapping diamonds, so they read as shapes rather than peaked mountains and weaken the landscape.",
+  "flaw_severity": "major",
+  "intended_subject": "Mountain lake reflection with bold shapes",
+  "line": "Two snow-capped diamond mountains, one black and one gray, sit between a green sky with a yellow sun and a blue foreground with two white bars.",
+  "matches": false,
+  "model": "muse-ember-1.0",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "The flat green, blue, black, and gray zones clearly separate sky, mountains, and foreground, and the white caps mark the peaks at once.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2d-6881-70d2-8639-f9f59ccf14e0",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 607,
+          "reasoning_tokens": 460
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2d-6881-70d2-8639-f9f59ccf14e0",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2d-7705-77d0-b10f-47afbbf4cb82",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19321,
+          "model": "muse-ember-1.0",
+          "output_tokens": 310,
+          "reasoning_tokens": 292
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2d-7705-77d0-b10f-47afbbf4cb82",
+        "kind": "run"
+      }
+    }
+  }
+}

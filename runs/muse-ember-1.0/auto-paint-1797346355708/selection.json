@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape scenes",
+      "Portraits",
+      "Still life arrangements",
+      "Animal illustrations",
+      "Abstract compositions",
+      "Cityscapes",
+      "Seascapes",
+      "Fantasy scenes",
+      "Botanical studies",
+      "Geometric designs"
+    ],
+    "selected": "Animal illustrations",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a30-eac1-7d03-8352-35866608d99a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 248,
+          "reasoning_tokens": 201
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a30-eac1-7d03-8352-35866608d99a",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fox in tall grass",
+      "Two penguins on ice",
+      "Owl on a branch",
+      "Elephant at sunset",
+      "Cat watching a bird",
+      "Deer by a blue lake",
+      "Bunny with carrots",
+      "Basket of kittens"
+    ],
+    "opening": "I will paint an orange fox peeking through green grass.",
+    "selected": "Fox in tall grass",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a30-f6e0-7a51-99fb-864dcb27d9ff",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.0",
+          "output_tokens": 978,
+          "reasoning_tokens": 757
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a30-f6e0-7a51-99fb-864dcb27d9ff",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

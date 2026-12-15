@@ -1,0 +1,62 @@
+{
+  "description": "A black outline fish faces left in blue water above a yellow sandy bottom.",
+  "flaw": "The eye dot floats outside the head and a second dot hangs below.",
+  "flaw_severity": "minor",
+  "intended_subject": "Tropical fish tank with blue water, sand, plants and colorful fish",
+  "line": "I was going for a tropical fish tank, but somehow the eye floated outside the head and I left a spare dot hanging below.",
+  "matches": true,
+  "model": "muse-ember-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The fish has a clear symmetric body and a neat triangular tail.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b4-23b8-7ee2-93ca-3af092915980",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 2720,
+          "reasoning_tokens": 2558
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b4-23b8-7ee2-93ca-3af092915980",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b4-7300-7072-ac4d-86f1ed3ef5cb",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19289,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1550,
+          "reasoning_tokens": 1505
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b4-7300-7072-ac4d-86f1ed3ef5cb",
+        "kind": "run"
+      }
+    }
+  }
+}

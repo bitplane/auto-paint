@@ -1,0 +1,62 @@
+{
+  "description": "A sleepy cartoon owl with closed eyes sits on a brown branch at night under a yellow moon.",
+  "flaw": "The green leaf ovals float apart from the branch, so they read as disconnected shapes rather than foliage.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sleepy barn owl perched on a branch at night",
+  "line": "I guess the owl works, though those leaves are floating a bit more than I meant them to.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered owl is instantly readable, with bold contrasting colors and a clear sleepy expression.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279e4-29e4-7683-abf2-4bbac8f33c6c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1044,
+          "reasoning_tokens": 905
+        }
+      ],
+      "run_stream": {
+        "id": "01a279e4-29e4-7683-abf2-4bbac8f33c6c",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279e4-59fd-7941-8ed0-3ed3a4025672",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19305,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 336,
+          "reasoning_tokens": 278
+        }
+      ],
+      "run_stream": {
+        "id": "01a279e4-59fd-7941-8ed0-3ed3a4025672",
+        "kind": "run"
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Life",
+      "Animals and Wildlife",
+      "Cityscapes",
+      "Seascapes",
+      "Flowers and Gardens",
+      "Abstract Patterns",
+      "Vehicles and Transport",
+      "Fantasy and Mythology"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 5,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a14-45f8-70b3-8b56-76acb666688c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 163,
+          "reasoning_tokens": 113
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a14-45f8-70b3-8b56-76acb666688c",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Stormy lighthouse on rocks",
+      "Sunset over a calm bay",
+      "Sailboats racing in the wind",
+      "Cliff coast with crashing waves",
+      "Tropical beach with a palm tree",
+      "Fishing boat at dawn",
+      "Rocky shore with tide pools",
+      "Pier stretching into fog"
+    ],
+    "opening": "Maybe a tropical beach with one palm tree",
+    "selected": "Tropical beach with a palm tree",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a14-5def-79f0-a91e-8ec4224dae95",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 619,
+          "reasoning_tokens": 387
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a14-5def-79f0-a91e-8ec4224dae95",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

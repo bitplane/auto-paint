@@ -1,0 +1,62 @@
+{
+  "description": "A simple cartoon shows a red train centered before three blocky buildings under a blue sky with a sun and clouds.",
+  "flaw": "Flat blocks with no depth and a black wire slicing across all windows make the scene look unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "Old town street with a tram, bold shapes and clear composition",
+  "line": "Yeah, that's my tram and old town street, though I guess that wire slicing every window makes it look pretty unfinished.",
+  "matches": true,
+  "model": "muse-ember-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Centered red train framed symmetrically by yellow and orange buildings gives a clear balanced focal point.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a37-6cbd-77e3-be65-7ad9b5eab209",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 2611,
+          "reasoning_tokens": 2435
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a37-6cbd-77e3-be65-7ad9b5eab209",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a37-9a25-7ef2-8337-9a065ab73d24",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19308,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1336,
+          "reasoning_tokens": 1253
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a37-9a25-7ef2-8337-9a065ab73d24",
+        "kind": "run"
+      }
+    }
+  }
+}

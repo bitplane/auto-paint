@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "mountain landscapes",
+      "ocean seascapes",
+      "flower still lifes",
+      "animal portraits",
+      "city skylines",
+      "sunset skies",
+      "forest scenes",
+      "desert scenes",
+      "festive celebrations",
+      "underwater worlds"
+    ],
+    "selected": "forest scenes",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a02-de8f-7431-90b0-b389e94598e4",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19067,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 483,
+          "reasoning_tokens": 401
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a02-de8f-7431-90b0-b389e94598e4",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "misty pine ridge",
+      "sunny birch trail",
+      "mossy waterfall hollow",
+      "autumn maple clearing",
+      "foggy redwood grove",
+      "snowy spruce edge",
+      "moonlit forest lake",
+      "wildflower pine meadow"
+    ],
+    "opening": "Next I'll try an autumn maple clearing",
+    "selected": "autumn maple clearing",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a03-2169-7343-bb74-a4499f0d62ab",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19149,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1165,
+          "reasoning_tokens": 933
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a03-2169-7343-bb74-a4499f0d62ab",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

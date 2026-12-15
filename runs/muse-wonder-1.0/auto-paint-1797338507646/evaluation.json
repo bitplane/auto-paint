@@ -1,0 +1,62 @@
+{
+  "description": "A bride in a white veil and dress holding a colorful bouquet stands on a green background with pink and white flowers.",
+  "flaw": "The stiff, detached-looking arms make the hands and bouquet feel disconnected from the body.",
+  "flaw_severity": "major",
+  "intended_subject": "Bride with white veil, front portrait with flowing veil and bouquet",
+  "line": "Oops, I drew the bride in her white veil, but those stiff arms make the bouquet look like it's floating away from her.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "Bright flat colors and a centered, symmetrical layout with matching flowers balance the bride clearly.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279c5-e12a-7560-afa6-37b74769914b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1329,
+          "reasoning_tokens": 1184
+        }
+      ],
+      "run_stream": {
+        "id": "01a279c5-e12a-7560-afa6-37b74769914b",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279c6-120c-7d90-883c-a01596c212c7",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19304,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 569,
+          "reasoning_tokens": 525
+        }
+      ],
+      "run_stream": {
+        "id": "01a279c6-120c-7d90-883c-a01596c212c7",
+        "kind": "run"
+      }
+    }
+  }
+}

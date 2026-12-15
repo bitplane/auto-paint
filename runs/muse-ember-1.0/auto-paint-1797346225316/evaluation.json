@@ -1,0 +1,62 @@
+{
+  "description": "A red double-decker bus on a gray road in front of three buildings under a light blue sky.",
+  "flaw": "The white horizontal strip above the buildings reads as an unfinished horizon line.",
+  "flaw_severity": "minor",
+  "intended_subject": "London red bus street",
+  "line": "Ugh, I got the red bus right but left that white strip hanging over the buildings like I gave up on the horizon.",
+  "matches": true,
+  "model": "muse-ember-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Flat color blocks make the bus, buildings, road, and sky instantly readable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a31-7ebc-7903-be48-56750effd33c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 473,
+          "reasoning_tokens": 375
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a31-7ebc-7903-be48-56750effd33c",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a31-b70c-72e1-af79-1812dd2f8218",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19289,
+          "model": "muse-ember-1.0",
+          "output_tokens": 268,
+          "reasoning_tokens": 226
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a31-b70c-72e1-af79-1812dd2f8218",
+        "kind": "run"
+      }
+    }
+  }
+}

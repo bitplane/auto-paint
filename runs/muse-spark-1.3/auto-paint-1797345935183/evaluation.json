@@ -1,0 +1,62 @@
+{
+  "description": "An orange figure stands on a small green island in blue water under a yellow sun.",
+  "flaw": "The head floats disconnected above the body",
+  "flaw_severity": "major",
+  "intended_subject": "Mermaid sitting on a sea rock",
+  "line": "An orange figure stands on a small green island in blue water under a yellow sun.",
+  "matches": false,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "Bright flat colors clearly separate sky, water, island, and sun",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2e-5850-79f3-adcd-a096bd04ddd7",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19773,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 605,
+          "reasoning_tokens": 529
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2e-5850-79f3-adcd-a096bd04ddd7",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2e-7eaa-7fb2-85a4-24e0670714dc",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19270,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 802,
+          "reasoning_tokens": 786
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2e-7eaa-7fb2-85a4-24e0670714dc",
+        "kind": "run"
+      }
+    }
+  }
+}

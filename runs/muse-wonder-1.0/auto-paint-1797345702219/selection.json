@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Paintings",
+      "Portrait Paintings",
+      "Still Life Paintings",
+      "Animal Paintings",
+      "Flower Paintings",
+      "Cityscape Paintings",
+      "Seascape Paintings",
+      "Abstract Paintings",
+      "Fantasy Paintings",
+      "Vehicle Paintings"
+    ],
+    "selected": "Still Life Paintings",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a26-f240-77b1-ba3c-7cce633471fb",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 203,
+          "reasoning_tokens": 135
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a26-f240-77b1-ba3c-7cce633471fb",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of Red Apples",
+      "Vase of Sunflowers",
+      "Stack of Old Books",
+      "Teapot and Cup",
+      "Wine Bottle and Grapes",
+      "Candle and Clock",
+      "Basket of Bread and Cheese",
+      "Watering Can and Tulips"
+    ],
+    "opening": "How about a stack of old books with glasses on top?",
+    "selected": "Stack of Old Books",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a27-0c09-7af1-8b1c-26754ee882e4",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19162,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 625,
+          "reasoning_tokens": 390
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a27-0c09-7af1-8b1c-26754ee882e4",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

@@ -1,0 +1,62 @@
+{
+  "description": "A simple landscape shows a yellow square sun over land with a white bridge leading to blue water.",
+  "flaw": "The central white structure is vague and hard to identify",
+  "flaw_severity": "major",
+  "intended_subject": "waterfall down a tall cliff with pool below",
+  "line": "A simple landscape shows a yellow square sun over land with a white bridge leading to blue water.",
+  "matches": false,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "mismatch",
+  "score": 7,
+  "strength": "Clean straight block shapes with bold flat colors",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a26-3eb5-7352-9756-1694d46d1807",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19775,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1730,
+          "reasoning_tokens": 1599
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a26-3eb5-7352-9756-1694d46d1807",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a26-92a3-7372-8964-170ead1e2622",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19270,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 668,
+          "reasoning_tokens": 621
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a26-92a3-7372-8964-170ead1e2622",
+        "kind": "run"
+      }
+    }
+  }
+}

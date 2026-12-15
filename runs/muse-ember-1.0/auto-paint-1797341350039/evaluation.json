@@ -1,0 +1,62 @@
+{
+  "description": "A simple landscape with a central waterfall between green hills, trees, a blue river and a small pool below.",
+  "flaw": "Jagged, uneven polygon edges and hills clipped by the canvas edges make the forms look unfinished and muddy.",
+  "flaw_severity": "major",
+  "intended_subject": "Waterfall in green gorge with bold cliffs, waterfall, pool, trees and sun",
+  "line": "Oops, I guess it came out okay, but the jagged polygon edges and the hills clipped at the canvas edges look pretty muddy and unfinished.",
+  "matches": true,
+  "model": "muse-ember-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat colors and the centered waterfall give the scene a clear, instantly readable focal point.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fa-4016-7833-beb5-1c526c17105d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1513,
+          "reasoning_tokens": 1356
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fa-4016-7833-beb5-1c526c17105d",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fa-bf7a-7630-8551-58801afac79c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19313,
+          "model": "muse-ember-1.0",
+          "output_tokens": 977,
+          "reasoning_tokens": 881
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fa-bf7a-7630-8551-58801afac79c",
+        "kind": "run"
+      }
+    }
+  }
+}

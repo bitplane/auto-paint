@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Mountain landscapes",
+      "Ocean scenes",
+      "Forest views",
+      "Wild animals",
+      "Human portraits",
+      "City skylines",
+      "Flower still lifes",
+      "Fruit arrangements",
+      "Night skies",
+      "Fantasy castles"
+    ],
+    "selected": "Human portraits",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fb-19ed-7db1-80e6-06de550e2f8b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19067,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 477,
+          "reasoning_tokens": 397
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fb-19ed-7db1-80e6-06de550e2f8b",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Old fisherman",
+      "Young ballerina",
+      "Smiling baker",
+      "Astronaut girl",
+      "Street musician",
+      "Sleepy baby",
+      "Mountain climber",
+      "Brave firefighter"
+    ],
+    "opening": "Let's do an astronaut girl",
+    "selected": "Astronaut girl",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fb-49e1-7520-96f8-028f61b10987",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19149,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1112,
+          "reasoning_tokens": 903
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fb-49e1-7520-96f8-028f61b10987",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

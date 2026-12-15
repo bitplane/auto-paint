@@ -1,0 +1,62 @@
+{
+  "description": "A stack of four large colored books sits on a shelf, with eyeglasses on top and a red apple beside the bottom book.",
+  "flaw": "Stray pale speckles in the upper corners and the large empty white background make the top of the picture look unfinished.",
+  "flaw_severity": "minor",
+  "intended_subject": "Stack of Old Books with four worn volumes",
+  "line": "I thought the books came out okay, but yeah, the top corners do look a bit speckled and unfinished.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The centered, stepped stack uses a distinct solid color for each book, so the subject reads clearly at a glance.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a29-8875-7172-9a80-62c312210806",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 731,
+          "reasoning_tokens": 601
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a29-8875-7172-9a80-62c312210806",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a29-a1a6-77f0-99bf-312984bcdd9f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19314,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 348,
+          "reasoning_tokens": 291
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a29-a1a6-77f0-99bf-312984bcdd9f",
+        "kind": "run"
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "City views",
+      "Space scenes",
+      "Fantasy scenes",
+      "Everyday life",
+      "Abstract patterns"
+    ],
+    "selected": "Abstract patterns",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27990-bfbc-7fd2-9b8f-9b8bc9b5a616",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 956,
+          "reasoning_tokens": 864
+        }
+      ],
+      "run_stream": {
+        "id": "01a27990-bfbc-7fd2-9b8f-9b8bc9b5a616",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Tropical fish tank",
+      "Rainy zebra crossing",
+      "Sunflower field",
+      "Retro diner counter",
+      "White picket fence",
+      "Striped hot air balloons",
+      "Golden honeycomb wall",
+      "Beach umbrellas on sand"
+    ],
+    "opening": "I'll paint bright fish swimming among round bubbles.",
+    "selected": "Tropical fish tank",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27990-e6c8-79b0-b718-63009fedd0db",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1150,
+          "reasoning_tokens": 923
+        }
+      ],
+      "run_stream": {
+        "id": "01a27990-e6c8-79b0-b718-63009fedd0db",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

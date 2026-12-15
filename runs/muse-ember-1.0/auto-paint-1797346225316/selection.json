@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Mountain Landscapes",
+      "Seaside Landscapes",
+      "Forest Scenes",
+      "Desert Landscapes",
+      "Human Portraits",
+      "Wild Animals",
+      "Birds in Flight",
+      "Garden Flowers",
+      "Starry Night Skies",
+      "City Landscapes"
+    ],
+    "selected": "City Landscapes",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2e-edbc-7c50-bb53-b81134becf37",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 331,
+          "reasoning_tokens": 266
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2e-edbc-7c50-bb53-b81134becf37",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Times Square at night",
+      "London red bus street",
+      "Shibuya crossing crowd",
+      "Venice canal gondolas",
+      "San Francisco cable car",
+      "Hong Kong harbour skyline",
+      "Paris cafe by Eiffel Tower",
+      "Chicago elevated train"
+    ],
+    "opening": "Let's do a red double-decker bus on a rainy London street.",
+    "selected": "London red bus street",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2e-f9d9-7c23-88f8-37ebbc392dfa",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-ember-1.0",
+          "output_tokens": 677,
+          "reasoning_tokens": 427
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2e-f9d9-7c23-88f8-37ebbc392dfa",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

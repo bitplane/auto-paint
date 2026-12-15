@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Oceans",
+      "Mountains",
+      "Cityscapes",
+      "Night Skies",
+      "Forests",
+      "Deserts"
+    ],
+    "selected": "Mountains",
+    "selected_index": 5,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a29-e52b-71d0-8d4c-609a2d7a0628",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 182,
+          "reasoning_tokens": 139
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a29-e52b-71d0-8d4c-609a2d7a0628",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy mountain peak",
+      "Mountain lake reflection",
+      "Red rock canyon road",
+      "Alpine meadow with cabin",
+      "Erupting volcano at night",
+      "Foggy mountain ridge layers",
+      "Desert mesa at sunset",
+      "Mountain village in winter"
+    ],
+    "opening": "Let me paint two blue mountains with a still lake mirroring them below",
+    "selected": "Mountain lake reflection",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a29-f901-7282-9309-260a924ad14d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.0",
+          "output_tokens": 983,
+          "reasoning_tokens": 710
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a29-f901-7282-9309-260a924ad14d",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

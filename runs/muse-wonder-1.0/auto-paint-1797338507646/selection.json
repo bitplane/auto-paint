@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Paintings",
+      "Portrait Paintings",
+      "Still Life Paintings",
+      "Abstract Paintings",
+      "Seascape Paintings",
+      "Cityscape Paintings",
+      "Animal Paintings",
+      "Flower Paintings",
+      "Fantasy Paintings",
+      "Space Paintings"
+    ],
+    "selected": "Portrait Paintings",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b9-2a45-7c81-b196-274e2bcd6d09",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 509,
+          "reasoning_tokens": 428
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b9-2a45-7c81-b196-274e2bcd6d09",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Woman with red scarf",
+      "Old man with white beard",
+      "Girl with curly hair",
+      "Queen with gold crown",
+      "Pirate with eye patch",
+      "Clown with red nose",
+      "Cowboy with brown hat",
+      "Bride with white veil"
+    ],
+    "opening": "And here's a bride with a soft white veil.",
+    "selected": "Bride with white veil",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b9-40f0-7783-a410-3a430c4e718c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 669,
+          "reasoning_tokens": 457
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b9-40f0-7783-a410-3a430c4e718c",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

@@ -1,0 +1,62 @@
+{
+  "description": "A beach scene with a palm tree and a red umbrella on yellow sand, blue sea and sky, white clouds, birds, and a yellow sun.",
+  "flaw": "The palm trunk has a jagged, notched break near its base that makes the focal tree look snapped.",
+  "flaw_severity": "minor",
+  "intended_subject": "Tropical beach with a palm tree, bold shapes and clear composition",
+  "line": "Sorry, it's meant to be a tropical beach, but my palm tree looks snapped right at the base with that jagged notch.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Clear composition with distinct sky, sea, and sand bands and balanced palm, sun, and umbrella placement.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a17-ac7f-7af3-9018-48599ca668a4",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 783,
+          "reasoning_tokens": 643
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a17-ac7f-7af3-9018-48599ca668a4",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a17-cb6b-7832-8a54-5a30f384636f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19322,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 393,
+          "reasoning_tokens": 331
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a17-cb6b-7832-8a54-5a30f384636f",
+        "kind": "run"
+      }
+    }
+  }
+}

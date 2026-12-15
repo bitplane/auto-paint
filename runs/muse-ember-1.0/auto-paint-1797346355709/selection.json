@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still Life",
+      "Cityscapes",
+      "Animals",
+      "Plants",
+      "Architecture",
+      "Abstract Art",
+      "Outer Space"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a30-eac1-7ea0-99e3-e63a76aec09a",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19080,
+          "model": "muse-ember-1.0",
+          "output_tokens": 878,
+          "reasoning_tokens": 791
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a30-eac1-7ea0-99e3-e63a76aec09a",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "busy intersection with traffic light",
+      "night skyline across the river",
+      "tall apartment blocks at sunset",
+      "old town street with tram",
+      "rooftops and chimneys below",
+      "bridge over a crowded harbour",
+      "central park framed by skyscrapers",
+      "market square with stalls and fountain"
+    ],
+    "opening": "Here's a city centre street with a tram coming past shops.",
+    "selected": "old town street with tram",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a30-fda5-7a02-80d0-a80ff04d6a28",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-ember-1.0",
+          "output_tokens": 2344,
+          "reasoning_tokens": 2078
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a30-fda5-7a02-80d0-a80ff04d6a28",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

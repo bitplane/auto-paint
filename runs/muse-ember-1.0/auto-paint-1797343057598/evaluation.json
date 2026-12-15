@@ -1,0 +1,62 @@
+{
+  "description": "A flat cartoon landscape with a purple sky, yellow sun and mountains, two houses and a red tree on orange ground.",
+  "flaw": "The orange house on the right merges into the ground with no clear roof or walls.",
+  "flaw_severity": "minor",
+  "intended_subject": "Autumn hillside with a red barn",
+  "line": "A flat cartoon landscape with a purple sky, yellow sun and mountains, two houses and a red tree on orange ground.",
+  "matches": false,
+  "model": "muse-ember-1.0",
+  "reaction": "mismatch",
+  "score": 6,
+  "strength": "Strong flat-color contrast and clean geometric shapes make each element easy to read.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a03-4b64-75a1-8342-29274f985580",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 914,
+          "reasoning_tokens": 778
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a03-4b64-75a1-8342-29274f985580",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a03-957c-7c23-8579-b5df5236e022",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19299,
+          "model": "muse-ember-1.0",
+          "output_tokens": 695,
+          "reasoning_tokens": 652
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a03-957c-7c23-8579-b5df5236e022",
+        "kind": "run"
+      }
+    }
+  }
+}

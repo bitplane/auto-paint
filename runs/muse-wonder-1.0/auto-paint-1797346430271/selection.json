@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape scenes",
+      "Portrait paintings",
+      "Animal wildlife",
+      "Flower gardens",
+      "Seascape views",
+      "City street scenes",
+      "Fruit still life",
+      "Fantasy worlds",
+      "Abstract patterns",
+      "Outer space scenes"
+    ],
+    "selected": "Portrait paintings",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a32-0de1-7782-a235-65ebfa674a40",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 241,
+          "reasoning_tokens": 183
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a32-0de1-7782-a235-65ebfa674a40",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Smiling astronaut in a round helmet",
+      "Old sailor with a big white beard",
+      "Queen wearing a tall gold crown",
+      "Cheerful clown with a red nose",
+      "Pirate with an eye patch",
+      "Cowboy in a brown hat",
+      "Chef with a tall white hat",
+      "Young dancer with flowers in her hair"
+    ],
+    "opening": "I'm going to draw an old sailor with a big white beard",
+    "selected": "Old sailor with a big white beard",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a32-1c69-7732-9eeb-3b5c426adf0c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 612,
+          "reasoning_tokens": 358
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a32-1c69-7732-9eeb-3b5c426adf0c",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

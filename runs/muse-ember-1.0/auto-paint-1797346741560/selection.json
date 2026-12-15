@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Portraits and People",
+      "Animals and Wildlife",
+      "Still Life Objects",
+      "Cityscapes and Architecture",
+      "Ocean and Seascapes",
+      "Fantasy and Mythology",
+      "Space and Astronomy",
+      "Abstract and Patterns",
+      "Transportation and Vehicles"
+    ],
+    "selected": "Transportation and Vehicles",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a36-d00a-7112-b248-be81cfd8bd0f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 340,
+          "reasoning_tokens": 280
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a36-d00a-7112-b248-be81cfd8bd0f",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red double-decker bus",
+      "Hot air balloon over fields",
+      "Sailboat on the sea",
+      "Steam train on a bridge",
+      "Yellow helicopter in the sky",
+      "Vintage red car",
+      "Bicycle against a fence",
+      "Airplane taking off"
+    ],
+    "opening": "I will paint a white sailboat on blue water under a big sun.",
+    "selected": "Sailboat on the sea",
+    "selected_index": 2,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a36-ef04-71d1-865c-f015d600259e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19162,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1526,
+          "reasoning_tokens": 1265
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a36-ef04-71d1-865c-f015d600259e",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

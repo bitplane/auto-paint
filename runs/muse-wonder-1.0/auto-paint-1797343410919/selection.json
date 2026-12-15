@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Flowers and Plants",
+      "Still Life",
+      "Abstract Art",
+      "Fantasy Worlds",
+      "Space Scenes"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a03-fbd2-7f41-aa5e-2fb6b65b1158",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 241,
+          "reasoning_tokens": 195
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a03-fbd2-7f41-aa5e-2fb6b65b1158",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunset Beach with Palm Trees",
+      "Stormy Lighthouse on Rocks",
+      "Tropical Island Lagoon",
+      "White Cliffs and Seagulls",
+      "Fishing Pier at Sunrise",
+      "Sailboat Race",
+      "Moonlit Bay",
+      "Waves Crashing on Rocks"
+    ],
+    "opening": "I'll paint big waves crashing over rocks on a windy shore.",
+    "selected": "Waves Crashing on Rocks",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a04-41bb-7f03-8122-a22b9bf96c13",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1002,
+          "reasoning_tokens": 758
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a04-41bb-7f03-8122-a22b9bf96c13",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

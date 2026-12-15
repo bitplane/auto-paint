@@ -1,0 +1,62 @@
+{
+  "description": "A red fox with black legs and ears stands on green grass under a yellow sun in a lavender sky.",
+  "flaw": "The fox has no clear face, with only a small white and black patch on its side to suggest an eye and nose.",
+  "flaw_severity": "major",
+  "intended_subject": "Fox in tall grass — bold side-profile fox standing in green grass with sky background",
+  "line": "I think the fox and grass read okay, but I admit the face is just a small white and black patch on its side.",
+  "matches": true,
+  "model": "muse-ember-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat colors create strong contrast between the red fox, green ground, and lavender sky.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a36-6451-73f0-9260-cd9ae34d1435",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 880,
+          "reasoning_tokens": 778
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a36-6451-73f0-9260-cd9ae34d1435",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a36-7f0f-7d02-8937-2885eab99049",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19314,
+          "model": "muse-ember-1.0",
+          "output_tokens": 302,
+          "reasoning_tokens": 258
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a36-7f0f-7d02-8937-2885eab99049",
+        "kind": "run"
+      }
+    }
+  }
+}

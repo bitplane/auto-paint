@@ -1,0 +1,62 @@
+{
+  "description": "A symmetrical abstract pattern with brown side panels and a white center with blue vertical lines.",
+  "flaw": "Uneven central blue lines with one much shorter line break the symmetry",
+  "flaw_severity": "major",
+  "intended_subject": "Waterfall cliff face with central falls between rocky cliffs and plunge pool",
+  "line": "I tried to paint a waterfall cliff, but that one short blue line makes the middle look kind of wonky.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "critical",
+  "score": 4,
+  "strength": "Strong left-right mirror symmetry with flat, distinct blocks of color",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279c6-424b-7b41-90a2-3ea027fc404d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19775,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 2359,
+          "reasoning_tokens": 2202
+        }
+      ],
+      "run_stream": {
+        "id": "01a279c6-424b-7b41-90a2-3ea027fc404d",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279c6-c3ac-7031-b107-ea067b7a704b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19280,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 4088,
+          "reasoning_tokens": 3921
+        }
+      ],
+      "run_stream": {
+        "id": "01a279c6-c3ac-7031-b107-ea067b7a704b",
+        "kind": "run"
+      }
+    }
+  }
+}

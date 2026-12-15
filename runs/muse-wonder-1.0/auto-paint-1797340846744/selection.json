@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Mountain Landscapes",
+      "Ocean Seascapes",
+      "Flower Gardens",
+      "Animal Wildlife",
+      "Still Life Arrangements",
+      "City Architecture",
+      "Forest Woodlands",
+      "People Portraits",
+      "Abstract Compositions",
+      "Fantasy Scenes"
+    ],
+    "selected": "Animal Wildlife",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279dc-db44-74e0-9cb0-23c7313aa7d8",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 272,
+          "reasoning_tokens": 210
+        }
+      ],
+      "run_stream": {
+        "id": "01a279dc-db44-74e0-9cb0-23c7313aa7d8",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in snow",
+      "Elephant at a watering hole",
+      "Owl on a moonlit branch",
+      "Frog on a lily pad",
+      "Polar bear on sea ice",
+      "Red squirrel with an acorn",
+      "Penguins on an iceberg",
+      "Deer in a forest clearing"
+    ],
+    "opening": "Fancy a deer standing in a sunny forest clearing",
+    "selected": "Deer in a forest clearing",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279dc-fa43-7760-8435-4de7523ea334",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1149,
+          "reasoning_tokens": 887
+        }
+      ],
+      "run_stream": {
+        "id": "01a279dc-fa43-7760-8435-4de7523ea334",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

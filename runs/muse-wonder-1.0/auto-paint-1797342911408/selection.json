@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Ocean Seascapes",
+      "City Streetscapes",
+      "Human Portraits",
+      "Wild Animals",
+      "Birds and Insects",
+      "Flowers and Gardens",
+      "Still Life Objects",
+      "Abstract Patterns",
+      "Fantasy Scenes"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 8,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fc-5c92-70d3-a604-e5ccf3c77ef0",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 272,
+          "reasoning_tokens": 206
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fc-5c92-70d3-a604-e5ccf3c77ef0",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "bold checkerboard wave",
+      "rainbow concentric circles",
+      "purple zigzag stripes",
+      "spiral sunburst",
+      "coloured triangle mosaic",
+      "polka dot ripples",
+      "interlocking square maze",
+      "swirling marble vortex"
+    ],
+    "opening": "We could make a coloured triangle mosaic.",
+    "selected": "coloured triangle mosaic",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fc-6b25-7410-8715-a4d1525b2c18",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19160,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 892,
+          "reasoning_tokens": 702
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fc-6b25-7410-8715-a4d1525b2c18",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

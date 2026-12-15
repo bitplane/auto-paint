@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Scenes",
+      "Ocean Scenes",
+      "Wildlife Animals",
+      "Human Portraits",
+      "Still Life Objects",
+      "Flower Gardens",
+      "Building Architecture",
+      "Space Scenes",
+      "Fantasy Creatures",
+      "Abstract Patterns"
+    ],
+    "selected": "Landscape Scenes",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fe-980d-7520-bb61-3fbfbc989d99",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 568,
+          "reasoning_tokens": 497
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fe-980d-7520-bb61-3fbfbc989d99",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "coastal lighthouse on rocky cliffs",
+      "desert dunes under a bright sun",
+      "forest clearing with a winding stream",
+      "mountain lake with pine trees",
+      "rolling farmland with a windmill",
+      "canyon river at golden hour",
+      "tropical island with a volcano",
+      "autumn hillside with a red barn"
+    ],
+    "opening": "I'll do an autumn hillside with a red barn",
+    "selected": "autumn hillside with a red barn",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fe-a693-7970-b917-9823f97a1fef",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1617,
+          "reasoning_tokens": 1406
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fe-a693-7970-b917-9823f97a1fef",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

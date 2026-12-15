@@ -1,0 +1,62 @@
+{
+  "description": "Five yellow sunflowers with brown centers and green stems and leaves stand in a blue vase on a brown surface against a white background.",
+  "flaw": "The brown flower centers have only a few sparse black dots, so they look unfinished compared with the clean flower and vase shapes.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sunflowers in a blue vase, bold shapes and clear composition",
+  "line": "I thought it worked, but I guess those sparse dots in the centers do look a bit unfinished.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The centered, balanced arrangement and bold contrasting yellow, green, blue, and brown colors make the subject clear and cheerful.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2f-24bc-78a3-ac5f-519e144fcec2",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 448,
+          "reasoning_tokens": 298
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2f-24bc-78a3-ac5f-519e144fcec2",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2f-38f1-76b2-90ca-d4db6aae5318",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19322,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 191,
+          "reasoning_tokens": 153
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2f-38f1-76b2-90ca-d4db6aae5318",
+        "kind": "run"
+      }
+    }
+  }
+}

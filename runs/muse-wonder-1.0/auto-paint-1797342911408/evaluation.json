@@ -1,0 +1,62 @@
+{
+  "description": "A rectangle divided into a grid of squares, each split diagonally into two brightly colored triangles.",
+  "flaw": "Some neighboring triangles repeat similar colors, which slightly weakens the contrast in a few squares.",
+  "flaw_severity": "minor",
+  "intended_subject": "coloured triangle mosaic with bold interlocking triangles",
+  "line": "I think it came out okay, though yeah, a few neighbouring colours are a bit too alike.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The diagonal triangles align neatly into a full grid with solid, even color fills.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fe-02aa-7bc2-92bb-8df537d99d4d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19784,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 632,
+          "reasoning_tokens": 515
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fe-02aa-7bc2-92bb-8df537d99d4d",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fe-16bd-71f2-897d-13abf655919e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19295,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 348,
+          "reasoning_tokens": 294
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fe-16bd-71f2-897d-13abf655919e",
+        "kind": "run"
+      }
+    }
+  }
+}

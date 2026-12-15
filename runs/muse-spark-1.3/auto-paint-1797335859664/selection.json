@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Wild Animals",
+      "Flower Gardens",
+      "Mountain Landscapes",
+      "Ocean Creatures",
+      "City Skylines",
+      "Outer Space",
+      "Fantasy Creatures",
+      "Sweet Desserts",
+      "Human Portraits",
+      "Abstract Patterns"
+    ],
+    "selected": "Human Portraits",
+    "selected_index": 8,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27990-c26d-76f1-b999-12fe5b62731f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19067,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 528,
+          "reasoning_tokens": 448
+        }
+      ],
+      "run_stream": {
+        "id": "01a27990-c26d-76f1-b999-12fe5b62731f",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "bearded fisherman",
+      "little ballerina",
+      "circus clown",
+      "astronaut portrait",
+      "tribal chief",
+      "one-eyed pirate",
+      "happy bride",
+      "tired boxer"
+    ],
+    "opening": "How about a tribal chief",
+    "selected": "tribal chief",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27990-e8e8-7250-b9f6-3c585836a6f1",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19150,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1534,
+          "reasoning_tokens": 1330
+        }
+      ],
+      "run_stream": {
+        "id": "01a27990-e8e8-7250-b9f6-3c585836a6f1",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

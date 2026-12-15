@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Sunset landscapes",
+      "Ocean seascapes",
+      "Flower gardens",
+      "Wild animals",
+      "City skylines",
+      "Outer space",
+      "Coral reefs",
+      "Mountain vistas",
+      "Desert dunes",
+      "Village festivals"
+    ],
+    "selected": "Coral reefs",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2f-77af-7c52-b279-5f0bbe21a67f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19067,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 446,
+          "reasoning_tokens": 364
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2f-77af-7c52-b279-5f0bbe21a67f",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sea turtle over reef",
+      "Clownfish in anemone",
+      "Coral arch tunnel",
+      "Moray eel in crevice",
+      "School of blue tangs",
+      "Starfish on sand patch",
+      "Seahorse on sea fan",
+      "Shipwreck with coral growth"
+    ],
+    "opening": "Think of an old shipwreck covered in reef coral",
+    "selected": "Shipwreck with coral growth",
+    "selected_index": 7,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2f-923b-7c93-8a22-cb5189d46e5d",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19151,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 705,
+          "reasoning_tokens": 455
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2f-923b-7c93-8a22-cb5189d46e5d",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

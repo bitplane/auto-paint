@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Wild animals",
+      "Blooming flowers",
+      "Sunset landscapes",
+      "Ocean life",
+      "Mountain views",
+      "City skylines",
+      "Outer space",
+      "Fairy tales",
+      "Fresh fruit",
+      "Holiday scenes"
+    ],
+    "selected": "Mountain views",
+    "selected_index": 4,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a20-048b-74e0-9b83-b9f369d261e1",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19067,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 440,
+          "reasoning_tokens": 366
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a20-048b-74e0-9b83-b9f369d261e1",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "snowy peaks over lake",
+      "volcano at sunset",
+      "misty green valley",
+      "desert mesas at dawn",
+      "log cabin in pines",
+      "waterfall down cliff",
+      "flower meadow below peaks",
+      "moonlit snowy ridge"
+    ],
+    "opening": "Expect a waterfall down cliff",
+    "selected": "waterfall down cliff",
+    "selected_index": 5,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a20-21b3-7bb0-b59d-09060ea96995",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19149,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1812,
+          "reasoning_tokens": 1572
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a20-21b3-7bb0-b59d-09060ea96995",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}

@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Mountain Landscapes",
+      "Ocean Scenes",
+      "Forest Scenes",
+      "Animal Portraits",
+      "Human Portraits",
+      "Flower Gardens",
+      "City Skylines",
+      "Farm Scenes",
+      "Space Scenes",
+      "Underwater Scenes"
+    ],
+    "selected": "Animal Portraits",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279df-e2bf-74e1-9c85-15d307ea1871",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 269,
+          "reasoning_tokens": 216
+        }
+      ],
+      "run_stream": {
+        "id": "01a279df-e2bf-74e1-9c85-15d307ea1871",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sleepy barn owl on a branch",
+      "Orange fox in falling snow",
+      "Tabby kitten chasing yarn",
+      "Gold koi fish in a pond",
+      "Baby panda eating bamboo",
+      "Scarlet parrot on a perch",
+      "Black Labrador puppy portrait",
+      "Spotted giraffe close-up"
+    ],
+    "opening": "I'll paint a sleepy barn owl on a branch.",
+    "selected": "Sleepy barn owl on a branch",
+    "selected_index": 0,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279e0-03e1-7cd2-9928-dafba69d767b",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 896,
+          "reasoning_tokens": 622
+        }
+      ],
+      "run_stream": {
+        "id": "01a279e0-03e1-7cd2-9928-dafba69d767b",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

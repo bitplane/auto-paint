@@ -1,0 +1,28 @@
+{
+  "backend": "muse",
+  "model": "muse-ember-1.0",
+  "usage": {
+    "allowance": null,
+    "calls": 59,
+    "cancelled_calls": 0,
+    "children_included": false,
+    "command_id": "01a27a18-2d4c-7f53-9a36-4777168404d7",
+    "completed_calls": 59,
+    "failed_calls": 0,
+    "kind": "run_usage",
+    "models": [
+      {
+        "cached_tokens": 2588652,
+        "calls": 59,
+        "input_tokens": 2893250,
+        "model": "muse-ember-1.0",
+        "output_tokens": 23419,
+        "reasoning_tokens": 6188
+      }
+    ],
+    "run_stream": {
+      "id": "01a27a18-2d4c-7f53-9a36-4777168404d7",
+      "kind": "run"
+    }
+  }
+}

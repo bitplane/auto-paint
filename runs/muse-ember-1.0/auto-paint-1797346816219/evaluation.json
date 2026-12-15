@@ -1,0 +1,62 @@
+{
+  "description": "A symmetrical stepped tower made of colored dots, with a brown base, green and red middle, blue sides, and a pink and purple top.",
+  "flaw": "A messy dark green scribble sits in the centre of the red block and breaks the otherwise clean dot pattern.",
+  "flaw_severity": "minor",
+  "intended_subject": "Roses and hydrangeas in a basket, bold flowers above a brown basket",
+  "line": "A symmetrical stepped tower made of colored dots, with a brown base, green and red middle, blue sides, and a pink and purple top.",
+  "matches": false,
+  "model": "muse-ember-1.0",
+  "reaction": "mismatch",
+  "score": 6,
+  "strength": "Strong symmetry and a disciplined dot grid form clear, distinct layered color bands.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a40-58ab-7b63-a50e-3180e9bad687",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1010,
+          "reasoning_tokens": 875
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a40-58ab-7b63-a50e-3180e9bad687",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a40-763b-7d83-875f-5364b0c07211",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19319,
+          "model": "muse-ember-1.0",
+          "output_tokens": 426,
+          "reasoning_tokens": 408
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a40-763b-7d83-875f-5364b0c07211",
+        "kind": "run"
+      }
+    }
+  }
+}

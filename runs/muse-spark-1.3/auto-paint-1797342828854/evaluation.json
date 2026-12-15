@@ -1,0 +1,62 @@
+{
+  "description": "A cartoon astronaut in a white suit with a round helmet floats against a dark starry background.",
+  "flaw": "helmet is detached from the body by a strip of background",
+  "flaw_severity": "major",
+  "intended_subject": "Astronaut girl with big helmet and white suit floating in space",
+  "line": "I tried to draw my astronaut girl floating, but I left her helmet hovering with a strip of stars under it.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "centered figure with bold flat colors that stand out from the background",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a01-19d5-7fd2-8b83-323e15e5b619",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19775,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 2428,
+          "reasoning_tokens": 2346
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a01-19d5-7fd2-8b83-323e15e5b619",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a01-d894-7482-a38e-3f5c688dba8e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19279,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 2213,
+          "reasoning_tokens": 2096
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a01-d894-7482-a38e-3f5c688dba8e",
+        "kind": "run"
+      }
+    }
+  }
+}

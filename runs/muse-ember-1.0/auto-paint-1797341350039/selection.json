@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Portraits and People",
+      "Animals and Wildlife",
+      "Architecture and Buildings",
+      "Fantasy Worlds",
+      "Abstract Compositions",
+      "Still Life Objects",
+      "Ocean and Seascapes",
+      "Space and Astronomy",
+      "Everyday Scenes"
+    ],
+    "selected": "Abstract Compositions",
+    "selected_index": 5,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279e4-894f-7792-b766-b27efd99a135",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-ember-1.0",
+          "output_tokens": 238,
+          "reasoning_tokens": 171
+        }
+      ],
+      "run_stream": {
+        "id": "01a279e4-894f-7792-b766-b27efd99a135",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Boats in a blue harbour",
+      "Hot air balloons over desert",
+      "City skyline at night",
+      "Forest clearing with deer",
+      "Beach with red parasol",
+      "Icy mountain peak",
+      "Waterfall in green gorge",
+      "Coffee cup on checkered table"
+    ],
+    "opening": "You could do a white waterfall falling into a green gorge",
+    "selected": "Waterfall in green gorge",
+    "selected_index": 6,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279e4-9a37-7be0-9a60-caa62448f54f",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19161,
+          "model": "muse-ember-1.0",
+          "output_tokens": 1489,
+          "reasoning_tokens": 1270
+        }
+      ],
+      "run_stream": {
+        "id": "01a279e4-9a37-7be0-9a60-caa62448f54f",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-ember-1.0"
+}

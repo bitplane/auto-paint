@@ -1,0 +1,62 @@
+{
+  "description": "A red block with an orange circle above it stands on a green block against a white background.",
+  "flaw": "Orange circle floats disconnected above the red rectangle",
+  "flaw_severity": "major",
+  "intended_subject": "girl soccer player in red jersey kicking ball",
+  "line": "A red block with an orange circle above it stands on a green block against a white background.",
+  "matches": false,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "Bold flat colors with clean straight edges on the blocks",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fb-6f7c-7ff1-bbea-03663b4bf5f5",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19773,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1591,
+          "reasoning_tokens": 1457
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fb-6f7c-7ff1-bbea-03663b4bf5f5",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279fb-c4a1-7d72-9afd-49287950eb39",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19269,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 1223,
+          "reasoning_tokens": 1157
+        }
+      ],
+      "run_stream": {
+        "id": "01a279fb-c4a1-7d72-9afd-49287950eb39",
+        "kind": "run"
+      }
+    }
+  }
+}

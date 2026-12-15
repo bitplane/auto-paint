@@ -1,0 +1,62 @@
+{
+  "description": "A simple sailboat with red and turquoise sails floats on dark teal water under a yellow sun in a white sky.",
+  "flaw": "Flat white ovals on the water read as floating objects rather than reflections.",
+  "flaw_severity": "minor",
+  "intended_subject": "Sailboat on the sea with bold shapes and a clear composition",
+  "line": "I swear I meant that to be simple and bold, but those white ovals just float like eggs instead of reflections.",
+  "matches": true,
+  "model": "muse-ember-1.0",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat red and turquoise triangular sails contrast crisply against the white sky.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a39-3da0-7b23-88e3-37e0bd2ff924",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-ember-1.0",
+          "output_tokens": 826,
+          "reasoning_tokens": 694
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a39-3da0-7b23-88e3-37e0bd2ff924",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a39-53a0-79b3-8faa-58dc6b712d9e",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19304,
+          "model": "muse-ember-1.0",
+          "output_tokens": 879,
+          "reasoning_tokens": 794
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a39-53a0-79b3-8faa-58dc6b712d9e",
+        "kind": "run"
+      }
+    }
+  }
+}

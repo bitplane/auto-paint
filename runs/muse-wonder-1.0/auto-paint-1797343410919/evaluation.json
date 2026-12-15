@@ -1,0 +1,62 @@
+{
+  "description": "A bright flat landscape shows a sunny sky with clouds and birds above dark mountains dotted with white patches.",
+  "flaw": "Many overlapping white ovals crowd the left mountain and make clouds and snow hard to tell apart.",
+  "flaw_severity": "major",
+  "intended_subject": "Waves crashing on dark rocks with white foam under a blue sky",
+  "line": "A bright flat landscape shows a sunny sky with clouds and birds above dark mountains dotted with white patches.",
+  "matches": false,
+  "model": "muse-wonder-1.0",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "Bold, clean blocks of blue, teal, black and yellow make the sky, sun and mountains easy to read at a glance.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a08-7825-7d83-bd2b-0b3399712617",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 898,
+          "reasoning_tokens": 740
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a08-7825-7d83-bd2b-0b3399712617",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a08-a837-7a11-a1b8-c7afa64fef95",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19314,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 482,
+          "reasoning_tokens": 442
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a08-a837-7a11-a1b8-c7afa64fef95",
+        "kind": "run"
+      }
+    }
+  }
+}

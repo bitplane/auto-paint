@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscape Paintings",
+      "Seascape Paintings",
+      "Portrait Paintings",
+      "Still Life Paintings",
+      "Wildlife Paintings",
+      "Floral Paintings",
+      "Cityscape Paintings",
+      "Fantasy Paintings",
+      "Abstract Paintings",
+      "Historical Paintings"
+    ],
+    "selected": "Still Life Paintings",
+    "selected_index": 3,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2d-cc53-7732-82f0-05dc5d62c2a2",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19078,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 251,
+          "reasoning_tokens": 181
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2d-cc53-7732-82f0-05dc5d62c2a2",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of apples on a table",
+      "Sunflowers in a blue vase",
+      "Coffee cup beside an open book",
+      "Wine bottle with cheese and grapes",
+      "Teapot and two cups",
+      "Basket of fresh bread",
+      "Lit candle in a brass holder",
+      "Jar of paintbrushes"
+    ],
+    "opening": "Let me do sunflowers standing in a bright blue vase.",
+    "selected": "Sunflowers in a blue vase",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2d-d987-79f1-9aab-f5a1d8d622b5",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19162,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 684,
+          "reasoning_tokens": 432
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2d-d987-79f1-9aab-f5a1d8d622b5",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-wonder-1.0"
+}

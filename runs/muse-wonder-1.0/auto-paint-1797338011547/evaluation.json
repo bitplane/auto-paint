@@ -1,0 +1,62 @@
+{
+  "description": "A cartoon landscape shows a sunny sky over a green field with pine trees, hills, rocks, and a blue zigzag river running through the center.",
+  "flaw": "The two oversized dark-green ovals behind the trees read ambiguously as hills or canopy and flatten the middle depth.",
+  "flaw_severity": "minor",
+  "intended_subject": "Forest River Bend with bold pine trees and a winding blue river",
+  "line": "I'm not totally sure it lands, and those big dark-green ovals behind the trees do look a bit muddled.",
+  "matches": true,
+  "model": "muse-wonder-1.0",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "Clean, bold blocks of saturated color and a clear central river give the scene an instantly readable composition.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b5-d7c5-7833-bce1-bb055c058076",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19786,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 1221,
+          "reasoning_tokens": 1066
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b5-d7c5-7833-bce1-bb055c058076",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a279b5-fe82-79c1-99cb-7010358c255c",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19317,
+          "model": "muse-wonder-1.0",
+          "output_tokens": 466,
+          "reasoning_tokens": 423
+        }
+      ],
+      "run_stream": {
+        "id": "01a279b5-fe82-79c1-99cb-7010358c255c",
+        "kind": "run"
+      }
+    }
+  }
+}

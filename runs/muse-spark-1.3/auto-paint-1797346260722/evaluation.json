@@ -1,0 +1,62 @@
+{
+  "description": "A brown boat-like shape rests on a yellow strip with scattered pink, orange, blue, and gray shapes on black.",
+  "flaw": "Thin lines and floating shapes are disconnected from the boat, leaving the scene unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "Sunken shipwreck hull overgrown with bright coral",
+  "line": "Yeah, my shipwreck came out as a brown boat with the coral bits just floating around it, not really attached.",
+  "matches": true,
+  "model": "muse-spark-1.3-contributor",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat colors make the boat and surrounding shapes clearly distinguishable.",
+  "usage": {
+    "blind": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a35-5222-7503-97fa-5b2c35d66e66",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19775,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 553,
+          "reasoning_tokens": 437
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a35-5222-7503-97fa-5b2c35d66e66",
+        "kind": "run"
+      }
+    },
+    "comparison": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a35-778c-7551-bbf9-2540e0c10006",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19290,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 485,
+          "reasoning_tokens": 425
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a35-778c-7551-bbf9-2540e0c10006",
+        "kind": "run"
+      }
+    }
+  }
+}

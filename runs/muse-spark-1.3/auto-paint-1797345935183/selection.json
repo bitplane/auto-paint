@@ -1,0 +1,83 @@
+{
+  "backend": "muse",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Lifes",
+      "Seascapes",
+      "Cityscapes",
+      "Floral Studies",
+      "Abstract Patterns",
+      "Night Skies",
+      "Mythical Scenes"
+    ],
+    "selected": "Mythical Scenes",
+    "selected_index": 9,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2a-8037-7351-8ac4-6b65bd258014",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19067,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 313,
+          "reasoning_tokens": 237
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2a-8037-7351-8ac4-6b65bd258014",
+        "kind": "run"
+      }
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fire dragon over castle",
+      "Mermaid on sea rock",
+      "Unicorn in meadow",
+      "Phoenix at sunrise",
+      "Kraken attacking ship",
+      "Fairy in dark forest",
+      "Minotaur in labyrinth",
+      "Pegasus among clouds"
+    ],
+    "opening": "I'm painting a blue-tailed mermaid sitting on a sea rock.",
+    "selected": "Mermaid on sea rock",
+    "selected_index": 1,
+    "usage": {
+      "allowance": null,
+      "calls": 1,
+      "cancelled_calls": 0,
+      "children_included": false,
+      "command_id": "01a27a2a-961e-7582-a4fc-eaea9eb9fe69",
+      "completed_calls": 1,
+      "failed_calls": 0,
+      "kind": "run_usage",
+      "models": [
+        {
+          "cached_tokens": 0,
+          "calls": 1,
+          "input_tokens": 19152,
+          "model": "muse-spark-1.3-contributor",
+          "output_tokens": 824,
+          "reasoning_tokens": 604
+        }
+      ],
+      "run_stream": {
+        "id": "01a27a2a-961e-7582-a4fc-eaea9eb9fe69",
+        "kind": "run"
+      }
+    }
+  },
+  "model": "muse-spark-1.3-contributor"
+}
