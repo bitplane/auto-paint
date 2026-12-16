@@ -1,0 +1,32 @@
+{
+  "model": "grok-4.7",
+  "intended_subject": "Poppies in a clay pot",
+  "description": "A peach pot of five red flowers with yellow centers stands on green grass under a blue sky.",
+  "score": 7,
+  "strength": "Bold flat colors and matching yellow-and-black flower centers make the bouquet easy to read.",
+  "flaw": "Thin stems look uneven and the dark leaves overlap the blossoms and pot rim awkwardly.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "insecure",
+  "line": "The poppies in the clay pot seem to come through, though I'm not sure about those thin uneven stems and the leaves crowding the blooms and the rim.",
+  "usage": {
+    "blind": {
+      "input_tokens": 5087,
+      "cache_read_input_tokens": 1152,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 520,
+      "reasoning_tokens": 442,
+      "total_tokens": 6759,
+      "cost_usd": 0.0047158
+    },
+    "comparison": {
+      "input_tokens": 4551,
+      "cache_read_input_tokens": 1152,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 433,
+      "reasoning_tokens": 393,
+      "total_tokens": 6136,
+      "cost_usd": 0.00417384
+    }
+  }
+}

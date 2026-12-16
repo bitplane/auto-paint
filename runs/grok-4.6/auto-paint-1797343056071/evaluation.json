@@ -1,0 +1,32 @@
+{
+  "model": "grok-4.6",
+  "intended_subject": "a pineapple sitting on a broad tropical leaf",
+  "description": "A yellow pineapple with maroon diamonds and a green spiked crown sits centered on a large dark green leaf.",
+  "score": 7,
+  "strength": "Clean oval pineapple with a regular maroon diamond pattern and clear color blocking.",
+  "flaw": "The base is a lopsided crude polygon with sparse uneven veins that weakly reads as a leaf.",
+  "flaw_severity": "minor",
+  "matches": true,
+  "reaction": "insecure",
+  "line": "I think the pineapple's fine. That leaf came out a bit lopsided — the veins never quite landed.",
+  "usage": {
+    "blind": {
+      "input_tokens": 5090,
+      "cache_read_input_tokens": 1152,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 1062,
+      "reasoning_tokens": 984,
+      "total_tokens": 7304,
+      "cost_usd": 0.00582352
+    },
+    "comparison": {
+      "input_tokens": 4553,
+      "cache_read_input_tokens": 1152,
+      "cache_creation_input_tokens": 0,
+      "output_tokens": 1076,
+      "reasoning_tokens": 1043,
+      "total_tokens": 6781,
+      "cost_usd": 0.00548692
+    }
+  }
+}
