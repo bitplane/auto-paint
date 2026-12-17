@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "City Scenes",
+      "Seascapes",
+      "Flowers",
+      "Fantasy Worlds",
+      "Abstract Art",
+      "Space Scenes"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00006519,
+      "input_tokens": 318,
+      "output_tokens": 68,
+      "reasoning_tokens": 38
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in snow",
+      "Giraffe at sunset",
+      "Penguin on an iceberg",
+      "Elephant at a waterhole",
+      "Cat on a windowsill",
+      "Frog on a lily pad",
+      "Owl under the moon",
+      "Cow in a meadow"
+    ],
+    "opening": "I'll paint a green frog resting on a pink-flowered lily pad.",
+    "selected": "Frog on a lily pad",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000193035,
+      "input_tokens": 427,
+      "output_tokens": 293,
+      "reasoning_tokens": 201
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-flash"
+}

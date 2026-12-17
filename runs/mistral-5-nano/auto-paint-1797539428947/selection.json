@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape Paintings",
+      "Portrait Paintings",
+      "Abstract Paintings",
+      "Animal Paintings",
+      "Botanical Paintings",
+      "Architectural Paintings",
+      "Still Life Paintings",
+      "Fantasy Paintings",
+      "Space Paintings",
+      "Underwater Paintings"
+    ],
+    "selected": "Portrait Paintings",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00007644,
+      "input_tokens": 316,
+      "output_tokens": 80,
+      "reasoning_tokens": 319
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Robot artist with a brush",
+      "Grandma with round glasses",
+      "Skeleton in a top hat",
+      "Astronaut with a golden visor",
+      "Cat wearing a crown",
+      "Sailor with a white beard",
+      "Violinist in a red coat",
+      "Samurai with a paper umbrella"
+    ],
+    "opening": "I’m going to paint a violinist in red.",
+    "selected": "Violinist in a red coat",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000254265,
+      "input_tokens": 426,
+      "output_tokens": 264,
+      "reasoning_tokens": 1282
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-nano"
+}

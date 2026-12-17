@@ -1,0 +1,30 @@
+{
+  "description": "Three white daisies with yellow centers and teal stems stand on a brown rectangular background.",
+  "flaw": "A huge blank upper area leaves the flowers cramped into a narrow strip at the bottom.",
+  "flaw_severity": "major",
+  "intended_subject": "A daisy chain of white and yellow flowers on a warm brown table",
+  "line": "I managed the daisies, but now I see the huge blank top and all the flowers cramped along the bottom.",
+  "matches": true,
+  "model": "openrouter/mistralai/mistral-5-nano",
+  "reaction": "critical",
+  "score": 7,
+  "strength": "The repeated flower shapes have clean edges and bright, consistent yellow centers.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00011127,
+      "input_tokens": 1088,
+      "output_tokens": 90,
+      "reasoning_tokens": 271
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000053055,
+      "input_tokens": 542,
+      "output_tokens": 41,
+      "reasoning_tokens": 123
+    }
+  }
+}

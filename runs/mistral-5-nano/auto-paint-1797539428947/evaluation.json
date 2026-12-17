@@ -1,0 +1,30 @@
+{
+  "description": "A simple cartoon person in a red shirt stands with a yellow shield and a long dark weapon.",
+  "flaw": "The long dark weapon strokes cut across the body and shield awkwardly, making the focal objects hard to parse.",
+  "flaw_severity": "major",
+  "intended_subject": "A violinist in a bold red coat, holding a violin and bow.",
+  "line": "A simple cartoon person in a red shirt stands with a yellow shield and a long dark weapon.",
+  "matches": false,
+  "model": "openrouter/mistralai/mistral-5-nano",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "The bold red, yellow, and black shapes make the figure immediately recognizable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000183165,
+      "input_tokens": 1086,
+      "output_tokens": 96,
+      "reasoning_tokens": 745
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00004347,
+      "input_tokens": 548,
+      "output_tokens": 16,
+      "reasoning_tokens": 82
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape Scenes",
+      "Ocean Views",
+      "Animal Portraits",
+      "Floral Gardens",
+      "City Skylines",
+      "Space Adventures",
+      "Mythical Creatures",
+      "Still Life Compositions",
+      "Abstract Patterns",
+      "Fairy Tale Scenes"
+    ],
+    "selected": "Mythical Creatures",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00012339,
+      "input_tokens": 318,
+      "output_tokens": 76,
+      "reasoning_tokens": 224
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon and moonlit tower",
+      "Mermaid on a seaside rock",
+      "Phoenix above village rooftops",
+      "Griffin on a desert cliff",
+      "Unicorn at a forest pool",
+      "Kraken gripping a sailing ship",
+      "Sphinx beside desert pyramids",
+      "Pegasus flying over clouds"
+    ],
+    "opening": "A winged Pegasus glides above the clouds at dawn.",
+    "selected": "Pegasus flying over clouds",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00039285,
+      "input_tokens": 430,
+      "output_tokens": 290,
+      "reasoning_tokens": 869
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-flash"
+}

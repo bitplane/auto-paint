@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Lifes",
+      "Cityscapes",
+      "Seascapes",
+      "Abstracts",
+      "Botanicals",
+      "Fantasy Scenes",
+      "Historical Scenes"
+    ],
+    "selected": "Botanicals",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000040695,
+      "input_tokens": 318,
+      "output_tokens": 71,
+      "reasoning_tokens": 89
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Potted cactus on a windowsill",
+      "Sunflowers in a tall vase",
+      "Tulips in a garden row",
+      "Monstera leaves in a clay pot",
+      "Bonsai tree on a wooden table",
+      "Fern fronds beside a stone path",
+      "Lilies floating on a pond",
+      "Berry wreath on a door"
+    ],
+    "opening": "Tall yellow blooms against a deep blue background.",
+    "selected": "Sunflowers in a tall vase",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00012447,
+      "input_tokens": 428,
+      "output_tokens": 292,
+      "reasoning_tokens": 388
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-nano"
+}

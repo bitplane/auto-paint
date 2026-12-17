@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Abstract Art",
+      "Still Lifes",
+      "Outer Space",
+      "Fantasy Worlds",
+      "Underwater Life"
+    ],
+    "selected": "Flowers",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000038445,
+      "input_tokens": 318,
+      "output_tokens": 67,
+      "reasoning_tokens": 78
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sunflower in a blue vase",
+      "Tulips on a windowsill",
+      "Cherry blossom branch",
+      "Dandelion in long grass",
+      "Purple irises by a pond",
+      "Daisy chain on a table",
+      "Orange poppy on dark soil",
+      "Rose in a teapot"
+    ],
+    "opening": "I'll lay a white daisy chain on a wooden table.",
+    "selected": "Daisy chain on a table",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001403175,
+      "input_tokens": 427,
+      "output_tokens": 276,
+      "reasoning_tokens": 510
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-nano"
+}

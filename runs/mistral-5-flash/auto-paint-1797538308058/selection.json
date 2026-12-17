@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Lifes",
+      "Abstract Art",
+      "Cityscapes",
+      "Seascapes",
+      "Fantasy Scenes",
+      "Flowers",
+      "Space Scenes"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00011898,
+      "input_tokens": 316,
+      "output_tokens": 70,
+      "reasoning_tokens": 216
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy night crosswalk",
+      "Rooftop water towers",
+      "Tram over the river",
+      "Cranes at a building site",
+      "Busy subway entrance",
+      "Narrow alley fire escapes",
+      "Bus on a sunset avenue",
+      "City park pond"
+    ],
+    "opening": "Let's paint a park pond with the skyline behind it.",
+    "selected": "City park pond",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00028533,
+      "input_tokens": 426,
+      "output_tokens": 280,
+      "reasoning_tokens": 522
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-flash"
+}

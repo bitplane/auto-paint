@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 283.769,
+  "options": {
+    "effort": "low",
+    "harness": "opencode",
+    "model": "openrouter/mistralai/mistral-5-flash"
+  },
+  "paintrs_version": "0.1.4"
+}

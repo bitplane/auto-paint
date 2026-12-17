@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape Scenery",
+      "Animal Paintings",
+      "Floral Arrangements",
+      "Abstract Patterns",
+      "Ocean Views",
+      "Space Adventures",
+      "City Skylines",
+      "Fantasy Creatures",
+      "Still Life Objects",
+      "Seasonal Scenes"
+    ],
+    "selected": "Ocean Views",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00007968,
+      "input_tokens": 316,
+      "output_tokens": 73,
+      "reasoning_tokens": 82
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky point",
+      "Sailboat at sunset",
+      "Whale breaching offshore",
+      "Surfers riding a big wave",
+      "Fishing boats in a harbour",
+      "Sea stacks at low tide",
+      "Moonlit pier over the ocean",
+      "Tropical island on the horizon"
+    ],
+    "opening": "Let's paint a huge whale leaping out of the sparkling sea.",
+    "selected": "Whale breaching offshore",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000194625,
+      "input_tokens": 425,
+      "output_tokens": 296,
+      "reasoning_tokens": 204
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-flash"
+}

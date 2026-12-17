@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Still Lifes",
+      "Abstract Art",
+      "Outer Space",
+      "Mythology",
+      "Fantasy Worlds"
+    ],
+    "selected": "Still Lifes",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00004779,
+      "input_tokens": 316,
+      "output_tokens": 67,
+      "reasoning_tokens": 141
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Oranges in a Bowl",
+      "Coffee and Croissant",
+      "Vase of Tulips",
+      "Apples on a Checkered Cloth",
+      "Wine Glass and Grapes",
+      "Sardines on Toast",
+      "Pitcher and Lemons",
+      "Pear and Knife"
+    ],
+    "opening": "I'll paint a ripe pear and a small knife.",
+    "selected": "Pear and Knife",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000110865,
+      "input_tokens": 426,
+      "output_tokens": 273,
+      "reasoning_tokens": 317
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-nano"
+}

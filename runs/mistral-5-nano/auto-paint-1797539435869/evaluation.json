@@ -1,0 +1,30 @@
+{
+  "description": "Red angular outlines of a pear-like shape and a tall abstract shape on a white background.",
+  "flaw": "The two unrelated, ambiguous outlines feel disconnected and do not form a clear subject.",
+  "flaw_severity": "major",
+  "intended_subject": "A bold yellow pear with a leafy stem beside a large silver knife",
+  "line": "Red angular outlines of a pear-like shape and a tall abstract shape on a white background.",
+  "matches": false,
+  "model": "openrouter/mistralai/mistral-5-nano",
+  "reaction": "mismatch",
+  "score": 3,
+  "strength": "The thin red lines contrast clearly with the plain white background.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000119415,
+      "input_tokens": 1086,
+      "output_tokens": 85,
+      "reasoning_tokens": 331
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0000414825,
+      "input_tokens": 533,
+      "output_tokens": 16,
+      "reasoning_tokens": 74
+    }
+  }
+}

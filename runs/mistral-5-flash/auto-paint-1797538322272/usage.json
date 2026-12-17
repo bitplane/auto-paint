@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/mistralai/mistral-5-flash",
+  "usage": {
+    "cache_read_tokens": 1643008,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.036068750000000004,
+    "input_tokens": 61250,
+    "output_tokens": 6481,
+    "reasoning_tokens": 23852
+  }
+}

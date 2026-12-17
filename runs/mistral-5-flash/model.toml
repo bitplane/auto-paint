@@ -1,0 +1,6 @@
+name = "Mistral 5 Flash"
+maker = "Mistral"
+family = "Mistral Flash"
+released = "2026-12-17"
+tier = 1
+cost_label = "OpenRouter cost"

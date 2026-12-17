@@ -1,0 +1,30 @@
+{
+  "description": "A cheerful green cartoon frog with big eyes sits on a lily pad against a light blue background.",
+  "flaw": "Some outlines and curves around the legs and lily pad are slightly uneven.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold green frog sitting on a wide lily pad in a bright blue pond",
+  "line": "I think the frog and lily pad read clearly, though the outlines around the legs and pad seem a bit uneven to me.",
+  "matches": true,
+  "model": "openrouter/mistralai/mistral-5-flash",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Bright, consistent colors and clean, rounded shapes create a clear, balanced composition.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00018234,
+      "input_tokens": 1088,
+      "output_tokens": 91,
+      "reasoning_tokens": 136
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00009312,
+      "input_tokens": 544,
+      "output_tokens": 42,
+      "reasoning_tokens": 78
+    }
+  }
+}

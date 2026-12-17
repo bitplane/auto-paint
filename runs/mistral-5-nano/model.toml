@@ -1,0 +1,6 @@
+name = "Mistral 5 Nano"
+maker = "Mistral"
+family = "Mistral Nano"
+released = "2026-12-17"
+tier = 2
+cost_label = "OpenRouter cost"

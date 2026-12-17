@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "Abstract Art",
+      "Cityscapes",
+      "Seascapes",
+      "Flowers",
+      "Fantasy Scenes",
+      "Outer Space"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00008259,
+      "input_tokens": 318,
+      "output_tokens": 68,
+      "reasoning_tokens": 96
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Desert sunset",
+      "Snowy mountain lake",
+      "Rocky lighthouse coast",
+      "Green hills and windmill",
+      "Autumn forest path",
+      "Tropical island palms",
+      "Lavender fields at dusk",
+      "Northern lights over a fjord"
+    ],
+    "opening": "I'm going to paint a lighthouse on grey rocks beside a choppy sea.",
+    "selected": "Rocky lighthouse coast",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00035574,
+      "input_tokens": 428,
+      "output_tokens": 292,
+      "reasoning_tokens": 744
+    }
+  },
+  "model": "openrouter/mistralai/mistral-5-flash"
+}

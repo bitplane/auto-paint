@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/mistralai/mistral-5-nano",
+  "usage": {
+    "cache_read_tokens": 1566720,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.020095432500000003,
+    "input_tokens": 69993,
+    "output_tokens": 27406,
+    "reasoning_tokens": 16786
+  }
+}

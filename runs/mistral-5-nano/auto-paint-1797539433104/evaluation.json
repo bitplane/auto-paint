@@ -1,0 +1,30 @@
+{
+  "description": "A turquoise oval UFO-like figure with a white center and four pink legs, on a dark background with three pale circles.",
+  "flaw": "The four pink legs have uneven widths and angles, with some awkward joins to the oval.",
+  "flaw_severity": "minor",
+  "intended_subject": "A luminous turquoise jellyfish drifting through a deep-blue underwater scene, with flowing pink tentacles.",
+  "line": "I think it reads as a jellyfish, but the legs are uneven and the joins look awkward.",
+  "matches": true,
+  "model": "openrouter/mistralai/mistral-5-nano",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The bold turquoise, pink, and dark background colors contrast clearly and make the main shape easy to read.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00018012,
+      "input_tokens": 1088,
+      "output_tokens": 105,
+      "reasoning_tokens": 715
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001125975,
+      "input_tokens": 559,
+      "output_tokens": 36,
+      "reasoning_tokens": 519
+    }
+  }
+}
