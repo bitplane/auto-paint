@@ -83,7 +83,7 @@ function videoAt(run) {
 function withVideo(button, run) {
   const video = videoAt(run);
   return el("div", { class: "cell" }, button,
-    video ? el("a", { class: "watch-link", href: video, target: "_blank", rel: "noopener" }, "▶ Watch it draw") : null);
+    video ? el("a", { class: "watch-link", href: video, target: "_blank", rel: "noopener" }, "▶ Watch it paint") : null);
 }
 
 // The maker's logo, or nothing for a maker without one. The name always sits beside it, so it's decoration.
@@ -564,7 +564,7 @@ function openRun(model, run) {
         count(tokens.output) + (tokens.reasoning !== undefined ? ` (${count(tokens.reasoning)} reasoning)` : "")),
       el("dt", {}, "Paintrs"), el("dd", {}, run.paintrs_version),
       el("dt", {}, "Command"), el("dd", {}, el("code", {}, run.command))),
-    video ? el("p", { class: "watch" }, el("a", { href: video, target: "_blank", rel: "noopener" }, "▶ Watch it draw")) : null,
+    video ? el("p", { class: "watch" }, el("a", { href: video, target: "_blank", rel: "noopener" }, "▶ Watch it paint")) : null,
   ].filter(Boolean));
   if (!dialog.open) dialog.showModal();
   preloadNeighbours();
