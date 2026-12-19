@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Sunlit landscapes",
+      "Underwater coral reefs",
+      "Vibrant cityscapes",
+      "Botanical gardens",
+      "Cosmic nebulae",
+      "Tropical wildlife",
+      "Whimsical fantasy scenes",
+      "Geometric abstracts",
+      "Bustling marketplaces",
+      "Classic still life"
+    ],
+    "selected": "Underwater coral reefs",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0014145,
+      "input_tokens": 528,
+      "output_tokens": 83,
+      "reasoning_tokens": 0
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Sea turtle over staghorn coral",
+      "Clownfish in a swaying sea anemone",
+      "Sunken anchor wrapped in brain coral",
+      "Manta ray crossing a reef drop-off",
+      "Octopus hiding in a coral arch",
+      "School of yellow tangs by sea fans",
+      "Sunbeams over a shallow table coral",
+      "Moray eel peeking from reef rocks"
+    ],
+    "opening": "Next up, a moray eel peeking out from dark reef rocks.",
+    "selected": "Moray eel peeking from reef rocks",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0035595,
+      "input_tokens": 653,
+      "output_tokens": 344,
+      "reasoning_tokens": 0
+    }
+  },
+  "model": "openrouter/google/gemini-helium"
+}

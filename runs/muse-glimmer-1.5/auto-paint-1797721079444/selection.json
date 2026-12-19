@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Seascapes",
+      "Still Lifes",
+      "Animal Studies",
+      "Floral Arrangements",
+      "Cityscapes",
+      "Abstract Designs",
+      "Fantasy Scenes",
+      "Space Scenes"
+    ],
+    "selected": "Still Lifes",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 576,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00039174,
+      "input_tokens": 37,
+      "output_tokens": 22,
+      "reasoning_tokens": 276
+    }
+  },
+  "idea": {
+    "candidates": [
+      "vase of red tulips",
+      "bowl of lemons",
+      "blue teapot and cups",
+      "fish on a chopping board",
+      "basket of baguettes",
+      "glass of red wine and cheese",
+      "orchid in a glass vase",
+      "pumpkins on a wooden table"
+    ],
+    "opening": "What about some pumpkins on a wooden table?",
+    "selected": "pumpkins on a wooden table",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 548,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00140162,
+      "input_tokens": 175,
+      "output_tokens": 156,
+      "reasoning_tokens": 950
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

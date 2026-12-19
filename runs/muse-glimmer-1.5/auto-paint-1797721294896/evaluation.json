@@ -1,0 +1,30 @@
+{
+  "description": "A rough Paint drawing of a white boat on teal water under a dark blue sky with gray dashed clouds.",
+  "flaw": "The central white boat is blobby and broken into disconnected fragments, so its form is hard to read.",
+  "flaw_severity": "major",
+  "intended_subject": "Stormy sea with crashing waves",
+  "line": "A rough Paint drawing of a white boat on teal water under a dark blue sky with gray dashed clouds.",
+  "matches": false,
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "reaction": "mismatch",
+  "score": 3,
+  "strength": "The bold dark-blue sky and teal water bands give a clear, contrasting horizontal composition.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 514,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00315706,
+      "input_tokens": 819,
+      "output_tokens": 0,
+      "reasoning_tokens": 2409
+    },
+    "comparison": {
+      "cache_read_tokens": 489,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00127206,
+      "input_tokens": 347,
+      "output_tokens": 0,
+      "reasoning_tokens": 957
+    }
+  }
+}

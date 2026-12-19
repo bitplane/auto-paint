@@ -1,0 +1,30 @@
+{
+  "description": "Two blocky knights in red and blue joust on horseback before a striped tent, castle towers, and a wooden fence.",
+  "flaw": "The horses' hooves sit directly on top of the upper fence rail, making them look perched on the fence rather than behind it.",
+  "flaw_severity": "minor",
+  "intended_subject": "Courtyard jousting tournament with two knights charging across a wooden barrier in front of a castle wall and royal pavilion",
+  "line": "Yeah, I wasn't really sure how the depth worked out—I guess the horses do kind of look like they're perched on that fence.",
+  "matches": true,
+  "model": "openrouter/google/gemini-helium",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The symmetrical layout with matching red and blue knights and castle towers makes the jousting scene immediately clear and balanced.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0068985,
+      "input_tokens": 1904,
+      "output_tokens": 102,
+      "reasoning_tokens": 437
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0035565,
+      "input_tokens": 786,
+      "output_tokens": 41,
+      "reasoning_tokens": 276
+    }
+  }
+}

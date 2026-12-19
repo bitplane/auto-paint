@@ -1,0 +1,30 @@
+{
+  "description": "A simple cartoon zebra with black stripes standing on yellow ground under a blue sky with a red sun and two small trees.",
+  "flaw": "The zebra's legs are detached from its body by a yellow gap",
+  "flaw_severity": "major",
+  "intended_subject": "A zebra standing in profile on a golden savanna under a blue sky with sun and acacia trees",
+  "line": "Well, I sort of drew the zebra's legs floating above its body with a yellow gap, so that went a little sideways.",
+  "matches": true,
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat blue, yellow, red and green colors make the sun, trees, and zebra instantly readable",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 514,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00115426,
+      "input_tokens": 819,
+      "output_tokens": 0,
+      "reasoning_tokens": 740
+    },
+    "comparison": {
+      "cache_read_tokens": 490,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006247,
+      "input_tokens": 357,
+      "output_tokens": 0,
+      "reasoning_tokens": 415
+    }
+  }
+}

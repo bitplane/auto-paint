@@ -1,0 +1,30 @@
+{
+  "description": "A tilted spiral galaxy with a glowing yellow core and purple, blue, pink, and cyan arms floats in a black sky speckled with tiny stars and larger cross-shaped sparkles.",
+  "flaw": "The spiral arms are built from noticeably straight, angular segments with sharp faceted bends and abrupt geometric pink highlight patches instead of smooth curves.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold tilted grand-design spiral galaxy glowing in deep space with layered blue, violet, cyan, and magenta spiral arms, dark dust lanes, a bright golden-white galactic core, and crisp foreground star",
+  "line": "I meant for smoother curves, so I'm not quite sure about those faceted arms and abrupt pink patches.",
+  "matches": true,
+  "model": "openrouter/google/gemini-helium",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The warm-to-cool color palette glows nicely from the bright yellow-white core into the purple, blue, and cyan arms, helped by speckled spray-paint blending and varied star sparkles.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.010551,
+      "input_tokens": 1904,
+      "output_tokens": 142,
+      "reasoning_tokens": 884
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0062385,
+      "input_tokens": 829,
+      "output_tokens": 32,
+      "reasoning_tokens": 634
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "description": "Colorful fireworks burst in a starry night sky above a city skyline, a lighthouse on a pier, and a small sailboat on reflecting water.",
+  "flaw": "The left orange firework's reflection is split awkwardly above and below the sailboat, and the green firework reflection is reduced to two tiny dashes beside the sail.",
+  "flaw_severity": "minor",
+  "intended_subject": "Fireworks over a harbour with a lighthouse, city skyline, boat, and water reflections",
+  "line": "Yeah, the sailboat really broke up those orange and green reflections—not totally sure I pulled that part off.",
+  "matches": true,
+  "model": "openrouter/google/gemini-helium",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Crisp, balanced composition with vibrant geometric fireworks and matching horizontal reflections that tie the night sky and teal water together.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0092535,
+      "input_tokens": 1904,
+      "output_tokens": 123,
+      "reasoning_tokens": 730
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0046605,
+      "input_tokens": 787,
+      "output_tokens": 32,
+      "reasoning_tokens": 432
+    }
+  }
+}

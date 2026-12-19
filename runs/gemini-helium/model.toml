@@ -1,0 +1,6 @@
+name = "Gemini Helium"
+maker = "Google"
+family = "Gemini Helium"
+released = "2026-12-18"
+tier = 3
+cost_label = "OpenRouter cost"

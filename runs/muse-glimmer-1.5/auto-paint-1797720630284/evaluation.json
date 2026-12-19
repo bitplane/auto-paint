@@ -1,0 +1,30 @@
+{
+  "description": "A simple night city skyline with black buildings and lit yellow windows under a dark blue sky, with a sliver of moon behind one tall building.",
+  "flaw": "The moon is mostly hidden behind the tallest building, leaving only a thin sliver visible.",
+  "flaw_severity": "major",
+  "intended_subject": "City skyline at dusk with bold buildings, orange sun and purple sky",
+  "line": "I meant a dusk skyline, but honestly I'm embarrassed — my moon is just a thin sliver peeking out from behind the tallest building.",
+  "matches": true,
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold black silhouettes against the dark blue sky make the night city readable, with the yellow windows providing clear contrast.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 514,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00060826,
+      "input_tokens": 819,
+      "output_tokens": 68,
+      "reasoning_tokens": 217
+    },
+    "comparison": {
+      "cache_read_tokens": 490,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006646,
+      "input_tokens": 366,
+      "output_tokens": 0,
+      "reasoning_tokens": 446
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "description": "A brown, angular four-legged animal with a raised tail stands on green ground under a blue sky, with small brown squares around it.",
+  "flaw": "The head and legs are disconnected from the body, leaving visible gaps.",
+  "flaw_severity": "major",
+  "intended_subject": "horse galloping through a meadow",
+  "line": "I meant a galloping horse in a meadow, but I drew a brown block animal whose head and legs don't even touch its body.",
+  "matches": true,
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The strong color contrast between the blue sky, green ground, and brown animal makes the silhouette clear.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 514,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00055306,
+      "input_tokens": 819,
+      "output_tokens": 61,
+      "reasoning_tokens": 178
+    },
+    "comparison": {
+      "cache_read_tokens": 489,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00045456,
+      "input_tokens": 350,
+      "output_tokens": 0,
+      "reasoning_tokens": 275
+    }
+  }
+}

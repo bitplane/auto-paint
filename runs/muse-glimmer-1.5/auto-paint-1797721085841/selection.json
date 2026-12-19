@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Nature Landscapes",
+      "Human Portraits",
+      "Animal Studies",
+      "Seascapes",
+      "Cityscapes",
+      "Still Life",
+      "Architecture",
+      "Abstract Compositions",
+      "Floral Arrangements",
+      "Fantasy Worlds"
+    ],
+    "selected": "Floral Arrangements",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 576,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00080814,
+      "input_tokens": 37,
+      "output_tokens": 0,
+      "reasoning_tokens": 645
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red tulips in a vase",
+      "Sunflowers in a yellow pitcher",
+      "Daisies in a blue watering can",
+      "Purple orchid in a pot",
+      "Pink peonies in a glass vase",
+      "Lavender bunch in a mason jar",
+      "Wildflowers in a tin bucket",
+      "White roses on a garden table"
+    ],
+    "opening": "I'll do pink peonies filling a tall glass vase.",
+    "selected": "Pink peonies in a glass vase",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 548,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00244352,
+      "input_tokens": 176,
+      "output_tokens": 599,
+      "reasoning_tokens": 1375
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

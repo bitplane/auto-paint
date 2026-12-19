@@ -1,0 +1,30 @@
+{
+  "description": "A cartoon pirate in a tricorn hat and eyepatch stands in front of a wooden railing and sea with a colorful parrot on his shoulder and a sailboat in the distance.",
+  "flaw": "The gold epaulet tassels on both shoulders have uneven widths and lack closing black bottom outlines, making them look slightly unfinished against the heavily outlined coat.",
+  "flaw_severity": "minor",
+  "intended_subject": "A pirate captain with a parrot on a sunny ship deck",
+  "line": "I think it mostly works, though I did leave the epaulet tassels uneven and missing their bottom outlines.",
+  "matches": true,
+  "model": "openrouter/google/gemini-helium",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The crisp black outlines and well-chosen bright colors cleanly separate the pirate and parrot from the softer background sky, ocean, and railing.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0530385,
+      "input_tokens": 1904,
+      "output_tokens": 131,
+      "reasoning_tokens": 6560
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0087015,
+      "input_tokens": 791,
+      "output_tokens": 31,
+      "reasoning_tokens": 971
+    }
+  }
+}

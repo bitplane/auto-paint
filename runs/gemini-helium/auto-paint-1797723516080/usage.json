@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/google/gemini-helium",
+  "usage": {
+    "cache_read_tokens": 152807,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.38011702500000005,
+    "input_tokens": 49586,
+    "output_tokens": 7644,
+    "reasoning_tokens": 31593
+  }
+}

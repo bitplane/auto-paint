@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Underwater scenes",
+      "Outer space scenes",
+      "Cityscapes and architecture",
+      "Wildlife portraits",
+      "Still life arrangements",
+      "Fantasy creatures",
+      "Vehicles and machinery",
+      "Cultural celebrations",
+      "Abstract geometric patterns"
+    ],
+    "selected": "Still life arrangements",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.003762,
+      "input_tokens": 528,
+      "output_tokens": 40,
+      "reasoning_tokens": 356
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A yellow lemon beside a blue jug",
+      "A stack of old books with reading glasses",
+      "Three sunflowers in a terracotta pot",
+      "A red teapot and two cups on a tray",
+      "Three coloured glass bottles on a shelf",
+      "A wooden violin beside a brass candlestick",
+      "A slice of watermelon on a white plate",
+      "Seashells and driftwood on a linen cloth"
+    ],
+    "opening": "I'll do three coloured glass bottles on a shelf.",
+    "selected": "Three coloured glass bottles on a shelf",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.008727,
+      "input_tokens": 653,
+      "output_tokens": 324,
+      "reasoning_tokens": 709
+    }
+  },
+  "model": "openrouter/google/gemini-helium"
+}

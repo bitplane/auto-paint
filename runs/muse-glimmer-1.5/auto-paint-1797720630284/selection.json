@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Seascapes",
+      "Still Life",
+      "Animals",
+      "Flowers",
+      "Cityscapes",
+      "Abstract Art",
+      "Space Scenes",
+      "Underwater Scenes"
+    ],
+    "selected": "Abstract Art",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 414,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00022626,
+      "input_tokens": 199,
+      "output_tokens": 42,
+      "reasoning_tokens": 83
+    }
+  },
+  "idea": {
+    "candidates": [
+      "sunset over rolling hills",
+      "jazz saxophonist in silhouette",
+      "fish swimming in coral reef",
+      "city skyline at dusk",
+      "red balloon over green field",
+      "dancer leaping in studio",
+      "sailboat on wavy ocean",
+      "owl perched on branch"
+    ],
+    "opening": "Let's paint a city skyline at dusk.",
+    "selected": "city skyline at dusk",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 484,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00058036,
+      "input_tokens": 238,
+      "output_tokens": 189,
+      "reasoning_tokens": 219
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

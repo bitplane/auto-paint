@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "People",
+      "Flowers",
+      "Vehicles",
+      "Buildings",
+      "Food and Drink",
+      "Space",
+      "Sea Life",
+      "Abstract Patterns"
+    ],
+    "selected": "Abstract Patterns",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 414,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00046806,
+      "input_tokens": 197,
+      "output_tokens": 0,
+      "reasoning_tokens": 327
+    }
+  },
+  "idea": {
+    "candidates": [
+      "black and white checkerboard",
+      "concentric target circles",
+      "rainbow diagonal stripes",
+      "honeycomb hexagon grid",
+      "Bauhaus circles and rectangles",
+      "wavy op-art lines",
+      "colorful confetti dots",
+      "tiled mosaic wall"
+    ],
+    "opening": "Wavy op-art lines it is.",
+    "selected": "wavy op-art lines",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 484,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00198856,
+      "input_tokens": 236,
+      "output_tokens": 192,
+      "reasoning_tokens": 1390
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

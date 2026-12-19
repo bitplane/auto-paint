@@ -1,0 +1,30 @@
+{
+  "description": "A flat cartoon shows a red building with white vertical stripes on a yellow base above concentric red, cyan, and yellow ovals, flanked by green bushes under a dark blue sky.",
+  "flaw": "White and blue shapes are awkwardly cropped at the left and right edges.",
+  "flaw_severity": "major",
+  "intended_subject": "Ancient Greek theatre with semicircular seats, stage building with columns, and a hill under a blue sky",
+  "line": "I guess I drew a Greek theatre, though the white and blue bits just get chopped off at the edges like I ran out of page.",
+  "matches": true,
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat colors and clearly layered concentric ovals create a strong focal foreground.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 514,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00054766,
+      "input_tokens": 817,
+      "output_tokens": 68,
+      "reasoning_tokens": 167
+    },
+    "comparison": {
+      "cache_read_tokens": 490,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0003682,
+      "input_tokens": 362,
+      "output_tokens": 13,
+      "reasoning_tokens": 187
+    }
+  }
+}

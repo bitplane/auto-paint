@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Cityscapes and architecture",
+      "Outer space scenes",
+      "Animals and wildlife",
+      "Food and still life",
+      "Portraits and characters",
+      "Fantasy and mythology",
+      "Vehicles and transport",
+      "Abstract art",
+      "Festivals and celebrations"
+    ],
+    "selected": "Vehicles and transport",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0158595,
+      "input_tokens": 528,
+      "output_tokens": 46,
+      "reasoning_tokens": 1963
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red double-decker bus on a bridge",
+      "Striped hot air balloon over green hills",
+      "Steam train crossing a stone viaduct",
+      "Sailboat passing a cliffside lighthouse",
+      "Yellow submarine over a sandy seabed",
+      "White rocket lifting off a launchpad",
+      "Blue bicycle leaning on a sunlit wall",
+      "Red cable car above snowy pines"
+    ],
+    "opening": "Going with a striped hot air balloon over green hills.",
+    "selected": "Striped hot air balloon over green hills",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.027342,
+      "input_tokens": 653,
+      "output_tokens": 203,
+      "reasoning_tokens": 3312
+    }
+  },
+  "model": "openrouter/google/gemini-helium"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Wildlife and animals",
+      "Cityscapes and architecture",
+      "Underwater scenes",
+      "Outer space",
+      "Still life",
+      "Fantasy realms",
+      "Vehicles and transport",
+      "Flowers and gardens",
+      "Festivals and celebrations"
+    ],
+    "selected": "Festivals and celebrations",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.003972,
+      "input_tokens": 528,
+      "output_tokens": 80,
+      "reasoning_tokens": 344
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Fireworks over a harbour",
+      "Sky lanterns above dark hills",
+      "A snowy village Christmas tree",
+      "Glowing clay lamps on stone steps",
+      "A bonfire on a night beach",
+      "Hot air balloons over a valley",
+      "A maypole on a sunny green",
+      "A birthday cake with lit candles"
+    ],
+    "opening": "I'm going to paint fireworks over a harbour.",
+    "selected": "Fireworks over a harbour",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0117135,
+      "input_tokens": 654,
+      "output_tokens": 189,
+      "reasoning_tokens": 1242
+    }
+  },
+  "model": "openrouter/google/gemini-helium"
+}

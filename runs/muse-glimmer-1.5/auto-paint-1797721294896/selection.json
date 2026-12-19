@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Flowers",
+      "Buildings",
+      "Still Life",
+      "Seascapes",
+      "Abstract Art",
+      "Space Scenes",
+      "Fantasy Scenes"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 576,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00092574,
+      "input_tokens": 37,
+      "output_tokens": 0,
+      "reasoning_tokens": 743
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on rocky shore",
+      "Sailboat at sunset",
+      "Fisherman in small boat",
+      "Whale breaching above waves",
+      "Beach with sun umbrellas",
+      "Cliffs above calm bay",
+      "Harbour full of boats",
+      "Stormy sea with crashing waves"
+    ],
+    "opening": "Let's paint a stormy sea with crashing waves.",
+    "selected": "Stormy sea with crashing waves",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 548,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00137162,
+      "input_tokens": 175,
+      "output_tokens": 128,
+      "reasoning_tokens": 953
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

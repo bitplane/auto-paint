@@ -1,0 +1,30 @@
+{
+  "description": "A simple Paint landscape with two mountains, a yellow sun, light blue sky, and blue water with white ovals.",
+  "flaw": "Mountains are awkwardly cropped by the left and right image edges.",
+  "flaw_severity": "major",
+  "intended_subject": "Cliffs above crashing surf with a bold sky, sea and foam composition",
+  "line": "I suppose I tried for cliffs above crashing surf, but I just drew two mountains awkwardly cropped by the edges.",
+  "matches": true,
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold, flat color blocks clearly separate the sky, mountains, and water.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 514,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00104986,
+      "input_tokens": 819,
+      "output_tokens": 0,
+      "reasoning_tokens": 653
+    },
+    "comparison": {
+      "cache_read_tokens": 489,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00095826,
+      "input_tokens": 345,
+      "output_tokens": 0,
+      "reasoning_tokens": 696
+    }
+  }
+}

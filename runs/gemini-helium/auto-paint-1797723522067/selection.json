@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Architecture and cityscapes",
+      "Underwater worlds",
+      "Outer space",
+      "Wildlife and animals",
+      "Still life",
+      "Fantasy realms",
+      "Vehicles and transport",
+      "Portraits and characters",
+      "Abstract geometry"
+    ],
+    "selected": "Portraits and characters",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.011277,
+      "input_tokens": 528,
+      "output_tokens": 50,
+      "reasoning_tokens": 1348
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a jazz saxophonist",
+      "a deep-sea diver",
+      "a baker carrying loaves",
+      "a grumpy old wizard",
+      "a vintage tin robot",
+      "a beekeeper in a veil",
+      "a grandmother knitting",
+      "a pirate captain with a parrot"
+    ],
+    "opening": "I want to paint a pirate captain with a parrot.",
+    "selected": "a pirate captain with a parrot",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.031881,
+      "input_tokens": 654,
+      "output_tokens": 292,
+      "reasoning_tokens": 3828
+    }
+  },
+  "model": "openrouter/google/gemini-helium"
+}

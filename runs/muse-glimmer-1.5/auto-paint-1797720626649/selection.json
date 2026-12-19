@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "Buildings",
+      "Vehicles",
+      "Space Scenes",
+      "Underwater Scenes",
+      "Food and Drink",
+      "Abstract Patterns"
+    ],
+    "selected": "Animals",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 414,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00046746,
+      "input_tokens": 199,
+      "output_tokens": 0,
+      "reasoning_tokens": 326
+    }
+  },
+  "idea": {
+    "candidates": [
+      "elephant at a watering hole",
+      "penguins on ice",
+      "cat on a windowsill",
+      "red panda in bamboo",
+      "owl on a branch at night",
+      "zebra on the savanna",
+      "flamingo in a shallow lake",
+      "dog chasing a butterfly"
+    ],
+    "opening": "Zebras grazing under a big sun.",
+    "selected": "zebra on the savanna",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 484,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00067726,
+      "input_tokens": 237,
+      "output_tokens": 181,
+      "reasoning_tokens": 308
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Underwater scenes",
+      "Outer space",
+      "Cityscapes and architecture",
+      "Wildlife and animals",
+      "Flowers and gardens",
+      "Still life objects",
+      "People and characters",
+      "Fantasy worlds",
+      "Abstract patterns"
+    ],
+    "selected": "Outer space",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.007122,
+      "input_tokens": 528,
+      "output_tokens": 79,
+      "reasoning_tokens": 765
+    }
+  },
+  "idea": {
+    "candidates": [
+      "ringed planet above a cratered moon",
+      "retro rocket flying past stars",
+      "tethered astronaut outside a capsule",
+      "bright comet streaking across space",
+      "total solar eclipse",
+      "Martian ridge under two moons",
+      "satellite above Earth's horizon",
+      "tilted spiral galaxy"
+    ],
+    "opening": "Here, I'll paint a tilted spiral galaxy.",
+    "selected": "tilted spiral galaxy",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.022803,
+      "input_tokens": 652,
+      "output_tokens": 303,
+      "reasoning_tokens": 2607
+    }
+  },
+  "model": "openrouter/google/gemini-helium"
+}

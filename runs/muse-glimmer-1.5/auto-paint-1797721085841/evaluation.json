@@ -1,0 +1,30 @@
+{
+  "description": "A simple drawing of a potted plant with a large pink and red flower and green leaves on a light green background.",
+  "flaw": "The oversized flower is held by only a thin stem, making it look weakly connected to the plant.",
+  "flaw_severity": "major",
+  "intended_subject": "Pink peonies in a glass vase",
+  "line": "A simple drawing of a potted plant with a large pink and red flower and green leaves on a light green background.",
+  "matches": false,
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "The light-blue pot has a clear tapered shape and a bold blue rim.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 514,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00171946,
+      "input_tokens": 819,
+      "output_tokens": 0,
+      "reasoning_tokens": 1211
+    },
+    "comparison": {
+      "cache_read_tokens": 489,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00155136,
+      "input_tokens": 350,
+      "output_tokens": 0,
+      "reasoning_tokens": 1189
+    }
+  }
+}

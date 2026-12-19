@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/meta/muse-glimmer-1.5",
+  "usage": {
+    "cache_read_tokens": 1495798,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.15292432,
+    "input_tokens": 204692,
+    "output_tokens": 16162,
+    "reasoning_tokens": 10242
+  }
+}

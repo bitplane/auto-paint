@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Seascapes",
+      "Still Life",
+      "Animals",
+      "Cityscapes",
+      "Flowers",
+      "Abstract Art",
+      "Fruit and Vegetables",
+      "Architecture"
+    ],
+    "selected": "Animals",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 414,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00018066,
+      "input_tokens": 199,
+      "output_tokens": 40,
+      "reasoning_tokens": 47
+    }
+  },
+  "idea": {
+    "candidates": [
+      "cat on a windowsill",
+      "elephant on the savanna",
+      "penguins by the sea",
+      "owl in a tree hollow",
+      "flamingo at a pond",
+      "horse galloping through a meadow",
+      "red fox in snowy woods",
+      "goldfish in a round bowl"
+    ],
+    "opening": "How about a brown horse racing across green grass and flowers?",
+    "selected": "horse galloping through a meadow",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 484,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00054766,
+      "input_tokens": 237,
+      "output_tokens": 227,
+      "reasoning_tokens": 154
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

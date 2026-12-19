@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscape paintings",
+      "Portrait paintings",
+      "Animal paintings",
+      "Seascape paintings",
+      "Still life paintings",
+      "Abstract paintings",
+      "Cityscape paintings",
+      "Fantasy paintings",
+      "Historical paintings",
+      "Botanical paintings"
+    ],
+    "selected": "Abstract paintings",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 576,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00060474,
+      "input_tokens": 35,
+      "output_tokens": 0,
+      "reasoning_tokens": 476
+    }
+  },
+  "idea": {
+    "candidates": [
+      "red sun over striped hills",
+      "blue whale among floating shapes",
+      "yellow bird on geometric branch",
+      "purple mountain under polka sky",
+      "orange fox made of triangles",
+      "green tree with square leaves",
+      "black cat on checkerboard floor",
+      "pink house with wavy roof"
+    ],
+    "opening": "Here's your pink house with wavy roof",
+    "selected": "pink house with wavy roof",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 548,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00122432,
+      "input_tokens": 172,
+      "output_tokens": 118,
+      "reasoning_tokens": 841
+    }
+  },
+  "model": "openrouter/meta/muse-glimmer-1.5"
+}

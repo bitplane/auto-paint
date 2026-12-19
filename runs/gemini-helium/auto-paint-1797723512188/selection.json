@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals and wildlife",
+      "Cities and architecture",
+      "Portraits and characters",
+      "Food and still life",
+      "Vehicles and transport",
+      "Underwater worlds",
+      "Outer space and sci-fi",
+      "Fantasy and folklore",
+      "Abstract patterns and shapes"
+    ],
+    "selected": "Abstract patterns and shapes",
+    "selected_index": 9,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.010485,
+      "input_tokens": 525,
+      "output_tokens": 48,
+      "reasoning_tokens": 1245
+    }
+  },
+  "idea": {
+    "candidates": [
+      "primary colour-block grid",
+      "warped checkerboard tunnel",
+      "overlapping translucent circles",
+      "honeycomb hexagon pattern",
+      "stacked Bauhaus arches",
+      "layered chevron stripes",
+      "mid-century starburst",
+      "scattered geometric confetti"
+    ],
+    "opening": "Let's do a warped checkerboard tunnel.",
+    "selected": "warped checkerboard tunnel",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.047439,
+      "input_tokens": 651,
+      "output_tokens": 272,
+      "reasoning_tokens": 5923
+    }
+  },
+  "model": "openrouter/google/gemini-helium"
+}

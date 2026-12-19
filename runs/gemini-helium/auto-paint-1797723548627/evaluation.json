@@ -1,0 +1,30 @@
+{
+  "description": "A green moray eel with a yellow fin and sharp teeth pokes out of a dark cave in a gray rock underwater, near rising bubbles and simple coral shapes.",
+  "flaw": "The gray rock shapes around the black cave opening look awkward and flat, with an odd diagonal gray strip behind the eel and a tiny stray tip below its jaw.",
+  "flaw_severity": "minor",
+  "intended_subject": "Moray eel peeking from reef rocks",
+  "line": "Yeah, those gray rocks around the cave came out pretty flat, and I didn't catch that stray bit under the jaw.",
+  "matches": true,
+  "model": "openrouter/google/gemini-helium",
+  "reaction": "insecure",
+  "score": 6,
+  "strength": "The eel has a clear, expressive silhouette with clean shading, a bold yellow eye, sharp teeth, and glossy bubbles.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0058035,
+      "input_tokens": 1904,
+      "output_tokens": 131,
+      "reasoning_tokens": 262
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.002277,
+      "input_tokens": 788,
+      "output_tokens": 36,
+      "reasoning_tokens": 110
+    }
+  }
+}

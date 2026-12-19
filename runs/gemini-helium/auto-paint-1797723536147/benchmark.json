@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 231.999,
+  "options": {
+    "effort": "medium",
+    "harness": "opencode",
+    "model": "openrouter/google/gemini-helium"
+  },
+  "paintrs_version": "0.1.4"
+}
