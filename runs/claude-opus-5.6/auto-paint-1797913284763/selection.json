@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals and wildlife",
+      "Cities and architecture",
+      "Portraits and people",
+      "Food and drink",
+      "Vehicles and transport",
+      "Fantasy and mythology",
+      "Outer space",
+      "Plants and flowers",
+      "Abstract patterns"
+    ],
+    "selected": "Fantasy and mythology",
+    "selected_index": 6,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1177,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1177,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.013344000000000002,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1177,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1177,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 196,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1177,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1177,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.013344000000000002,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 196,
+          "provider": "firstParty",
+          "thinkingTokens": 56,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 196,
+      "output_tokens_details": {
+        "thinking_tokens": 56
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon asleep on a gold hoard",
+      "Kraken gripping a sailing ship",
+      "Baba Yaga's hut on chicken legs",
+      "Anubis weighing a heart against a feather",
+      "Sword in the stone",
+      "Medusa with snakes for hair",
+      "Nine-tailed fox beside a red torii gate",
+      "Icarus falling past the sun"
+    ],
+    "opening": "I'm going for Anubis weighing a heart against a feather.",
+    "selected": "Anubis weighing a heart against a feather",
+    "selected_index": 3,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 771,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 771,
+      "cache_read_input_tokens": 551,
+      "estimated_cost_usd": 0.036246200000000006,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 771,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 771,
+          "cache_read_input_tokens": 551,
+          "input_tokens": 2,
+          "output_tokens": 1498,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 771,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 771,
+          "cacheReadInputTokens": 551,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.036246200000000006,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 1498,
+          "provider": "firstParty",
+          "thinkingTokens": 1078,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1498,
+      "output_tokens_details": {
+        "thinking_tokens": 1078
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-opus-5-6"
+}

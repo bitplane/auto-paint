@@ -1,0 +1,141 @@
+{
+  "backend": "claude",
+  "category": {
+    "candidates": [
+      "Natural landscapes",
+      "Animals and wildlife",
+      "Plants and gardens",
+      "Buildings and cityscapes",
+      "Vehicles and transport",
+      "Food and drink",
+      "People and portraits",
+      "Space and astronomy",
+      "Fantasy and mythology",
+      "Sports and recreation"
+    ],
+    "selected": "Sports and recreation",
+    "selected_index": 9,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1183,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1183,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.010155999999999998,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1183,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1183,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 542,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1183,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1183,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.010155999999999998,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 542,
+          "provider": "firstParty",
+          "thinkingTokens": 397,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 542,
+      "output_tokens_details": {
+        "thinking_tokens": 397
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Archery target with arrows",
+      "Bowling ball striking pins",
+      "Skier on a snowy slope",
+      "Kite above a grassy hill",
+      "Tent beside a campfire",
+      "Swimmers racing in pool lanes",
+      "Angler on a wooden jetty",
+      "Skateboarder on a half-pipe"
+    ],
+    "opening": "I'm going to paint an archery target with arrows stuck in it.",
+    "selected": "Archery target with arrows",
+    "selected_index": 0,
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 775,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 775,
+      "cache_read_input_tokens": 551,
+      "estimated_cost_usd": 0.0151591,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 775,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 775,
+          "cache_read_input_tokens": 551,
+          "input_tokens": 2,
+          "output_tokens": 1200,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 775,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 775,
+          "cacheReadInputTokens": 551,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0151591,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 1200,
+          "provider": "firstParty",
+          "thinkingTokens": 819,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 1200,
+      "output_tokens_details": {
+        "thinking_tokens": 819
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "model": "claude-sonnet-5-6"
+}

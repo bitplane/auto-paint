@@ -1,0 +1,120 @@
+{
+  "description": "A black-and-white Border Collie with a red collar crouches on a sunny meadow, herding five fluffy sheep in front of a wooden fence and green hills.",
+  "flaw": "The dog's legs and hindquarters merge into a flat black mass, and the thin grey lines meant to separate them look like stray strokes and leave the anatomy muddled.",
+  "flaw_severity": "minor",
+  "intended_subject": "A black-and-white border collie crouching low to herd a bunched flock of five woolly sheep on a green hillside",
+  "line": "I think he's herding them, though his back legs are mostly one black lump with a few hopeful grey lines on it.",
+  "matches": true,
+  "model": "claude-sonnet-5-6",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The crouching dog on the left faces the flock on the right, so the herding story reads at once, and the smaller rear sheep, fence and hills add clear depth.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1408,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1408,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.0289337,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1408,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1408,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 2324,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1408,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1408,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0289337,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 2324,
+          "provider": "firstParty",
+          "thinkingTokens": 2025,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 2324,
+      "output_tokens_details": {
+        "thinking_tokens": 2025
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1578,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1578,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.011816,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1578,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1578,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 550,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1578,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1578,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.011816,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 550,
+          "provider": "firstParty",
+          "thinkingTokens": 442,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 550,
+      "output_tokens_details": {
+        "thinking_tokens": 442
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "description": "A watermelon picnic: a whole melon, a big slice and a small slice on a red-and-white checked blanket, on grass under a sunny, cloudy sky.",
+  "flaw": "The slices and whole melon have no shadows or contact with the blanket, so they look like flat stickers floating over the picnic scene.",
+  "flaw_severity": "minor",
+  "intended_subject": "A watermelon picnic: a big slice and a whole melon on a red checkered blanket in a sunny meadow",
+  "line": "I think it's a picnic, though the melons do seem to be hovering. Maybe they're just not that into the blanket.",
+  "matches": true,
+  "model": "claude-sonnet-5-6",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The large slice is a bold, instantly readable focal point, with layered red flesh, pale and dark green rind, and evenly placed seeds.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1985,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1985,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.010743999999999998,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1985,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1985,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 280,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1985,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1985,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.010743999999999998,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 280,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1554,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1554,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.00731,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1554,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1554,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 109,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1554,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1554,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.00731,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 109,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

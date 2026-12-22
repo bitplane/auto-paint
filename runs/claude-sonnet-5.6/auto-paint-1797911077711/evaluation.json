@@ -1,0 +1,120 @@
+{
+  "description": "A tiger's face with yellow eyes, white muzzle and black stripes peers out from behind tall green grass.",
+  "flaw": "Several tall grass blades cut across the face and ear, competing with the tiger and partly breaking up its outline.",
+  "flaw_severity": "minor",
+  "intended_subject": "A tiger's face peering through tall grass",
+  "line": "I think that's a tiger. The grass got a bit keen and went across its face, which I may have overdone.",
+  "matches": true,
+  "model": "claude-sonnet-5-6",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The centred, symmetrical tiger face with crisp eyes and bold stripes reads instantly, and the foreground grass frames it with real depth.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1408,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1408,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.0082837,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1408,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1408,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 259,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1408,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1408,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0082837,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 259,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 259,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1513,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1513,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.007096,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1513,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1513,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 104,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-sonnet-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1513,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1513,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-sonnet-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.007096,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 104,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 104,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

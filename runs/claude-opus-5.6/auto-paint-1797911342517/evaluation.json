@@ -1,0 +1,120 @@
+{
+  "description": "An angry purple octopus wraps its tentacles around a wooden sailing ship at sea in front of a big yellow sun.",
+  "flaw": "The tentacle outlines are angular and kinked, especially at the hooked tips, so they look stiff rather than smoothly curling.",
+  "flaw_severity": "minor",
+  "intended_subject": "A giant purple kraken attacking a sailing ship at sunset",
+  "line": "It's a kraken, I think, though the tentacles came out a bit stiff, like it slept on them funny.",
+  "matches": true,
+  "model": "claude-opus-5-6",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Tentacles overlap the ship in front of a large sun, giving clear depth and drama, with bold outlines and a strong purple-against-orange contrast.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1404,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1404,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.0168154,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1404,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1404,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 273,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1404,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1404,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0168154,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 273,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 273,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1534,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1534,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.0144,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1534,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1534,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 106,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1534,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1534,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.0144,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 106,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 106,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

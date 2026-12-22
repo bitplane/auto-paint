@@ -1,0 +1,120 @@
+{
+  "description": "A gold-hilted sword with red gems stands stuck in a cracked, mossy boulder, with a blue glow behind it in a starry night forest.",
+  "flaw": "The blade's blunt lower end is drawn on top of the crack, so the sword looks set on the rock's surface rather than sunk into it.",
+  "flaw_severity": "minor",
+  "intended_subject": "The Sword in the Stone: a gleaming golden-hilted sword standing upright in a big faceted boulder, lit by rays of light in a dark forest clearing",
+  "line": "Yep, I put that bright blade and warm gold hilt dead center against those blue glow rings, so good luck looking at anything else.",
+  "matches": true,
+  "model": "claude-opus-5-6",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "The centered sword stands out clearly, with a bright blade and warm gold hilt set against concentric blue glow rings, radiating beams and dark framing pines.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1404,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1404,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.029315400000000005,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1404,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1404,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 898,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1404,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1404,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.029315400000000005,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 898,
+          "provider": "firstParty",
+          "thinkingTokens": 613,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 898,
+      "output_tokens_details": {
+        "thinking_tokens": 613
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1558,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1558,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.018892,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1558,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1558,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 321,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1558,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1558,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.018892,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 321,
+          "provider": "firstParty",
+          "thinkingTokens": 206,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 321,
+      "output_tokens_details": {
+        "thinking_tokens": 206
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}

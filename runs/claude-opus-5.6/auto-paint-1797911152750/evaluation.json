@@ -1,0 +1,120 @@
+{
+  "description": "A red bicycle with a tan saddle stands in front of a blue door with two windows, set in a yellow wall.",
+  "flaw": "The dark door-panel lines and offset frame shadow run close behind the bicycle frame, cluttering the area inside and around the red tubes.",
+  "flaw_severity": "minor",
+  "intended_subject": "A red bicycle leaning against a blue door in a cream wall",
+  "line": "I think it's a bike against a door, though I may have put a few too many panel lines and shadows right behind the frame.",
+  "matches": true,
+  "model": "claude-opus-5-6",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The bright red frame and crisp round wheels stand out clearly against the blue door, giving a centered, well-structured focal point.",
+  "usage": {
+    "blind": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1404,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1404,
+      "cache_read_input_tokens": 577,
+      "estimated_cost_usd": 0.016595400000000003,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1404,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1404,
+          "cache_read_input_tokens": 577,
+          "input_tokens": 2,
+          "output_tokens": 262,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1404,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1404,
+          "cacheReadInputTokens": 577,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.016595400000000003,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 262,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 262,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    },
+    "comparison": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 1522,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 1522,
+      "cache_read_input_tokens": 0,
+      "estimated_cost_usd": 0.014324,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 2,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1522,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1522,
+          "cache_read_input_tokens": 0,
+          "input_tokens": 2,
+          "output_tokens": 107,
+          "type": "message"
+        }
+      ],
+      "model_usage": {
+        "claude-opus-5-6": {
+          "cacheCreationEphemeral1hInputTokens": 1522,
+          "cacheCreationEphemeral5mInputTokens": 0,
+          "cacheCreationInputTokens": 1522,
+          "cacheReadInputTokens": 0,
+          "canonicalModel": "claude-opus-5-6",
+          "contextWindow": 1000000,
+          "costBasis": "list",
+          "costUSD": 0.014324,
+          "inputTokens": 2,
+          "maxOutputTokens": 128000,
+          "outputTokens": 107,
+          "provider": "firstParty",
+          "thinkingTokens": 0,
+          "webSearchRequests": 0
+        }
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  }
+}
