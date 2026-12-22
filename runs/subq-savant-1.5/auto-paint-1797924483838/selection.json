@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers and plants",
+      "Abstract art",
+      "Fantasy scenes",
+      "Outer space"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00014952,
+      "input_tokens": 122,
+      "output_tokens": 41,
+      "reasoning_tokens": 525
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A bowl of lemons and pears",
+      "A vase of sunflowers",
+      "A coffee mug and paperback",
+      "A whole fish with lemon",
+      "A skull, candle, and hourglass",
+      "A cheese board with grapes",
+      "A stack of books and glasses",
+      "A teapot and two teacups"
+    ],
+    "opening": "I'll paint a skull, a burning candle, and an hourglass.",
+    "selected": "A skull, candle, and hourglass",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00032915,
+      "input_tokens": 618,
+      "output_tokens": 300,
+      "reasoning_tokens": 893
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

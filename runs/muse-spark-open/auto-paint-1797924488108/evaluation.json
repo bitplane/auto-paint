@@ -1,0 +1,30 @@
+{
+  "description": "A pink stick-figure ballerina with raised arms and a triangular skirt floats above a brown stage between dark red curtains on a yellow background.",
+  "flaw": "Very thin uneven lines for arms and legs look disconnected and unfinished compared to the solid dress and stage shapes.",
+  "flaw_severity": "major",
+  "intended_subject": "Ballerina on stage with curtains and spotlight",
+  "line": "My ballerina's on stage like I wanted but I'm embarrassed her arms and legs are just these thin wobbly lines that look barely attached.",
+  "matches": true,
+  "model": "openrouter/meta/muse-spark-open",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Bold flat colors and centered stage framing with curtains make the dancer instantly readable.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00584165,
+      "input_tokens": 1059,
+      "output_tokens": 94,
+      "reasoning_tokens": 960
+    },
+    "comparison": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0058581,
+      "input_tokens": 438,
+      "output_tokens": 48,
+      "reasoning_tokens": 1188
+    }
+  }
+}

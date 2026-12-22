@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers and plants",
+      "City scenes",
+      "Interiors",
+      "Abstract patterns",
+      "Fantasy scenes"
+    ],
+    "selected": "Abstract patterns",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00004312,
+      "input_tokens": 124,
+      "output_tokens": 40,
+      "reasoning_tokens": 100
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Seigaiha wave pattern",
+      "Tartan plaid",
+      "Oil slick on wet asphalt",
+      "Stained glass rose window",
+      "Herringbone parquet floor",
+      "Fingerprint swirl",
+      "Mosaic courtyard tiles",
+      "Op-art checkerboard tunnel"
+    ],
+    "opening": "Seigaiha waves: I'll layer overlapping blue arcs into a calm repeating tide.",
+    "selected": "Seigaiha wave pattern",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0002325,
+      "input_tokens": 620,
+      "output_tokens": 252,
+      "reasoning_tokens": 554
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

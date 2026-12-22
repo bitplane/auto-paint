@@ -1,0 +1,30 @@
+{
+  "description": "Pixelated blocks of green, brown, blue and yellow surround a central white-framed teal rectangle.",
+  "flaw": "Extreme pixelation and coarse blocky edges make the subject hard to read and look unfinished",
+  "flaw_severity": "major",
+  "intended_subject": "Jungle waterfall with cliffs and tropical foliage",
+  "line": "I was going for the jungle waterfall but yeah it's just chunky pixelated blocks and that teal middle came out really rough and blurry, sorry.",
+  "matches": true,
+  "model": "openrouter/meta/muse-spark-open",
+  "reaction": "critical",
+  "score": 3,
+  "strength": "Bold, high-contrast color blocks give a clear symmetric central focus",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00445785,
+      "input_tokens": 1250,
+      "output_tokens": 83,
+      "reasoning_tokens": 596
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00759325,
+      "input_tokens": 808,
+      "output_tokens": 49,
+      "reasoning_tokens": 1500
+    }
+  }
+}

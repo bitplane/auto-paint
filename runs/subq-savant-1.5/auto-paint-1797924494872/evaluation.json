@@ -1,0 +1,30 @@
+{
+  "description": "A cartoon space explorer in a white suit and purple hair holds a golden ring overhead beneath a hovering white-and-cyan oval, with stars and an orange planet behind.",
+  "flaw": "The large brown oval on the character's face reads ambiguously as a mouth or beard and overlaps the yellow collar, muddying the focal face.",
+  "flaw_severity": "minor",
+  "intended_subject": "Astronaut lifting off her helmet",
+  "line": "A cartoon space explorer in a white suit and purple hair holds a golden ring overhead beneath a hovering white-and-cyan oval, with stars and an orange planet behind.",
+  "matches": false,
+  "model": "openrouter/subquadratic/subq-savant-1.5",
+  "reaction": "mismatch",
+  "score": 8,
+  "strength": "A cohesive flat palette and clean, confident shapes keep the centered figure, planet, and stars visually balanced.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0013258,
+      "input_tokens": 1021,
+      "output_tokens": 122,
+      "reasoning_tokens": 4977
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001687,
+      "input_tokens": 754,
+      "output_tokens": 12,
+      "reasoning_tokens": 512
+    }
+  }
+}

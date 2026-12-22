@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Animals and Pets",
+      "Nature Landscapes",
+      "Outer Space Scenes",
+      "Fantasy Creatures",
+      "Vehicles and Transportation",
+      "Food and Still Life",
+      "People and Portraits",
+      "Underwater Worlds",
+      "Buildings and Cities",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Creatures",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00254835,
+      "input_tokens": 211,
+      "output_tokens": 66,
+      "reasoning_tokens": 458
+    }
+  },
+  "idea": {
+    "candidates": [
+      "sleeping dragon on a gold pile",
+      "unicorn at a moonlit pond",
+      "mermaid on a rocky shore",
+      "griffin guarding a castle gate",
+      "phoenix rising from ashes",
+      "friendly troll under a bridge",
+      "tiny fairy in a mushroom circle",
+      "kraken attacking a sailing ship"
+    ],
+    "opening": "Here's a tiny fairy in a mushroom circle",
+    "selected": "tiny fairy in a mushroom circle",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 112,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0088288,
+      "input_tokens": 593,
+      "output_tokens": 223,
+      "reasoning_tokens": 1676
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

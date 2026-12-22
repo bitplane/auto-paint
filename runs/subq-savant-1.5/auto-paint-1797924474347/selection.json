@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Still lifes",
+      "Flowers",
+      "Abstract art",
+      "Fantasy scenes",
+      "Outer space"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001043,
+      "input_tokens": 506,
+      "output_tokens": 39,
+      "reasoning_tokens": 277
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky headland",
+      "Fishing trawler in a harbor",
+      "Tropical island with a palm tree",
+      "Wave crashing on the beach",
+      "Wooden pier stretching into the sea",
+      "Seagulls over tide pools",
+      "Whale breaching beside a boat",
+      "Lifeguard tower at sunset"
+    ],
+    "opening": "I'd love to paint a whale breaching beside a small boat.",
+    "selected": "Whale breaching beside a boat",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00118795,
+      "input_tokens": 619,
+      "output_tokens": 299,
+      "reasoning_tokens": 4329
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

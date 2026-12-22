@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Animals",
+      "Flowers and plants",
+      "Still lifes",
+      "Vehicles",
+      "Outer space",
+      "Abstract art"
+    ],
+    "selected": "Still lifes",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0004649,
+      "input_tokens": 508,
+      "output_tokens": 40,
+      "reasoning_tokens": 1718
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of lemons",
+      "Vase of sunflowers",
+      "Coffee and croissant",
+      "Bottles and jugs on a shelf",
+      "Cut watermelon on a board",
+      "Candle, book and spectacles",
+      "Basket of apples and pears",
+      "Teapot with cups"
+    ],
+    "opening": "I'll paint a ceramic bowl piled with bright yellow lemons.",
+    "selected": "Bowl of lemons",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00010175,
+      "input_tokens": 620,
+      "output_tokens": 229,
+      "reasoning_tokens": 54
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

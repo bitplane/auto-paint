@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Seascapes",
+      "Cityscapes",
+      "Flowers and plants",
+      "Abstract designs",
+      "Space and astronomy",
+      "Everyday objects"
+    ],
+    "selected": "Portraits",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00005912,
+      "input_tokens": 124,
+      "output_tokens": 41,
+      "reasoning_tokens": 163
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A smiling grandmother in a floral headscarf",
+      "A bearded fisherman in a yellow rain hat",
+      "An astronaut with a gold visor",
+      "A girl hugging a ginger cat",
+      "A skateboarder wearing headphones",
+      "A ballerina in a pink tutu",
+      "A wizard with a starry blue hat",
+      "A golden retriever wearing a bow tie"
+    ],
+    "opening": "I'm painting an astronaut in a white suit, gold visor reflecting tiny stars.",
+    "selected": "An astronaut with a gold visor",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000313,
+      "input_tokens": 620,
+      "output_tokens": 341,
+      "reasoning_tokens": 787
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

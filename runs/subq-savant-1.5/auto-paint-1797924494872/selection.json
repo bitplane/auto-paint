@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Wildlife",
+      "Cityscapes",
+      "Fantasy scenes",
+      "Flowers and plants",
+      "Vehicles",
+      "Abstract compositions"
+    ],
+    "selected": "Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001269,
+      "input_tokens": 508,
+      "output_tokens": 65,
+      "reasoning_tokens": 341
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse keeper in a yellow raincoat",
+      "Grandmother knitting by a window",
+      "Astronaut lifting off her helmet",
+      "Jazz trumpeter mid-solo",
+      "Child with a red balloon",
+      "Flour-dusted baker",
+      "Mountaineer with frosted eyebrows",
+      "Tabby cat in a bow tie"
+    ],
+    "opening": "An astronaut lifting off her helmet, hair floating, Earth in the visor.",
+    "selected": "Astronaut lifting off her helmet",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00030275,
+      "input_tokens": 620,
+      "output_tokens": 318,
+      "reasoning_tokens": 769
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

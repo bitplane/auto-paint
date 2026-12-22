@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Cityscapes",
+      "Human Portraits",
+      "Wild Animals",
+      "Vibrant Flowers",
+      "Delicious Foods",
+      "Cool Vehicles",
+      "Underwater Worlds",
+      "Outer Space",
+      "Fantasy Creatures"
+    ],
+    "selected": "Urban Cityscapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 32,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0081083,
+      "input_tokens": 560,
+      "output_tokens": 53,
+      "reasoning_tokens": 1689
+    }
+  },
+  "idea": {
+    "candidates": [
+      "rainy downtown intersection",
+      "rooftop skyline at dusk",
+      "crowded subway entrance",
+      "narrow brick alleyway",
+      "industrial harbor waterfront",
+      "neon-lit shopping street",
+      "high-rise construction site",
+      "empty early-morning boulevard"
+    ],
+    "opening": "I'll paint a rainy downtown intersection.",
+    "selected": "rainy downtown intersection",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 16,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.01136165,
+      "input_tokens": 686,
+      "output_tokens": 173,
+      "reasoning_tokens": 2298
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Food and drink",
+      "Vehicles",
+      "Buildings and landmarks",
+      "Space scenes",
+      "Underwater scenes",
+      "People and portraits",
+      "Everyday objects",
+      "Plants and flowers"
+    ],
+    "selected": "Food and drink",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00008912,
+      "input_tokens": 124,
+      "output_tokens": 43,
+      "reasoning_tokens": 281
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of ramen",
+      "Stack of pancakes",
+      "Slice of pizza",
+      "Pitcher of lemonade",
+      "Picnic spread",
+      "Sushi platter",
+      "Cup of coffee",
+      "Frosted cupcake"
+    ],
+    "opening": "Warm bowl of ramen with steam curling up, a soft egg, and chopsticks.",
+    "selected": "Bowl of ramen",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0002953,
+      "input_tokens": 621,
+      "output_tokens": 310,
+      "reasoning_tokens": 747
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

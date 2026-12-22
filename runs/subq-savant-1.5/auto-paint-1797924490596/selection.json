@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Seascapes",
+      "Cityscapes",
+      "Animals",
+      "Flowers",
+      "Abstract compositions",
+      "Fantasy scenes",
+      "Space scenes"
+    ],
+    "selected": "Fantasy scenes",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00005355,
+      "input_tokens": 506,
+      "output_tokens": 38,
+      "reasoning_tokens": 75
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A dragon curled around a moonlit castle",
+      "A wizard's tower on a floating island",
+      "A fairy ring of glowing mushrooms",
+      "A unicorn beside a waterfall",
+      "A witch's cottage on chicken legs",
+      "A phoenix rising from a campfire",
+      "A mermaid resting on a sea rock",
+      "A goblin market stall under lanterns"
+    ],
+    "opening": "I'll paint a dragon curled around a castle under a huge moon.",
+    "selected": "A dragon curled around a moonlit castle",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00026395,
+      "input_tokens": 619,
+      "output_tokens": 331,
+      "reasoning_tokens": 601
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

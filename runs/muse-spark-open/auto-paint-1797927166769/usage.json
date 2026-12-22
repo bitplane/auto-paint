@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/meta/muse-spark-open",
+  "usage": {
+    "cache_read_tokens": 831616,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.20941764999999996,
+    "input_tokens": 38048,
+    "output_tokens": 3659,
+    "reasoning_tokens": 5074
+  }
+}

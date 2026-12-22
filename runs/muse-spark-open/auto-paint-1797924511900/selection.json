@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Wild animals",
+      "Mountain landscapes",
+      "Ocean seascapes",
+      "Urban cityscapes",
+      "Human portraits",
+      "Floral bouquets",
+      "Fantasy creatures",
+      "Outer space",
+      "Tasty foods",
+      "Classic vehicles"
+    ],
+    "selected": "Mountain landscapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00546385,
+      "input_tokens": 211,
+      "output_tokens": 50,
+      "reasoning_tokens": 1160
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snow-capped alpine peak at dawn",
+      "Desert red mesa at sunset",
+      "Active volcano at night",
+      "Alpine lake with mountain reflection",
+      "Green mountain valley village",
+      "Autumn mountain forest in gold",
+      "Rocky coastal mountain cliffs",
+      "Snowy cabin among pine mountains"
+    ],
+    "opening": "Let me paint an active volcano at night.",
+    "selected": "Active volcano at night",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 112,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.01294455,
+      "input_tokens": 591,
+      "output_tokens": 183,
+      "reasoning_tokens": 2685
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

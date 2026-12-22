@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still lifes",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife",
+      "Abstract compositions",
+      "Fantasy scenes",
+      "Historical scenes",
+      "Botanical studies"
+    ],
+    "selected": "Fantasy scenes",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001604,
+      "input_tokens": 508,
+      "output_tokens": 40,
+      "reasoning_tokens": 500
+    }
+  },
+  "idea": {
+    "candidates": [
+      "A dragon coiled around a castle tower",
+      "A wizard stirring a glowing cauldron",
+      "A unicorn beside a glowing forest pool",
+      "A fairy ring beneath a giant mushroom",
+      "A knight facing a griffin on a cliff",
+      "A mermaid resting on a rock",
+      "A floating castle above the clouds",
+      "A phoenix rising from a campfire"
+    ],
+    "opening": "Let's paint a castle floating on a cloud bank.",
+    "selected": "A floating castle above the clouds",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00019005,
+      "input_tokens": 621,
+      "output_tokens": 311,
+      "reasoning_tokens": 325
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

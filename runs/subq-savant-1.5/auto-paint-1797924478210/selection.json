@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers",
+      "Buildings",
+      "Vehicles",
+      "Space scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Buildings",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00009227,
+      "input_tokens": 122,
+      "output_tokens": 37,
+      "reasoning_tokens": 300
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky headland",
+      "Dutch windmill by a canal",
+      "Treehouse in a big oak",
+      "Stone castle on a green hill",
+      "Roadside diner at night",
+      "Glass greenhouse",
+      "Row of colourful canal houses",
+      "Snow-covered log cabin"
+    ],
+    "opening": "I'll paint a little wooden treehouse tucked into an oak.",
+    "selected": "Treehouse in a big oak",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0005749,
+      "input_tokens": 618,
+      "output_tokens": 277,
+      "reasoning_tokens": 1899
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

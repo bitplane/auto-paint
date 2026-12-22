@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Animal Portraits",
+      "Human Characters",
+      "Natural Landscapes",
+      "Urban Cityscapes",
+      "Floral Gardens",
+      "Food Still Life",
+      "Fantasy Worlds",
+      "Vehicles and Transport",
+      "Outer Space",
+      "Weather and Seasons"
+    ],
+    "selected": "Natural Landscapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00872525,
+      "input_tokens": 595,
+      "output_tokens": 61,
+      "reasoning_tokens": 1817
+    }
+  },
+  "idea": {
+    "candidates": [
+      "misty mountain lake",
+      "red desert canyon",
+      "tropical waterfall",
+      "snowy pine forest",
+      "rolling green hills",
+      "ocean cliff sunset",
+      "northern lights tundra",
+      "volcanic island"
+    ],
+    "opening": "I'm going to draw a red desert canyon under a pink sky.",
+    "selected": "red desert canyon",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 96,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0107874,
+      "input_tokens": 608,
+      "output_tokens": 220,
+      "reasoning_tokens": 2136
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

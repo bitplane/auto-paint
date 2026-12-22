@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Animals",
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still Life",
+      "Plants and Flowers",
+      "Architecture",
+      "Vehicles",
+      "Outer Space",
+      "Abstract Patterns"
+    ],
+    "selected": "Still Life",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00013787,
+      "input_tokens": 124,
+      "output_tokens": 39,
+      "reasoning_tokens": 480
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of lemons and a blue cup",
+      "Sunflowers in a yellow vase",
+      "Stack of books with glasses and a teacup",
+      "Sliced watermelon and a kitchen knife",
+      "Copper kettle, eggs, and a whisk",
+      "Whole fish on a white platter",
+      "Chessboard with pieces and red wine",
+      "Thread spools, scissors, and buttons"
+    ],
+    "opening": "Next, I'm painting a copper kettle, two eggs, and a whisk on a counter.",
+    "selected": "Copper kettle, eggs, and a whisk",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001085,
+      "input_tokens": 620,
+      "output_tokens": 335,
+      "reasoning_tokens": 3881
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

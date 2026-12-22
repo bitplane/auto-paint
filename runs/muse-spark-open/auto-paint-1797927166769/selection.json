@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Animal Portraits",
+      "Human Portraits",
+      "Still Life Objects",
+      "Urban Cityscapes",
+      "Vehicles and Machines",
+      "Fantasy Worlds",
+      "Outer Space Scenes",
+      "Underwater Seascapes",
+      "Abstract Patterns"
+    ],
+    "selected": "Fantasy Worlds",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 464,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0016771,
+      "input_tokens": 130,
+      "output_tokens": 55,
+      "reasoning_tokens": 285
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Floating Sky Castle",
+      "Dragon's Mountain Lair",
+      "Enchanted Mushroom Village",
+      "Mermaid Lagoon",
+      "Wizard's Tower at Dusk",
+      "Crystal Cave",
+      "Flying Pirate Ship",
+      "Portal in the Forest"
+    ],
+    "opening": "I'll paint a floating sky castle over fluffy clouds",
+    "selected": "Floating Sky Castle",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 480,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00377325,
+      "input_tokens": 224,
+      "output_tokens": 180,
+      "reasoning_tokens": 625
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

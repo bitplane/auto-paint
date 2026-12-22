@@ -1,0 +1,30 @@
+{
+  "description": "A pile of bright yellow lemons sits in a blue bowl, with two more lemons on a dark surface below, against a cream background and a large coral-red circle.",
+  "flaw": "The lemons piled in the bowl merge into one overlapping blob, so individual fruits and their edges are hard to separate, muddling the focal cluster.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bowl of lemons still life with bold shapes",
+  "line": "I did get the lemons into a bowl with bold shapes, though I'm not sure the ones in the bowl read as separate fruits — they sort of merge into one yellow lump, which I suppose muddles things a bit.",
+  "matches": true,
+  "model": "openrouter/subquadratic/subq-savant-1.5",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "Clean flat shapes with consistent warm yellows against cool blues, and small white highlights that give the lemons a glossy, readable volume.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00011727,
+      "input_tokens": 637,
+      "output_tokens": 118,
+      "reasoning_tokens": 216
+    },
+    "comparison": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00005692,
+      "input_tokens": 380,
+      "output_tokens": 59,
+      "reasoning_tokens": 85
+    }
+  }
+}

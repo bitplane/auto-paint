@@ -1,0 +1,30 @@
+{
+  "description": "A simple abstract image with red rectangular blocks on a teal background and a small brown oval shape near the top right.",
+  "flaw": "Misaligned central shapes with visible stray overlap lines that break the lower composition",
+  "flaw_severity": "major",
+  "intended_subject": "Red desert canyon with flat mesas and deep shadows in bold geometric style",
+  "line": "I was going for that bold red canyon but the middle blocks came out misaligned and those stray overlap lines at the bottom look pretty rough, sorry.",
+  "matches": true,
+  "model": "openrouter/meta/muse-spark-open",
+  "reaction": "critical",
+  "score": 4,
+  "strength": "Bold, solid flat colors create strong contrast between the red blocks and the teal background.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0081471,
+      "input_tokens": 933,
+      "output_tokens": 86,
+      "reasoning_tokens": 1543
+    },
+    "comparison": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.01755635,
+      "input_tokens": 433,
+      "output_tokens": 48,
+      "reasoning_tokens": 3942
+    }
+  }
+}

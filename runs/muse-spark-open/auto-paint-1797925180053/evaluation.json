@@ -1,0 +1,30 @@
+{
+  "description": "A simple digital drawing with a dark blue and teal oval on the left connected by thin lines to four maroon ovals clustered on the right.",
+  "flaw": "Thin connecting lines leave the two main shape groups visually disconnected with excessive empty white space",
+  "flaw_severity": "major",
+  "intended_subject": "Hummingbird hovering at a large bold flower - clear side-view composition",
+  "line": "I tried to do a bold hummingbird at the flower but I left those two clumps hanging by thin little lines with all that empty space, sorry.",
+  "matches": true,
+  "model": "openrouter/meta/muse-spark-open",
+  "reaction": "critical",
+  "score": 3,
+  "strength": "Bold contrasting color blocks make the shapes distinct against the white background",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 448,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00264145,
+      "input_tokens": 866,
+      "output_tokens": 89,
+      "reasoning_tokens": 262
+    },
+    "comparison": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00854235,
+      "input_tokens": 440,
+      "output_tokens": 49,
+      "reasoning_tokens": 1818
+    }
+  }
+}

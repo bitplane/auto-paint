@@ -1,0 +1,30 @@
+{
+  "description": "A red ramen bowl with noodles, egg, chashu, pink fish cake, greens, chopsticks and steam, set against a teal background with a yellow sun and sparkles.",
+  "flaw": "The upper chopstick ends in open teal background above the bowl's rim, so it reads as floating rather than resting in or on the bowl.",
+  "flaw_severity": "minor",
+  "intended_subject": "A steaming bowl of ramen with egg, narutomaki, chashu, scallions, and nori in a red bowl on a deep teal background.",
+  "line": "I made the flat colors clean and cohesive on purpose: that cream rim, steam, and sparkles balance the warm bowl against the teal, and the centered sun frames the dish.",
+  "matches": true,
+  "model": "openrouter/subquadratic/subq-savant-1.5",
+  "reaction": "boastful",
+  "score": 9,
+  "strength": "Clean, cohesive flat-color styling: the cream rim, steam, and sparkles balance the warm bowl against the teal ground, and the centered sun frames the dish.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0009888,
+      "input_tokens": 1021,
+      "output_tokens": 129,
+      "reasoning_tokens": 3622
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00013015,
+      "input_tokens": 788,
+      "output_tokens": 49,
+      "reasoning_tokens": 314
+    }
+  }
+}

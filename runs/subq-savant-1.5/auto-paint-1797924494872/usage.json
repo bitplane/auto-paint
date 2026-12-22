@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/subquadratic/subq-savant-1.5",
+  "usage": {
+    "cache_read_tokens": 669824,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.01531562,
+    "input_tokens": 52395,
+    "output_tokens": 8691,
+    "reasoning_tokens": 28696
+  }
+}

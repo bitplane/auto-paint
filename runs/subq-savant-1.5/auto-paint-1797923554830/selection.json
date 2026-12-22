@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Portraits",
+      "Landscapes",
+      "Seascapes",
+      "Still lifes",
+      "Animal paintings",
+      "Flower paintings",
+      "Architectural scenes",
+      "Historical scenes",
+      "Mythological scenes",
+      "Abstract compositions"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00011555,
+      "input_tokens": 506,
+      "output_tokens": 43,
+      "reasoning_tokens": 318
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a Rocky Headland",
+      "Fishing Trawler in a Harbor",
+      "Whale Tail at Sunset",
+      "Storm-Battered Wooden Pier",
+      "Tropical Island with Palm Trees",
+      "Icebergs in an Arctic Sea",
+      "Tide Pool with Starfish and Crabs",
+      "Sailboat Race Around a Buoy"
+    ],
+    "opening": "I'll paint three sailboats leaning hard around a bright red buoy.",
+    "selected": "Sailboat Race Around a Buoy",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00031545,
+      "input_tokens": 619,
+      "output_tokens": 314,
+      "reasoning_tokens": 824
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

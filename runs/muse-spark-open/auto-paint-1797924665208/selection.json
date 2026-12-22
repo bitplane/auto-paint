@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Cityscapes and Architecture",
+      "Portraits and People",
+      "Animals and Wildlife",
+      "Still Life and Food",
+      "Vehicles and Transport",
+      "Fantasy and Fairy Tales",
+      "Outer Space and Planets",
+      "Underwater Ocean Scenes",
+      "Holidays and Celebrations"
+    ],
+    "selected": "Landscapes and Nature",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 112,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0021323,
+      "input_tokens": 482,
+      "output_tokens": 66,
+      "reasoning_tokens": 290
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Snowy mountain peak",
+      "Desert cactus sunset",
+      "Tropical palm beach",
+      "Autumn forest lake",
+      "Northern lights fjord",
+      "Volcanic island",
+      "Jungle waterfall",
+      "Lavender field"
+    ],
+    "opening": "Up next is a jungle waterfall.",
+    "selected": "Jungle waterfall",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0039651,
+      "input_tokens": 321,
+      "output_tokens": 189,
+      "reasoning_tokens": 636
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

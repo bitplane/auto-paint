@@ -1,0 +1,30 @@
+{
+  "description": "A gray pyramid with an orange zigzag crack down the middle topped by a red platform and a small yellow triangle floating above against a black background.",
+  "flaw": "The yellow triangular capstone is visibly detached from the pyramid, leaving a black gap between it and the red top that breaks the main form",
+  "flaw_severity": "major",
+  "intended_subject": "Active volcano at night with glowing crater and flowing lava",
+  "line": "My volcano kinda came through but yeah, that little yellow triangle is just floating off the red top with a black gap, kinda broke the whole shape.",
+  "matches": true,
+  "model": "openrouter/meta/muse-spark-open",
+  "reaction": "critical",
+  "score": 6,
+  "strength": "Bold flat colors and centered symmetrical layout make the pyramid shape instantly clear and readable",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0087761,
+      "input_tokens": 933,
+      "output_tokens": 103,
+      "reasoning_tokens": 1674
+    },
+    "comparison": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0130586,
+      "input_tokens": 449,
+      "output_tokens": 48,
+      "reasoning_tokens": 2879
+    }
+  }
+}

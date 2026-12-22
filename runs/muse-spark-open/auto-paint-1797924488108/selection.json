@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and Nature",
+      "Animals and Wildlife",
+      "People and Portraits",
+      "Fantasy and Magic",
+      "Space and Sci-Fi",
+      "Cityscapes and Architecture",
+      "Vehicles and Transportation",
+      "Food and Still Life",
+      "Underwater Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "People and Portraits",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 368,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0018907,
+      "input_tokens": 224,
+      "output_tokens": 69,
+      "reasoning_tokens": 297
+    }
+  },
+  "idea": {
+    "candidates": [
+      "child blowing bubbles",
+      "old fisherman portrait",
+      "ballerina on stage",
+      "street guitarist performing",
+      "chef tossing pizza",
+      "girl reading by window",
+      "boxer in stance",
+      "astronaut waving hello"
+    ],
+    "opening": "Let me draw a ballerina on stage in a graceful pose",
+    "selected": "ballerina on stage",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 352,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00401905,
+      "input_tokens": 351,
+      "output_tokens": 200,
+      "reasoning_tokens": 630
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

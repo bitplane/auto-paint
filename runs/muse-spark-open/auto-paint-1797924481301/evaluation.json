@@ -1,0 +1,30 @@
+{
+  "description": "A tiny brown boat with a black mast and small white flag sits on a thin pale yellow strip centered on a solid dark blue background.",
+  "flaw": "Tiny scale of the boat leaves vast empty background, making the composition feel unbalanced and unfinished.",
+  "flaw_severity": "major",
+  "intended_subject": "Sunken pirate shipwreck tilted on the seabed",
+  "line": "A tiny brown boat with a black mast and small white flag sits on a thin pale yellow strip centered on a solid dark blue background.",
+  "matches": false,
+  "model": "openrouter/meta/muse-spark-open",
+  "reaction": "mismatch",
+  "score": 5,
+  "strength": "Bold flat colors give clear contrast with the brown hull and white flag standing out against the deep blue.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0048211,
+      "input_tokens": 931,
+      "output_tokens": 94,
+      "reasoning_tokens": 753
+    },
+    "comparison": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0190581,
+      "input_tokens": 441,
+      "output_tokens": 20,
+      "reasoning_tokens": 4321
+    }
+  }
+}

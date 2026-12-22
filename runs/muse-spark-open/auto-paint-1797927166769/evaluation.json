@@ -1,0 +1,30 @@
+{
+  "description": "A white castle with three red roofs and black windows sits on a small green and brown floating island in a turquoise sky with white clouds.",
+  "flaw": "Stray thin rectangular outline visible beneath the floating island overlapping the lower clouds",
+  "flaw_severity": "major",
+  "intended_subject": "Floating Sky Castle with bold geometric towers on a floating island",
+  "line": "My floating castle is in there but yeah I left that thin rectangle hanging under the island over the clouds, kinda messy sorry.",
+  "matches": true,
+  "model": "openrouter/meta/muse-spark-open",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "Clear centered composition with bold, high-contrast flat colors for the castle and island",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00529935,
+      "input_tokens": 1250,
+      "output_tokens": 89,
+      "reasoning_tokens": 788
+    },
+    "comparison": {
+      "cache_read_tokens": 384,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0033001,
+      "input_tokens": 435,
+      "output_tokens": 43,
+      "reasoning_tokens": 592
+    }
+  }
+}

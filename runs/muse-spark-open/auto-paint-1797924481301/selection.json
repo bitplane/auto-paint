@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Natural Landscapes",
+      "Urban Cityscapes",
+      "Human Portraits",
+      "Wild Animals",
+      "Botanical Gardens",
+      "Fantasy Realms",
+      "Outer Space Vistas",
+      "Underwater Worlds",
+      "Still Life Compositions",
+      "Vehicles and Machines"
+    ],
+    "selected": "Underwater Worlds",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00470965,
+      "input_tokens": 337,
+      "output_tokens": 56,
+      "reasoning_tokens": 944
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Vibrant coral reef",
+      "Sunken pirate shipwreck",
+      "Glowing jellyfish swarm",
+      "Underwater volcanic vent",
+      "Graceful sea turtle",
+      "Giant whale silhouette",
+      "Submarine window view",
+      "Kelp forest pathway"
+    ],
+    "opening": "I'm going to draw a sunken pirate shipwreck resting on the sandy bottom.",
+    "selected": "Sunken pirate shipwreck",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 16,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0117229,
+      "input_tokens": 686,
+      "output_tokens": 206,
+      "reasoning_tokens": 2350
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

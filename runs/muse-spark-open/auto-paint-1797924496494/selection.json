@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Tropical Beaches",
+      "Mountain Landscapes",
+      "Urban Cityscapes",
+      "Animal Portraits",
+      "Underwater Worlds",
+      "Outer Space Scenes",
+      "Enchanted Forests",
+      "Floral Bouquets",
+      "Fantasy Kingdoms",
+      "Vintage Vehicles"
+    ],
+    "selected": "Urban Cityscapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 368,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0014572,
+      "input_tokens": 224,
+      "output_tokens": 69,
+      "reasoning_tokens": 195
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Neon alley at night",
+      "Rooftop skyline at sunset",
+      "Busy downtown intersection",
+      "Rainy city street reflection",
+      "Harbor waterfront promenade",
+      "Old brick factory district",
+      "Modern glass skyscraper cluster",
+      "Subway train on elevated tracks"
+    ],
+    "opening": "I'm gonna paint the rainy city street reflection under streetlights.",
+    "selected": "Rainy city street reflection",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00206765,
+      "input_tokens": 447,
+      "output_tokens": 230,
+      "reasoning_tokens": 116
+    }
+  },
+  "model": "openrouter/meta/muse-spark-open"
+}

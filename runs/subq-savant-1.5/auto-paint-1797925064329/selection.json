@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "People and portraits",
+      "Still life",
+      "Buildings and architecture",
+      "Vehicles",
+      "Food and drink",
+      "Plants and flowers",
+      "Space and astronomy",
+      "Fantasy scenes"
+    ],
+    "selected": "Still life",
+    "selected_index": 3,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001174,
+      "input_tokens": 508,
+      "output_tokens": 43,
+      "reasoning_tokens": 325
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of lemons on a blue tablecloth",
+      "Vase of sunflowers by a window",
+      "Coffee cup and croissant",
+      "Stack of old books and a candle",
+      "Basket of apples and pears",
+      "Teapot and teacups on a tray",
+      "Wine bottle, glass, and grapes",
+      "Glass fishbowl on a side table"
+    ],
+    "opening": "I'll paint a steaming coffee cup beside a golden croissant on a plate.",
+    "selected": "Coffee cup and croissant",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0002945,
+      "input_tokens": 620,
+      "output_tokens": 328,
+      "reasoning_tokens": 726
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}

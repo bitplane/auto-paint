@@ -1,0 +1,30 @@
+{
+  "description": "A dark blue whale breaches from stylized ocean waves beside a red sailboat under a pale sky with a yellow sun and two clouds.",
+  "flaw": "The sailboat's white sails sit only a few pixels above the hull with a thin strip of sky showing between them, so the boat looks slightly separated rather than solidly assembled.",
+  "flaw_severity": "minor",
+  "intended_subject": "A breaching whale beside a small boat on big stylized waves",
+  "line": "I think the whale and boat read fine, but I'm not sure the white sails sit close enough to the hull; that thin strip of sky does make the boat feel a bit separated.",
+  "matches": true,
+  "model": "openrouter/subquadratic/subq-savant-1.5",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "Clean flat-color shapes and a balanced layout: the large breaching whale on the left is offset by the sailboat on the right, with clear wave bands and simple sun and cloud accents.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00111245,
+      "input_tokens": 1019,
+      "output_tokens": 128,
+      "reasoning_tokens": 4118
+    },
+    "comparison": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00022505,
+      "input_tokens": 776,
+      "output_tokens": 48,
+      "reasoning_tokens": 697
+    }
+  }
+}

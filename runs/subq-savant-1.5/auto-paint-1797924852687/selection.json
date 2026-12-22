@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and nature",
+      "Seascapes and coastlines",
+      "Cityscapes and buildings",
+      "Human portraits",
+      "Animals and wildlife",
+      "Still lifes and everyday objects",
+      "Flowers and gardens",
+      "Food and drink",
+      "Vehicles and machines",
+      "Abstract compositions"
+    ],
+    "selected": "Flowers and gardens",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0001819,
+      "input_tokens": 508,
+      "output_tokens": 54,
+      "reasoning_tokens": 572
+    }
+  },
+  "idea": {
+    "candidates": [
+      "a sunflower in a terracotta pot",
+      "a wheelbarrow overflowing with tulips",
+      "a garden pond with pink water lilies",
+      "a white bench under a rose arch",
+      "a hanging basket of trailing petunias",
+      "a window box of red geraniums",
+      "a lavender row beside a wooden beehive",
+      "a garden gnome among daisies"
+    ],
+    "opening": "Let's paint a hanging basket full of trailing petunias.",
+    "selected": "a hanging basket of trailing petunias",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.00089435,
+      "input_tokens": 622,
+      "output_tokens": 236,
+      "reasoning_tokens": 3217
+    }
+  },
+  "model": "openrouter/subquadratic/subq-savant-1.5"
+}
