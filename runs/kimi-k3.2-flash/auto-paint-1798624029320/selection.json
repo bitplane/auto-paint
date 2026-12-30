@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Still Life",
+      "Seascapes",
+      "Cityscapes",
+      "Wildlife",
+      "Abstract Art",
+      "Floral Paintings",
+      "Fantasy Scenes",
+      "Sky and Space"
+    ],
+    "selected": "Landscapes",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0002427,
+      "input_tokens": 565,
+      "output_tokens": 55,
+      "reasoning_tokens": 6
+    }
+  },
+  "idea": {
+    "candidates": [
+      "desert sand dunes",
+      "snowy mountain cabin",
+      "terraced rice paddies",
+      "coastal lighthouse",
+      "lavender field at dusk",
+      "fjord with sailboats",
+      "autumn river valley",
+      "savanna watering hole"
+    ],
+    "opening": "Steep cliffs framing still water and white sails.",
+    "selected": "fjord with sailboats",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000339336,
+      "input_tokens": 418,
+      "output_tokens": 169,
+      "reasoning_tokens": 8
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

@@ -1,0 +1,30 @@
+{
+  "description": "A wooden crate filled with red and yellow round fruit with green leaves, with more fruit on the ground.",
+  "flaw": "The fruit are overlapping circles without defining details, and the crate's black lines look crudely drawn.",
+  "flaw_severity": "minor",
+  "intended_subject": "A wooden fruit market crate overflowing with colorful apples, oranges, and lemons",
+  "line": "Yeah, it's a fruit crate, but the fruit ended up as plain overlapping circles and my crate lines look pretty crude.",
+  "matches": true,
+  "model": "openrouter/moonshotai/kimi-k3.2-flash",
+  "reaction": "critical",
+  "score": 5,
+  "strength": "The bright red, yellow, and green fruit read clearly against the brown crate.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000419184,
+      "input_tokens": 1000,
+      "output_tokens": 91,
+      "reasoning_tokens": 8
+    },
+    "comparison": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000292284,
+      "input_tokens": 725,
+      "output_tokens": 42,
+      "reasoning_tokens": 20
+    }
+  }
+}

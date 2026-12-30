@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Wildlife",
+      "Still Life",
+      "Flora",
+      "Architecture",
+      "Abstract",
+      "Fantasy",
+      "Space"
+    ],
+    "selected": "Still Life",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0002313,
+      "input_tokens": 563,
+      "output_tokens": 47,
+      "reasoning_tokens": 5
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Bowl of lemons",
+      "Old brass lantern",
+      "Stack of books",
+      "Copper kettle",
+      "Sunflowers in a jar",
+      "Fishing tackle box",
+      "Breakfast tray",
+      "Shoes by the door"
+    ],
+    "opening": "I'll paint three worn books stacked up with a pair of round glasses on top.",
+    "selected": "Stack of books",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000476784,
+      "input_tokens": 608,
+      "output_tokens": 220,
+      "reasoning_tokens": 25
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

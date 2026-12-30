@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Human Figures",
+      "Animals",
+      "Plants",
+      "Landscapes",
+      "Architecture",
+      "Vehicles",
+      "Food and Drink",
+      "Sports and Games",
+      "Festivals and Holidays",
+      "Abstract Patterns"
+    ],
+    "selected": "Sports and Games",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000772513,
+      "input_tokens": 491,
+      "output_tokens": 42,
+      "reasoning_tokens": 5334
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Soccer penalty kick",
+      "Basketball slam dunk",
+      "Swimming race",
+      "Boxing ring bout",
+      "Chess match",
+      "Bowling strike",
+      "Darts game",
+      "Skateboard half-pipe trick"
+    ],
+    "opening": "How about a darts game?",
+    "selected": "Darts game",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0006375835,
+      "input_tokens": 606,
+      "output_tokens": 163,
+      "reasoning_tokens": 4224
+    }
+  },
+  "model": "openrouter/tencent/hy4.1-flash"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Animals",
+      "Portraits",
+      "Still life",
+      "Architecture",
+      "Flowers",
+      "Seascapes",
+      "Vehicles",
+      "Food",
+      "Abstract patterns"
+    ],
+    "selected": "Food",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000210084,
+      "input_tokens": 499,
+      "output_tokens": 43,
+      "reasoning_tokens": 7
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Stack of pancakes",
+      "Street taco stand",
+      "Sushi platter",
+      "Melting ice cream",
+      "Fruit market crate",
+      "Freshly baked bread",
+      "Bowl of ramen",
+      "Watermelon picnic"
+    ],
+    "opening": "Crates overflowing with oranges, apples and purple grapes.",
+    "selected": "Fruit market crate",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0004305,
+      "input_tokens": 671,
+      "output_tokens": 180,
+      "reasoning_tokens": 11
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

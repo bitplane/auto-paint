@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Seascapes",
+      "Portraits",
+      "Wildlife",
+      "Still Life",
+      "Abstract Patterns",
+      "Fantasy Scenes",
+      "Space Scenes",
+      "Vehicles"
+    ],
+    "selected": "Fantasy Scenes",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000362484,
+      "input_tokens": 499,
+      "output_tokens": 48,
+      "reasoning_tokens": 129
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon on a crystal tower",
+      "Floating island waterfall",
+      "Mushroom village",
+      "Mermaid and sunken ship",
+      "Phoenix over snowy peaks",
+      "Witch's cottage",
+      "Unicorn in moonlit forest",
+      "Wizard's duel"
+    ],
+    "opening": "A floating island with a waterfall pouring into the clouds below.",
+    "selected": "Floating island waterfall",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000555336,
+      "input_tokens": 418,
+      "output_tokens": 205,
+      "reasoning_tokens": 152
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

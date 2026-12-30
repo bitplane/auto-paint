@@ -1,0 +1,6 @@
+name = "Kimi K3.2 Flash"
+maker = "Moonshot"
+family = "Kimi Flash"
+released = "2026-12-25"
+tier = 2
+cost_label = "OpenRouter cost"

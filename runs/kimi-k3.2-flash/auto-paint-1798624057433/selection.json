@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "Cityscapes",
+      "Seascapes",
+      "Abstract Art",
+      "Fantasy Art",
+      "Space Art",
+      "Vehicles"
+    ],
+    "selected": "Abstract Art",
+    "selected_index": 6,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000442284,
+      "input_tokens": 501,
+      "output_tokens": 46,
+      "reasoning_tokens": 197
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Geometric city skyline",
+      "Sailboats on a harbour",
+      "Desert sunset",
+      "Jazz trio on stage",
+      "Mountain valley",
+      "Coral reef",
+      "Lighthouse in a storm",
+      "Bicycle race"
+    ],
+    "opening": "I'll paint a geometric city skyline glowing at dusk.",
+    "selected": "Geometric city skyline",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000698184,
+      "input_tokens": 610,
+      "output_tokens": 181,
+      "reasoning_tokens": 248
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

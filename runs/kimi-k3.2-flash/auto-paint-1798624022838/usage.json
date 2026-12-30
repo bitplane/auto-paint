@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/moonshotai/kimi-k3.2-flash",
+  "usage": {
+    "cache_read_tokens": 783424,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.180987144,
+    "input_tokens": 300722,
+    "output_tokens": 24887,
+    "reasoning_tokens": 46838
+  }
+}

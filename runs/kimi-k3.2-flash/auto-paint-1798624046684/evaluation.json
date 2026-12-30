@@ -1,0 +1,30 @@
+{
+  "description": "A stylized whale breaches from teal ocean water with fins spread, surrounded by a large white splash beneath a low sun and clouds.",
+  "flaw": "The oversized white splash merges with the whale's pale underside and other white highlights, making the lower body and water boundary hard to distinguish.",
+  "flaw_severity": "minor",
+  "intended_subject": "A breaching humpback whale leaping from a splashy teal ocean against a warm sunset sky, with long white pectoral fins and bold graphic shapes.",
+  "line": "I think it reads as a breaching humpback, but I'm not sure about that splash—it kind of swallows the underside.",
+  "matches": true,
+  "model": "openrouter/moonshotai/kimi-k3.2-flash",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The crisp dark outline, striped throat grooves, and spread fins create a bold, immediately readable focal silhouette against the pale sun.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0008034,
+      "input_tokens": 1066,
+      "output_tokens": 116,
+      "reasoning_tokens": 287
+    },
+    "comparison": {
+      "cache_read_tokens": 256,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000484236,
+      "input_tokens": 573,
+      "output_tokens": 50,
+      "reasoning_tokens": 209
+    }
+  }
+}

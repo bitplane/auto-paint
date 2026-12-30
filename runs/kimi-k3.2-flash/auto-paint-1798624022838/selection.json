@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Cityscapes",
+      "Seascapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "Abstract Art",
+      "Fantasy Scenes",
+      "Outer Space",
+      "Vehicles"
+    ],
+    "selected": "Fantasy Scenes",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000338484,
+      "input_tokens": 499,
+      "output_tokens": 47,
+      "reasoning_tokens": 110
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Dragon library",
+      "Mermaid lagoon",
+      "Floating castle",
+      "Forest portal",
+      "Witch's mushroom cottage",
+      "Knight versus golem",
+      "Phoenix over volcano",
+      "Giant's teacup bridge"
+    ],
+    "opening": "I'll paint a red dragon asleep among towering library shelves.",
+    "selected": "Dragon library",
+    "selected_index": 0,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000729,
+      "input_tokens": 674,
+      "output_tokens": 198,
+      "reasoning_tokens": 241
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Wildlife",
+      "Floral Art",
+      "Still Life",
+      "Abstract Art",
+      "Mythological Scenes",
+      "Space Scenes"
+    ],
+    "selected": "Seascapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000766884,
+      "input_tokens": 499,
+      "output_tokens": 50,
+      "reasoning_tokens": 464
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Lighthouse on a rocky cliff",
+      "Fishing boats in a harbour",
+      "Beach umbrella and surfboards",
+      "Sailing ship in a storm",
+      "Wooden pier over calm water",
+      "Breaching whale beside a small boat",
+      "Sea stacks at sunset",
+      "Icebergs in polar water"
+    ],
+    "opening": "I want to paint a long wooden pier reaching straight out over calm water.",
+    "selected": "Wooden pier over calm water",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0045675,
+      "input_tokens": 673,
+      "output_tokens": 311,
+      "reasoning_tokens": 3327
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

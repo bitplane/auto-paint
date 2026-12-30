@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Portraits",
+      "Still Life",
+      "Wildlife",
+      "Cityscapes",
+      "Fantasy Worlds",
+      "Space Scenes",
+      "Underwater Worlds",
+      "Abstract Patterns"
+    ],
+    "selected": "Wildlife",
+    "selected_index": 4,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000283884,
+      "input_tokens": 501,
+      "output_tokens": 48,
+      "reasoning_tokens": 63
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Red fox in snow",
+      "Flamingos at sunset",
+      "Elephants at a watering hole",
+      "Puffins on a cliff",
+      "Tiger in tall grass",
+      "Sea turtle over a reef",
+      "Bison in a meadow",
+      "Penguins on ice"
+    ],
+    "opening": "I'll do a sea turtle gliding above bright coral.",
+    "selected": "Sea turtle over a reef",
+    "selected_index": 5,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000491784,
+      "input_tokens": 610,
+      "output_tokens": 194,
+      "reasoning_tokens": 63
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

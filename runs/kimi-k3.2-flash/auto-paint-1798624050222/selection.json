@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Portraits",
+      "Animals",
+      "Still Life",
+      "Seascapes",
+      "Cityscapes",
+      "Flowers and Plants",
+      "Abstract Art",
+      "Fantasy Creatures",
+      "Space Scenes"
+    ],
+    "selected": "Abstract Art",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000225084,
+      "input_tokens": 501,
+      "output_tokens": 50,
+      "reasoning_tokens": 12
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Checkerboard sunset over the sea",
+      "Jazz band in geometric shapes",
+      "City skyline reflected in rain",
+      "Whirlwind carrying umbrellas",
+      "Two dancers in motion",
+      "Sailboats in choppy waves",
+      "Train crossing a viaduct",
+      "Coffee cups on a café table"
+    ],
+    "opening": "Overlapping ovals and steam curls in cream, brown, and black.",
+    "selected": "Coffee cups on a café table",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000467784,
+      "input_tokens": 610,
+      "output_tokens": 207,
+      "reasoning_tokens": 30
+    }
+  },
+  "model": "openrouter/moonshotai/kimi-k3.2-flash"
+}

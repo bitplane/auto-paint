@@ -1,0 +1,30 @@
+{
+  "description": "A stylized desert canyon at sunset with a winding turquoise river, orange mesas, cacti, birds, and a large yellow sun.",
+  "flaw": "Some cliff and rock shapes have abrupt, jagged overlaps and uneven edges that look pasted together rather than integrated.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold desert canyon landscape with layered red-rock cliffs and a winding blue river",
+  "line": "I think it mostly works, though some of those jagged cliff overlaps do look a bit pasted together.",
+  "matches": true,
+  "model": "openrouter/moonshotai/kimi-k3.2-flash",
+  "reaction": "insecure",
+  "score": 7,
+  "strength": "The warm canyon layers frame the bright river and low sun well, creating clear depth and a strong focal path.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000520584,
+      "input_tokens": 1002,
+      "output_tokens": 106,
+      "reasoning_tokens": 77
+    },
+    "comparison": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000418284,
+      "input_tokens": 741,
+      "output_tokens": 39,
+      "reasoning_tokens": 124
+    }
+  }
+}

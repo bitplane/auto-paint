@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes and Seascapes",
+      "People and Portraits",
+      "Animals and Wildlife",
+      "Plants and Gardens",
+      "Buildings and Cities",
+      "Vehicles and Transport",
+      "Food and Drink",
+      "Sports and Games",
+      "Fantasy and Mythology",
+      "Space and Science Fiction"
+    ],
+    "selected": "Fantasy and Mythology",
+    "selected_index": 8,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000728958,
+      "input_tokens": 491,
+      "output_tokens": 59,
+      "reasoning_tokens": 5007
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Knight facing a sleeping dragon",
+      "Phoenix rising from flames",
+      "Medusa with snake hair",
+      "Kraken grabbing a sailing ship",
+      "Atlas holding up the sky",
+      "Mermaid on a sea rock",
+      "Thor swinging Mjolnir",
+      "Minotaur in a stone labyrinth"
+    ],
+    "opening": "I'll do the Minotaur in a stone labyrinth.",
+    "selected": "Minotaur in a stone labyrinth",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0005174205,
+      "input_tokens": 609,
+      "output_tokens": 280,
+      "reasoning_tokens": 3251
+    }
+  },
+  "model": "openrouter/tencent/hy4.1-flash"
+}

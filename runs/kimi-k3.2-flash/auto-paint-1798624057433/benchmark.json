@@ -1,0 +1,10 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 434.176,
+  "options": {
+    "effort": "xhigh",
+    "harness": "opencode",
+    "model": "openrouter/moonshotai/kimi-k3.2-flash"
+  },
+  "paintrs_version": "0.1.4"
+}

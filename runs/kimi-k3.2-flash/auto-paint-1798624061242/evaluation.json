@@ -1,0 +1,30 @@
+{
+  "description": "A stylized portrait of an elderly woman in round glasses and a red headscarf, framed by geometric motifs on a teal background.",
+  "flaw": "The glasses sit slightly unevenly, with the left lens lower than the right, subtly disrupting the otherwise tidy symmetry.",
+  "flaw_severity": "minor",
+  "intended_subject": "A bold portrait of an elderly woman wearing round dark-rimmed glasses and a rich crimson headscarf with gold accents, framed by a warm halo against a deep teal background.",
+  "line": "I think it mostly works, though I may have let the glasses sit a bit crooked.",
+  "matches": true,
+  "model": "openrouter/moonshotai/kimi-k3.2-flash",
+  "reaction": "insecure",
+  "score": 8,
+  "strength": "The centered composition, cohesive red-and-teal palette, and clean geometric background motifs give the portrait a polished folk-art character.",
+  "usage": {
+    "blind": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001528584,
+      "input_tokens": 1002,
+      "output_tokens": 108,
+      "reasoning_tokens": 915
+    },
+    "comparison": {
+      "cache_read_tokens": 64,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.000409284,
+      "input_tokens": 771,
+      "output_tokens": 37,
+      "reasoning_tokens": 111
+    }
+  }
+}
