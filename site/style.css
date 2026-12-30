@@ -334,6 +334,9 @@ td.maker .logo { vertical-align: -3px; margin-right: 6px; }
   font-size: 13px;
   pointer-events: none;
 }
+.chart-tip { right: 10px; bottom: 10px; }
+.chart-tip.left { left: 10px; right: auto; }
+.chart-tip.top { top: 10px; bottom: auto; }
 .chart-tip[hidden] { display: none; }
 .chart-tip img { width: 100%; height: auto; margin-bottom: 4px; border: 1px solid var(--pane-edge); }
 .chart-note { margin: 10px 0 0; color: var(--muted); font-size: 14px; max-width: 90ch; }
@@ -380,6 +383,10 @@ dialog .window { margin: 0 12px 12px 0; }
   cursor: pointer;
 }
 .close:active { border-color: var(--dark) var(--light) var(--light) var(--dark); }
+.titlebar-end { display: flex; align-items: center; gap: 12px; }
+/* Windows 98 draws the minimise bar low in the button. */
+.minimise { flex: none; line-height: 12px; }
+.window > .pane[hidden] { display: none; }
 
 .run-body .frame { width: min(100%, 720px, 55vh * 1.5); margin: 0 auto; }
 /* Every drawing is 720x480, so the box keeps its size while the next one loads. */

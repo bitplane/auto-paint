@@ -774,11 +774,9 @@ function renderChart() {
       el("span", {}, `${ordinal(place)} of ${point.place.of}` + (low === high ? "" : ` (${ordinal(low)}–${ordinal(high)})`)
         + (effort ? `, ${effortName(effort).toLowerCase()} effort` : "")),
       el("span", {}, `${axis.label.replace(" (log scale)", "")}: ${axis.show(point.x)}`));
-    const box = frame.getBoundingClientRect();
-    const x = point.cx / width * box.width;
-    const y = point.cy / height * box.height;
-    tip.style.left = `${x > box.width - 230 ? x - 222 : x + 18}px`;
-    tip.style.top = `${Math.min(Math.max(y - 60, 0), box.height - 210)}px`;
+    // In the corner away from the point, so it covers neither the point nor its neighbours.
+    tip.classList.toggle("left", point.cx > width / 2);
+    tip.classList.toggle("top", point.cy > height / 2);
   });
   plot.addEventListener("pointerleave", () => {
     current = null;
@@ -848,13 +846,27 @@ function loadDropped() {
 }
 
 function droppedWindow(model) {
+  const pane = el("div", { class: "pane", id: `dropped-${model.id}-pane` },
+    el("p", { class: "dropped-why" }, logo(model.maker, 20), model.why),
+    ...model.runs.map((run) => droppedRun(model, run)));
+  // Minimise folds the window down to its title bar, so the next model is a short scroll away.
+  const minimise = el("button", { type: "button", class: "close minimise", "aria-expanded": "true",
+    "aria-controls": pane.id, "aria-label": `Minimise ${model.name}`, title: "Minimise" }, "_");
+  minimise.addEventListener("click", () => {
+    const folding = !pane.hidden;
+    pane.hidden = folding;
+    minimise.textContent = folding ? "□" : "_";
+    minimise.title = folding ? "Restore" : "Minimise";
+    minimise.setAttribute("aria-label", `${folding ? "Restore" : "Minimise"} ${model.name}`);
+    minimise.setAttribute("aria-expanded", String(!folding));
+  });
   return el("section", { class: "window model", id: `dropped-${model.id}`, "aria-labelledby": `dropped-${model.id}-title` },
     el("h2", { class: "titlebar" },
       el("span", { id: `dropped-${model.id}-title` }, model.name),
-      el("span", { class: "meta" }, `${model.maker} · ${model.via} · dropped ${day(model.dropped)}`)),
-    el("div", { class: "pane" },
-      el("p", { class: "dropped-why" }, logo(model.maker, 20), model.why),
-      ...model.runs.map((run) => droppedRun(model, run))));
+      el("span", { class: "titlebar-end" },
+        el("span", { class: "meta" }, `${model.maker} · ${model.via} · dropped ${day(model.dropped)}`),
+        minimise)),
+    pane);
 }
 
 function droppedRun(model, run) {
