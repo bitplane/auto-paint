@@ -1,0 +1,9 @@
+{
+  "auto_paint_version": "0.2.5",
+  "elapsed_seconds": 751.151,
+  "options": {
+    "harness": "opencode",
+    "model": "openrouter/nex-agi/nex-ic"
+  },
+  "paintrs_version": "0.1.4"
+}

@@ -1,0 +1,12 @@
+{
+  "backend": "opencode",
+  "model": "openrouter/nex-agi/nex-ic",
+  "usage": {
+    "cache_read_tokens": 1624704,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.287335848,
+    "input_tokens": 212411,
+    "output_tokens": 19567,
+    "reasoning_tokens": 38930
+  }
+}

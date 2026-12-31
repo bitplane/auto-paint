@@ -1,0 +1,6 @@
+name = "Nex-IC"
+maker = "Nex AGI"
+family = "Nex-IC"
+released = "2026-12-17"
+tier = 1
+cost_label = "OpenRouter cost"

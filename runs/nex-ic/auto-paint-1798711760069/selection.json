@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "Landscapes",
+      "Seascapes",
+      "Cityscapes",
+      "Portraits",
+      "Still lifes",
+      "Animals",
+      "Flowers and plants",
+      "Food and drink",
+      "Vehicles",
+      "Fantasy scenes"
+    ],
+    "selected": "Cityscapes",
+    "selected_index": 2,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0024312,
+      "input_tokens": 496,
+      "output_tokens": 38,
+      "reasoning_tokens": 851
+    }
+  },
+  "idea": {
+    "candidates": [
+      "Rainy crosswalk at night",
+      "Rooftop water towers at sunset",
+      "Corner café with a striped awning",
+      "Rush-hour subway entrance",
+      "Harbor skyline with cranes",
+      "Neon noodle bar in an alley",
+      "Hilltop town with terracotta roofs",
+      "Snowy tram on a city bridge"
+    ],
+    "opening": "I'll paint a red tram crossing a snowy bridge between old buildings.",
+    "selected": "Snowy tram on a city bridge",
+    "selected_index": 7,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0030264,
+      "input_tokens": 608,
+      "output_tokens": 319,
+      "reasoning_tokens": 790
+    }
+  },
+  "model": "openrouter/nex-agi/nex-ic"
+}

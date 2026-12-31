@@ -1,0 +1,51 @@
+{
+  "backend": "opencode",
+  "category": {
+    "candidates": [
+      "colourful landscapes",
+      "vibrant seascapes",
+      "bright cityscapes",
+      "vivid portraits",
+      "colourful animal scenes",
+      "bright still lifes",
+      "vivid botanical scenes",
+      "colourful fantasy scenes",
+      "vivid space scenes",
+      "playful abstract compositions"
+    ],
+    "selected": "vibrant seascapes",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.001422,
+      "input_tokens": 494,
+      "output_tokens": 52,
+      "reasoning_tokens": 417
+    }
+  },
+  "idea": {
+    "candidates": [
+      "red lighthouse on a sunset headland",
+      "sea turtle gliding over a coral reef",
+      "surfer tucked inside a turquoise barrel wave",
+      "fishing boats in a pink dawn harbor",
+      "humpback whale tail against an orange sky",
+      "puffins perched on a green sea cliff",
+      "glowing bioluminescent wave under a full moon",
+      "tide pools shining in black rock at sunset"
+    ],
+    "opening": "I’m going to paint a sea turtle gliding over a coral reef.",
+    "selected": "sea turtle gliding over a coral reef",
+    "selected_index": 1,
+    "usage": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "cost_usd": 0.0041268,
+      "input_tokens": 610,
+      "output_tokens": 320,
+      "reasoning_tokens": 1247
+    }
+  },
+  "model": "openrouter/nex-agi/nex-ic"
+}
